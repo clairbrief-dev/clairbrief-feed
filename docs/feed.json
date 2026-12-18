@@ -1,8 +1,246 @@
 {
-  "generatedAt": "2026-12-18T22:26:37.156Z",
+  "generatedAt": "2026-12-18T23:23:32.787Z",
   "count": 120,
-  "sourcesCount": 31,
+  "sourcesCount": 33,
   "items": [
+    {
+      "id": "monde-us soldier found guilty of wire -1",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "BBC World",
+      "perspective": "UK / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
+      "resume": "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture.",
+      "lien": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
+      "pubDate": "2026-12-18T23:17:49.000Z"
+    },
+    {
+      "id": "chine_asie-us defence bill stalls over iran-0",
+      "topicKey": "chine_asie",
+      "topicLabel": "Chine & Asie",
+      "source": "SCMP China",
+      "perspective": "Chine / Hong Kong",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "US defence bill stalls over Iran war, putting China chip curbs in jeopardy",
+      "resume": "Washington’s 65-year streak that has seen bipartisan passage of the National Defense Authorization Act (NDAA) by year-end is on the brink of breaking amid heated opposition to funding the Iran war, raising concerns about chip export…",
+      "lien": "https://www.scmp.com/news/us/politics/article/3378684/us-defence-bill-stalls-over-iran-war-putting-china-chip-curbs-jeopardy",
+      "pubDate": "2026-12-18T23:17:34.000Z"
+    },
+    {
+      "id": "monde-france des lyceens envoyes en vo-1",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "RFI",
+      "perspective": "Francophonie / Monde",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "France : des lycéens envoyés en volontariat dans l'armée israélienne",
+      "resume": "Selon une enquête du média Disclose, plus de 150 lycéens français ont passé une journée de volontariat sur une base militaire israélienne lors de séjours scolaires organisés par l'Agence juive : préparation de colis, réparation de pièces…",
+      "lien": "https://www.rfi.fr/fr/france/20261218-france-des-lyc%C3%A9ens-envoy%C3%A9s-en-volontariat-dans-l-arm%C3%A9e-isra%C3%A9lienne",
+      "pubDate": "2026-12-18T23:04:35.000Z"
+    },
+    {
+      "id": "tech-chatgpt s skydive voice control -0",
+      "topicKey": "tech",
+      "topicLabel": "Tech & sciences",
+      "source": "The Verge",
+      "perspective": "US / Tech",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "ChatGPT’s Skydive voice control is now on Windows",
+      "resume": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more…",
+      "lien": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+      "pubDate": "2026-12-18T23:04:08.000Z"
+    },
+    {
+      "id": "chine_asie-our activist friend got 10 more -0",
+      "topicKey": "chine_asie",
+      "topicLabel": "Chine & Asie",
+      "source": "BBC Asia",
+      "perspective": "UK / Asie",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Our activist friend got 10 more years in jail and now he's scared we'll forget him",
+      "resume": "The Hong Kong activist's letters to friends have become a way to hold onto the city as his world stopped.",
+      "lien": "https://www.bbc.co.uk/news/articles/crkgvv488pj9o?at_medium=RSS&at_campaign=rss",
+      "pubDate": "2026-12-18T23:01:59.000Z"
+    },
+    {
+      "id": "economie-a star is born pop mart s twinkl-0",
+      "topicKey": "economie",
+      "topicLabel": "Économie",
+      "source": "SCMP Business",
+      "perspective": "Asie / Économie",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "A star is born? Pop Mart’s Twinkle Twinkle chases Labubu’s success with China gala role",
+      "resume": "Chinese collectible toymaker Pop Mart International’s Twinkle Twinkle has been selected as one of three official mascots for the 2027 Spring Festival Gala – the annual variety spectacle that offers a rare nationwide marketing platform…",
+      "lien": "https://www.scmp.com/business/china-business/article/3378647/star-born-pop-marts-twinkle-twinkle-chases-labubus-success-china-gala-role",
+      "pubDate": "2026-12-18T23:00:09.000Z"
+    },
+    {
+      "id": "monde-mourners honour brooklyn subway -0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Mourners honour Brooklyn subway station assault victim “Jacky”",
+      "resume": "Mourners gathered at a Brooklyn funeral home to remember \"Jacky\" Liang Jie Cai, Chinese chef killed in a subway assault.",
+      "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/18/aje-onl-nf_mourners-honour-brooklyn-subway-assault-victim-181226?traffic_source=rss",
+      "pubDate": "2026-12-18T22:59:22.000Z"
+    },
+    {
+      "id": "tech-pbs station learned important le-0",
+      "topicKey": "tech",
+      "topicLabel": "Tech & sciences",
+      "source": "Ars Technica",
+      "perspective": "US / Tech",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "PBS station learned “important lessons” after losing access to 50TB of data",
+      "resume": "Nine PBS couldn't access the data after its cloud service provider ghosted it.",
+      "lien": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
+      "pubDate": "2026-12-18T22:55:08.000Z"
+    },
+    {
+      "id": "declarations-unitedhealthcare ceo s widow say-0",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "Google News · Dirigeants",
+      "perspective": "Interviews & propos",
+      "kind": "aggregator",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "UnitedHealthcare CEO's widow says family was \"shattered\" by his killing, reveals last text he sent her - CBS News",
+      "resume": "UnitedHealthcare CEO's widow says family was \"shattered\" by his killing, reveals last text he sent her &nbsp;&nbsp; CBS News",
+      "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbG1BTExBcUtUYW13bTFFclJxcjBGVjk2Q2FORVFxa3h4aWxQd1lVV2dLdlNSTUJoeF80cHhBS2d3MnhkeG5vdzRiM3ZxUlF2c2pnMGFudU9oWnFNU1R2OW94WFZKckhHM2YxcTRyem1nTllZb05Dc2xUdDhpamdVWndmdDlvNXdOcVJ0UTZTUlJ3cEFnMmRub1ZYcWZwLUtSZlotRg?oc=5",
+      "pubDate": "2026-12-18T22:52:05.000Z"
+    },
+    {
+      "id": "monde-gaza gadi eisenkot exclut un ret-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "RFI",
+      "perspective": "Francophonie / Monde",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Gaza : Gadi Eisenkot exclut un retrait israélien «dans un avenir proche»",
+      "resume": "Une semaine après son arrivée à la tête du gouvernement israélien, Gadi Eisenkot a affirmé vendredi 18 décembre que l'armée resterait longtemps dans la bande de Gaza, faute d'avoir atteint son objectif de démanteler le Hamas. Le nouveau…",
+      "lien": "https://www.rfi.fr/fr/moyen-orient/20261218-gaza-gadi-eisenkot-exclut-un-retrait-isra%C3%A9lien-dans-un-avenir-proche",
+      "pubDate": "2026-12-18T22:51:01.000Z"
+    },
+    {
+      "id": "monde-cuba s gdp collapses us imposes -1",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Cuba’s GDP collapses, US imposes new sanctions: What we know",
+      "resume": "The US announced new sanctions targeting financial services, manufacturing and energy sectors in Cuba.",
+      "lien": "https://www.aljazeera.com/news-analysis/2026/12/18/cubas-gdp-collapses-us-imposes-new-sanctions-what-we-know?traffic_source=rss",
+      "pubDate": "2026-12-18T22:43:57.000Z"
+    },
+    {
+      "id": "monde-luigi mangione sentenced to more-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "BBC World",
+      "perspective": "UK / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+      "resume": "The sentence followed an emotional day in court where Brian Thompson's family detailed their heartbreak and Mangione offered a detailed apology in the targeted killing.",
+      "lien": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
+      "pubDate": "2026-12-18T22:41:40.000Z"
+    },
+    {
+      "id": "environnement-scientists discover first new la-0",
+      "topicKey": "environnement",
+      "topicLabel": "Environnement",
+      "source": "The Guardian Env.",
+      "perspective": "UK / Monde",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Scientists discover first new land mammal in the US for 88 years",
+      "resume": "Tiny shrew has probably been around since Pleistocene era, scientists say, and is thriving in Colorado mountains Scientists have discovered the first new US land mammal in more than 80 years – a species of shrew, previously unknown to…",
+      "lien": "https://www.theguardian.com/environment/2026/dec/18/new-shrew-species-discovered",
+      "pubDate": "2026-12-18T22:38:28.000Z"
+    },
+    {
+      "id": "tech-ftc and doj say that reverse acq-1",
+      "topicKey": "tech",
+      "topicLabel": "Tech & sciences",
+      "source": "The Verge",
+      "perspective": "US / Tech",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+      "resume": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ)…",
+      "lien": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+      "pubDate": "2026-12-18T22:37:33.000Z"
+    },
+    {
+      "id": "declarations-ukrainian foreign ministry admit-0",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Ukrainian foreign ministry admits resignation of Zaluzhny caught it off guard — FT",
+      "resume": "Both the ministry and Vladimir Zelensky’s administration learned about the resignation from the post of Ukraine’s ambassador to the United Kingdom from the media",
+      "lien": "https://tass.com/world/2238195",
+      "pubDate": "2026-12-18T22:31:00.000Z"
+    },
+    {
+      "id": "declarations-le fait de rencontrer le preside-0",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "Google News · France/UE",
+      "perspective": "Déclarations FR/UE",
+      "kind": "aggregator",
+      "lang": "fr-FR",
+      "isDeclaration": true,
+      "titre": "\"Le fait de rencontrer le président ne donne aucun passe-droit\", affirme l'Elysée au sujet d'un éventuel stage d'Hamza \"La Douane\" dans les cuisines présidentielles - franceinfo",
+      "resume": "\"Le fait de rencontrer le président ne donne aucun passe-droit\", affirme l'Elysée au sujet d'un éventuel stage d'Hamza \"La Douane\" dans les cuisines présidentielles &nbsp;&nbsp; franceinfo",
+      "lien": "https://news.google.com/rss/articles/CBMisgJBVV95cUxNRV9TWDVZbTZjYWNhSVNUWk5NTmJvUXpPdHIxT0tNVEJESUJaMkFLUEFyeGdlUFA2SGItc1dFNFFpWndmeDh4c1EzOV8yTUcyd1BzN01jWEZhY2cxT0JPN29QeTZFZWNrZHVSTTEyTVBYdDh1TEJNbzFEczhpZnlWQ2RETThaazRITm9nMnJCM2RaTjVaLU5XeE9IYjM0SmpnT2xPNGJSZXI0NnFtVWZiVHBNSmxHT0Z1Mi1MVUREMEd0WjZTRGx2RFRmQURtNDN3VzFlYUtqRnl0SHVXeUgzcndxcDVCUFl1bUNRa3VFdE9mR3h3eFd0Vl9HVVRrNkUtQk1FYTZLR2stNGlZeXowemFSSnlTZDZ2X3IyV2NRNTVyVDBuMDVGYlhxQ0R2ZnR0dmc?oc=5",
+      "pubDate": "2026-12-18T22:27:44.000Z"
+    },
+    {
+      "id": "monde-huit femmes et sept enfants ont -4",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "France Info Monde",
+      "perspective": "France / UE",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Huit femmes et sept enfants ont perdu la vie lors d'un naufrage &#xE0; Lampedusa",
+      "resume": "Une embarcation de migrants partie de Libye a &#xE9;t&#xE9; projet&#xE9;e sur l'&#xEE;le italienne de Lampedusa dans la nuit du jeudi&#xA0;17 au vendredi 18&#xA0;d&#xE9;cembre. Parmi les 49 passagers, 15 ont perdu la vie.",
+      "lien": "https://www.franceinfo.fr/monde/europe/migrants/huit-femmes-et-sept-enfants-ont-perdu-la-vie-lors-d-un-naufrage-a-lampedusa_8335764.html#xtor=RSS-3-%5Bmonde%5D",
+      "pubDate": "2026-12-18T22:26:20.000Z"
+    },
     {
       "id": "monde-trump says meeting with north ko-0",
       "topicKey": "monde",
@@ -18,7 +256,21 @@
       "pubDate": "2026-12-18T22:22:20.000Z"
     },
     {
-      "id": "monde-us government to extend trump ta-0",
+      "id": "monde-how unesco s intangible heritage-2",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "How UNESCO’s intangible heritage list became a political flashpoint",
+      "resume": "UNESCO set out to help communities pass down their traditions, but heritage listings routinely cause disputes.",
+      "lien": "https://www.aljazeera.com/features/2026/12/18/how-unescos-intangible-heritage-list-became-a-political-flashpoint?traffic_source=rss",
+      "pubDate": "2026-12-18T22:21:51.000Z"
+    },
+    {
+      "id": "monde-us government to extend trump ta-3",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -46,7 +298,7 @@
       "pubDate": "2026-12-18T22:10:14.000Z"
     },
     {
-      "id": "declarations-luigi mangione sentenced to over-0",
+      "id": "declarations-luigi mangione sentenced to over-1",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -74,7 +326,7 @@
       "pubDate": "2026-12-18T22:03:33.000Z"
     },
     {
-      "id": "monde-china launches new remote sensin-1",
+      "id": "monde-china launches new remote sensin-4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -102,7 +354,7 @@
       "pubDate": "2026-12-18T22:00:02.000Z"
     },
     {
-      "id": "tech-mom sues google says gemini urge-0",
+      "id": "tech-mom sues google says gemini urge-1",
       "topicKey": "tech",
       "topicLabel": "Tech & sciences",
       "source": "Ars Technica",
@@ -116,7 +368,21 @@
       "pubDate": "2026-12-18T21:59:31.000Z"
     },
     {
-      "id": "declarations-trump expects to meet with kim j-1",
+      "id": "declarations-understand the university of mic-4",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "Google News · Dirigeants",
+      "perspective": "Interviews & propos",
+      "kind": "aggregator",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "‘Understand the University of Michigan as a national treasure,’ new president says - MLive.com",
+      "resume": "‘Understand the University of Michigan as a national treasure,’ new president says &nbsp;&nbsp; MLive.com",
+      "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQeXNZUXRfbUJjVE1aU0V5cWhBN0NJN2hkNFB1TnJVV1BQU1FER3BIUzBoUkdHVVd0ZUVKMS1DbTRLeU1EYzFWOGlISTk0REVYdVRILWdxaDJRVFhlVlIwNHctOE9QTVQ0aEM4SVZfNEpVQThtT3l2MnJ4d2F0el9HcjhDa1N6WmVZNDd2MmZRZVRDOXZiRVJCdTRSNGJTTmRjdGNiSnNXczlHYjZnQ1ZQSVhfMTBHQk5UWGY3Y1ZTZ3NEUi1TSDU0OA?oc=5",
+      "pubDate": "2026-12-18T21:53:00.000Z"
+    },
+    {
+      "id": "declarations-trump expects to meet with kim j-2",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -144,7 +410,7 @@
       "pubDate": "2026-12-18T21:45:52.000Z"
     },
     {
-      "id": "monde-ukraine strikes russian bridge t-0",
+      "id": "monde-ukraine strikes russian bridge t-2",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "BBC World",
@@ -172,7 +438,7 @@
       "pubDate": "2026-12-18T21:42:20.000Z"
     },
     {
-      "id": "declarations-syrian analysts believe israeli -2",
+      "id": "declarations-syrian analysts believe israeli -3",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -186,7 +452,7 @@
       "pubDate": "2026-12-18T21:39:00.000Z"
     },
     {
-      "id": "monde-luigi mangione sentenced to over-2",
+      "id": "monde-luigi mangione sentenced to more-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -194,24 +460,10 @@
       "kind": "public",
       "lang": "en-US",
       "isDeclaration": false,
-      "titre": "Luigi Mangione sentenced to over 35 years after health exec killing",
+      "titre": "Luigi Mangione sentenced to more than 35 years after health exec killing",
       "resume": "The case has fuelled a broader debate over public anger towards the US healthcare industry.",
       "lien": "https://www.aljazeera.com/news/2026/12/18/luigi-mangione-sentenced-to-over-35-years-after-health-exec-killing?traffic_source=rss",
       "pubDate": "2026-12-18T21:38:49.000Z"
-    },
-    {
-      "id": "monde-un approves unifil withdrawal fr-3",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "UN approves UNIFIL withdrawal from Lebanon after nearly 50 years",
-      "resume": "The UN Security Council has approved a resolution setting out the withdrawal of UNIFIL peacekeepers from Lebanon.",
-      "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/18/18-12-clip-unifil-withdrawal-lebanon?traffic_source=rss",
-      "pubDate": "2026-12-18T21:34:12.000Z"
     },
     {
       "id": "economie-les plateformes se battent sur l-1",
@@ -242,20 +494,6 @@
       "pubDate": "2026-12-18T21:30:23.000Z"
     },
     {
-      "id": "monde-we are one hundreds gather in ny-4",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "‘We are one’: Hundreds gather in NYC to mourn Chinese immigrant Jacky Liang",
-      "resume": "Liang’s family and New York officials, including Mamdani, honoured the chef who died after a subway attack in November.",
-      "lien": "https://www.aljazeera.com/news/2026/12/18/we-are-one-hundreds-gather-in-nyc-to-mourn-chinese-immigrant-jacky-liang?traffic_source=rss",
-      "pubDate": "2026-12-18T21:29:35.000Z"
-    },
-    {
       "id": "monde-affaire epstein les victimes peu-2",
       "topicKey": "monde",
       "topicLabel": "Monde",
@@ -270,7 +508,7 @@
       "pubDate": "2026-12-18T21:23:30.000Z"
     },
     {
-      "id": "chine_asie-jacky liang is laid to rest as f-0",
+      "id": "chine_asie-jacky liang is laid to rest as f-1",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP China",
@@ -298,7 +536,7 @@
       "pubDate": "2026-12-18T21:19:25.000Z"
     },
     {
-      "id": "monde-chile firefighters and forestry -3",
+      "id": "monde-chile firefighters and forestry -5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "BBC World",
@@ -310,20 +548,6 @@
       "resume": "Seven defendants are each jailed to between 20 and 38 years for starting fires that killed 138 people in 2024.",
       "lien": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo?at_medium=RSS&at_campaign=rss",
       "pubDate": "2026-12-18T21:18:24.000Z"
-    },
-    {
-      "id": "declarations-unitedhealthcare ceo s widow say-1",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "Google News · Dirigeants",
-      "perspective": "Interviews & propos",
-      "kind": "aggregator",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "UnitedHealthcare CEO's widow says family was \"shattered\" by his killing, reveals last text he sent her - CBS News",
-      "resume": "UnitedHealthcare CEO's widow says family was \"shattered\" by his killing, reveals last text he sent her &nbsp;&nbsp; CBS News",
-      "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbG1BTExBcUtUYW13bTFFclJxcjBGVjk2Q2FORVFxa3h4aWxQd1lVV2dLdlNSTUJoeF80cHhBS2d3MnhkeG5vdzRiM3ZxUlF2c2pnMGFudU9oWnFNU1R2OW94WFZKckhHM2YxcTRyem1nTllZb05Dc2xUdDhpamdVWndmdDlvNXdOcVJ0UTZTUlJ3cEFnMmRub1ZYcWZwLUtSZlotRg?oc=5",
-      "pubDate": "2026-12-18T21:14:12.000Z"
     },
     {
       "id": "economie-le passage xe0 niveau le plus da-2",
@@ -340,7 +564,7 @@
       "pubDate": "2026-12-18T21:12:25.000Z"
     },
     {
-      "id": "tech-here 039 s the roadmap for stars-1",
+      "id": "tech-here 039 s the roadmap for stars-2",
       "topicKey": "tech",
       "topicLabel": "Tech & sciences",
       "source": "Ars Technica",
@@ -368,7 +592,7 @@
       "pubDate": "2026-12-18T21:00:02.000Z"
     },
     {
-      "id": "declarations-houthis strike power distributio-3",
+      "id": "declarations-houthis strike power distributio-4",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -382,21 +606,7 @@
       "pubDate": "2026-12-18T20:57:32.000Z"
     },
     {
-      "id": "monde-us adds 47 entities to trade bla-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "US adds 47 entities to trade blacklist, including Megaspeed subsidiary",
-      "resume": "Megaspeed Indonesia flagged for aiding &#039;users of concern&#039;, triggering restrictions on access to advanced US technology.",
-      "lien": "https://www.aljazeera.com/economy/2026/12/18/us-adds-47-entities-to-trade-blacklist-including-megaspeed-subsidiary?traffic_source=rss",
-      "pubDate": "2026-12-18T20:53:31.000Z"
-    },
-    {
-      "id": "declarations-andreeva receives wta award for -4",
+      "id": "declarations-andreeva receives wta award for -5",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -424,7 +634,7 @@
       "pubDate": "2026-12-18T20:49:58.000Z"
     },
     {
-      "id": "tech-state department takes systems o-2",
+      "id": "tech-state department takes systems o-3",
       "topicKey": "tech",
       "topicLabel": "Tech & sciences",
       "source": "Ars Technica",
@@ -436,20 +646,6 @@
       "resume": "The shutdown comes amid active exploitation of a critical Windows flaw.",
       "lien": "https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation/",
       "pubDate": "2026-12-18T20:48:59.000Z"
-    },
-    {
-      "id": "declarations-ec 039 s visa recommendations fo-5",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "EC&#039;s visa recommendations for Russia to be applied at EU countries’ discretion",
-      "resume": "The European Commission&#039;s recommendations are not binding on the consular authorities of EU countries, a diplomatic source in Brussels said",
-      "lien": "https://tass.com/world/2238181",
-      "pubDate": "2026-12-18T20:47:16.000Z"
     },
     {
       "id": "tech-washington place sur liste noire-0",
@@ -480,7 +676,7 @@
       "pubDate": "2026-12-18T20:44:31.000Z"
     },
     {
-      "id": "monde-france le budget 2027 definitive-0",
+      "id": "monde-france le budget 2027 definitive-2",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "RFI",
@@ -522,7 +718,7 @@
       "pubDate": "2026-12-18T20:29:27.000Z"
     },
     {
-      "id": "monde-rihanna says her spirit just fel-2",
+      "id": "monde-rihanna says her spirit just fel-4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "BBC World",
@@ -564,7 +760,7 @@
       "pubDate": "2026-12-18T20:21:49.000Z"
     },
     {
-      "id": "tech-vampire survivors new time waste-0",
+      "id": "tech-vampire survivors new time waste-2",
       "topicKey": "tech",
       "topicLabel": "Tech & sciences",
       "source": "The Verge",
@@ -576,20 +772,6 @@
       "resume": "Vampire Survivors developer Poncle's next title is Vampire Party, a party game with a retro style where you throw rocks at your opponents. It's out now on Steam, and you can get it for free until December 20th at 11AM ET. After that, it…",
       "lien": "https://www.theverge.com/games/1059335/vampire-survivors-party-poncle",
       "pubDate": "2026-12-18T20:18:18.000Z"
-    },
-    {
-      "id": "monde-huit femmes et sept enfants ont -4",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "France Info Monde",
-      "perspective": "France / UE",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Huit femmes et sept enfants ont perdu la vie lors d'un naufrage &#xE0; Lampedusa",
-      "resume": "Une embarcation de migrants partie de Libye a &#xE9;t&#xE9; projet&#xE9;e sur l'&#xEE;le italienne de Lampedusa dans la nuit du jeudi&#xA0;17 au vendredi 18&#xA0;d&#xE9;cembre. Parmi les 49 passagers, 15 ont perdu la vie.",
-      "lien": "https://www.franceinfo.fr/monde/europe/migrants/huit-femmes-et-sept-enfants-ont-perdu-la-vie-lors-d-un-naufrage-a-lampedusa_8335764.html#xtor=RSS-3-%5Bmonde%5D",
-      "pubDate": "2026-12-18T20:15:12.000Z"
     },
     {
       "id": "culture-il fait partie du patrimoine mus-2",
@@ -620,21 +802,7 @@
       "pubDate": "2026-12-18T20:05:28.000Z"
     },
     {
-      "id": "monde-attentat de la basilique de nice-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "RFI",
-      "perspective": "Francophonie / Monde",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Attentat de la basilique de Nice: Brahim Aouissaoui condamné en appel à la perpétuité réelle",
-      "resume": "La cour d'assises spéciale d'appel de Paris a confirmé vendredi 18 décembre la peine la plus lourde du Code pénal français contre Brahim Aouissaoui, auteur de l'attaque jihadiste qui avait tué trois personnes dans la basilique Notre-Dame…",
-      "lien": "https://www.rfi.fr/fr/france/20261218-attentat-de-la-basilique-de-nice-brahim-aouissaoui-condamn%C3%A9-en-appel-%C3%A0-la-perp%C3%A9tuit%C3%A9-r%C3%A9elle",
-      "pubDate": "2026-12-18T20:01:42.000Z"
-    },
-    {
-      "id": "chine_asie-5 key moments from chinese subwa-1",
+      "id": "chine_asie-5 key moments from chinese subwa-2",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP China",
@@ -648,21 +816,7 @@
       "pubDate": "2026-12-18T19:58:16.000Z"
     },
     {
-      "id": "monde-un peacekeepers to phase out leb-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "BBC World",
-      "perspective": "UK / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "UN peacekeepers to phase out Lebanon withdrawal over next year",
-      "resume": "The United Nations Security Council has voted to adopt a resolution that allows the peacekeeping mission in Lebanon to continue to carry out some activities after the end of the force's mandate.",
-      "lien": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=RSS&at_campaign=rss",
-      "pubDate": "2026-12-18T19:57:35.000Z"
-    },
-    {
-      "id": "monde-chinese chef liang jie cai who w-1",
+      "id": "monde-chinese chef liang jie cai who w-3",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "BBC World",
@@ -704,7 +858,7 @@
       "pubDate": "2026-12-18T19:44:40.000Z"
     },
     {
-      "id": "tech-foxfire is the key to this woode-3",
+      "id": "tech-foxfire is the key to this woode-4",
       "topicKey": "tech",
       "topicLabel": "Tech & sciences",
       "source": "Ars Technica",
@@ -730,20 +884,6 @@
       "resume": "Exclusive: Neel Nanda believes industry is advancing too fast and risks losing ability to monitor how AI models operate I’m resigning from Google DeepMind. We must slow AI development – now A leading researcher in Google’s elite artificial…",
       "lien": "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown",
       "pubDate": "2026-12-18T19:37:05.000Z"
-    },
-    {
-      "id": "declarations-watch cnbc s full interview with-5",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "Google News · Dirigeants",
-      "perspective": "Interviews & propos",
-      "kind": "aggregator",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Watch CNBC's full interview with BlackBerry CEO John Giamatteo - CNBC",
-      "resume": "Watch CNBC's full interview with BlackBerry CEO John Giamatteo &nbsp;&nbsp; CNBC",
-      "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPclB4RlU5OXNKSGdNUDQ1WTBsYW5EZmVkandGT05pcndQcm0wenRLLU1CcFRvMkFEYWF6WWdZbGZfdEF5ZlpjeUNvb0V0YkExWllMNGtFWWdlck9zTnFSNmhWZ0VEZ2d0OEkxWnJveUstckJ3dzhITUg1MEpYRnY0S2doWUNqVzNLV1NTY3BLeFVpRHlVNVJlcGJxaUZINFVTQ2tvUDJzbw?oc=5",
-      "pubDate": "2026-12-18T19:32:55.000Z"
     },
     {
       "id": "environnement-dans le detroit d ormuz au moins-0",
@@ -774,20 +914,6 @@
       "pubDate": "2026-12-18T19:22:10.000Z"
     },
     {
-      "id": "monde-france un dernier samedi de mobi-4",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "RFI",
-      "perspective": "Francophonie / Monde",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "France: un dernier samedi de mobilisation avant Noël, sous haute surveillance",
-      "resume": "Pour la dernière journée de mobilisation avant Noël, samedi 19 décembre, les autorités déploient 70 000 policiers et gendarmes et interdisent les manifestations dans les centres-villes. Elles craignent une répétition des violences du 17…",
-      "lien": "https://www.rfi.fr/fr/france/20261218-france-un-dernier-samedi-de-mobilisation-avant-no%C3%ABl-sous-haute-surveillance",
-      "pubDate": "2026-12-18T19:16:24.000Z"
-    },
-    {
       "id": "monde-mise en pause d usines stellanti-0",
       "topicKey": "monde",
       "topicLabel": "Monde",
@@ -802,7 +928,7 @@
       "pubDate": "2026-12-18T19:14:14.000Z"
     },
     {
-      "id": "monde-liban le conseil de securite de -1",
+      "id": "monde-liban le conseil de securite de -4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "RFI",
@@ -872,7 +998,7 @@
       "pubDate": "2026-12-18T18:52:15.000Z"
     },
     {
-      "id": "tech-dozens of ice critics may be unm-4",
+      "id": "tech-dozens of ice critics may be unm-5",
       "topicKey": "tech",
       "topicLabel": "Tech & sciences",
       "source": "Ars Technica",
@@ -884,20 +1010,6 @@
       "resume": "DHS will get names of anonymous ICE critics but can’t look until a judge okays it.",
       "lien": "https://arstechnica.com/tech-policy/2026/12/dozens-of-ice-critics-may-be-unmasked-as-judge-declines-to-block-data-demands/",
       "pubDate": "2026-12-18T18:41:54.000Z"
-    },
-    {
-      "id": "declarations-ce dispositif est appele a durer-1",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "Google News · France/UE",
-      "perspective": "Déclarations FR/UE",
-      "kind": "aggregator",
-      "lang": "fr-FR",
-      "isDeclaration": true,
-      "titre": "\"Ce dispositif est appelé à durer très longtemps\" : le Premier ministre israélien, Gadi Eisenkot, affirme qu'Israël ne quittera pas Gaza dans un \"avenir proche\" - franceinfo",
-      "resume": "\"Ce dispositif est appelé à durer très longtemps\" : le Premier ministre israélien, Gadi Eisenkot, affirme qu'Israël ne quittera pas Gaza dans un \"avenir proche\" &nbsp;&nbsp; franceinfo",
-      "lien": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPSGJyWW1NNzItdV8teHZHUnpDV1NMNmNoOEpLazY1Zkd6ZHUzNnhLUTl4WVZHMk5LN1NrcGt0NmdZZjZidzlLY0pmWjR3dVlUMUFUZ0dhWjg3QThMQXZYTkt2QmxCdnlSS0oxaXpLaVU2N2ozMDFTWnE2NTFua21pMzZNc1ZsSFFHcXQyOFpCYkQ5bWhqMnVTUUdLaERnbEtMX1VzWWpkWWt2VUhqWU9QS2ttVDJfQUUwWi12Y0hKTmNBaUh4TnZSS0VUOU9YdDFzYzU3SFJPOFZHaTRYSVBYRldxRlAxdmRDa2Nwcw?oc=5",
-      "pubDate": "2026-12-18T18:28:24.000Z"
     },
     {
       "id": "sante-california finds cluster of rare-0",
@@ -928,7 +1040,7 @@
       "pubDate": "2026-12-18T18:27:33.000Z"
     },
     {
-      "id": "tech-the snap specs are a disaster-3",
+      "id": "tech-the snap specs are a disaster-5",
       "topicKey": "tech",
       "topicLabel": "Tech & sciences",
       "source": "The Verge",
@@ -996,20 +1108,6 @@
       "resume": "Dans son nouvel essai, l’écrivain rend compte des audiences qui tentèrent, en 2025, de faire la lumière sur le financement de groupes armés en Syrie par le cimentier. Il capte avec finesse, sur un ton tragi-comique, ce que la justice…",
       "lien": "https://www.lemonde.fr/idees/article/2026/12/18/dans-le-visage-du-capital-laurent-binet-relate-sans-temps-mort-le-proces-lafarge_6822875_3232.html",
       "pubDate": "2026-12-18T18:00:04.000Z"
-    },
-    {
-      "id": "tech-drone swarm talks like dolphins -5",
-      "topicKey": "tech",
-      "topicLabel": "Tech & sciences",
-      "source": "Ars Technica",
-      "perspective": "US / Tech",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Drone swarm talks like dolphins to hide military comms while hunting subs",
-      "resume": "Europe buys Greyshark drones to guard subsea Internet cables, map naval mines.",
-      "lien": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/",
-      "pubDate": "2026-12-18T17:59:32.000Z"
     },
     {
       "id": "monde-mauritius says it has agreed to -3",
@@ -1124,7 +1222,7 @@
       "pubDate": "2026-12-18T17:11:40.000Z"
     },
     {
-      "id": "monde-serbie pour designer leur premie-2",
+      "id": "monde-serbie pour designer leur premie-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "RFI",
@@ -1250,21 +1348,7 @@
       "pubDate": "2026-12-18T16:56:28.000Z"
     },
     {
-      "id": "declarations-irak le premier ministre affirme-2",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "Google News · France/UE",
-      "perspective": "Déclarations FR/UE",
-      "kind": "aggregator",
-      "lang": "fr-FR",
-      "isDeclaration": true,
-      "titre": "Irak-Le Premier ministre affirme l'autorité de l'Etat dans un bastion des Kataïb Hezbollah - Zonebourse",
-      "resume": "Irak-Le Premier ministre affirme l'autorité de l'Etat dans un bastion des Kataïb Hezbollah &nbsp;&nbsp; Zonebourse",
-      "lien": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNSk5RWFdudTZVdlpObTdpcEg4TE9VaTg4bERzS3BSWGt5VkNKZUdURTZwZktHTmQtR0lvYjNvV290RmpmdmZ6RnJkdUNkcUdCR19iQ3hEbnRZTTB2cl9JWUd3cXZKaVgzQTFjeGxQY1piZHNWbDZycGlrU1NzZ1BXczlnUnNXMHl3MU5FZFlKSnFiSnlXQ283TjJQTzB5UTNsQmJackthZVJHaDRfcVpBSjJvRWFDYk1kSk5TSzdFSDd3NlpYR042Q0xhUGZuR0Q4ZFpyMDhmTFZPQ0gxTkZlLUNjRVQ5UQ?oc=5",
-      "pubDate": "2026-12-18T16:52:15.000Z"
-    },
-    {
-      "id": "declarations-irak le premier ministre affirme-0",
+      "id": "declarations-irak le premier ministre affirme-1",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "Google News · France/UE",
@@ -1502,7 +1586,7 @@
       "pubDate": "2026-12-18T15:44:25.000Z"
     },
     {
-      "id": "tech-amazon s latest streaming sticks-1",
+      "id": "tech-amazon s latest streaming sticks-3",
       "topicKey": "tech",
       "topicLabel": "Tech & sciences",
       "source": "The Verge",
@@ -1586,7 +1670,7 @@
       "pubDate": "2026-12-18T15:30:03.000Z"
     },
     {
-      "id": "tech-007 first light is getting a seq-2",
+      "id": "tech-007 first light is getting a seq-4",
       "topicKey": "tech",
       "topicLabel": "Tech & sciences",
       "source": "The Verge",
@@ -1598,90 +1682,6 @@
       "resume": "Hitman developer IO Interactive crafted a big hit with its take on James Bond, and now the game is getting a sequel. There aren't many details available yet, but the studio says it's making a follow-up to 007 First Light, and that…",
       "lien": "https://www.theverge.com/entertainment/1059072/007-first-light-sequel",
       "pubDate": "2026-12-18T15:22:32.000Z"
-    },
-    {
-      "id": "tech-meta loses legal challenge again-2",
-      "topicKey": "tech",
-      "topicLabel": "Tech & sciences",
-      "source": "BBC Tech",
-      "perspective": "UK / Tech",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Meta loses legal challenge against Ofcom's Online Safety Act fines",
-      "resume": "Meta claims the regulator's ability to fine companies based on global revenue is \"disproportionate\".",
-      "lien": "https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo?at_medium=RSS&at_campaign=rss",
-      "pubDate": "2026-12-18T15:20:54.000Z"
-    },
-    {
-      "id": "russie_eurasie-putin calls for society wide eff-3",
-      "topicKey": "russie_eurasie",
-      "topicLabel": "Russie & Eurasie",
-      "source": "The Moscow Times",
-      "perspective": "Russie / Indépendant",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Putin Calls for Society-Wide Effort to Reverse Russia’s Demographic Decline",
-      "resume": "Putin urged Russians to embrace the family traditions of the peoples of the North Caucasus, where birth rates remain among the highest in the country.",
-      "lien": "https://www.themoscowtimes.com/2026/12/18/putin-calls-for-society-wide-effort-to-reverse-russias-demographic-decline-a812568",
-      "pubDate": "2026-12-18T15:17:29.000Z"
-    },
-    {
-      "id": "tech-l histoire xe9 clairante de la r-0",
-      "topicKey": "tech",
-      "topicLabel": "Tech & sciences",
-      "source": "France Info Sciences",
-      "perspective": "France / UE",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "L'histoire &#xE9;clairante de la raie torpille",
-      "resume": "Et si un poisson &#xE9;tait en partie &#xE0; l'origine de la technologie qui permet aujourd'hui de recharger nos smartphones ? C'est en cherchant &#xE0; reproduire le syst&#xE8;me de la raie torpille, une raie &#xE9;lectrique, que le…",
-      "lien": "https://www.franceinfo.fr/sciences/l-histoire-eclairante-de-la-raie-torpille_8335290.html#xtor=RSS-3-%5Bsciences%5D",
-      "pubDate": "2026-12-18T15:00:28.000Z"
-    },
-    {
-      "id": "environnement-rosatom le geant du nucleaire ru-4",
-      "topicKey": "environnement",
-      "topicLabel": "Environnement",
-      "source": "Le Monde Planète",
-      "perspective": "France / UE",
-      "kind": "independent",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Rosatom, le géant du nucléaire russe, conforte sa position de levier d’influence du Kremlin à l’étranger",
-      "resume": "Si l’Union européenne a fermé le robinet des importations de pétrole et de gaz russes après l’invasion à grande échelle de l’Ukraine, la coopération dans le domaine du nucléaire a été maintenue. Faute d’une autre option, l’Europe peine à…",
-      "lien": "https://www.lemonde.fr/international/article/2026/12/18/rosatom-le-geant-du-nucleaire-russe-conforte-sa-position-de-levier-d-influence-du-kremlin-a-l-etranger_6822843_3210.html",
-      "pubDate": "2026-12-18T15:00:06.000Z"
-    },
-    {
-      "id": "economie-anthropic paid uk staff 1 2m on -4",
-      "topicKey": "economie",
-      "topicLabel": "Économie",
-      "source": "The Guardian Business",
-      "perspective": "UK / Monde",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Anthropic paid UK staff £1.2m on average last year",
-      "resume": "AI developer known for Claude assistant spent £120.8m on its 103 employees based in Britain in 2025 Anthropic’s UK staff were paid £1.2m on average last year, as rapid growth in AI pushes salaries in the tech sector to new heights. It is…",
-      "lien": "https://www.theguardian.com/technology/2026/dec/18/anthropic-paid-uk-staff-12m-on-average-last-year",
-      "pubDate": "2026-12-18T14:57:29.000Z"
-    },
-    {
-      "id": "tech-the first live action zelda movi-4",
-      "topicKey": "tech",
-      "topicLabel": "Tech & sciences",
-      "source": "The Verge",
-      "perspective": "US / Tech",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "The first live-action Zelda movie footage is coming next week",
-      "resume": "Nintendo has one big reveal in store for 2026. This morning the company announced that it's holding a Nintendo Direct presentation next week, and this one will be focused entirely on the live-action Legend of Zelda movie. The company says…",
-      "lien": "https://www.theverge.com/games/1059045/legend-of-zelda-movie-trailer-date",
-      "pubDate": "2026-12-18T14:54:59.000Z"
     }
   ]
 }
