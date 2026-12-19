@@ -1,8 +1,64 @@
 {
-  "generatedAt": "2026-12-19T01:47:01.698Z",
+  "generatedAt": "2026-12-19T02:37:11.126Z",
   "count": 120,
   "sourcesCount": 33,
   "items": [
+    {
+      "id": "chine_asie-from missile subs to pacific def-0",
+      "topicKey": "chine_asie",
+      "topicLabel": "Chine & Asie",
+      "source": "SCMP China",
+      "perspective": "Chine / Hong Kong",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "From missile subs to Pacific defence: how Japan’s military overhaul could challenge China",
+      "resume": "Japan has overhauled its security and defence strategies a year ahead of schedule in a shift set to further escalate tensions with China. The revision of the 2022 blueprint – not expected until the end of 2027 – pushes for more survivable…",
+      "lien": "https://www.scmp.com/news/china/military/article/3378665/missile-subs-pacific-defence-how-japans-military-overhaul-could-challenge-china",
+      "pubDate": "2026-12-19T02:00:16.000Z"
+    },
+    {
+      "id": "tech-chinese researcher uses openai t-0",
+      "topicKey": "tech",
+      "topicLabel": "Tech & sciences",
+      "source": "SCMP Tech",
+      "perspective": "Asie / Tech",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Chinese researcher uses OpenAI to crack encryption maths before being banned",
+      "resume": "A Chinese researcher at Tsinghua University says he used OpenAI’s latest artificial intelligence model to develop a new method for tackling the mathematics that secures web connections and bitcoin transactions – all in just 10 hours –…",
+      "lien": "https://www.scmp.com/tech/tech-trends/article/3378637/chinese-researcher-uses-openai-crack-encryption-maths-being-banned",
+      "pubDate": "2026-12-19T02:00:13.000Z"
+    },
+    {
+      "id": "chine_asie-indonesia s new vice president c-0",
+      "topicKey": "chine_asie",
+      "topicLabel": "Chine & Asie",
+      "source": "SCMP Asia",
+      "perspective": "Asie-Pacifique",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Indonesia’s new vice-president chases trust in Papua after deadly riots",
+      "resume": "Just three days after Indonesia’s new Vice-President Andi Amran Sulaiman took office, he faced a baptism of fire in the restive Papua region this week, where recent unrest left at least 62 people dead and more than 11,000 displaced. One of…",
+      "lien": "https://www.scmp.com/week-asia/politics/article/3378631/indonesias-new-vice-president-chases-trust-papua-after-deadly-riots",
+      "pubDate": "2026-12-19T02:00:09.000Z"
+    },
+    {
+      "id": "monde-france deploys 70 000 police to -0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "SCMP World",
+      "perspective": "Asie / International",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "France deploys 70,000 police to prevent repeat of October riots",
+      "resume": "France is deploying heavy security on Saturday to police a new day of protests, fearing a repeat on the last weekend of Christmas shopping of the riots and looting that rocked the country two months ago. Still facing criticism over the…",
+      "lien": "https://www.scmp.com/news/world/europe/article/3378688/france-deploys-70000-police-prevent-repeat-october-riots",
+      "pubDate": "2026-12-19T01:47:26.000Z"
+    },
     {
       "id": "declarations-uk government rushes to send zel-0",
       "topicKey": "declarations",
@@ -32,7 +88,7 @@
       "pubDate": "2026-12-19T01:34:42.000Z"
     },
     {
-      "id": "monde-jacky liang marches put paid to -0",
+      "id": "monde-jacky liang marches put paid to -1",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "SCMP World",
@@ -60,6 +116,20 @@
       "pubDate": "2026-12-19T01:22:01.000Z"
     },
     {
+      "id": "declarations-kb home ceo robert mcgibney says-4",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "Google News · Dirigeants",
+      "perspective": "Interviews & propos",
+      "kind": "aggregator",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "KB Home CEO Robert McGibney says there's hidden tax on new homebuyers—and it's over $70K per home in Denver - ResiClub",
+      "resume": "KB Home CEO Robert McGibney says there's hidden tax on new homebuyers—and it's over $70K per home in Denver &nbsp;&nbsp; ResiClub",
+      "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQc2QwejlNWXJ4SnRLYkhzMkpTekUwNXNsMzEwanZSQ1F2N1VhR3ZYTmFNOUhfeHJuNVMyNi1oOGpZMTdNUndIeHZsRFh3cWFHc1pXX3lzbGV0N2VlTFB0ZVcwTFYwYTJfMTAySWFZVjZjWHVrdFlKclpDRlRWVGdGdlNlcFpJU3ZMMEl2NEJaX3hwaW5JdWVJY0hrU2FEYkllLXFybFZ3c2x0NDN6bEVxcXlDaFR6S0RNQWc?oc=5",
+      "pubDate": "2026-12-19T01:16:11.000Z"
+    },
+    {
       "id": "monde-death toll from mudslide in peru-1",
       "topicKey": "monde",
       "topicLabel": "Monde",
@@ -74,7 +144,7 @@
       "pubDate": "2026-12-19T01:08:07.000Z"
     },
     {
-      "id": "declarations-an interview with wesleyan unive-3",
+      "id": "declarations-an interview with wesleyan unive-2",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "Google News · Dirigeants",
@@ -88,20 +158,6 @@
       "pubDate": "2026-12-19T01:00:00.000Z"
     },
     {
-      "id": "declarations-north korea news president trump-2",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "Google News · Dirigeants",
-      "perspective": "Interviews & propos",
-      "kind": "aggregator",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "North Korea news: President Trump says he'll meet next year with Kim Jong Un while threatening to pull US troops from South Korea - ABC11 News",
-      "resume": "North Korea news: President Trump says he'll meet next year with Kim Jong Un while threatening to pull US troops from South Korea &nbsp;&nbsp; ABC11 News",
-      "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPLVIwVjVVSkVRenRwbXFTdXZ0OWw2bEVndm9HN0ZxSmVXYXlXbVplclRFdU9XZkd5Tk1jckZEQWlISjdZYTJPSmhPUTBUalFuZXo1WERrT2VtTmJEX2N5NHVWMHA2eWlkRmlzSjU2ZDRkU01OQnNIVk92bnlyUjd4OFYzMTVsNnZvWjUwdGIzVXFhWS1vUEk2QVRJQTU0OG4ydGpMNmtKMllITDJQelQ4YTFmdFptZkNKdnFXQ2M3bDBhMWJOUXfSAcsBQVVfeXFMUHV6UGdNQjFXNEFhSjd0MWVpc3EweGNMMHZwM2dQUmxNZjFfV1hFdFYtWGU5SVZ1Q3RwYWFoOXFhMW8wSEM2TUhhbWFNVlo5WFFyc0lhd2N5RWNzRXVNQlNVUG9aNEZrZTZlbUd3SE5YWVdhWjVTZ2x0ZDNaTzlIdndQTlZmQzRhXzY2WjNDNFJTOVlOeFg3bVpna29KTnZwQ0NsUGx4SUFVeG15WmFlRHlHUHJlQS1XckZHOWFvTDRjZm4xd3N3SkU4MG8?oc=5",
-      "pubDate": "2026-12-19T00:58:58.000Z"
-    },
-    {
       "id": "tech-un militaire americain reconnu c-0",
       "topicKey": "tech",
       "topicLabel": "Tech & sciences",
@@ -113,7 +169,7 @@
       "titre": "Un militaire américain reconnu coupable de fraude pour avoir misé sur la chute de Nicolas Maduro, tout en étant impliqué dans sa capture",
       "resume": "La capture du président vénézuélien et de son épouse par des militaires américains, le 3 janvier, dans la capitale du pays, avait permis à ce gradé de l’armée de terre de réaliser des gains considérables sur la plateforme de prédictions…",
       "lien": "https://www.lemonde.fr/international/article/2026/12/19/un-militaire-americain-reconnu-coupable-de-fraude-pour-avoir-mise-sur-la-chute-de-nicolas-maduro-tout-en-etant-implique-dans-sa-capture_6823018_3210.html",
-      "pubDate": "2026-12-19T00:57:14.000Z"
+      "pubDate": "2026-12-19T00:57:12.000Z"
     },
     {
       "id": "monde-trump threatens to pull us troop-2",
@@ -214,7 +270,7 @@
       "pubDate": "2026-12-19T00:08:01.000Z"
     },
     {
-      "id": "chine_asie-southeast asia s haze isn t inev-0",
+      "id": "chine_asie-southeast asia s haze isn t inev-1",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP Asia",
@@ -228,7 +284,7 @@
       "pubDate": "2026-12-19T00:00:20.000Z"
     },
     {
-      "id": "chine_asie-2 years on why a us drone hellsc-0",
+      "id": "chine_asie-2 years on why a us drone hellsc-1",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP China",
@@ -256,7 +312,7 @@
       "pubDate": "2026-12-19T00:00:00.000Z"
     },
     {
-      "id": "monde-man who killed olivia kim quinn -1",
+      "id": "monde-man who killed olivia kim quinn -2",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "SCMP World",
@@ -340,7 +396,7 @@
       "pubDate": "2026-12-18T23:41:00.000Z"
     },
     {
-      "id": "chine_asie-us congress passes bills to fast-1",
+      "id": "chine_asie-us congress passes bills to fast-2",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP China",
@@ -396,7 +452,7 @@
       "pubDate": "2026-12-18T23:22:21.000Z"
     },
     {
-      "id": "chine_asie-us defence bill stalls over iran-2",
+      "id": "chine_asie-us defence bill stalls over iran-3",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP China",
@@ -578,7 +634,7 @@
       "pubDate": "2026-12-18T22:26:20.000Z"
     },
     {
-      "id": "monde-trump says meeting with north ko-2",
+      "id": "monde-trump says meeting with north ko-3",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "SCMP World",
@@ -662,7 +718,7 @@
       "pubDate": "2026-12-18T21:59:31.000Z"
     },
     {
-      "id": "monde-luigi mangione sentenced to more-3",
+      "id": "monde-luigi mangione sentenced to more-4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "SCMP World",
@@ -732,7 +788,7 @@
       "pubDate": "2026-12-18T21:30:23.000Z"
     },
     {
-      "id": "chine_asie-jacky liang is laid to rest as f-3",
+      "id": "chine_asie-jacky liang is laid to rest as f-4",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP China",
@@ -984,7 +1040,7 @@
       "pubDate": "2026-12-18T20:05:00.000Z"
     },
     {
-      "id": "chine_asie-5 key moments from chinese subwa-4",
+      "id": "chine_asie-5 key moments from chinese subwa-5",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP China",
@@ -1024,20 +1080,6 @@
       "resume": "Un juge français a ouvert une enquête pour « déportation », un « crime de guerre », selon le Code pénal, à l’encontre d’Israël à la suite de l'expulsion en 2022 vers la France de Salah Hamouri, Franco-Palestinien né à Jérusalem. Si…",
       "lien": "https://www.rfi.fr/fr/france/20261218-un-juge-fran%C3%A7ais-enqu%C3%AAte-des-soup%C3%A7ons-de-d%C3%A9portation-d-un-avocat-franco-palestinien-par-isra%C3%ABl",
       "pubDate": "2026-12-18T19:54:19.000Z"
-    },
-    {
-      "id": "declarations-turkey wants to dispose of russi-4",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "Google News · Dirigeants",
-      "perspective": "Interviews & propos",
-      "kind": "aggregator",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Turkey wants to dispose of Russian S-400s, defence minister says - Reuters",
-      "resume": "Turkey wants to dispose of Russian S-400s, defence minister says &nbsp;&nbsp; Reuters",
-      "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZ2RfS1RCYVJ4dkozRUZvSE1EOWlBb24zdC1nd3BnNnd2QnRSYnV1ZU0wTzBNWVlRYVI4RjFvb19tWWZlT0g0djJieHpsUXFhZmpiVU05blk0REdXZEt1Y1FCYjZoTi1sZEk5MG13Z1ZRb050NlJHNERrOFczZ3pwZHQtNzB1bDMxYjN2N01OR0tRcTJmXzVZc3lyY25zeVI0aVM5OFZFNkpINHc1MVVuUkFn?oc=5",
-      "pubDate": "2026-12-18T19:44:40.000Z"
     },
     {
       "id": "tech-foxfire is the key to this woode-5",
@@ -1152,7 +1194,7 @@
       "pubDate": "2026-12-18T18:54:05.000Z"
     },
     {
-      "id": "tech-amid nvidia scandal trump admini-0",
+      "id": "tech-amid nvidia scandal trump admini-1",
       "topicKey": "tech",
       "topicLabel": "Tech & sciences",
       "source": "SCMP Tech",
@@ -1250,20 +1292,6 @@
       "pubDate": "2026-12-18T18:00:04.000Z"
     },
     {
-      "id": "monde-mauritius says it has agreed to -5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "SCMP World",
-      "perspective": "Asie / International",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Mauritius says it has agreed to Chagos Islands ‘road map’ with UK",
-      "resume": "Mauritius has agreed to a “road map” with Britain towards reclaiming the strategic Chagos Islands in the Indian Ocean, home to a joint US-UK military base on Diego Garcia, Prime Minister Navinchandra Ramgoolam said on Friday. The agreement…",
-      "lien": "https://www.scmp.com/news/world/africa/article/3378678/mauritius-says-it-has-agreed-chagos-islands-road-map-uk",
-      "pubDate": "2026-12-18T17:47:49.000Z"
-    },
-    {
       "id": "sante-good delivery of bad news from d-1",
       "topicKey": "sante",
       "topicLabel": "Santé",
@@ -1276,6 +1304,20 @@
       "resume": "Readers respond to the Guardian advice columnist Annalisa Barbieri’s traumatic experience of receiving a cancer diagnosis I sympathise with Annalisa Barbieri and the distress she suffered due to the inadequate language skills of several of…",
       "lien": "https://www.theguardian.com/society/2026/dec/18/good-delivery-of-bad-news-from-doctors-is-hard-but-essential",
       "pubDate": "2026-12-18T17:42:58.000Z"
+    },
+    {
+      "id": "declarations-eu can t be kept in the dark abo-1",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "Politico Europe",
+      "perspective": "Bruxelles / UE",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "EU can’t be ‘kept in the dark’ about AI risks, new finance watchdog boss warns",
+      "resume": "”To state that we are fully prepared would be an overstatement,” Carlo Comporti said.",
+      "lien": "https://www.politico.eu/article/eu-ai-risks-new-finance-watchdog-boss-warning/?utm_source=RSS_Feed&#038;utm_medium=RSS&#038;utm_campaign=RSS_Syndication",
+      "pubDate": "2026-12-18T17:42:50.000Z"
     },
     {
       "id": "culture-budget 2027 xa0 on est inquiets -3",
@@ -1292,7 +1334,7 @@
       "pubDate": "2026-12-18T17:40:57.000Z"
     },
     {
-      "id": "declarations-eu lawmakers call on commission -1",
+      "id": "declarations-eu lawmakers call on commission -2",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "Politico Europe",
@@ -1304,6 +1346,20 @@
       "resume": "MEPs condemned the use of intrusive surveillance tools against journalists as an attack on press freedom.",
       "lien": "https://www.politico.eu/article/lawmakers-european-commission-spyware-politico-journalists/?utm_source=RSS_Feed&#038;utm_medium=RSS&#038;utm_campaign=RSS_Syndication",
       "pubDate": "2026-12-18T17:39:54.000Z"
+    },
+    {
+      "id": "declarations-turkey wants to dispose of russi-3",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "Google News · Dirigeants",
+      "perspective": "Interviews & propos",
+      "kind": "aggregator",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Turkey wants to dispose of Russian S-400s, defence minister says - Al-Monitor",
+      "resume": "Turkey wants to dispose of Russian S-400s, defence minister says &nbsp;&nbsp; Al-Monitor",
+      "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNGpVMi1CVUo4eWJ2S0I2UjdqeE9tM2k3Z2FKUWJNWWJVRWdWaWxGZkE0Z0tCVi1oby1XTktIYjJreTBvWDdPRk1IVGNaRkctUHlUSFU1V0xtT1diWTRnaXZ3U3AyLXF2dUt4MjI3T3dJcmFSSk5jZkd6VjZOMThsUlE5NXZucW1aZlRsdjl2VzZKWUpBWDdzT2stdy0xUi1WM0o2NA?oc=5",
+      "pubDate": "2026-12-18T17:34:34.000Z"
     },
     {
       "id": "economie-sncf le deraillement d une rame -2",
@@ -1572,7 +1628,7 @@
       "pubDate": "2026-12-18T16:24:32.000Z"
     },
     {
-      "id": "declarations-diplomats pour doubt on andy bur-2",
+      "id": "declarations-diplomats pour doubt on andy bur-3",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "Politico Europe",
@@ -1626,62 +1682,6 @@
       "resume": "Spending forecast to be 4% higher than final weekend before Christmas last year as fashion retailers slash prices Traffic on UK roads expected to peak on Friday as Christmas getaway begins Britons are expected to splash out a record £3.6bn…",
       "lien": "https://www.theguardian.com/business/2026/dec/18/christmas-panic-weekend-shopping-sales-uk",
       "pubDate": "2026-12-18T16:07:13.000Z"
-    },
-    {
-      "id": "environnement-l etat assouplit encore un peu p-3",
-      "topicKey": "environnement",
-      "topicLabel": "Environnement",
-      "source": "Le Monde Planète",
-      "perspective": "France / UE",
-      "kind": "independent",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "L’Etat assouplit encore un peu plus les règles de tirs sur les loups, accédant aux demandes des agriculteurs",
-      "resume": "Deux arrêtés libéralisent grandement la possibilité de tuer des canidés sauvages pour les éleveurs, sans obligation de protéger leurs troupeaux. Recours aux lunettes à visée thermique, droit de tirer dans les réserves naturelles… Les…",
-      "lien": "https://www.lemonde.fr/planete/article/2026/12/18/l-etat-assouplit-encore-un-peu-plus-les-regles-de-tirs-sur-les-loups-accedant-aux-demandes-des-agriculteurs_6822855_3244.html",
-      "pubDate": "2026-12-18T16:03:34.000Z"
-    },
-    {
-      "id": "culture-cinq albums a decouvrir cette se-2",
-      "topicKey": "culture",
-      "topicLabel": "Culture",
-      "source": "Le Monde Culture",
-      "perspective": "France / UE",
-      "kind": "independent",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Cinq albums à découvrir cette semaine, de la collaboration entre Yamê et Phazz aux souvenirs d’enfance de Joao Marcondes",
-      "resume": "A découvrir aussi : la monographie de Florent Caron Darras, la voix suave et théâtrale d’Orphée et le mélange des sonorités orientales et hip-hop du rappeur Tif.",
-      "lien": "https://www.lemonde.fr/culture/article/2026/12/18/cinq-albums-a-decouvrir-cette-semaine-de-la-collaboration-entre-yame-et-phazz-aux-souvenirs-d-enfance-de-joao-marcondes_6822852_3246.html",
-      "pubDate": "2026-12-18T16:00:04.000Z"
-    },
-    {
-      "id": "environnement-eic earth science technology off-5",
-      "topicKey": "environnement",
-      "topicLabel": "Environnement",
-      "source": "NASA Breaking",
-      "perspective": "Espace / Climat",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "EIC: Earth Science Technology Office",
-      "resume": "The Earth Science Technology Office (ESTO) is a NASA program within the Earth Science Division (ESD) investing in technologies to advance our understanding of Earth’s natural systems. Through an open, competitive solicitation process, ESTO…",
-      "lien": "https://science.nasa.gov/svs/eic-earth-science-technology-office/",
-      "pubDate": "2026-12-18T16:00:00.000Z"
-    },
-    {
-      "id": "russie_eurasie-german states back commission to-0",
-      "topicKey": "russie_eurasie",
-      "topicLabel": "Russie & Eurasie",
-      "source": "BBC Europe",
-      "perspective": "UK / Europe",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "German states back commission to assess possible ban on far-right AfD",
-      "resume": "Twelve of Germany's 16 states have backed the move to examine whether a ban on the AfD would be possible under the constitution.",
-      "lien": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
-      "pubDate": "2026-12-18T15:51:58.000Z"
     }
   ]
 }
