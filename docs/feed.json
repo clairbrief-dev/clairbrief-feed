@@ -1,8 +1,134 @@
 {
-  "generatedAt": "2026-12-19T02:37:11.126Z",
+  "generatedAt": "2026-12-19T03:33:07.448Z",
   "count": 120,
   "sourcesCount": 33,
   "items": [
+    {
+      "id": "chine_asie-japan issues week long megaquake-0",
+      "topicKey": "chine_asie",
+      "topicLabel": "Chine & Asie",
+      "source": "SCMP Asia",
+      "perspective": "Asie-Pacifique",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Japan issues week-long ‘megaquake’ advisory after earthquake off Hokkaido",
+      "resume": "A powerful offshore quake registering a magnitude of 7.4 struck near Japan’s northern main island of Hokkaido on Friday, but there was no danger of a tsunami, the country’s meteorological agency said. The Japan Meteorological Agency later…",
+      "lien": "https://www.scmp.com/news/asia/east-asia/article/3378690/japan-issues-week-long-megaquake-advisory-after-earthquake-hokkaido",
+      "pubDate": "2026-12-19T03:20:27.000Z"
+    },
+    {
+      "id": "monde-bolivian teachers clash with pol-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Bolivian teachers clash with police at rally against education reforms",
+      "resume": "Rural and urban teachers faced tear gas as they protested against reforms to decentralise education in Bolivia.",
+      "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/19/bolivian-teachers-clash-with-police-at-rally-against-education-reforms?traffic_source=rss",
+      "pubDate": "2026-12-19T03:16:04.000Z"
+    },
+    {
+      "id": "chine_asie-japan approves major defence spe-1",
+      "topicKey": "chine_asie",
+      "topicLabel": "Chine & Asie",
+      "source": "BBC Asia",
+      "perspective": "UK / Asie",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Japan approves major defence spending boost in response to 'strong sense of crisis'",
+      "resume": "The plan said China was Japan's \"greatest strategic challenge\", prompting Beijing to accuse Tokyo of threatening regional peace.",
+      "lien": "https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss",
+      "pubDate": "2026-12-19T03:10:23.000Z"
+    },
+    {
+      "id": "monde-secret burial sites found in mex-1",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Secret burial sites found in Mexico amid outcry over missing",
+      "resume": "Mexican authorities and relatives of missing people have located at least 10 burial sites in northern Mexico.",
+      "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/19/secret-burial-sites-found-in-mexico-amid-outcry-over-missing?traffic_source=rss",
+      "pubDate": "2026-12-19T03:06:36.000Z"
+    },
+    {
+      "id": "economie-from evergrande to agile pag dig-0",
+      "topicKey": "economie",
+      "topicLabel": "Économie",
+      "source": "SCMP Business",
+      "perspective": "Asie / Économie",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "From Evergrande to Agile, PAG digs deep for gold in distressed property sector",
+      "resume": "Hong Kong-based investment firm PAG has emerged as one of the most active buyers in mainland China’s distressed property sector, snapping up income-generating businesses from cash-strapped developers. Over the past three years, the…",
+      "lien": "https://www.scmp.com/business/article/3378649/evergrande-agile-pag-digs-deep-gold-distressed-property-sector",
+      "pubDate": "2026-12-19T03:00:13.000Z"
+    },
+    {
+      "id": "declarations-us military prepares for possibl-0",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "US military prepares for possible military operation in Cuba — CNN",
+      "resume": "According to the TV channel, the discussions are being held in under conditions of strict secrecy",
+      "lien": "https://tass.com/world/2238221",
+      "pubDate": "2026-12-19T02:57:16.000Z"
+    },
+    {
+      "id": "monde-philippines ex vp duterte accept-2",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Philippines’ ex-VP Duterte accepts removal, asks followers not to protest",
+      "resume": "Sara Duterte also claims her impeachment trial was rigged and says she will wait until next year to decide what to do.",
+      "lien": "https://www.aljazeera.com/news/2026/12/19/philippines-ex-vp-duterte-accepts-removal-asks-followers-not-to-protest?traffic_source=rss",
+      "pubDate": "2026-12-19T02:44:29.000Z"
+    },
+    {
+      "id": "declarations-donor countries prioritize milit-1",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Donor countries prioritize military aid to Ukraine over humanitarian — UN",
+      "resume": "Ukraine’s humanitarian needs are estimated at $2.3 billion, compared to more than $90 billion requested for defense, Director General of the UN&#039;s International Organization for Migration Amy Pope said",
+      "lien": "https://tass.com/world/2238219",
+      "pubDate": "2026-12-19T02:37:00.000Z"
+    },
+    {
+      "id": "declarations-trump says he expects serious ch-2",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Trump says he expects serious changes in Cuba within two years",
+      "resume": "The US leader noted that they will be favorable for Washington",
+      "lien": "https://tass.com/world/2238217",
+      "pubDate": "2026-12-19T02:15:01.000Z"
+    },
     {
       "id": "chine_asie-from missile subs to pacific def-0",
       "topicKey": "chine_asie",
@@ -32,7 +158,7 @@
       "pubDate": "2026-12-19T02:00:13.000Z"
     },
     {
-      "id": "chine_asie-indonesia s new vice president c-0",
+      "id": "chine_asie-indonesia s new vice president c-1",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP Asia",
@@ -44,6 +170,20 @@
       "resume": "Just three days after Indonesia’s new Vice-President Andi Amran Sulaiman took office, he faced a baptism of fire in the restive Papua region this week, where recent unrest left at least 62 people dead and more than 11,000 displaced. One of…",
       "lien": "https://www.scmp.com/week-asia/politics/article/3378631/indonesias-new-vice-president-chases-trust-papua-after-deadly-riots",
       "pubDate": "2026-12-19T02:00:09.000Z"
+    },
+    {
+      "id": "declarations-canada imposes extra 25 duty on -3",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Canada imposes extra 25% duty on products containing Russian steel, aluminum",
+      "resume": "Earlier, Canada prohibited direct imports of Russian steel and aluminum",
+      "lien": "https://tass.com/economy/2238215",
+      "pubDate": "2026-12-19T01:57:00.000Z"
     },
     {
       "id": "monde-france deploys 70 000 police to -0",
@@ -60,7 +200,7 @@
       "pubDate": "2026-12-19T01:47:26.000Z"
     },
     {
-      "id": "declarations-uk government rushes to send zel-0",
+      "id": "declarations-uk government rushes to send zel-4",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -74,7 +214,7 @@
       "pubDate": "2026-12-19T01:34:58.000Z"
     },
     {
-      "id": "monde-belgian inmates stage prison bre-0",
+      "id": "monde-belgian inmates stage prison bre-3",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -102,7 +242,7 @@
       "pubDate": "2026-12-19T01:30:09.000Z"
     },
     {
-      "id": "declarations-lebanese lawmakers blame waste c-1",
+      "id": "declarations-lebanese lawmakers blame waste c-5",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -116,21 +256,7 @@
       "pubDate": "2026-12-19T01:22:01.000Z"
     },
     {
-      "id": "declarations-kb home ceo robert mcgibney says-4",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "Google News · Dirigeants",
-      "perspective": "Interviews & propos",
-      "kind": "aggregator",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "KB Home CEO Robert McGibney says there's hidden tax on new homebuyers—and it's over $70K per home in Denver - ResiClub",
-      "resume": "KB Home CEO Robert McGibney says there's hidden tax on new homebuyers—and it's over $70K per home in Denver &nbsp;&nbsp; ResiClub",
-      "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQc2QwejlNWXJ4SnRLYkhzMkpTekUwNXNsMzEwanZSQ1F2N1VhR3ZYTmFNOUhfeHJuNVMyNi1oOGpZMTdNUndIeHZsRFh3cWFHc1pXX3lzbGV0N2VlTFB0ZVcwTFYwYTJfMTAySWFZVjZjWHVrdFlKclpDRlRWVGdGdlNlcFpJU3ZMMEl2NEJaX3hwaW5JdWVJY0hrU2FEYkllLXFybFZ3c2x0NDN6bEVxcXlDaFR6S0RNQWc?oc=5",
-      "pubDate": "2026-12-19T01:16:11.000Z"
-    },
-    {
-      "id": "monde-death toll from mudslide in peru-1",
+      "id": "monde-death toll from mudslide in peru-4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -144,7 +270,7 @@
       "pubDate": "2026-12-19T01:08:07.000Z"
     },
     {
-      "id": "declarations-an interview with wesleyan unive-2",
+      "id": "declarations-an interview with wesleyan unive-5",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "Google News · Dirigeants",
@@ -172,7 +298,7 @@
       "pubDate": "2026-12-19T00:57:12.000Z"
     },
     {
-      "id": "monde-trump threatens to pull us troop-2",
+      "id": "monde-trump threatens to pull us troop-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -184,34 +310,6 @@
       "resume": "Trump threatens to pull US troops in meeting with South Korean leader",
       "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/19/trump-threatens-to-pull-us-troops-in-meeting-with-south-korean-leader?traffic_source=rss",
       "pubDate": "2026-12-19T00:52:41.000Z"
-    },
-    {
-      "id": "monde-chile firefighters forestry work-3",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Chile firefighters, forestry workers get long jail terms for fatal arson",
-      "resume": "Defendants receive 21 to 38 years in prison for starting wildfires that killed 138 people in 2024.",
-      "lien": "https://www.aljazeera.com/news/2026/12/19/chile-firefighters-forestry-workers-get-long-jail-terms-for-fatal-arson?traffic_source=rss",
-      "pubDate": "2026-12-19T00:43:17.000Z"
-    },
-    {
-      "id": "declarations-three vessels attacked by drones-2",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Three vessels attacked by drones in Romania’s territorial waters — interior ministry",
-      "resume": "Romanian Deputy Interior Minister Raed Arafat also reported that another drone crashed into the sea and exploded during the search-and-rescue operation",
-      "lien": "https://tass.com/world/2238207",
-      "pubDate": "2026-12-19T00:35:00.000Z"
     },
     {
       "id": "monde-spirit just fell out of my body -4",
@@ -228,20 +326,6 @@
       "pubDate": "2026-12-19T00:33:50.000Z"
     },
     {
-      "id": "monde-mangione sentenced to 35 years i-4",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Mangione sentenced to 35 years in killing of UnitedHealthcare CEO",
-      "resume": "Luigi Mangione has been sentenced to more than 35 years in federal prison for stalking and killing UnitedHealthcare CEO.",
-      "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/19/mangione-sentenced-to-35-years-in-killing-of-unitedhealthcare-ceo?traffic_source=rss",
-      "pubDate": "2026-12-19T00:22:17.000Z"
-    },
-    {
       "id": "monde-us soldier found guilty of wire -1",
       "topicKey": "monde",
       "topicLabel": "Monde",
@@ -256,21 +340,7 @@
       "pubDate": "2026-12-19T00:12:39.000Z"
     },
     {
-      "id": "declarations-german politician says zelensky -3",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "German politician says Zelensky not inclined to engage in peace talks",
-      "resume": "Alice Weidel opined that Vladimir Zelenksy lacks legitimacy after his presidential term expired in 2024",
-      "lien": "https://tass.com/world/2238205",
-      "pubDate": "2026-12-19T00:08:01.000Z"
-    },
-    {
-      "id": "chine_asie-southeast asia s haze isn t inev-1",
+      "id": "chine_asie-southeast asia s haze isn t inev-2",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP Asia",
@@ -296,20 +366,6 @@
       "resume": "More than two years after a top US military commander outlined his vision of turning the Taiwan Strait into an “unmanned hellscape” for Chinese forces, Washington still faces industrial, technological and organisational challenges in…",
       "lien": "https://www.scmp.com/news/china/military/article/3376748/2-years-why-us-drone-hellscape-taiwan-remains-aspirational",
       "pubDate": "2026-12-19T00:00:11.000Z"
-    },
-    {
-      "id": "monde-iran war live tehran accuses us -5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Iran war live: Tehran accuses US of arming dissidents, seizes weapons",
-      "resume": "Iran claims the US continues to arm dissidents, saying nearly 500 smuggled weapons have been seized in a month.",
-      "lien": "https://www.aljazeera.com/news/liveblog/2026/12/19/iran-war-live-tehran-accuses-us-of-arming-dissidents-seizes-weapons?traffic_source=rss",
-      "pubDate": "2026-12-19T00:00:00.000Z"
     },
     {
       "id": "monde-man who killed olivia kim quinn -2",
@@ -354,7 +410,7 @@
       "pubDate": "2026-12-18T23:54:54.000Z"
     },
     {
-      "id": "declarations-le president de la republique l -4",
+      "id": "declarations-le president de la republique l -5",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "Google News · France/UE",
@@ -382,20 +438,6 @@
       "pubDate": "2026-12-18T23:47:42.000Z"
     },
     {
-      "id": "declarations-one person hospitalized after dr-4",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "One person hospitalized after drone attack on south Russia’s Rostov-on-Don",
-      "resume": "Also, three residential buildings were damaged by falling drone fragments, but no fire erupted",
-      "lien": "https://tass.com/politics/2238203",
-      "pubDate": "2026-12-18T23:41:00.000Z"
-    },
-    {
       "id": "chine_asie-us congress passes bills to fast-2",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
@@ -408,20 +450,6 @@
       "resume": "In the final days of its two-year tenure, the US Congress passed bipartisan legislation this week to speed up arms transfers to Taiwan and strengthen oversight of foreign purchases of American farmland, including by Chinese buyers, as part…",
       "lien": "https://www.scmp.com/news/china/diplomacy/article/3378685/us-congress-passes-bills-fast-track-taiwan-arms-sales-tighten-chinese-land-buys",
       "pubDate": "2026-12-18T23:40:22.000Z"
-    },
-    {
-      "id": "declarations-estonia spends 167 million euro -5",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Estonia spends 167 million euro to upgrade infrastructure of border with Russia — portal",
-      "resume": "Despite budget cuts, the government found additional funding to complete work on strengthening the border, Interior Minister Igor Taro said",
-      "lien": "https://tass.com/world/2238201",
-      "pubDate": "2026-12-18T23:24:01.000Z"
     },
     {
       "id": "tech-chemists turn carbon dioxide fro-0",
@@ -508,7 +536,7 @@
       "pubDate": "2026-12-18T23:01:59.000Z"
     },
     {
-      "id": "economie-a star is born pop mart s twinkl-0",
+      "id": "economie-a star is born pop mart s twinkl-1",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "SCMP Business",
@@ -844,6 +872,20 @@
       "pubDate": "2026-12-18T21:12:25.000Z"
     },
     {
+      "id": "declarations-us says china quoted trump inacc-3",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "Google News · Dirigeants",
+      "perspective": "Interviews & propos",
+      "kind": "aggregator",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "US says China quoted Trump inaccurately after remarks trigger outrage in Taiwan - The Guardian",
+      "resume": "US says China quoted Trump inaccurately after remarks trigger outrage in Taiwan &nbsp;&nbsp; The Guardian",
+      "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOa2c1dl9kUUt6NUlSNlM1ckMySzg5bFlseFdHVW1pLVZTVTYxblVGMDVTTnJienp3cE85d1R4UWViSUtVNGt4NWVMaXZ1SEtzcEtVZ2VIUXJEbjlwMm9MbF93NEJ1OWtiOFhoVGJBYVExRm80N1VNYUhuYURuTENDc1hoQ3I1YUF1Ym1zMXVwMmxfR0JmMGJPMmFncw?oc=5",
+      "pubDate": "2026-12-18T21:12:00.000Z"
+    },
+    {
       "id": "tech-here 039 s the roadmap for stars-3",
       "topicKey": "tech",
       "topicLabel": "Tech & sciences",
@@ -1026,7 +1068,7 @@
       "pubDate": "2026-12-18T20:05:28.000Z"
     },
     {
-      "id": "declarations-unitedhealthcare ceo s widow say-1",
+      "id": "declarations-unitedhealthcare ceo s widow say-4",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "Google News · Dirigeants",
@@ -1348,20 +1390,6 @@
       "pubDate": "2026-12-18T17:39:54.000Z"
     },
     {
-      "id": "declarations-turkey wants to dispose of russi-3",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "Google News · Dirigeants",
-      "perspective": "Interviews & propos",
-      "kind": "aggregator",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Turkey wants to dispose of Russian S-400s, defence minister says - Al-Monitor",
-      "resume": "Turkey wants to dispose of Russian S-400s, defence minister says &nbsp;&nbsp; Al-Monitor",
-      "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNGpVMi1CVUo4eWJ2S0I2UjdqeE9tM2k3Z2FKUWJNWWJVRWdWaWxGZkE0Z0tCVi1oby1XTktIYjJreTBvWDdPRk1IVGNaRkctUHlUSFU1V0xtT1diWTRnaXZ3U3AyLXF2dUt4MjI3T3dJcmFSSk5jZkd6VjZOMThsUlE5NXZucW1aZlRsdjl2VzZKWUpBWDdzT2stdy0xUi1WM0o2NA?oc=5",
-      "pubDate": "2026-12-18T17:34:34.000Z"
-    },
-    {
       "id": "economie-sncf le deraillement d une rame -2",
       "topicKey": "economie",
       "topicLabel": "Économie",
@@ -1654,34 +1682,6 @@
       "resume": "Less than a month after announcing its launch in Ethiopia, Wilbi Group posted openings for four roles in Dar es Salaam.",
       "lien": "https://www.themoscowtimes.com/2026/12/18/wildberries-moves-into-tanzania-hiring-after-ethiopia-rollout-a812570",
       "pubDate": "2026-12-18T16:22:04.000Z"
-    },
-    {
-      "id": "economie-agriculture agrial et terrena fu-4",
-      "topicKey": "economie",
-      "topicLabel": "Économie",
-      "source": "Le Monde Éco",
-      "perspective": "France / UE",
-      "kind": "independent",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Agriculture : Agrial et Terrena fusionnent pour former Orizera, la première coopérative de France",
-      "resume": "La nouvelle entité aura dans son panier un grand nombre de marques célèbres, comme Paysan breton, Père Dodu ou Tipiak (pour Terrena) ou Soignon, Florette ou Danao (pour Agrial).",
-      "lien": "https://www.lemonde.fr/economie-francaise/article/2026/12/18/agriculture-agrial-et-terrena-fusionnent-pour-former-orizera-la-premiere-cooperative-de-france_6822857_1656968.html",
-      "pubDate": "2026-12-18T16:11:13.000Z"
-    },
-    {
-      "id": "economie-christmas panic weekend shopping-3",
-      "topicKey": "economie",
-      "topicLabel": "Économie",
-      "source": "The Guardian Business",
-      "perspective": "UK / Monde",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Christmas ‘panic weekend’ shopping expected to hit record £3.6bn in UK",
-      "resume": "Spending forecast to be 4% higher than final weekend before Christmas last year as fashion retailers slash prices Traffic on UK roads expected to peak on Friday as Christmas getaway begins Britons are expected to splash out a record £3.6bn…",
-      "lien": "https://www.theguardian.com/business/2026/dec/18/christmas-panic-weekend-shopping-sales-uk",
-      "pubDate": "2026-12-18T16:07:13.000Z"
     }
   ]
 }
