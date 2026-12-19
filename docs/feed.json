@@ -1,10 +1,234 @@
 {
-  "generatedAt": "2026-12-19T03:33:07.448Z",
+  "generatedAt": "2026-12-19T04:31:39.054Z",
   "count": 120,
-  "sourcesCount": 33,
+  "sourcesCount": 31,
   "items": [
     {
-      "id": "chine_asie-japan issues week long megaquake-0",
+      "id": "sante-sir ranulph fiennes sister in la-0",
+      "topicKey": "sante",
+      "topicLabel": "Santé",
+      "source": "BBC Health",
+      "perspective": "UK / Santé",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Sir Ranulph Fiennes' sister-in-law says power of attorney ruling a 'massive relief'",
+      "resume": "The explorer's relative tells BBC Newsnight a court ruling raises hopes his family will be able to visit him.",
+      "lien": "https://www.bbc.co.uk/news/articles/cwj3k3xz4rjzo?at_medium=RSS&at_campaign=rss",
+      "pubDate": "2026-12-19T04:28:08.000Z"
+    },
+    {
+      "id": "monde-le droit de vote a 16 ans l autr-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Courrier Int.",
+      "perspective": "Presse internationale",
+      "kind": "independent",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Le droit de vote à 16 ans ? L’Autriche l’a mis en place il y a 20 ans",
+      "resume": "Plusieurs pays dans le monde autorisent déjà le vote à 16 ans, aux élections locales ou nationales. En Amérique latine, on peut citer l’Argentine, le Brésil, ou le Nicaragua ; et en Europe, l’Allemagne, l’Écosse, l’Estonie, ou la Slovénie…",
+      "lien": "https://www.courrierinternational.com/article/politique-le-droit-de-vote-a-16-ans-l-autriche-l-a-mis-en-place-il-y-a-20-ans_288469",
+      "pubDate": "2026-12-19T04:17:11.000Z"
+    },
+    {
+      "id": "monde-israel l operation de blanchimen-1",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Courrier Int.",
+      "perspective": "Presse internationale",
+      "kind": "independent",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Israël : l’opération de blanchiment du gouvernement Eisenkot est une injure aux Palestiniens",
+      "resume": "Le nouveau gouvernement israélien, qui a mis fin au règne de Benyamin Nétanyahou et cherche désormais à redorer l’image de l’État hébreu, a été favorablement accueilli par l’Europe et, plus largement, par la communauté internationale. Mais…",
+      "lien": "https://www.courrierinternational.com/article/opinion-israel-l-operation-de-blanchiment-du-gouvernement-eisenkot-est-une-injure-aux-palestiniens_296172",
+      "pubDate": "2026-12-19T04:09:12.000Z"
+    },
+    {
+      "id": "monde-hezbollah supporters launch fire-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Hezbollah supporters launch fireworks toward govt headquarters",
+      "resume": "Hezbollah supporters launch fireworks toward govt headquarters",
+      "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/19/hezbollah-supporters-launch-fireworks-toward-govt-headquarters?traffic_source=rss",
+      "pubDate": "2026-12-19T04:06:15.000Z"
+    },
+    {
+      "id": "declarations-ein spaziergang mit jette nietza-0",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "Politico Europe",
+      "perspective": "Bruxelles / UE",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Ein Spaziergang mit Jette Nietzard",
+      "resume": "Als ehemalige Vorsitzende der Grünen Jugend polarisiert Jette Nietzard wie kaum eine andere. Beim Spaziergang rund um das Kottbusser Tor prallen im Gespräch mit Gordon Repinski harte stadtpolitische Realitäten aufeinander. Es geht um…",
+      "lien": "https://www.politico.eu/podcast/berlin-playbook-podcast/ein-spaziergang-mit-jette-nietzard/?utm_source=RSS_Feed&#038;utm_medium=RSS&#038;utm_campaign=RSS_Syndication",
+      "pubDate": "2026-12-19T04:05:00.000Z"
+    },
+    {
+      "id": "monde-ces americains qui se preparent -2",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Courrier Int.",
+      "perspective": "Presse internationale",
+      "kind": "independent",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Ces Américains qui se préparent à l’apocalypse numérique",
+      "resume": "Pannes informatiques, piratages, plantages de réseaux… Une nouvelle génération de survivalistes est en train de voir le jour, celle des “cyberpreppers”, qui se préparent activement au grand black-out technologique, souligne “The New York…",
+      "lien": "https://www.courrierinternational.com/long-format/etats-unis-ces-americains-qui-se-preparent-a-l-apocalypse-numerique_289920",
+      "pubDate": "2026-12-19T04:01:10.000Z"
+    },
+    {
+      "id": "chine_asie-taiwan live streamer row prompts-0",
+      "topicKey": "chine_asie",
+      "topicLabel": "Chine & Asie",
+      "source": "SCMP China",
+      "perspective": "Chine / Hong Kong",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Taiwan live-streamer row prompts debate over witch-hunt mentality and security",
+      "resume": "Taiwan’s increasingly polarised political climate has led critics to warn of a witch-hunt mentality, with even a live-streamer filming ordinary Taipei street scenes being confronted over perceived security risks. The incident has reignited…",
+      "lien": "https://www.scmp.com/news/china/politics/article/3378659/taiwan-live-streamer-row-prompts-debate-over-witch-hunt-mentality-and-security",
+      "pubDate": "2026-12-19T04:00:11.000Z"
+    },
+    {
+      "id": "chine_asie-in indonesia singapore diplomacy-0",
+      "topicKey": "chine_asie",
+      "topicLabel": "Chine & Asie",
+      "source": "SCMP Asia",
+      "perspective": "Asie-Pacifique",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "In Indonesia-Singapore diplomacy, sovereignty and security can coexist",
+      "resume": "In October, smoke from Indonesia’s devastating forest fires triggered familiar reactions from neighbouring countries. Singapore’s National Environment Agency issued legal notices, under the city state’s Transboundary Haze Pollution Act, to…",
+      "lien": "https://www.scmp.com/week-asia/opinion/article/3378644/indonesia-singapore-diplomacy-sovereignty-and-security-can-coexist",
+      "pubDate": "2026-12-19T04:00:08.000Z"
+    },
+    {
+      "id": "monde-comment retrouver l espoir dans -3",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Courrier Int.",
+      "perspective": "Presse internationale",
+      "kind": "independent",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Comment retrouver l’espoir dans un monde incertain ?",
+      "resume": "Avec Sénèque, la philosophe belge Tinneke Beeckman nous invite, dans le journal “De Standaard”, à agir sans attendre des jours meilleurs. Chaque semaine, “Courrier international” vous propose un billet qui soulève des interrogations sur…",
+      "lien": "https://www.courrierinternational.com/article/la-pilule-philosophique-comment-retrouver-l-espoir-dans-un-monde-incertain_295408",
+      "pubDate": "2026-12-19T03:48:11.000Z"
+    },
+    {
+      "id": "culture-la mort du chanteur william shel-0",
+      "topicKey": "culture",
+      "topicLabel": "Culture",
+      "source": "Le Monde Culture",
+      "perspective": "France / UE",
+      "kind": "independent",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "La mort du chanteur William Sheller, maître du conditionnel et du vouvoiement",
+      "resume": "Connu notamment pour « Rock’n’Dollars » et « Un homme heureux », l’auteur et compositeur, figure singulière et populaire de la chanson française, avait 80 ans.",
+      "lien": "https://www.lemonde.fr/disparitions/article/2026/12/19/la-mort-du-chanteur-william-sheller-maitre-du-conditionnel-et-du-vouvoiement_6823216_3382.html",
+      "pubDate": "2026-12-19T03:47:11.000Z"
+    },
+    {
+      "id": "declarations-russia won t allow any games aro-0",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Russia won’t allow any ‘games’ around Kaliningrad Region — diplomat",
+      "resume": "Russian Deputy Foreign Minister Mikhail Galuzin stressed that Moscow is closely monitoring Lithuania’s actions aimed at obstructing essential supplies to the Kaliningrad Region",
+      "lien": "https://tass.com/politics/2238225",
+      "pubDate": "2026-12-19T03:47:00.000Z"
+    },
+    {
+      "id": "monde-release of new epstein files fac-3",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "BBC World",
+      "perspective": "UK / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Release of new Epstein files face uncertain path even with new law, legal experts say",
+      "resume": "The Trump administration has threatened a legal fight over the new Epstein law - and legal experts say it could delay any new revelations in the case.",
+      "lien": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss",
+      "pubDate": "2026-12-19T03:33:24.000Z"
+    },
+    {
+      "id": "monde-le dernier chic a copenhague un -4",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Courrier Int.",
+      "perspective": "Presse internationale",
+      "kind": "independent",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Le dernier chic à Copenhague ? Un simple petit pain au fromage",
+      "resume": "Si le Danemark s’illustre par ses restaurants gastronomiques et ses grands chefs, il cultive aussi le plaisir de manger un “bolle med ost”. Une tradition remise au goût du jour par des boulangeries artisanales et devenue depuis “un…",
+      "lien": "https://www.courrierinternational.com/article/le-courrier-des-recettes-le-dernier-chic-a-copenhague-un-simple-petit-pain-au-fromage_295882",
+      "pubDate": "2026-12-19T03:33:06.000Z"
+    },
+    {
+      "id": "monde-un to appoint caretaker leader a-1",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "UN to appoint caretaker leader after failing to pick new secretary-general",
+      "resume": "Diplomats say Catherine Pollard has been put forward as interim UN chief as Antonio Guterres&#039;s term ends on December 31.",
+      "lien": "https://www.aljazeera.com/news/2026/12/19/un-to-appoint-caretaker-leader-after-failing-to-pick-new-secretary-general?traffic_source=rss",
+      "pubDate": "2026-12-19T03:28:14.000Z"
+    },
+    {
+      "id": "declarations-guyanese diplomat catherine poll-1",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Guyanese diplomat Catherine Pollard may become acting UN head — source",
+      "resume": "UN Security Council members intend to formally approve Catherine Pollard’s candidacy by the end of the year, the source said",
+      "lien": "https://tass.com/world/2238223",
+      "pubDate": "2026-12-19T03:23:01.000Z"
+    },
+    {
+      "id": "environnement-tilt wing test rig test 1 twtr1 -0",
+      "topicKey": "environnement",
+      "topicLabel": "Environnement",
+      "source": "NASA Breaking",
+      "perspective": "Espace / Climat",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data",
+      "resume": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data The development of a fleet of new aircraft that target the Advanced Air Mobility market is challenging from many perspectives. One of these challenges is that the existing design tools are…",
+      "lien": "https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data/",
+      "pubDate": "2026-12-19T03:21:02.000Z"
+    },
+    {
+      "id": "chine_asie-japan issues week long megaquake-1",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP Asia",
@@ -18,7 +242,7 @@
       "pubDate": "2026-12-19T03:20:27.000Z"
     },
     {
-      "id": "monde-bolivian teachers clash with pol-0",
+      "id": "monde-bolivian teachers clash with pol-2",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -46,7 +270,7 @@
       "pubDate": "2026-12-19T03:10:23.000Z"
     },
     {
-      "id": "monde-secret burial sites found in mex-1",
+      "id": "monde-secret burial sites found in mex-3",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -74,7 +298,7 @@
       "pubDate": "2026-12-19T03:00:13.000Z"
     },
     {
-      "id": "declarations-us military prepares for possibl-0",
+      "id": "declarations-us military prepares for possibl-2",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -88,7 +312,7 @@
       "pubDate": "2026-12-19T02:57:16.000Z"
     },
     {
-      "id": "monde-philippines ex vp duterte accept-2",
+      "id": "monde-philippines ex vp duterte accept-4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -102,7 +326,7 @@
       "pubDate": "2026-12-19T02:44:29.000Z"
     },
     {
-      "id": "declarations-donor countries prioritize milit-1",
+      "id": "declarations-donor countries prioritize milit-3",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -116,7 +340,7 @@
       "pubDate": "2026-12-19T02:37:00.000Z"
     },
     {
-      "id": "declarations-trump says he expects serious ch-2",
+      "id": "declarations-trump says he expects serious ch-4",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -130,7 +354,7 @@
       "pubDate": "2026-12-19T02:15:01.000Z"
     },
     {
-      "id": "chine_asie-from missile subs to pacific def-0",
+      "id": "chine_asie-from missile subs to pacific def-1",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP China",
@@ -158,7 +382,7 @@
       "pubDate": "2026-12-19T02:00:13.000Z"
     },
     {
-      "id": "chine_asie-indonesia s new vice president c-1",
+      "id": "chine_asie-indonesia s new vice president c-2",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP Asia",
@@ -172,7 +396,7 @@
       "pubDate": "2026-12-19T02:00:09.000Z"
     },
     {
-      "id": "declarations-canada imposes extra 25 duty on -3",
+      "id": "declarations-canada imposes extra 25 duty on -5",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -200,21 +424,7 @@
       "pubDate": "2026-12-19T01:47:26.000Z"
     },
     {
-      "id": "declarations-uk government rushes to send zel-4",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "UK government rushes to send Zelensky’s replacement to Ukraine — Dmitriev",
-      "resume": "Russian Direct Investment Fund CEO Kirill Dmitriev linked this to the resignation of the Ukrainian ambassador to the UK Valery Zaluzhny",
-      "lien": "https://tass.com/politics/2238213",
-      "pubDate": "2026-12-19T01:34:58.000Z"
-    },
-    {
-      "id": "monde-belgian inmates stage prison bre-3",
+      "id": "monde-belgian inmates stage prison bre-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -242,35 +452,21 @@
       "pubDate": "2026-12-19T01:30:09.000Z"
     },
     {
-      "id": "declarations-lebanese lawmakers blame waste c-5",
+      "id": "declarations-kb home ceo robert mcgibney says-3",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
+      "source": "Google News · Dirigeants",
+      "perspective": "Interviews & propos",
+      "kind": "aggregator",
       "lang": "en-US",
       "isDeclaration": true,
-      "titre": "Lebanese lawmakers blame waste crisis in Beirut on Hezbollah",
-      "resume": "The actions of Shiite activists have caused more than 5,000 metric tons of garbage to accumulate in the city over five days,\" lawmaker Ghassan Hasbani said",
-      "lien": "https://tass.com/world/2238211",
-      "pubDate": "2026-12-19T01:22:01.000Z"
+      "titre": "KB Home CEO Robert McGibney says there's hidden tax on new homebuyers—and it's over $70K per home in Denver - ResiClub",
+      "resume": "KB Home CEO Robert McGibney says there's hidden tax on new homebuyers—and it's over $70K per home in Denver &nbsp;&nbsp; ResiClub",
+      "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQc2QwejlNWXJ4SnRLYkhzMkpTekUwNXNsMzEwanZSQ1F2N1VhR3ZYTmFNOUhfeHJuNVMyNi1oOGpZMTdNUndIeHZsRFh3cWFHc1pXX3lzbGV0N2VlTFB0ZVcwTFYwYTJfMTAySWFZVjZjWHVrdFlKclpDRlRWVGdGdlNlcFpJU3ZMMEl2NEJaX3hwaW5JdWVJY0hrU2FEYkllLXFybFZ3c2x0NDN6bEVxcXlDaFR6S0RNQWc?oc=5",
+      "pubDate": "2026-12-19T01:16:11.000Z"
     },
     {
-      "id": "monde-death toll from mudslide in peru-4",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Death toll from mudslide in Peruvian Andes rises to 21",
-      "resume": "Rescue teams are searching for 11 people still missing after a torrent of mud and rock swept through Huancavelica.",
-      "lien": "https://www.aljazeera.com/news/2026/12/19/death-toll-from-mudslide-in-peruvian-andes-rises-to-21?traffic_source=rss",
-      "pubDate": "2026-12-19T01:08:07.000Z"
-    },
-    {
-      "id": "declarations-an interview with wesleyan unive-5",
+      "id": "declarations-an interview with wesleyan unive-2",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "Google News · Dirigeants",
@@ -298,21 +494,7 @@
       "pubDate": "2026-12-19T00:57:12.000Z"
     },
     {
-      "id": "monde-trump threatens to pull us troop-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Trump threatens to pull US troops in meeting with South Korean leader",
-      "resume": "Trump threatens to pull US troops in meeting with South Korean leader",
-      "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/19/trump-threatens-to-pull-us-troops-in-meeting-with-south-korean-leader?traffic_source=rss",
-      "pubDate": "2026-12-19T00:52:41.000Z"
-    },
-    {
-      "id": "monde-spirit just fell out of my body -4",
+      "id": "monde-spirit just fell out of my body -5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "BBC World",
@@ -340,7 +522,7 @@
       "pubDate": "2026-12-19T00:12:39.000Z"
     },
     {
-      "id": "chine_asie-southeast asia s haze isn t inev-2",
+      "id": "chine_asie-southeast asia s haze isn t inev-3",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP Asia",
@@ -354,7 +536,7 @@
       "pubDate": "2026-12-19T00:00:20.000Z"
     },
     {
-      "id": "chine_asie-2 years on why a us drone hellsc-1",
+      "id": "chine_asie-2 years on why a us drone hellsc-2",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP China",
@@ -410,7 +592,7 @@
       "pubDate": "2026-12-18T23:54:54.000Z"
     },
     {
-      "id": "declarations-le president de la republique l -5",
+      "id": "declarations-le president de la republique l -4",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "Google News · France/UE",
@@ -438,7 +620,7 @@
       "pubDate": "2026-12-18T23:47:42.000Z"
     },
     {
-      "id": "chine_asie-us congress passes bills to fast-2",
+      "id": "chine_asie-us congress passes bills to fast-3",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP China",
@@ -450,6 +632,20 @@
       "resume": "In the final days of its two-year tenure, the US Congress passed bipartisan legislation this week to speed up arms transfers to Taiwan and strengthen oversight of foreign purchases of American farmland, including by Chinese buyers, as part…",
       "lien": "https://www.scmp.com/news/china/diplomacy/article/3378685/us-congress-passes-bills-fast-track-taiwan-arms-sales-tighten-chinese-land-buys",
       "pubDate": "2026-12-18T23:40:22.000Z"
+    },
+    {
+      "id": "declarations-trump says he communicates with -5",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "Google News · Dirigeants",
+      "perspective": "Interviews & propos",
+      "kind": "aggregator",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Trump says he communicates with Nvidia CEO Jensen Huang 'through representatives' - Anadolu Ajansı",
+      "resume": "Trump says he communicates with Nvidia CEO Jensen Huang 'through representatives' &nbsp;&nbsp; Anadolu Ajansı",
+      "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNN2FTbFJILWxMeExQMjZzSHl2ajlfZTJkS0Ywa2k3ZDcybXA1YXc2VzZVVURfeXlGQ3Y2MEZjLWVFZ0c4WjRZOWZubjh0N2RwNjBWeHh1MkNwUVFGLUlwZjFOWndtVkZMRldRbWFjUndsekJScFk0Rm1CX0t4c2VxY1o4Mm82amVtVjk5RWhWQWdXNkFBSmlVSFdKTVlIT2tKMEJjTF83MlpXZU02cmEyc3gxWDhvVWpi?oc=5",
+      "pubDate": "2026-12-18T23:37:50.000Z"
     },
     {
       "id": "tech-chemists turn carbon dioxide fro-0",
@@ -466,7 +662,7 @@
       "pubDate": "2026-12-18T23:23:02.000Z"
     },
     {
-      "id": "environnement-space technology early stage inn-0",
+      "id": "environnement-space technology early stage inn-1",
       "topicKey": "environnement",
       "topicLabel": "Environnement",
       "source": "NASA Breaking",
@@ -480,7 +676,7 @@
       "pubDate": "2026-12-18T23:22:21.000Z"
     },
     {
-      "id": "chine_asie-us defence bill stalls over iran-3",
+      "id": "chine_asie-us defence bill stalls over iran-4",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP China",
@@ -642,8 +838,8 @@
       "kind": "aggregator",
       "lang": "fr-FR",
       "isDeclaration": true,
-      "titre": "\"Le fait de rencontrer le président ne donne aucun passe-droit\", affirme l'Elysée au sujet d'un éventuel stage d'Hamza \"La Douane\" dans les cuisines présidentielles - franceinfo",
-      "resume": "\"Le fait de rencontrer le président ne donne aucun passe-droit\", affirme l'Elysée au sujet d'un éventuel stage d'Hamza \"La Douane\" dans les cuisines présidentielles &nbsp;&nbsp; franceinfo",
+      "titre": "\"Le fait de rencontrer le président ne donne aucun passe-droit\", affirme l'Elysée au sujet d'un éventuel stage d'Hamza \"La Douane\" dans les cuisines présidentielles - Franceinfo",
+      "resume": "\"Le fait de rencontrer le président ne donne aucun passe-droit\", affirme l'Elysée au sujet d'un éventuel stage d'Hamza \"La Douane\" dans les cuisines présidentielles &nbsp;&nbsp; Franceinfo",
       "lien": "https://news.google.com/rss/articles/CBMisgJBVV95cUxNRV9TWDVZbTZjYWNhSVNUWk5NTmJvUXpPdHIxT0tNVEJESUJaMkFLUEFyeGdlUFA2SGItc1dFNFFpWndmeDh4c1EzOV8yTUcyd1BzN01jWEZhY2cxT0JPN29QeTZFZWNrZHVSTTEyTVBYdDh1TEJNbzFEczhpZnlWQ2RETThaazRITm9nMnJCM2RaTjVaLU5XeE9IYjM0SmpnT2xPNGJSZXI0NnFtVWZiVHBNSmxHT0Z1Mi1MVUREMEd0WjZTRGx2RFRmQURtNDN3VzFlYUtqRnl0SHVXeUgzcndxcDVCUFl1bUNRa3VFdE9mR3h3eFd0Vl9HVVRrNkUtQk1FYTZLR2stNGlZeXowemFSSnlTZDZ2X3IyV2NRNTVyVDBuMDVGYlhxQ0R2ZnR0dmc?oc=5",
       "pubDate": "2026-12-18T22:27:44.000Z"
     },
@@ -816,7 +1012,7 @@
       "pubDate": "2026-12-18T21:30:23.000Z"
     },
     {
-      "id": "chine_asie-jacky liang is laid to rest as f-4",
+      "id": "chine_asie-jacky liang is laid to rest as f-5",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP China",
@@ -844,20 +1040,6 @@
       "pubDate": "2026-12-18T21:19:25.000Z"
     },
     {
-      "id": "monde-chile firefighters and forestry -5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "BBC World",
-      "perspective": "UK / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
-      "resume": "Seven defendants are each jailed to between 20 and 38 years for starting fires that killed 138 people in 2024.",
-      "lien": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo?at_medium=RSS&at_campaign=rss",
-      "pubDate": "2026-12-18T21:18:24.000Z"
-    },
-    {
       "id": "economie-le passage xe0 niveau le plus da-2",
       "topicKey": "economie",
       "topicLabel": "Économie",
@@ -870,20 +1052,6 @@
       "resume": "Apr&#xE8;s 70 accidents, dont 4 mortels, en 15 ans, le passage &#xE0; niveau le plus dangereux de France, situ&#xE9; dans le Val-d'Oise, a &#xE9;t&#xE9; ferm&#xE9; vendredi 18&#xA0;d&#xE9;cembre. D'autres devraient subir le m&#xEA;me sort.",
       "lien": "https://www.franceinfo.fr/societe/securite-routiere/le-passage-a-niveau-le-plus-dangereux-de-france-a-ferme-des-travaux-sont-prevus-pour-d-autres-juges-prioritaires_8335809.html#xtor=RSS-3-%5Beconomie%5D",
       "pubDate": "2026-12-18T21:12:25.000Z"
-    },
-    {
-      "id": "declarations-us says china quoted trump inacc-3",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "Google News · Dirigeants",
-      "perspective": "Interviews & propos",
-      "kind": "aggregator",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "US says China quoted Trump inaccurately after remarks trigger outrage in Taiwan - The Guardian",
-      "resume": "US says China quoted Trump inaccurately after remarks trigger outrage in Taiwan &nbsp;&nbsp; The Guardian",
-      "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOa2c1dl9kUUt6NUlSNlM1ckMySzg5bFlseFdHVW1pLVZTVTYxblVGMDVTTnJienp3cE85d1R4UWViSUtVNGt4NWVMaXZ1SEtzcEtVZ2VIUXJEbjlwMm9MbF93NEJ1OWtiOFhoVGJBYVExRm80N1VNYUhuYURuTENDc1hoQ3I1YUF1Ym1zMXVwMmxfR0JmMGJPMmFncw?oc=5",
-      "pubDate": "2026-12-18T21:12:00.000Z"
     },
     {
       "id": "tech-here 039 s the roadmap for stars-3",
@@ -984,7 +1152,7 @@
       "pubDate": "2026-12-18T20:32:59.000Z"
     },
     {
-      "id": "declarations-france passes 2027 budget but sp-0",
+      "id": "declarations-france passes 2027 budget but sp-1",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "Politico Europe",
@@ -1012,7 +1180,7 @@
       "pubDate": "2026-12-18T20:23:20.000Z"
     },
     {
-      "id": "environnement-nasa supported mission to test c-1",
+      "id": "environnement-nasa supported mission to test c-2",
       "topicKey": "environnement",
       "topicLabel": "Environnement",
       "source": "NASA Breaking",
@@ -1068,7 +1236,7 @@
       "pubDate": "2026-12-18T20:05:28.000Z"
     },
     {
-      "id": "declarations-unitedhealthcare ceo s widow say-4",
+      "id": "declarations-unitedhealthcare ceo s widow say-1",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "Google News · Dirigeants",
@@ -1082,21 +1250,7 @@
       "pubDate": "2026-12-18T20:05:00.000Z"
     },
     {
-      "id": "chine_asie-5 key moments from chinese subwa-5",
-      "topicKey": "chine_asie",
-      "topicLabel": "Chine & Asie",
-      "source": "SCMP China",
-      "perspective": "Chine / Hong Kong",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "5 key moments from Chinese subway attack victim Jacky Liang’s New York funeral",
-      "resume": "Mourners, community members and political leaders gathered in New York on Friday for the funeral service of Jacky Liang Jiecai, paying their final respects to the 42-year-old chef who died following a brutal subway attack. Liang, a Chinese…",
-      "lien": "https://www.scmp.com/news/us/article/3378680/5-key-moments-chinese-subway-attack-victim-jacky-liangs-new-york-funeral",
-      "pubDate": "2026-12-18T19:58:16.000Z"
-    },
-    {
-      "id": "monde-chinese chef liang jie cai who w-3",
+      "id": "monde-chinese chef liang jie cai who w-4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "BBC World",
@@ -1122,6 +1276,20 @@
       "resume": "Un juge français a ouvert une enquête pour « déportation », un « crime de guerre », selon le Code pénal, à l’encontre d’Israël à la suite de l'expulsion en 2022 vers la France de Salah Hamouri, Franco-Palestinien né à Jérusalem. Si…",
       "lien": "https://www.rfi.fr/fr/france/20261218-un-juge-fran%C3%A7ais-enqu%C3%AAte-des-soup%C3%A7ons-de-d%C3%A9portation-d-un-avocat-franco-palestinien-par-isra%C3%ABl",
       "pubDate": "2026-12-18T19:54:19.000Z"
+    },
+    {
+      "id": "declarations-turkey wants to dispose of russi-4",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "Google News · Dirigeants",
+      "perspective": "Interviews & propos",
+      "kind": "aggregator",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Turkey wants to dispose of Russian S-400s, defence minister says - Reuters",
+      "resume": "Turkey wants to dispose of Russian S-400s, defence minister says &nbsp;&nbsp; Reuters",
+      "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZ2RfS1RCYVJ4dkozRUZvSE1EOWlBb24zdC1nd3BnNnd2QnRSYnV1ZU0wTzBNWVlRYVI4RjFvb19tWWZlT0g0djJieHpsUXFhZmpiVU05blk0REdXZEt1Y1FCYjZoTi1sZEk5MG13Z1ZRb050NlJHNERrOFczZ3pwZHQtNzB1bDMxYjN2N01OR0tRcTJmXzVZc3lyY25zeVI0aVM5OFZFNkpINHc1MVVuUkFn?oc=5",
+      "pubDate": "2026-12-18T19:44:40.000Z"
     },
     {
       "id": "tech-foxfire is the key to this woode-5",
@@ -1166,7 +1334,7 @@
       "pubDate": "2026-12-18T19:25:58.000Z"
     },
     {
-      "id": "environnement-nasa takes quantum communication-2",
+      "id": "environnement-nasa takes quantum communication-3",
       "topicKey": "environnement",
       "topicLabel": "Environnement",
       "source": "NASA Breaking",
@@ -1180,7 +1348,7 @@
       "pubDate": "2026-12-18T19:22:10.000Z"
     },
     {
-      "id": "monde-mise en pause d usines stellanti-0",
+      "id": "monde-mise en pause d usines stellanti-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Courrier Int.",
@@ -1220,20 +1388,6 @@
       "resume": "&#x1F6D2; &#x1F1EA;&#x1F1F8; Pour lutter contre la vie ch&#xE8;re, de plus en plus de Fran&#xE7;ais n'h&#xE9;sitent pas &#xE0; faire dix heures de car pour faire leurs courses. Les supermarch&#xE9;s espagnols et leurs prix tr&#xE8;s…",
       "lien": "https://www.franceinfo.fr/economie/des-cars-vers-l-espagne-pour-lutter-contre-la-vie-chere_8335536.html#xtor=RSS-3-%5Bmonde%5D",
       "pubDate": "2026-12-18T19:00:02.000Z"
-    },
-    {
-      "id": "monde-les japonais divises sur le proj-1",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Courrier Int.",
-      "perspective": "Presse internationale",
-      "kind": "independent",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Les Japonais divisés sur le projet de doter le pays de sous-marins nucléaires",
-      "resume": "En réaction aux activités militaires chinoises dans le Pacifique, la Première ministre japonaise Sanae Takaichi songe à doter le pays de sous-marins à propulsion nucléaire. Une initiative qui se heurte à l’opposition des survivants des…",
-      "lien": "https://www.courrierinternational.com/article/geopolitique-les-japonais-divises-sur-le-projet-de-doter-le-pays-de-sous-marins-nucleaires_296383",
-      "pubDate": "2026-12-18T18:54:05.000Z"
     },
     {
       "id": "tech-amid nvidia scandal trump admini-1",
@@ -1276,20 +1430,6 @@
       "resume": "Five children and teenagers in Ladera Ranch were diagnosed with Ewing sarcoma between 2010 and 2023, according to a state health department assessment Health officials in California have said that more than seven times as many children and…",
       "lien": "https://www.theguardian.com/us-news/2026/dec/18/ladera-ranch-cancer-cluster",
       "pubDate": "2026-12-18T18:28:11.000Z"
-    },
-    {
-      "id": "monde-les 5 meilleures series d horreu-2",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Courrier Int.",
-      "perspective": "Presse internationale",
-      "kind": "independent",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Les 5 meilleures séries d’horreur : pour frissonner, mais pas de froid",
-      "resume": "L’année 2026 est à marquer d’une pierre blanche pour le cinéma d’horreur. “Obsession”, “Resident Evil”, “Backrooms” : les succès au box-office ne manquent pas. Cela dit, sur petit écran aussi le genre et le thriller ont été fort bien…",
-      "lien": "https://www.courrierinternational.com/article/top-2026-les-5-meilleures-series-d-horreur-pour-frissonner-mais-pas-de-froid_294269",
-      "pubDate": "2026-12-18T18:27:33.000Z"
     },
     {
       "id": "environnement-vinci bouygues et eiffage charge-1",
@@ -1348,7 +1488,7 @@
       "pubDate": "2026-12-18T17:42:58.000Z"
     },
     {
-      "id": "declarations-eu can t be kept in the dark abo-1",
+      "id": "declarations-eu can t be kept in the dark abo-2",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "Politico Europe",
@@ -1376,7 +1516,7 @@
       "pubDate": "2026-12-18T17:40:57.000Z"
     },
     {
-      "id": "declarations-eu lawmakers call on commission -2",
+      "id": "declarations-eu lawmakers call on commission -3",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "Politico Europe",
@@ -1446,7 +1586,7 @@
       "pubDate": "2026-12-18T17:11:25.000Z"
     },
     {
-      "id": "environnement-space station festivities-3",
+      "id": "environnement-space station festivities-4",
       "topicKey": "environnement",
       "topicLabel": "Environnement",
       "source": "NASA Breaking",
@@ -1458,20 +1598,6 @@
       "resume": "NASA astronauts Jessica Watkins and Luke Delaney, CSA (Canadian Space Agency) astronaut Joshua Kutryk, and NASA astronaut Anil Menon pose for a festive holiday portrait aboard the International Space Station&#8217;s Unity module on Dec.…",
       "lien": "https://www.nasa.gov/image-article/space-station-festivities/",
       "pubDate": "2026-12-18T17:10:13.000Z"
-    },
-    {
-      "id": "monde-affaire epstein pour la presse c-3",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Courrier Int.",
-      "perspective": "Presse internationale",
-      "kind": "independent",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Affaire Epstein : pour la presse conservatrice, “le crépuscule de Trump a commencé”",
-      "resume": "Alors qu’il est dominé par les républicains, le Congrès américain a décidé cette semaine d’outrepasser un veto présidentiel portant sur l’affaire Epstein. Une décision largement commentée par les journaux conservateurs, qui y voient le…",
-      "lien": "https://www.courrierinternational.com/article/analyse-affaire-epstein-pour-la-presse-conservatrice-le-crepuscule-de-trump-a-commence_296444",
-      "pubDate": "2026-12-18T17:09:01.000Z"
     },
     {
       "id": "culture-le conte de deux cit xe9 s xa0 u-5",
@@ -1488,20 +1614,6 @@
       "pubDate": "2026-12-18T17:06:34.000Z"
     },
     {
-      "id": "monde-au canada un ecrivain dupe un pr-4",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Courrier Int.",
-      "perspective": "Presse internationale",
-      "kind": "independent",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Au Canada, un écrivain dupe un prix littéraire en créant une poétesse avec l’IA",
-      "resume": "Le poème de l’autrice innue Gab Bacon-Volant avait été retenu aux côtés de ceux de quatre autres finalistes d’un prix organisé par Radio-Canada. Sauf que l’écrivaine n’existait pas, et que son texte avait été généré à l’aide d’une…",
-      "lien": "https://www.courrierinternational.com/article/culture-au-canada-un-ecrivain-dupe-un-prix-litteraire-en-creant-une-poetesse-avec-l-ia_296447",
-      "pubDate": "2026-12-18T17:03:45.000Z"
-    },
-    {
       "id": "sante-6 astuces pour survire au marath-0",
       "topicKey": "sante",
       "topicLabel": "Santé",
@@ -1516,7 +1628,7 @@
       "pubDate": "2026-12-18T17:00:03.000Z"
     },
     {
-      "id": "culture-un apero avec le chanteur christ-0",
+      "id": "culture-un apero avec le chanteur christ-1",
       "topicKey": "culture",
       "topicLabel": "Culture",
       "source": "Le Monde Culture",
@@ -1544,7 +1656,7 @@
       "pubDate": "2026-12-18T16:58:07.000Z"
     },
     {
-      "id": "environnement-nasa s dragonfly gears up to pro-4",
+      "id": "environnement-nasa s dragonfly gears up to pro-5",
       "topicKey": "environnement",
       "topicLabel": "Environnement",
       "source": "NASA Breaking",
@@ -1570,118 +1682,6 @@
       "resume": "Irak-Le Premier ministre affirme l'autorité de l'Etat dans un bastion des Kataïb Hezbollah &nbsp;&nbsp; Boursorama",
       "lien": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQZFE4ZmpjSzhLTWNPUWtDTWRtcm5DemRlX2pGNGlGeXp5X1ZLUDhFbHY2alN4a0J0bUhVdzlRVXZ3dUpOV1NlWkFXNzdoYVVHOEZJSXVFYVdCYURmRVpyQVVVZ29jQ1I3aFRsdjAxSEJOYmQ0VXdQUk5Oc19VcnVwOHlvMnM5blVwLXlZM0VjUUxDYTBwVEJYN1BwWThQX0ZablZaUm9LUmU1TUl4N0w2cmFzRGRCVUNURFlfRTBKTVhVd1pkSE5EbFViQlNVai1tX1d1ak5VVHpZbGF5QmRLNHR1eW9fc05YcHlCVUt4WGpMLXJNcE5uNjRrMk0zSG10cVlyQW9jNU5sQktWU3pB0gGUAkFVX3lxTE5lMUhEejJZS2R3Tm9WWkJYcmNDMU9qMDA5S2tTSXBTX0FGa3ZfeUdXRmFQYWp0bEx1RWZtYVNab1F5VWJLQVA3ZWxuT3hkVnJKYmdXZW9MU1hBd2Q1bGxuUDduRmpBT0x1clpuQmQ3QUR0S3Jpei1HdXRhbkxhTE1nRjZGZFFPWTVYQ1Q2ZVJHZmhiQV9aanNlRGtpVWFIa3U5cjRwakxlT0V0aUgyWTFHdDVKNXZvYlVENU02ZUU5WHpmN2xrQ0lvcm9tbkxUZy1oNXVrZG4zSFVDd25XMXFZWDRveWZ6YkRCZUp0SGd6aFBPbFo0ZHJ0S292ckJ0S1pZRmczaDFiRmFIczhvVU5SN0pVTQ?oc=5",
       "pubDate": "2026-12-18T16:51:02.000Z"
-    },
-    {
-      "id": "russie_eurasie-russian women s team tossed from-0",
-      "topicKey": "russie_eurasie",
-      "topicLabel": "Russie & Eurasie",
-      "source": "The Moscow Times",
-      "perspective": "Russie / Indépendant",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Russian Women’s Team Tossed From Water Polo World Cup Event After EU Sanctions",
-      "resume": "The 2027 Finals, for which Russia have qualified, are set to be held in February in Greece.",
-      "lien": "https://www.themoscowtimes.com/2026/12/18/russian-womens-team-tossed-from-water-polo-world-cup-event-after-eu-sanctions-a812571",
-      "pubDate": "2026-12-18T16:50:16.000Z"
-    },
-    {
-      "id": "sante-h xf4 pitaux publics xa0 le s xe-1",
-      "topicKey": "sante",
-      "topicLabel": "Santé",
-      "source": "France Info Santé",
-      "perspective": "France / UE",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "H&#xF4;pitaux publics&#xA0;: le S&#xE9;nat vote la gratuit&#xE9; des parkings, mais pas pour tous les usagers",
-      "resume": "Le S&#xE9;nat a adopt&#xE9; jeudi une proposition de loi visant &#xE0; rendre gratuits les parkings des h&#xF4;pitaux publics pour certains patients et leurs accompagnants. Les s&#xE9;nateurs ont toutefois &#xE9;cart&#xE9; la gratuit&#xE9;…",
-      "lien": "https://www.franceinfo.fr/sante/hopitaux-publics-le-senat-vote-la-gratuite-des-parkings-mais-pas-pour-tous-les-usagers_8335149.html#xtor=RSS-3-%5Bsante%5D",
-      "pubDate": "2026-12-18T16:46:59.000Z"
-    },
-    {
-      "id": "monde-pour la promo de dune des prince-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Courrier Int.",
-      "perspective": "Presse internationale",
-      "kind": "independent",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Pour la promo de “Dune”, des princesses du désert et des hommes en vêtements ordinaires",
-      "resume": "Pour la tournée promotionnelle de “Dune. Troisième partie”, les actrices ont joué à fond le jeu du “method dressing”, qui consiste à incarner son personnage jusque sur le tapis rouge. Ce qui a interpellé, c’est qu’à côté des tenues…",
-      "lien": "https://www.courrierinternational.com/stories/mode-pour-la-promo-de-dune-des-princesses-du-desert-et-des-hommes-en-vetements-ordinaires_296166",
-      "pubDate": "2026-12-18T16:45:10.000Z"
-    },
-    {
-      "id": "culture-le conte de deux cites sur prime-1",
-      "topicKey": "culture",
-      "topicLabel": "Culture",
-      "source": "Le Monde Culture",
-      "perspective": "France / UE",
-      "kind": "independent",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "« Le Conte de deux cités » sur Prime Video : le regard de Dickens sur la Révolution française",
-      "resume": "Cette adaptation du roman de 1859, avec François Civil et Kit Harington représentant les deux faces d’un même personnage, préserve aussi bien la vision politique de l’auteur que la force d’émotion du texte.",
-      "lien": "https://www.lemonde.fr/culture/article/2026/12/18/le-conte-de-deux-cites-sur-prime-video-le-regard-de-dickens-sur-la-revolution-francaise_6822859_3246.html",
-      "pubDate": "2026-12-18T16:30:11.000Z"
-    },
-    {
-      "id": "economie-we have never seen this many cyb-3",
-      "topicKey": "economie",
-      "topicLabel": "Économie",
-      "source": "BBC Business",
-      "perspective": "UK / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "We have never seen this many cyber-attacks. This is why they're happening",
-      "resume": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
-      "lien": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
-      "pubDate": "2026-12-18T16:25:48.000Z"
-    },
-    {
-      "id": "russie_eurasie-at least 15 migrants dead as din-2",
-      "topicKey": "russie_eurasie",
-      "topicLabel": "Russie & Eurasie",
-      "source": "BBC Europe",
-      "perspective": "UK / Europe",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "At least 15 migrants dead as dinghy hits rocks off Italian island",
-      "resume": "Eight of them were women and seven were children. A further 32 people were rescued, while several others remain missing.",
-      "lien": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss",
-      "pubDate": "2026-12-18T16:24:32.000Z"
-    },
-    {
-      "id": "declarations-diplomats pour doubt on andy bur-3",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "Politico Europe",
-      "perspective": "Bruxelles / UE",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Diplomats pour doubt on Andy Burnham’s ‘new options’ for EU relationship",
-      "resume": "The concept of a radically different approach is proving hard to pin down.",
-      "lien": "https://www.politico.eu/article/diplomats-doubt-andy-burnham-new-option-eu-relationship/?utm_source=RSS_Feed&#038;utm_medium=RSS&#038;utm_campaign=RSS_Syndication",
-      "pubDate": "2026-12-18T16:22:31.000Z"
-    },
-    {
-      "id": "russie_eurasie-wildberries moves into tanzania -1",
-      "topicKey": "russie_eurasie",
-      "topicLabel": "Russie & Eurasie",
-      "source": "The Moscow Times",
-      "perspective": "Russie / Indépendant",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Wildberries Moves Into Tanzania Hiring After Ethiopia Rollout",
-      "resume": "Less than a month after announcing its launch in Ethiopia, Wilbi Group posted openings for four roles in Dar es Salaam.",
-      "lien": "https://www.themoscowtimes.com/2026/12/18/wildberries-moves-into-tanzania-hiring-after-ethiopia-rollout-a812570",
-      "pubDate": "2026-12-18T16:22:04.000Z"
     }
   ]
 }
