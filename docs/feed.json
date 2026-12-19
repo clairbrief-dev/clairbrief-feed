@@ -1,8 +1,260 @@
 {
-  "generatedAt": "2026-12-19T07:41:58.812Z",
+  "generatedAt": "2026-12-19T08:32:22.883Z",
   "count": 120,
-  "sourcesCount": 31,
+  "sourcesCount": 30,
   "items": [
+    {
+      "id": "monde-en ukraine les raves pour surviv-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "France 24",
+      "perspective": "France / Int.",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "En Ukraine, les raves pour survivre à la guerre",
+      "resume": "À Kiev, Kharkiv, et dans de nombreuses autres villes ukrainiennes, les soirées techno font le plein malgré les bombardements russes et les alertes aériennes incessantes. Si les pistes de danse s'animent désormais dès l'après-midi plutôt…",
+      "lien": "https://www.france24.com/fr/europe/20261219-ukraine-guerre-raves-techno-kiev-kharkiv",
+      "pubDate": "2026-12-19T08:26:50.000Z"
+    },
+    {
+      "id": "culture-dune troisieme partie l avant pr-0",
+      "topicKey": "culture",
+      "topicLabel": "Culture",
+      "source": "Le Monde Culture",
+      "perspective": "France / UE",
+      "kind": "independent",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "« Dune. Troisième partie » : l’avant-première officielle annulée en Chine après une polémique sur un costume inspiré du dalaï-lama",
+      "resume": "De nombreux cinémas chinois avaient déjà annoncé l’annulation d’avant-premières de la superproduction américaine, dont la sortie est prévue le 31 décembre, au motif que la « ligne rouge » avait été franchie, selon le magazine « The…",
+      "lien": "https://www.lemonde.fr/culture/article/2026/12/19/dune-troisieme-partie-l-avant-premiere-officielle-annulee-en-chine-apres-une-polemique-sur-un-costume-inspire-du-dalai-lama_6823396_3246.html",
+      "pubDate": "2026-12-19T08:24:41.000Z"
+    },
+    {
+      "id": "monde-amid the rubble gaza s red gold -0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Amid the rubble, Gaza’s ‘red gold’ strawberries grow again",
+      "resume": "Hashem Khudair&#039;s modest strawberry farm seeks to revive Gaza&#039;s agricultural spirit after years of destruction from war.",
+      "lien": "https://www.aljazeera.com/features/2026/12/19/amid-the-rubble-gazas-red-gold-strawberries-grow-again?traffic_source=rss",
+      "pubDate": "2026-12-19T08:11:10.000Z"
+    },
+    {
+      "id": "monde-dune 3 l avant premiere officiel-4",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "RFI",
+      "perspective": "Francophonie / Monde",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "«Dune 3» : l'avant-première officielle en Chine annulée après une allusion au dalaï-lama",
+      "resume": "Les premières projections en Chine de la superproduction américaine « Dune : Troisième partie » ont été annulées, a annoncé samedi un compte officiel du film, après une polémique rapportée par le média américain The Hollywood Reporter…",
+      "lien": "https://www.rfi.fr/fr/asie-pacifique/20261219-dune-3-l-avant-premi%C3%A8re-officielle-en-chine-annul%C3%A9e-apr%C3%A8s-une-allusion-au-dala%C3%AF-lama",
+      "pubDate": "2026-12-19T08:06:48.000Z"
+    },
+    {
+      "id": "monde-chinese premiere of dune part th-1",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "BBC World",
+      "perspective": "UK / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Chinese premiere of Dune: Part Three cancelled",
+      "resume": "Cinemas in several Chinese cities have also pulled advance screenings.",
+      "lien": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
+      "pubDate": "2026-12-19T08:04:25.000Z"
+    },
+    {
+      "id": "monde-why turkey and central asia are -0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "SCMP World",
+      "perspective": "Asie / International",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Why Turkey and Central Asia are joining a US-backed route around Russia and Iran",
+      "resume": "Turkey and Central Asia’s two largest economies have joined a US-backed transport corridor meant to end three decades of war in the South Caucasus – a move analysts say could transform the politics and economics of a landlocked region long…",
+      "lien": "https://www.scmp.com/week-asia/politics/article/3378694/why-turkey-and-central-asia-are-joining-us-backed-route-around-russia-and-iran",
+      "pubDate": "2026-12-19T08:00:13.000Z"
+    },
+    {
+      "id": "economie-china s blingiest car zeekr turn-0",
+      "topicKey": "economie",
+      "topicLabel": "Économie",
+      "source": "SCMP Business",
+      "perspective": "Asie / Économie",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "China’s blingiest car? Zeekr turns heads with diamond-studded US$200,000 minivan",
+      "resume": "A limited-edition car assembled by Zeekr, the premium electric vehicle brand from China’s Geely Auto, has attracted attention from celebrities including property CEO Kimbee Chan Hoi-wan with its lavish, jewel-lined interior. The brand is…",
+      "lien": "https://www.scmp.com/business/china-business/article/3378655/chinas-blingiest-car-zeekr-turns-heads-diamond-studded-us200000-minivan",
+      "pubDate": "2026-12-19T08:00:11.000Z"
+    },
+    {
+      "id": "economie-pour les f xea tes les virements-0",
+      "topicKey": "economie",
+      "topicLabel": "Économie",
+      "source": "France Info Éco",
+      "perspective": "France / UE",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Pour les f&#xEA;tes, les virements bancaires classiques marquent une pause",
+      "resume": "Attention, durant quelques jours pendant les f&#xEA;tes on ne pourra plus faire de virements bancaires. Une situation qui se reproduit chaque ann&#xE9;e. Voici quelques astuces pour ne pas se retrouver pi&#xE9;g&#xE9;.",
+      "lien": "https://www.franceinfo.fr/replay-radio/c-est-mon-budget/pour-les-fetes-les-virements-bancaires-classiques-marquent-une-pause_8315613.html#xtor=RSS-3-%5Beconomie%5D",
+      "pubDate": "2026-12-19T08:00:05.000Z"
+    },
+    {
+      "id": "economie-un tiers des salari xe9 s 37 ont-1",
+      "topicKey": "economie",
+      "topicLabel": "Économie",
+      "source": "France Info Éco",
+      "perspective": "France / UE",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Un tiers des salari&#xE9;s (37%) ont un salaire net inf&#xE9;rieur &#xE0; celui qu'ils avaient en&#xA0;2021, quand on prend on compte l'inflation",
+      "resume": "Salaire et inflation, qui sont les gagnants, qui sont les perdants&#xA0;? Pour r&#xE9;pondre &#xE0; cette question, la soci&#xE9;t&#xE9; Silae a analys&#xE9; l'&#xE9;volution de 7,5&#xA0;millions de bulletins de salaire du priv&#xE9;,…",
+      "lien": "https://www.franceinfo.fr/replay-radio/c-est-mon-boulot/un-tiers-des-salaries-37-ont-un-salaire-net-inferieur-a-celui-qu-ils-avaient-en-2021-quand-on-prend-on-compte-l-inflation_8315610.html#xtor=RSS-3-%5Beconomie%5D",
+      "pubDate": "2026-12-19T08:00:04.000Z"
+    },
+    {
+      "id": "economie-xc0 quelques jours de no xeb l l-2",
+      "topicKey": "economie",
+      "topicLabel": "Économie",
+      "source": "France Info Éco",
+      "perspective": "France / UE",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "&#xC0; quelques jours de No&#xEB;l, les grandes surfaces s'&#xE9;clatent sur les r&#xE9;seaux sociaux",
+      "resume": "Plus que quelques jours avant les f&#xEA;tes de fin d&#x2019;ann&#xE9;e, les commer&#xE7;ants sont en &#xE9;bullition &#xE0; l&#x2019;approche de No&#xEB;l et du Nouvel An. Dans les grandes surfaces, certains prennent le temps de nous…",
+      "lien": "https://www.franceinfo.fr/replay-radio/l-il-de-julie/a-quelques-jours-de-noel-les-grandes-surfaces-s-eclatent-sur-les-reseaux-sociaux_8315601.html#xtor=RSS-3-%5Beconomie%5D",
+      "pubDate": "2026-12-19T08:00:03.000Z"
+    },
+    {
+      "id": "culture-carmen l oiseau rebelle xa0 magn-1",
+      "topicKey": "culture",
+      "topicLabel": "Culture",
+      "source": "France Info Culture",
+      "perspective": "France / UE",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "\"Carmen, l'oiseau rebelle\"&#xA0;: magnifique actualisation anim&#xE9;e de l'op&#xE9;ra de Bizet",
+      "resume": "Matteu Maestracci &#xE9;voque cette semaine \"Carmen, l'oiseau rebelle\" de S&#xE9;bastien Laudenbach et \"Je vois des immeubles tomber comme la foudre\" de Clio Barnard.",
+      "lien": "https://www.franceinfo.fr/replay-radio/les-experts-cinema/carmen-l-oiseau-rebelle-magnifique-actualisation-animee-de-l-opera-de-bizet_8315607.html#xtor=RSS-3-%5Bculture%5D",
+      "pubDate": "2026-12-19T08:00:03.000Z"
+    },
+    {
+      "id": "tech-les bois des rennes porteurs d e-0",
+      "topicKey": "tech",
+      "topicLabel": "Tech & sciences",
+      "source": "France Info Sciences",
+      "perspective": "France / UE",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Les bois des rennes, porteurs d'espoirs",
+      "resume": "Ils nous apportent des cadeaux au pied du sapin, mais ont bien plus que &#xE7;a &#xE0; nous offrir. Les rennes sont actuellement l&#x2019;objet d&#x2019;&#xE9;tudes scientifiques, qui int&#xE9;ressent beaucoup la m&#xE9;decine. Et…",
+      "lien": "https://www.franceinfo.fr/replay-radio/le-billet-sciences-du-week-end/les-bois-des-rennes-porteurs-d-espoirs_8315583.html#xtor=RSS-3-%5Bsciences%5D",
+      "pubDate": "2026-12-19T08:00:02.000Z"
+    },
+    {
+      "id": "sante-comment passer de bonnes f xea t-0",
+      "topicKey": "sante",
+      "topicLabel": "Santé",
+      "source": "France Info Santé",
+      "perspective": "France / UE",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Comment passer de bonnes f&#xEA;tes&#xA0;?",
+      "resume": "Exc&#xE8;s alimentaires, fatigue corporelle, parfois stress psychologique. Voici quelques astuces pour rester en forme durant et apr&#xE8;s les f&#xEA;tes, qui peuvent &#xEA;tre parfois d&#xE9;licates &#xE0; surmonter.",
+      "lien": "https://www.franceinfo.fr/replay-radio/c-est-ma-sante/comment-passer-de-bonnes-fetes_8315598.html#xtor=RSS-3-%5Bsante%5D",
+      "pubDate": "2026-12-19T08:00:02.000Z"
+    },
+    {
+      "id": "monde-mobilisation du 19 decembre la d-2",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "RFI",
+      "perspective": "Francophonie / Monde",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Mobilisation du 19 décembre: «La doctrine du maintien de l'ordre s'est durcie», selon l'historien Sylvain Boulouque",
+      "resume": "Depuis deux mois, la France vit presque sans interruption au rythme des manifestations, déclenchées par la colère des lycéens. Quel poids a ce mouvement ? Pourquoi le maintien de l'ordre s'est-il durci ? L'historien Sylvain Boulouque,…",
+      "lien": "https://www.rfi.fr/fr/podcasts/le-grand-invit%C3%A9-international/20261219-mobilisation-du-19-d%C3%A9cembre-la-doctrine-du-maintien-de-l-ordre-s-est-durcie",
+      "pubDate": "2026-12-19T07:58:54.000Z"
+    },
+    {
+      "id": "monde-white house accused of bypassing-1",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "White House accused of ‘bypassing Congress’ in $6bn arms sale to Israel",
+      "resume": "Senior Democrats have accused the Trump administration of waiting until the holidays to push through the reported deal.",
+      "lien": "https://www.aljazeera.com/news/2026/12/19/white-house-accused-of-bypassing-congress-in-6bn-arms-sale-to-israel?traffic_source=rss",
+      "pubDate": "2026-12-19T07:49:57.000Z"
+    },
+    {
+      "id": "chine_asie-singapore unveils first f 35b je-0",
+      "topicKey": "chine_asie",
+      "topicLabel": "Chine & Asie",
+      "source": "SCMP Asia",
+      "perspective": "Asie-Pacifique",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Singapore unveils first F-35B jet in US under F-16 replacement plan",
+      "resume": "Singapore unveiled the first of 20 F-35 fighter jets it is acquiring at Lockheed Martin’s production facility in Fort Worth, Texas, on Friday. The aircraft is the first of 12 F-35Bs that Singapore is acquiring, alongside eight F-35As, as…",
+      "lien": "https://www.scmp.com/news/asia/southeast-asia/article/3378703/singapore-unveils-first-f-35b-jet-us-under-f-16-replacement-plan",
+      "pubDate": "2026-12-19T07:46:47.000Z"
+    },
+    {
+      "id": "monde-l avant premi xe8 re officielle -0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "France Info Monde",
+      "perspective": "France / UE",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "L'avant-premi&#xE8;re officielle de \"Dune 3\" annul&#xE9;e en Chine, apr&#xE8;s une pol&#xE9;mique autour d'un costume inspir&#xE9; du dala&#xEF;-lama",
+      "resume": "Le dirigeant bouddhiste tib&#xE9;tain est consid&#xE9;r&#xE9; comme un s&#xE9;paratiste par les autorit&#xE9;s chinoises.",
+      "lien": "https://www.franceinfo.fr/culture/cinema/l-avant-premiere-officielle-de-dune-3-annulee-en-chine-apres-une-polemique-autour-d-un-costume-inspire-du-dalai-lama_8336250.html#xtor=RSS-3-%5Bmonde%5D",
+      "pubDate": "2026-12-19T07:38:52.000Z"
+    },
+    {
+      "id": "monde-belgique deux d xe9 tenus se fon-1",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "France Info Monde",
+      "perspective": "France / UE",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Belgique : deux d&#xE9;tenus se font la belle",
+      "resume": "En Belgique, vendredi 18 d&#xE9;cembre 2026, s'est produite une &#xE9;vasion de prison digne d'un film. Deux d&#xE9;tenus, un Fran&#xE7;ais et un Albanais, ont r&#xE9;ussi &#xE0; s'&#xE9;chapper en sciant les barreaux de leur cellule et en…",
+      "lien": "https://www.franceinfo.fr/replay-jt/franceinfo/21h-minuit/23-heures/belgique-deux-detenus-se-font-la-belle_8336253.html#xtor=RSS-3-%5Bmonde%5D",
+      "pubDate": "2026-12-19T07:38:25.000Z"
+    },
     {
       "id": "economie-giorgia meloni exige de nouvelle-0",
       "topicKey": "economie",
@@ -16,20 +268,6 @@
       "resume": "Pour valider l’accord sur la préférence européenne dans certains secteurs industriels, les Vingt-Sept risquent d’autoriser les ventes de voitures neuves à moteurs thermiques alimentés aux biocarburants comme l’exige la cheffe du…",
       "lien": "https://www.lemonde.fr/economie/article/2026/12/19/giorgia-meloni-exige-de-nouvelles-regles-europeennes-favorables-aux-moteurs-thermiques-pour-valider-l-accord-sur-le-made-in-europe_6823393_3234.html",
       "pubDate": "2026-12-19T07:34:49.000Z"
-    },
-    {
-      "id": "monde-chili un an apres l election de -4",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "RFI",
-      "perspective": "Francophonie / Monde",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Chili: un an après l'élection de José Antonio Kast, le taux de chômage au plus haut et un pays en récession",
-      "resume": "Le chef d'État chilien José Antonio Kast, élu en décembre 2025, a réalisé un nouveau remaniement de son gouvernement, tandis que le taux de chômage n'a jamais été aussi élevé et que le pays entre en récession. Sa popularité est au plus bas…",
-      "lien": "https://www.rfi.fr/fr/am%C3%A9riques/20261219-chili-un-an-apr%C3%A8s-l-%C3%A9lection-de-jos%C3%A9-antonio-kast-le-taux-de-ch%C3%B4mage-au-plus-haut-et-un-pays-en-r%C3%A9cession",
-      "pubDate": "2026-12-19T07:31:23.000Z"
     },
     {
       "id": "monde-ce couple parcourt l italie en f-0",
@@ -46,6 +284,20 @@
       "pubDate": "2026-12-19T07:29:05.000Z"
     },
     {
+      "id": "monde-us says thousands of somali refu-2",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "BBC World",
+      "perspective": "UK / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "US says thousands of Somali refugees could be deported",
+      "resume": "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US.",
+      "lien": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
+      "pubDate": "2026-12-19T07:27:23.000Z"
+    },
+    {
       "id": "declarations-russia china developing new natu-0",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
@@ -60,7 +312,7 @@
       "pubDate": "2026-12-19T07:27:10.000Z"
     },
     {
-      "id": "chine_asie-hopes fade for missing indian mi-0",
+      "id": "chine_asie-hopes fade for missing indian mi-1",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP Asia",
@@ -74,7 +326,7 @@
       "pubDate": "2026-12-19T07:27:06.000Z"
     },
     {
-      "id": "monde-diaz scores to put bayern back o-0",
+      "id": "monde-diaz scores to put bayern back o-2",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -88,7 +340,7 @@
       "pubDate": "2026-12-19T07:24:33.000Z"
     },
     {
-      "id": "monde-les travers xe9 es tragiques des-0",
+      "id": "monde-les travers xe9 es tragiques des-2",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France Info Monde",
@@ -102,7 +354,7 @@
       "pubDate": "2026-12-19T07:22:46.000Z"
     },
     {
-      "id": "declarations-guerre a gaza le premier ministr-2",
+      "id": "declarations-guerre a gaza le premier ministr-1",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "Google News · France/UE",
@@ -116,7 +368,7 @@
       "pubDate": "2026-12-19T07:20:00.000Z"
     },
     {
-      "id": "monde-un extends peacekeeping mission -1",
+      "id": "monde-un extends peacekeeping mission -3",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -130,7 +382,7 @@
       "pubDate": "2026-12-19T07:17:08.000Z"
     },
     {
-      "id": "economie-un vol d air france reliant pari-0",
+      "id": "economie-un vol d air france reliant pari-3",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "France Info Éco",
@@ -144,7 +396,7 @@
       "pubDate": "2026-12-19T07:16:59.000Z"
     },
     {
-      "id": "monde-thousands of arab nomads expelle-2",
+      "id": "monde-thousands of arab nomads expelle-4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -186,7 +438,7 @@
       "pubDate": "2026-12-19T07:11:07.000Z"
     },
     {
-      "id": "economie-ce qui change pour les entrepris-1",
+      "id": "economie-ce qui change pour les entrepris-4",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "France Info Éco",
@@ -200,7 +452,7 @@
       "pubDate": "2026-12-19T07:07:59.000Z"
     },
     {
-      "id": "monde-i just want my son families of i-3",
+      "id": "monde-i just want my son families of i-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -214,7 +466,7 @@
       "pubDate": "2026-12-19T07:07:34.000Z"
     },
     {
-      "id": "culture-comment les candidats xe0 l xc9 -0",
+      "id": "culture-comment les candidats xe0 l xc9 -5",
       "topicKey": "culture",
       "topicLabel": "Culture",
       "source": "France Info Culture",
@@ -242,7 +494,21 @@
       "pubDate": "2026-12-19T07:02:17.000Z"
     },
     {
-      "id": "culture-avengers doomsday embouteillage -0",
+      "id": "economie-end of the line for extortionate-3",
+      "topicKey": "economie",
+      "topicLabel": "Économie",
+      "source": "The Guardian Business",
+      "perspective": "UK / Monde",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "End of the line for extortionate fares? Passengers react to Burnham’s rail plans",
+      "resume": "On the London to Manchester service once favoured by the prime minister, travellers welcome the prospect of cheaper tickets but question who will foot the bill From reversing privatisation to Brexit: what’s in Andy Burnham’s 10-year plan?…",
+      "lien": "https://www.theguardian.com/money/2026/dec/19/andy-burnham-rail-fare-cap-passenger-reaction",
+      "pubDate": "2026-12-19T07:00:32.000Z"
+    },
+    {
+      "id": "culture-avengers doomsday embouteillage -1",
       "topicKey": "culture",
       "topicLabel": "Culture",
       "source": "Le Monde Culture",
@@ -256,7 +522,7 @@
       "pubDate": "2026-12-19T07:00:18.000Z"
     },
     {
-      "id": "tech-une nouvelle esp xe8 ce de musar-0",
+      "id": "tech-une nouvelle esp xe8 ce de musar-1",
       "topicKey": "tech",
       "topicLabel": "Tech & sciences",
       "source": "France Info Sciences",
@@ -270,7 +536,7 @@
       "pubDate": "2026-12-19T07:00:02.000Z"
     },
     {
-      "id": "monde-manifestations en direct importa-0",
+      "id": "monde-manifestations en direct importa-1",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France 24",
@@ -298,34 +564,6 @@
       "pubDate": "2026-12-19T06:54:44.000Z"
     },
     {
-      "id": "monde-my son struggles to breathe suda-4",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "‘My son struggles to breathe’: Sudan’s displaced face medicine shortages",
-      "resume": "Charitable efforts in Sudan fund vital treatment as medicine prices rise 500% due to conflict and infrastructure damage.",
-      "lien": "https://www.aljazeera.com/features/2026/12/19/my-son-struggles-to-breathe-sudans-displaced-face-medicine-shortages?traffic_source=rss",
-      "pubDate": "2026-12-19T06:52:02.000Z"
-    },
-    {
-      "id": "monde-vols habites dans l espace derri-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "RFI",
-      "perspective": "Francophonie / Monde",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Vols habités dans l'espace: derrière l'ambition de l'Europe, quelques projets concrets",
-      "resume": "Symboliquement, un cap a été franchi cette semaine à Rome. Une réunion ministérielle de l'Agence spatiale européenne (ESA) a débouché, le 15 décembre, sur l'amorce d'une stratégie d'autonomie du Vieux Continent concernant les vols habités.…",
-      "lien": "https://www.rfi.fr/fr/europe/20261219-vols-habit%C3%A9s-dans-l-espace-derri%C3%A8re-l-ambition-de-l-europe-quelques-projets-concrets",
-      "pubDate": "2026-12-19T06:50:15.000Z"
-    },
-    {
       "id": "monde-quand le jeu minecraft aide enfa-4",
       "topicKey": "monde",
       "topicLabel": "Monde",
@@ -340,7 +578,7 @@
       "pubDate": "2026-12-19T06:48:11.000Z"
     },
     {
-      "id": "monde-des pluies li xe9 es au ph xe9 n-1",
+      "id": "monde-des pluies li xe9 es au ph xe9 n-3",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France Info Monde",
@@ -368,21 +606,7 @@
       "pubDate": "2026-12-19T06:33:13.000Z"
     },
     {
-      "id": "monde-hull city under investigation by-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Hull City under investigation by regulator over stadium security disclosure",
-      "resume": "Hull, who play at the 25,000-capacity MKM Stadium, secured promotion to the Premier League last season.",
-      "lien": "https://www.aljazeera.com/sports/2026/12/19/hull-city-investigation-independent-football-regulator-mkm-stadium-premier-league?traffic_source=rss",
-      "pubDate": "2026-12-19T06:32:13.000Z"
-    },
-    {
-      "id": "monde-united states approves us 6 bill-0",
+      "id": "monde-united states approves us 6 bill-1",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "SCMP World",
@@ -396,7 +620,7 @@
       "pubDate": "2026-12-19T06:31:38.000Z"
     },
     {
-      "id": "culture-jean paul riopelle peintre des e-1",
+      "id": "culture-jean paul riopelle peintre des e-2",
       "topicKey": "culture",
       "topicLabel": "Culture",
       "source": "Le Monde Culture",
@@ -438,7 +662,7 @@
       "pubDate": "2026-12-19T06:26:25.000Z"
     },
     {
-      "id": "monde-plusieurs morts et disparus en e-1",
+      "id": "monde-plusieurs morts et disparus en e-2",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France 24",
@@ -452,7 +676,7 @@
       "pubDate": "2026-12-19T06:15:50.000Z"
     },
     {
-      "id": "economie-reportage ils sont en train de t-2",
+      "id": "economie-reportage ils sont en train de t-5",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "France Info Éco",
@@ -508,7 +732,7 @@
       "pubDate": "2026-12-19T06:04:52.000Z"
     },
     {
-      "id": "monde-une r xe9 elle faiblesse xa0 le -2",
+      "id": "monde-une r xe9 elle faiblesse xa0 le -4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France Info Monde",
@@ -522,21 +746,7 @@
       "pubDate": "2026-12-19T06:03:44.000Z"
     },
     {
-      "id": "economie-vrai ou faux y a t il vraiment e-3",
-      "topicKey": "economie",
-      "topicLabel": "Économie",
-      "source": "France Info Éco",
-      "perspective": "France / UE",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "VRAI OU FAUX. Y a-t-il vraiment eu \"2,5&#xA0;millions d'emplois cr&#xE9;&#xE9;s\" depuis l'arriv&#xE9;e au pouvoir d'Emmanuel Macron, comme l'affirme le porte-parole du gouvernement&#xA0;?",
-      "resume": "Une r&#xE9;alit&#xE9; plus nuanc&#xE9;e se cache derri&#xE8;re ce chiffre r&#xE9;guli&#xE8;rement brandi par le camp pr&#xE9;sidentiel pour vanter les m&#xE9;rites de sa politique contre le ch&#xF4;mage.",
-      "lien": "https://www.franceinfo.fr/vrai-ou-fake/vrai-ou-faux-y-a-t-il-vraiment-eu-2-5-millions-d-emplois-crees-depuis-l-arrivee-au-pouvoir-d-emmanuel-macron-comme-l-affirme-le-porte-parole-du-gouvernement_8333412.html#xtor=RSS-3-%5Beconomie%5D",
-      "pubDate": "2026-12-19T06:02:45.000Z"
-    },
-    {
-      "id": "sante-visualisez la recrudescence de l-0",
+      "id": "sante-visualisez la recrudescence de l-2",
       "topicKey": "sante",
       "topicLabel": "Santé",
       "source": "France Info Santé",
@@ -550,21 +760,7 @@
       "pubDate": "2026-12-19T06:01:32.000Z"
     },
     {
-      "id": "economie-mobilisation du 19 xa0 d xe9 cem-4",
-      "topicKey": "economie",
-      "topicLabel": "Économie",
-      "source": "France Info Éco",
-      "perspective": "France / UE",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Mobilisation du 19&#xA0;d&#xE9;cembre&#xA0;: comment les autorit&#xE9;s comptent-elles s&#xE9;curiser les centres-villes, les centres commerciaux et les gares&#xA0;?",
-      "resume": "Le gouvernement a pr&#xE9;vu un dispositif s&#xE9;curitaire massif, avec 70&#xA0;000&#xA0;policiers et gendarmes mobilis&#xE9;s. Il veut &#xE9;viter que les sc&#xE8;nes de violences survenues le 17&#xA0;octobre ne se reproduisent en ce…",
-      "lien": "https://www.franceinfo.fr/societe/manifestations/mobilisation-du-19-decembre-comment-les-autorites-comptent-elles-securiser-les-centres-villes-les-centres-commerciaux-et-les-gares_8334807.html#xtor=RSS-3-%5Beconomie%5D",
-      "pubDate": "2026-12-19T06:00:48.000Z"
-    },
-    {
-      "id": "culture-dune troisieme partie la saga de-2",
+      "id": "culture-dune troisieme partie la saga de-3",
       "topicKey": "culture",
       "topicLabel": "Culture",
       "source": "Le Monde Culture",
@@ -592,7 +788,7 @@
       "pubDate": "2026-12-19T06:00:11.000Z"
     },
     {
-      "id": "culture-dom perignon au guggenheim le ch-3",
+      "id": "culture-dom perignon au guggenheim le ch-4",
       "topicKey": "culture",
       "topicLabel": "Culture",
       "source": "Le Monde Culture",
@@ -631,10 +827,10 @@
       "titre": "Les nouveaux défis de Toulouse, désormais troisième ville la plus peuplée de France, devant Lyon",
       "resume": "Avec 523 875 habitants au 1ᵉʳ janvier 2025, Toulouse monte sur le podium des villes les plus peuplées du pays, selon les chiffres de l’Insee publiés jeudi. Un dynamisme démographique lourd d’enjeux, dont celui du logement.",
       "lien": "https://www.lemonde.fr/economie/article/2026/12/19/les-nouveaux-defis-de-toulouse-desormais-troisieme-ville-la-plus-peuplee-de-france-devant-lyon_6823381_3234.html",
-      "pubDate": "2026-12-19T05:30:03.000Z"
+      "pubDate": "2026-12-19T05:30:02.000Z"
     },
     {
-      "id": "monde-trump ties future of us troops i-1",
+      "id": "monde-trump ties future of us troops i-2",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "SCMP World",
@@ -648,7 +844,7 @@
       "pubDate": "2026-12-19T05:18:42.000Z"
     },
     {
-      "id": "monde-ukraine strikes russian bridge t-2",
+      "id": "monde-ukraine strikes russian bridge t-3",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "BBC World",
@@ -732,48 +928,6 @@
       "pubDate": "2026-12-19T05:00:08.000Z"
     },
     {
-      "id": "culture-cours de couture un loisir et de-1",
-      "topicKey": "culture",
-      "topicLabel": "Culture",
-      "source": "France Info Culture",
-      "perspective": "France / UE",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Cours de couture : un loisir... et des &#xE9;conomies",
-      "resume": "On jette en moyenne 12 kg de v&#xEA;tements par an et par habitant dans l'Union europ&#xE9;enne. R&#xE9;parer ses v&#xEA;tements permet de faire &#xE0; la fois des &#xE9;conomies et un geste pour l'environnement, mais tout le monde ne sait…",
-      "lien": "https://www.franceinfo.fr/societe/cours-de-couture-un-loisir-et-des-economies_8335557.html#xtor=RSS-3-%5Bculture%5D",
-      "pubDate": "2026-12-19T05:00:06.000Z"
-    },
-    {
-      "id": "culture-des sorties xe9 v xe9 nement aux-2",
-      "topicKey": "culture",
-      "topicLabel": "Culture",
-      "source": "France Info Culture",
-      "perspective": "France / UE",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Des sorties &#xE9;v&#xE9;nement aux p&#xE9;pites inattendues, nos dix s&#xE9;ries coups de c&#x153;ur de 2026",
-      "resume": "Voici nos conseils issus autant d'un simple plaisir de spectateur que de notre curiosit&#xE9; journalistique, sans pr&#xE9;tention &#xE0; l'exhaustivit&#xE9;.",
-      "lien": "https://www.franceinfo.fr/culture/series/des-sorties-evenement-aux-pepites-inattendues-nos-dix-series-coups-de-c-ur-de-2026_8333967.html#xtor=RSS-3-%5Bculture%5D",
-      "pubDate": "2026-12-19T05:00:03.000Z"
-    },
-    {
-      "id": "culture-la bola negra avengers doomsday -3",
-      "topicKey": "culture",
-      "topicLabel": "Culture",
-      "source": "France Info Culture",
-      "perspective": "France / UE",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "\"La Bola Negra\", \"Avengers: Doomsday\", \"Dune. Troisi&#xE8;me partie\"... Quels sont les films &#xE0; voir (ou pas) cette semaine au cin&#xE9;ma&#xA0;?",
-      "resume": "D&#xE9;couvrez les critiques de notre s&#xE9;lection des films sortis en salles le mercredi 16&#xA0;d&#xE9;cembre&#xA0;2026.",
-      "lien": "https://www.franceinfo.fr/culture/cinema/sorties-de-films/la-bola-negra-avengers-doomsday-dune-troisieme-partie-quels-sont-les-films-a-voir-ou-pas-cette-semaine-au-cinema_8331777.html#xtor=RSS-3-%5Bculture%5D",
-      "pubDate": "2026-12-19T05:00:01.000Z"
-    },
-    {
       "id": "declarations-some of russia s neighbors say r-5",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
@@ -844,7 +998,7 @@
       "pubDate": "2026-12-19T04:00:11.000Z"
     },
     {
-      "id": "chine_asie-in indonesia singapore diplomacy-2",
+      "id": "chine_asie-in indonesia singapore diplomacy-3",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP Asia",
@@ -858,7 +1012,7 @@
       "pubDate": "2026-12-19T04:00:08.000Z"
     },
     {
-      "id": "culture-la mort du chanteur william shel-4",
+      "id": "culture-la mort du chanteur william shel-5",
       "topicKey": "culture",
       "topicLabel": "Culture",
       "source": "Le Monde Culture",
@@ -870,20 +1024,6 @@
       "resume": "Connu notamment pour « Rock’n’Dollars » et « Un homme heureux », l’auteur et compositeur, figure singulière et populaire de la chanson française, avait 80 ans.",
       "lien": "https://www.lemonde.fr/disparitions/article/2026/12/19/la-mort-du-chanteur-william-sheller-maitre-du-conditionnel-et-du-vouvoiement_6823216_3382.html",
       "pubDate": "2026-12-19T03:47:11.000Z"
-    },
-    {
-      "id": "monde-release of new epstein files fac-3",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "BBC World",
-      "perspective": "UK / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Release of new Epstein files face uncertain path even with new law, legal experts say",
-      "resume": "The Trump administration has threatened a legal fight over the new Epstein law - and legal experts say it could delay any new revelations in the case.",
-      "lien": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss",
-      "pubDate": "2026-12-19T03:33:24.000Z"
     },
     {
       "id": "environnement-tilt wing test rig test 1 twtr1 -1",
@@ -900,7 +1040,7 @@
       "pubDate": "2026-12-19T03:21:02.000Z"
     },
     {
-      "id": "chine_asie-japan issues week long megaquake-3",
+      "id": "chine_asie-japan issues week long megaquake-4",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP Asia",
@@ -928,7 +1068,7 @@
       "pubDate": "2026-12-19T03:10:23.000Z"
     },
     {
-      "id": "economie-from evergrande to agile pag dig-0",
+      "id": "economie-from evergrande to agile pag dig-1",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "SCMP Business",
@@ -970,7 +1110,7 @@
       "pubDate": "2026-12-19T02:00:13.000Z"
     },
     {
-      "id": "chine_asie-indonesia s new vice president c-4",
+      "id": "chine_asie-indonesia s new vice president c-5",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP Asia",
@@ -984,7 +1124,7 @@
       "pubDate": "2026-12-19T02:00:09.000Z"
     },
     {
-      "id": "monde-france deploys 70 000 police to -2",
+      "id": "monde-france deploys 70 000 police to -3",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "SCMP World",
@@ -998,7 +1138,7 @@
       "pubDate": "2026-12-19T01:47:26.000Z"
     },
     {
-      "id": "monde-jacky liang marches put paid to -3",
+      "id": "monde-jacky liang marches put paid to -4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "SCMP World",
@@ -1040,7 +1180,7 @@
       "pubDate": "2026-12-19T00:57:12.000Z"
     },
     {
-      "id": "monde-spirit just fell out of my body -5",
+      "id": "monde-spirit just fell out of my body -4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "BBC World",
@@ -1068,7 +1208,7 @@
       "pubDate": "2026-12-19T00:27:37.000Z"
     },
     {
-      "id": "monde-us soldier found guilty of wire -1",
+      "id": "monde-us soldier found guilty of wire -5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "BBC World",
@@ -1080,20 +1220,6 @@
       "resume": "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture.",
       "lien": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
       "pubDate": "2026-12-19T00:12:39.000Z"
-    },
-    {
-      "id": "chine_asie-southeast asia s haze isn t inev-5",
-      "topicKey": "chine_asie",
-      "topicLabel": "Chine & Asie",
-      "source": "SCMP Asia",
-      "perspective": "Asie-Pacifique",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Southeast Asia’s haze isn’t inevitable. So why won’t it end?",
-      "resume": "Southeast Asia’s worst haze crisis in over a decade has exacted a multibillion-dollar toll on Malaysia, Singapore and Indonesia this year in lost output, medical bills and business disruption. Between August and early November, smoke from…",
-      "lien": "https://www.scmp.com/week-asia/health-environment/article/3378629/southeast-asias-haze-isnt-inevitable-so-why-wont-it-end",
-      "pubDate": "2026-12-19T00:00:20.000Z"
     },
     {
       "id": "chine_asie-2 years on why a us drone hellsc-3",
@@ -1110,7 +1236,7 @@
       "pubDate": "2026-12-19T00:00:11.000Z"
     },
     {
-      "id": "monde-man who killed olivia kim quinn -4",
+      "id": "monde-man who killed olivia kim quinn -5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "SCMP World",
@@ -1124,7 +1250,7 @@
       "pubDate": "2026-12-18T23:57:03.000Z"
     },
     {
-      "id": "monde-en cote d ivoire la justice inva-2",
+      "id": "monde-en cote d ivoire la justice inva-3",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France 24",
@@ -1222,7 +1348,7 @@
       "pubDate": "2026-12-18T23:17:34.000Z"
     },
     {
-      "id": "monde-france des lyceens envoyes en vo-2",
+      "id": "monde-france des lyceens envoyes en vo-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "RFI",
@@ -1264,7 +1390,7 @@
       "pubDate": "2026-12-18T23:01:59.000Z"
     },
     {
-      "id": "economie-a star is born pop mart s twinkl-1",
+      "id": "economie-a star is born pop mart s twinkl-2",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "SCMP Business",
@@ -1292,7 +1418,7 @@
       "pubDate": "2026-12-18T22:55:08.000Z"
     },
     {
-      "id": "monde-la presidentielle va t elle gach-3",
+      "id": "monde-la presidentielle va t elle gach-4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France 24",
@@ -1320,20 +1446,6 @@
       "pubDate": "2026-12-18T22:51:01.000Z"
     },
     {
-      "id": "environnement-scientists discover first new la-0",
-      "topicKey": "environnement",
-      "topicLabel": "Environnement",
-      "source": "The Guardian Env.",
-      "perspective": "UK / Monde",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Scientists discover first new land mammal in the US for 88 years",
-      "resume": "Tiny shrew has probably been around since Pleistocene era, scientists say, and is thriving in Colorado mountains Scientists have discovered the first new US land mammal in more than 80 years – a species of shrew, previously unknown to…",
-      "lien": "https://www.theguardian.com/environment/2026/dec/18/new-shrew-species-discovered",
-      "pubDate": "2026-12-18T22:38:28.000Z"
-    },
-    {
       "id": "tech-ftc and doj say that reverse acq-2",
       "topicKey": "tech",
       "topicLabel": "Tech & sciences",
@@ -1348,7 +1460,7 @@
       "pubDate": "2026-12-18T22:37:33.000Z"
     },
     {
-      "id": "monde-mamane et michel gohou le pouvoi-4",
+      "id": "monde-mamane et michel gohou le pouvoi-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France 24",
@@ -1376,49 +1488,7 @@
       "pubDate": "2026-12-18T22:27:44.000Z"
     },
     {
-      "id": "monde-trump says meeting with north ko-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "SCMP World",
-      "perspective": "Asie / International",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Trump says meeting with North Korea’s Kim Jong-un will be scheduled next year",
-      "resume": "⁠US President ⁠Donald Trump on Friday said a meeting between himself and North Korean leader Kim Jong-un would be scheduled sometime next ‌year. “I have a very good relationship with Kim Jong-un, and that’s a very good thing. It’s a very…",
-      "lien": "https://www.scmp.com/news/world/united-states-canada/article/3378683/trump-says-meeting-north-koreas-kim-jong-un-will-be-scheduled-next-year",
-      "pubDate": "2026-12-18T22:22:20.000Z"
-    },
-    {
-      "id": "monde-sapins effaces marches attaques -5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "France 24",
-      "perspective": "France / Int.",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Sapins effacés, marchés attaqués : comment la désinformation détourne les fêtes de Noël",
-      "resume": "Noël approche, et n'échappe pas à la désormais traditionnelle vague de fausses informations. Des publications virales affirment que les traditions de Noël seraient menacées, voire effacées en Occident. Entre photos sorties de leur…",
-      "lien": "https://www.france24.com/fr/%C3%A9missions/info-ou-intox/20261218-sapins-effac%C3%A9s-march%C3%A9s-attaqu%C3%A9s-comment-la-d%C3%A9sinformation-d%C3%A9tourne-les-f%C3%AAtes-de-fin-d-ann%C3%A9e",
-      "pubDate": "2026-12-18T22:12:23.000Z"
-    },
-    {
-      "id": "culture-papillotes de no xeb l xa0 comme-4",
-      "topicKey": "culture",
-      "topicLabel": "Culture",
-      "source": "France Info Culture",
-      "perspective": "France / UE",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Papillotes de No&#xEB;l&#xA0;: comment ce chocolat lyonnais est-il devenu un incontournable des f&#xEA;tes&#xA0;?",
-      "resume": "&#xCA;tes-vous fans des papillotes de No&#xEB;l&#xA0;? Elles sont n&#xE9;es &#xE0; Lyon, il y a bien longtemps, et se sont impos&#xE9;es comme l'une des gourmandises des f&#xEA;tes de fin d&#x2019;ann&#xE9;e un peu partout en France.…",
-      "lien": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/papillotes-de-noel-comment-ce-chocolat-lyonnais-est-il-devenu-un-incontournable-des-fetes_8335851.html#xtor=RSS-3-%5Bculture%5D",
-      "pubDate": "2026-12-18T22:10:14.000Z"
-    },
-    {
-      "id": "monde-huit femmes et sept enfants meur-3",
+      "id": "monde-huit femmes et sept enfants meur-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France Info Monde",
@@ -1444,34 +1514,6 @@
       "resume": "Lawsuit: Chatbot called parents “emotional vampires,” told girl to “secure your freedom.”",
       "lien": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
       "pubDate": "2026-12-18T21:59:31.000Z"
-    },
-    {
-      "id": "economie-atterrissage xe0 haut risque au -5",
-      "topicKey": "economie",
-      "topicLabel": "Économie",
-      "source": "France Info Éco",
-      "perspective": "France / UE",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Atterrissage &#xE0; haut risque au Groenland pour l&#x2019;A400M fran&#xE7;ais",
-      "resume": "L&#x2019;arm&#xE9;e fran&#xE7;aise assume le fait de se pr&#xE9;parer &#xE0; toute &#xE9;ventualit&#xE9; en multipliant les op&#xE9;rations. Exemple avec ce nouvel atterrissage de l&#x2019;A400M au Groenland, dans le cadre d&#x2019;une…",
-      "lien": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/atterrissage-a-haut-risque-au-groenland-pour-l-a400m-francais_8335827.html#xtor=RSS-3-%5Beconomie%5D",
-      "pubDate": "2026-12-18T21:42:20.000Z"
-    },
-    {
-      "id": "monde-accus xe9 du meurtre d x2019 un -5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "France Info Monde",
-      "perspective": "France / UE",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Accus&#xE9; du meurtre d&#x2019;un patron d&#x2019;assurance sant&#xE9;, Luigi Mangione divise l&#x2019;Am&#xE9;rique",
-      "resume": "Aux &#xC9;tats-Unis, Luigi Mangione est accus&#xE9; du meurtre du patron d&#x2019;une entreprise d&#x2019;assurance sant&#xE9;. L&#x2019;homme de 28 ans avait exprim&#xE9; sa profonde hostilit&#xE9; envers le syst&#xE8;me, qu&#x2019;il…",
-      "lien": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/accuse-du-meurtre-d-un-patron-d-assurance-sante-luigi-mangione-divise-l-amerique_8335818.html#xtor=RSS-3-%5Bmonde%5D",
-      "pubDate": "2026-12-18T21:19:25.000Z"
     },
     {
       "id": "tech-here 039 s the roadmap for stars-3",
@@ -1516,20 +1558,6 @@
       "pubDate": "2026-12-18T20:46:05.000Z"
     },
     {
-      "id": "monde-france le budget 2027 definitive-3",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "RFI",
-      "perspective": "Francophonie / Monde",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "France: le budget 2027 définitivement adopté au terme d'un long marathon",
-      "resume": "Les budgets de l'État et de la Sécurité sociale pour 2027 ont été définitivement adoptés vendredi 18 décembre, après l'échec des quatre dernières motions de censure de la gauche, faute du soutien du Rassemblement national. Pour ramener le…",
-      "lien": "https://www.rfi.fr/fr/france/20261218-france-le-budget-2027-d%C3%A9finitivement-adopt%C3%A9-au-terme-d-un-long-marathon",
-      "pubDate": "2026-12-18T20:32:59.000Z"
-    },
-    {
       "id": "declarations-france passes 2027 budget but sp-1",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
@@ -1542,20 +1570,6 @@
       "resume": "France's fiscal woes will get a reprieve, but only until the presidential election.",
       "lien": "https://www.politico.eu/article/france-passes-2027-budget-but-specter-of-financial-crisis-remains/?utm_source=RSS_Feed&#038;utm_medium=RSS&#038;utm_campaign=RSS_Syndication",
       "pubDate": "2026-12-18T20:29:27.000Z"
-    },
-    {
-      "id": "culture-william sheller hommage au music-5",
-      "topicKey": "culture",
-      "topicLabel": "Culture",
-      "source": "France Info Culture",
-      "perspective": "France / UE",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "William Sheller, hommage au musicien qui voulait &#xEA;tre heureux",
-      "resume": "William Sheller nous a quitt&#xE9;s, laissant derri&#xE8;re lui un patrimoine musical immense et des m&#xE9;lodies intemporelles au piano. De son enfance entre les &#xC9;tats-Unis et la France &#xE0; ses d&#xE9;buts au conservatoire, en…",
-      "lien": "https://www.franceinfo.fr/culture/musique/william-sheller-hommage-au-musicien-qui-voulait-etre-heureux_8335785.html#xtor=RSS-3-%5Bculture%5D",
-      "pubDate": "2026-12-18T20:23:20.000Z"
     },
     {
       "id": "environnement-nasa supported mission to test c-3",
@@ -1598,20 +1612,6 @@
       "resume": "UnitedHealthcare CEO's widow says family was \"shattered\" by his killing, reveals last text he sent her &nbsp;&nbsp; CBS News",
       "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbG1BTExBcUtUYW13bTFFclJxcjBGVjk2Q2FORVFxa3h4aWxQd1lVV2dLdlNSTUJoeF80cHhBS2d3MnhkeG5vdzRiM3ZxUlF2c2pnMGFudU9oWnFNU1R2OW94WFZKckhHM2YxcTRyem1nTllZb05Dc2xUdDhpamdVWndmdDlvNXdOcVJ0UTZTUlJ3cEFnMmRub1ZYcWZwLUtSZlotRg?oc=5",
       "pubDate": "2026-12-18T20:05:00.000Z"
-    },
-    {
-      "id": "monde-chinese chef liang jie cai who w-4",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "BBC World",
-      "perspective": "UK / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
-      "resume": "\"We are standing here, not because of hatred but because of love,\" his cousin told the crowd, which included immigrants and people who'd never met \"Jacky\".",
-      "lien": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss",
-      "pubDate": "2026-12-18T19:55:02.000Z"
     },
     {
       "id": "declarations-turkey wants to dispose of russi-4",
