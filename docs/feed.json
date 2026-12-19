@@ -1,10 +1,346 @@
 {
-  "generatedAt": "2026-12-19T05:29:10.921Z",
+  "generatedAt": "2026-12-19T06:39:07.171Z",
   "count": 120,
-  "sourcesCount": 31,
+  "sourcesCount": 30,
   "items": [
     {
-      "id": "monde-trump ties future of us troops i-0",
+      "id": "monde-chongqing vitrine futuriste du s-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Courrier Int.",
+      "perspective": "Presse internationale",
+      "kind": "independent",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Chongqing, vitrine futuriste du soft power chinois",
+      "resume": "Cette ville-province de 32 millions d’habitants s’est construit une réputation internationale de cité cyberpunk, en grande partie grâce à sa popularité sur les réseaux sociaux, qui raffolent de ses stupéfiants paysages urbains. Au point…",
+      "lien": "https://www.courrierinternational.com/long-format/analyse-chongqing-vitrine-futuriste-du-soft-power-chinois_290370",
+      "pubDate": "2026-12-19T06:33:13.000Z"
+    },
+    {
+      "id": "monde-united states approves us 6 bill-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "SCMP World",
+      "perspective": "Asie / International",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "United States approves US$6 billion in arms sales to Israel",
+      "resume": "The White House has approved the sale of US$6 billion worth of weapons to Israel, bypassing congressional approval, according to a Democratic senator who opposes the deal. US Senator Jeanne Shaheen condemned the sale in a press release on…",
+      "lien": "https://www.scmp.com/news/world/united-states-canada/article/3378699/united-states-approves-us6-billion-arms-sales-israel",
+      "pubDate": "2026-12-19T06:31:38.000Z"
+    },
+    {
+      "id": "culture-jean paul riopelle peintre des e-0",
+      "topicKey": "culture",
+      "topicLabel": "Culture",
+      "source": "Le Monde Culture",
+      "perspective": "France / UE",
+      "kind": "independent",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Jean Paul Riopelle, « peintre des émotions, du geste et de l’action » mis à l’honneur dans un pavillon permanent à Québec",
+      "resume": "Le Musée national des beaux-arts du Québec a réuni dans un nouvel espace la plus grande collection publique d’œuvres de celui qu’André Breton surnommait le « trappeur supérieur ».",
+      "lien": "https://www.lemonde.fr/culture/article/2026/12/19/jean-paul-riopelle-peintre-des-emotions-du-geste-et-de-l-action-mis-a-l-honneur-dans-un-pavillon-permanent-a-quebec_6823387_3246.html",
+      "pubDate": "2026-12-19T06:30:07.000Z"
+    },
+    {
+      "id": "monde-etats unis luigi mangione condam-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "RFI",
+      "perspective": "Francophonie / Monde",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "États-Unis: Luigi Mangione condamné à 35 ans de prison pour le meurtre du patron d'UnitedHealthcare",
+      "resume": "L'Américain de 28 ans accusé d'avoir abattu en pleine rue le directeur de l'entreprise UnitedHealthcare en 2024 a été condamné vendredi 18 décembre à un peu plus de 35 ans de prison à New York. Les proches et amis de la victime sont venus…",
+      "lien": "https://www.rfi.fr/fr/am%C3%A9riques/20261219-%C3%A9tats-unis-luigi-mangione-condamn%C3%A9-%C3%A0-35-ans-de-prison-pour-le-meurtre-du-patron-d-unitedhealthcare",
+      "pubDate": "2026-12-19T06:29:03.000Z"
+    },
+    {
+      "id": "sante-my vape is always in my hand-0",
+      "topicKey": "sante",
+      "topicLabel": "Santé",
+      "source": "BBC Health",
+      "perspective": "UK / Santé",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "'My vape is always in my hand'",
+      "resume": "Charley took up vaping four years ago, in an effort to stop smoking in social situations. Now she says she's addicted to her vape.",
+      "lien": "https://www.bbc.co.uk/news/videos/crwy445pv089o?at_medium=RSS&at_campaign=rss",
+      "pubDate": "2026-12-19T06:26:25.000Z"
+    },
+    {
+      "id": "monde-who is david lisnard the cannes -0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Who is David Lisnard, the Cannes mayor shaking up French presidential race?",
+      "resume": "His pledges to slash public spending and tighten immigration rules are drawing voters from France’s traditional right.",
+      "lien": "https://www.aljazeera.com/news/2026/12/19/who-is-david-lisnard-the-cannes-mayor-shaking-up-french-presidential-race?traffic_source=rss",
+      "pubDate": "2026-12-19T06:19:27.000Z"
+    },
+    {
+      "id": "monde-plusieurs morts et disparus en e-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "France 24",
+      "perspective": "France / Int.",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Plusieurs morts et disparus en Équateur, après les pluies et crues liées au phénomène El Niño",
+      "resume": "Au moins onze personnes sont mortes, vendredi, dans l'ouest de l'Équateur, et douze restent disparues après les crues et glissements de terrain provoqués par le phénomène El Niño, ont déclaré les autorités. Le pays, fortement touché depuis…",
+      "lien": "https://www.france24.com/fr/am%C3%A9riques/20261219-plusieurs-morts-et-disparus-en-%C3%A9quateur-apr%C3%A8s-les-pluies-et-crues-li%C3%A9es-au-ph%C3%A9nom%C3%A8ne-el-ni%C3%B1o",
+      "pubDate": "2026-12-19T06:15:50.000Z"
+    },
+    {
+      "id": "economie-reportage ils sont en train de t-0",
+      "topicKey": "economie",
+      "topicLabel": "Économie",
+      "source": "France Info Éco",
+      "perspective": "France / UE",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "REPORTAGE. \"Ils sont en train de tuer tout le commerce\": des commer&#xE7;ants parisiens r&#xE9;sign&#xE9;s, &#xE0; l'aube d'une nouvelle journ&#xE9;e de mobilisation",
+      "resume": "Dans le quartier de Nation, le chiffre d'affaires des commer&#xE7;ants a chut&#xE9; au fil des manifestations successives. D&#xE9;pit&#xE9;s, ils abordent le rassemblement du 19&#xA0;d&#xE9;cembre sans illusion.",
+      "lien": "https://www.franceinfo.fr/societe/manifestations/reportage-ils-sont-en-train-de-tuer-tout-le-commerce-des-commercants-parisiens-resignes-a-l-aube-d-une-nouvelle-journee-de-mobilisation_8335761.html#xtor=RSS-3-%5Beconomie%5D",
+      "pubDate": "2026-12-19T06:10:48.000Z"
+    },
+    {
+      "id": "declarations-air defenses intercept 180 ukrai-0",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Air defenses intercept 180 Ukrainian UAVs over Russian regions overnight",
+      "resume": "UAVs also destroyed over the Republic of Crimea and the waters of the Sea of Azov and the Black Sea, Defense Ministry reported",
+      "lien": "https://tass.com/defense/2238249",
+      "pubDate": "2026-12-19T06:08:42.000Z"
+    },
+    {
+      "id": "declarations-russian forces strike eskhar hea-1",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Russian forces strike Eskhar heat and power plant in Kharkov Region",
+      "resume": "Also struck an electrical substation in the Vinnitsa Region, Russia’s Defense Ministry reported",
+      "lien": "https://tass.com/defense/2238245",
+      "pubDate": "2026-12-19T06:06:31.000Z"
+    },
+    {
+      "id": "declarations-russian forces hit preobrazhensk-2",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Russian forces hit Preobrazhensky rail-and-road bridge in Zaporozhye",
+      "resume": "It used to deliver weapons to Ukrainian battlegroups in Donbass, Russia’s Defense Ministry reported",
+      "lien": "https://tass.com/defense/2238243",
+      "pubDate": "2026-12-19T06:04:52.000Z"
+    },
+    {
+      "id": "monde-une r xe9 elle faiblesse xa0 le -0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "France Info Monde",
+      "perspective": "France / UE",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "\"Une r&#xE9;elle faiblesse\"&#xA0;: le contournement du veto de Donald Trump par le Congr&#xE8;s, signe de la perte d'influence du pr&#xE9;sident am&#xE9;ricain sur les r&#xE9;publicains",
+      "resume": "Les &#xE9;lus r&#xE9;publicains et d&#xE9;mocrates ont d&#xE9;cid&#xE9; de faire fi du veto pr&#xE9;sidentiel pour faire passer une loi li&#xE9;e &#xE0; l'affaire Epstein. Un &#xE9;v&#xE9;nement rare dans la vie politique des Etats-Unis.",
+      "lien": "https://www.franceinfo.fr/monde/usa/presidentielle/donald-trump/une-reelle-faiblesse-le-contournement-du-veto-de-donald-trump-par-le-congres-signe-de-la-perte-d-influence-du-president-americain-sur-les-republicains_8334828.html#xtor=RSS-3-%5Bmonde%5D",
+      "pubDate": "2026-12-19T06:03:44.000Z"
+    },
+    {
+      "id": "economie-vrai ou faux y a t il vraiment e-1",
+      "topicKey": "economie",
+      "topicLabel": "Économie",
+      "source": "France Info Éco",
+      "perspective": "France / UE",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "VRAI OU FAUX. Y a-t-il vraiment eu \"2,5&#xA0;millions d'emplois cr&#xE9;&#xE9;s\" depuis l'arriv&#xE9;e au pouvoir d'Emmanuel Macron, comme l'affirme le porte-parole du gouvernement&#xA0;?",
+      "resume": "Une r&#xE9;alit&#xE9; plus nuanc&#xE9;e se cache derri&#xE8;re ce chiffre r&#xE9;guli&#xE8;rement brandi par le camp pr&#xE9;sidentiel pour vanter les m&#xE9;rites de sa politique contre le ch&#xF4;mage.",
+      "lien": "https://www.franceinfo.fr/vrai-ou-fake/vrai-ou-faux-y-a-t-il-vraiment-eu-2-5-millions-d-emplois-crees-depuis-l-arrivee-au-pouvoir-d-emmanuel-macron-comme-l-affirme-le-porte-parole-du-gouvernement_8333412.html#xtor=RSS-3-%5Beconomie%5D",
+      "pubDate": "2026-12-19T06:02:45.000Z"
+    },
+    {
+      "id": "sante-visualisez la recrudescence de l-0",
+      "topicKey": "sante",
+      "topicLabel": "Santé",
+      "source": "France Info Santé",
+      "perspective": "France / UE",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Visualisez la recrudescence de la grippe et du Covid-19 dans l&#x2019;Hexagone, &#xE0; quelques jours de No&#xEB;l",
+      "resume": "Les r&#xE9;gions de l'Hexagone ont toutes &#xE9;t&#xE9; plac&#xE9;es en &#xE9;tat d'alerte \"&#xE9;pid&#xE9;mie\" de grippe par Sant&#xE9; publique France mercredi. La tendance &#xE0; la hausse se poursuit &#xE9;galement pour la bronchiolite…",
+      "lien": "https://www.franceinfo.fr/sante/maladie/grippe/visualisez-la-recrudescence-de-la-grippe-et-du-covid-19-dans-l-hexagone-a-quelques-jours-de-noel_8334771.html#xtor=RSS-3-%5Bsante%5D",
+      "pubDate": "2026-12-19T06:01:32.000Z"
+    },
+    {
+      "id": "monde-de copernic a crispr six decouve-5",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "RFI",
+      "perspective": "Francophonie / Monde",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "De Copernic à CRISPR: six découvertes scientifiques qui ont bouleversé notre vision du monde",
+      "resume": "La Terre n’est pas le centre du cosmos. Le temps ne s’écoule pas partout de la même façon. Et les espèces vivantes ne sont pas immuables. Six révolutions scientifiques ont changé notre compréhension de l’Univers et du vivant. La dernière…",
+      "lien": "https://www.rfi.fr/fr/connaissances/20261219-de-copernic-%C3%A0-crispr-six-d%C3%A9couvertes-scientifiques-qui-ont-boulevers%C3%A9-notre-vision-du-monde",
+      "pubDate": "2026-12-19T06:01:20.000Z"
+    },
+    {
+      "id": "economie-mobilisation du 19 xa0 d xe9 cem-2",
+      "topicKey": "economie",
+      "topicLabel": "Économie",
+      "source": "France Info Éco",
+      "perspective": "France / UE",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Mobilisation du 19&#xA0;d&#xE9;cembre&#xA0;: comment les autorit&#xE9;s comptent-elles s&#xE9;curiser les centres-villes, les centres commerciaux et les gares&#xA0;?",
+      "resume": "Le gouvernement a pr&#xE9;vu un dispositif s&#xE9;curitaire massif, avec 70&#xA0;000&#xA0;policiers et gendarmes mobilis&#xE9;s. Il veut &#xE9;viter que les sc&#xE8;nes de violences survenues le 17&#xA0;octobre ne se reproduisent en ce…",
+      "lien": "https://www.franceinfo.fr/societe/manifestations/mobilisation-du-19-decembre-comment-les-autorites-comptent-elles-securiser-les-centres-villes-les-centres-commerciaux-et-les-gares_8334807.html#xtor=RSS-3-%5Beconomie%5D",
+      "pubDate": "2026-12-19T06:00:48.000Z"
+    },
+    {
+      "id": "culture-dune troisieme partie la saga de-1",
+      "topicKey": "culture",
+      "topicLabel": "Culture",
+      "source": "Le Monde Culture",
+      "perspective": "France / UE",
+      "kind": "independent",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "« Dune. Troisième partie » : la saga de Denis Villeneuve s’ensable dans un final monumental",
+      "resume": "Le dernier volet de la trilogie signée Denis Villeneuve, aux personnages sans relief, voit le héros devenu un empereur impitoyable paranoïaque affronter un complot mené par ses anciens alliés.",
+      "lien": "https://www.lemonde.fr/culture/article/2026/12/19/dune-troisieme-partie-la-saga-de-denis-villeneuve-s-ensable-dans-un-final-monumental_6821855_3247.html",
+      "pubDate": "2026-12-19T06:00:20.000Z"
+    },
+    {
+      "id": "chine_asie-what will china s funding of gov-0",
+      "topicKey": "chine_asie",
+      "topicLabel": "Chine & Asie",
+      "source": "SCMP China",
+      "perspective": "Chine / Hong Kong",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "What will China’s funding of governance research in Africa mean for its soft power?",
+      "resume": "Moving beyond railways, airports and power plants, Beijing is expanding its footprint inside Africa’s public sector through a string of newly launched joint research centres under a 2024 pledge. In October, Chinese and local scholars…",
+      "lien": "https://www.scmp.com/news/china/diplomacy/article/3378662/what-will-chinas-funding-governance-research-africa-mean-its-soft-power",
+      "pubDate": "2026-12-19T06:00:11.000Z"
+    },
+    {
+      "id": "culture-dom perignon au guggenheim le ch-2",
+      "topicKey": "culture",
+      "topicLabel": "Culture",
+      "source": "Le Monde Culture",
+      "perspective": "France / UE",
+      "kind": "independent",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Dom Pérignon au Guggenheim : le champagne des possibles",
+      "resume": "Dans l’écrin du musée de Bilbao, l’illustre maison de champagne avait dévoilé, en juin, son millésime 2018. L’occasion de montrer que le vin, et particulièrement le sien, s’accorde harmonieusement avec l’art.",
+      "lien": "https://www.lemonde.fr/m-styles/article/2026/12/19/dom-perignon-au-guggenheim-le-champagne-des-possibles_6823384_4497319.html",
+      "pubDate": "2026-12-19T06:00:05.000Z"
+    },
+    {
+      "id": "monde-mls cup vancouver whitecaps beat-1",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "MLS Cup: Vancouver Whitecaps beat New England 1-0 to win first title",
+      "resume": "Defender Mathias Laborda scores in the ‌second half as the Vancouver Whitecaps win the 31st MLS Cup.",
+      "lien": "https://www.aljazeera.com/sports/2026/12/19/mls-cup-final-vancouver-whitecaps-new-england-revolution-laborda-soccer?traffic_source=rss",
+      "pubDate": "2026-12-19T05:45:38.000Z"
+    },
+    {
+      "id": "economie-patrimoine d emmanuel macron le -0",
+      "topicKey": "economie",
+      "topicLabel": "Économie",
+      "source": "Le Monde Éco",
+      "perspective": "France / UE",
+      "kind": "independent",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Patrimoine d’Emmanuel Macron : le président a perçu près de 975 000 euros de revenus depuis le début de son second mandat",
+      "resume": "Selon sa déclaration de situation patrimoniale, le chef de l’Etat dispose également de deux contrats d’assurance-vie, dont le rachat serait actuellement d’environ 470 000 euros. Il possède aussi une maison de 420 mètres carrés par le biais…",
+      "lien": "https://www.lemonde.fr/politique/article/2026/12/19/patrimoine-d-emmanuel-macron-le-president-a-percu-pres-de-975-000-euros-de-revenus-depuis-le-debut-de-son-second-mandat_6823383_823448.html",
+      "pubDate": "2026-12-19T05:30:20.000Z"
+    },
+    {
+      "id": "economie-les nouveaux defis de toulouse d-1",
+      "topicKey": "economie",
+      "topicLabel": "Économie",
+      "source": "Le Monde Éco",
+      "perspective": "France / UE",
+      "kind": "independent",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Les nouveaux défis de Toulouse, désormais troisième ville la plus peuplée de France, devant Lyon",
+      "resume": "Avec 523 875 habitants au 1ᵉʳ janvier 2025, Toulouse monte sur le podium des villes les plus peuplées du pays, selon les chiffres de l’Insee publiés jeudi. Un dynamisme démographique lourd d’enjeux, dont celui du logement.",
+      "lien": "https://www.lemonde.fr/economie/article/2026/12/19/les-nouveaux-defis-de-toulouse-desormais-troisieme-ville-la-plus-peuplee-de-france-devant-lyon_6823381_3234.html",
+      "pubDate": "2026-12-19T05:30:03.000Z"
+    },
+    {
+      "id": "monde-shielding families from collapse-2",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "‘Shielding families from collapse’: Yemeni women take on low-paid jobs",
+      "resume": "As wartime prices rise and the economy severely contracts, women are increasingly burdened.",
+      "lien": "https://www.aljazeera.com/economy/2026/12/19/shielding-families-from-collapse-yemeni-women-take-on-low-paid-jobs?traffic_source=rss",
+      "pubDate": "2026-12-19T05:22:54.000Z"
+    },
+    {
+      "id": "monde-hegseth casts himself apart from-3",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Hegseth casts himself apart from ‘boring’ conservatives",
+      "resume": "US Defense Secretary Pete Hegseth delivered a campaign-style speech at Turning Point USA’s AmericaFest.",
+      "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/19/hegseth-casts-himself-apart-from-boring-conservatives?traffic_source=rss",
+      "pubDate": "2026-12-19T05:20:28.000Z"
+    },
+    {
+      "id": "monde-trump ties future of us troops i-1",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "SCMP World",
@@ -32,7 +368,21 @@
       "pubDate": "2026-12-19T05:13:33.000Z"
     },
     {
-      "id": "monde-luigi mangione ecope de 35 ans d-0",
+      "id": "environnement-apod 2026 december 19 pinhole pa-0",
+      "topicKey": "environnement",
+      "topicLabel": "Environnement",
+      "source": "NASA Breaking",
+      "perspective": "Espace / Climat",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "APOD: 2026 December 19 – Pinhole Panorama Solargraph",
+      "resume": "APOD Science APOD APOD: 2026 December 19 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our…",
+      "lien": "https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph/",
+      "pubDate": "2026-12-19T05:05:00.000Z"
+    },
+    {
+      "id": "monde-luigi mangione ecope de 35 ans d-1",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Courrier Int.",
@@ -46,7 +396,7 @@
       "pubDate": "2026-12-19T05:03:56.000Z"
     },
     {
-      "id": "economie-le regime matrimonial est il vra-0",
+      "id": "economie-le regime matrimonial est il vra-2",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "Le Monde Éco",
@@ -60,7 +410,7 @@
       "pubDate": "2026-12-19T05:00:43.000Z"
     },
     {
-      "id": "economie-dominique meda a droite la compe-1",
+      "id": "economie-dominique meda a droite la compe-3",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "Le Monde Éco",
@@ -88,7 +438,7 @@
       "pubDate": "2026-12-19T05:00:17.000Z"
     },
     {
-      "id": "economie-dans les telecoms la france perd-2",
+      "id": "economie-dans les telecoms la france perd-4",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "Le Monde Éco",
@@ -144,7 +494,7 @@
       "pubDate": "2026-12-19T05:00:01.000Z"
     },
     {
-      "id": "declarations-some of russia s neighbors say r-0",
+      "id": "declarations-some of russia s neighbors say r-3",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -158,7 +508,7 @@
       "pubDate": "2026-12-19T04:57:47.000Z"
     },
     {
-      "id": "monde-rubio clears way to deport somal-0",
+      "id": "monde-rubio clears way to deport somal-4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -172,7 +522,7 @@
       "pubDate": "2026-12-19T04:57:37.000Z"
     },
     {
-      "id": "monde-allemagne italie et liban les in-1",
+      "id": "monde-allemagne italie et liban les in-2",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Courrier Int.",
@@ -186,7 +536,7 @@
       "pubDate": "2026-12-19T04:55:58.000Z"
     },
     {
-      "id": "monde-l etoile de bethleem n etait pro-2",
+      "id": "monde-l etoile de bethleem n etait pro-3",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Courrier Int.",
@@ -200,7 +550,7 @@
       "pubDate": "2026-12-19T04:55:18.000Z"
     },
     {
-      "id": "monde-us judge bars use of guantanamo -1",
+      "id": "monde-us judge bars use of guantanamo -5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -214,7 +564,7 @@
       "pubDate": "2026-12-19T04:54:24.000Z"
     },
     {
-      "id": "declarations-trump says he views about ten ca-1",
+      "id": "declarations-trump says he views about ten ca-4",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -242,7 +592,7 @@
       "pubDate": "2026-12-19T04:32:37.000Z"
     },
     {
-      "id": "declarations-zaluzhny resigns as ambassador t-2",
+      "id": "declarations-zaluzhny resigns as ambassador t-5",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -256,7 +606,7 @@
       "pubDate": "2026-12-19T04:32:08.000Z"
     },
     {
-      "id": "sante-sir ranulph fiennes sister in la-0",
+      "id": "sante-sir ranulph fiennes sister in la-1",
       "topicKey": "sante",
       "topicLabel": "Santé",
       "source": "BBC Health",
@@ -270,7 +620,7 @@
       "pubDate": "2026-12-19T04:28:08.000Z"
     },
     {
-      "id": "monde-le droit de vote a 16 ans l autr-3",
+      "id": "monde-le droit de vote a 16 ans l autr-4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Courrier Int.",
@@ -284,7 +634,7 @@
       "pubDate": "2026-12-19T04:17:11.000Z"
     },
     {
-      "id": "monde-israel l operation de blanchimen-4",
+      "id": "monde-israel l operation de blanchimen-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Courrier Int.",
@@ -296,20 +646,6 @@
       "resume": "Le nouveau gouvernement israélien, qui a mis fin au règne de Benyamin Nétanyahou et cherche désormais à redorer l’image de l’État hébreu, a été favorablement accueilli par l’Europe et, plus largement, par la communauté internationale. Mais…",
       "lien": "https://www.courrierinternational.com/article/opinion-israel-l-operation-de-blanchiment-du-gouvernement-eisenkot-est-une-injure-aux-palestiniens_296172",
       "pubDate": "2026-12-19T04:09:12.000Z"
-    },
-    {
-      "id": "monde-hezbollah supporters launch fire-2",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Hezbollah supporters launch fireworks toward govt headquarters",
-      "resume": "Hezbollah supporters launch fireworks toward govt headquarters",
-      "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/19/hezbollah-supporters-launch-fireworks-toward-govt-headquarters?traffic_source=rss",
-      "pubDate": "2026-12-19T04:06:15.000Z"
     },
     {
       "id": "declarations-ein spaziergang mit jette nietza-0",
@@ -326,21 +662,7 @@
       "pubDate": "2026-12-19T04:05:00.000Z"
     },
     {
-      "id": "monde-ces americains qui se preparent -5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Courrier Int.",
-      "perspective": "Presse internationale",
-      "kind": "independent",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Ces Américains qui se préparent à l’apocalypse numérique",
-      "resume": "Pannes informatiques, piratages, plantages de réseaux… Une nouvelle génération de survivalistes est en train de voir le jour, celle des “cyberpreppers”, qui se préparent activement au grand black-out technologique, souligne “The New York…",
-      "lien": "https://www.courrierinternational.com/long-format/etats-unis-ces-americains-qui-se-preparent-a-l-apocalypse-numerique_289920",
-      "pubDate": "2026-12-19T04:01:10.000Z"
-    },
-    {
-      "id": "chine_asie-taiwan live streamer row prompts-0",
+      "id": "chine_asie-taiwan live streamer row prompts-1",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP China",
@@ -368,7 +690,7 @@
       "pubDate": "2026-12-19T04:00:08.000Z"
     },
     {
-      "id": "culture-la mort du chanteur william shel-0",
+      "id": "culture-la mort du chanteur william shel-3",
       "topicKey": "culture",
       "topicLabel": "Culture",
       "source": "Le Monde Culture",
@@ -380,20 +702,6 @@
       "resume": "Connu notamment pour « Rock’n’Dollars » et « Un homme heureux », l’auteur et compositeur, figure singulière et populaire de la chanson française, avait 80 ans.",
       "lien": "https://www.lemonde.fr/disparitions/article/2026/12/19/la-mort-du-chanteur-william-sheller-maitre-du-conditionnel-et-du-vouvoiement_6823216_3382.html",
       "pubDate": "2026-12-19T03:47:11.000Z"
-    },
-    {
-      "id": "declarations-russia won t allow any games aro-3",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Russia won’t allow any ‘games’ around Kaliningrad Region — diplomat",
-      "resume": "Russian Deputy Foreign Minister Mikhail Galuzin stressed that Moscow is closely monitoring Lithuania’s actions aimed at obstructing essential supplies to the Kaliningrad Region",
-      "lien": "https://tass.com/politics/2238225",
-      "pubDate": "2026-12-19T03:47:00.000Z"
     },
     {
       "id": "monde-release of new epstein files fac-3",
@@ -410,35 +718,7 @@
       "pubDate": "2026-12-19T03:33:24.000Z"
     },
     {
-      "id": "monde-un to appoint caretaker leader a-3",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "UN to appoint caretaker leader after failing to pick new secretary-general",
-      "resume": "Diplomats say Catherine Pollard has been put forward as interim UN chief as Antonio Guterres&#039;s term ends on December 31.",
-      "lien": "https://www.aljazeera.com/news/2026/12/19/un-to-appoint-caretaker-leader-after-failing-to-pick-new-secretary-general?traffic_source=rss",
-      "pubDate": "2026-12-19T03:28:14.000Z"
-    },
-    {
-      "id": "declarations-guyanese diplomat catherine poll-4",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Guyanese diplomat Catherine Pollard may become acting UN head — source",
-      "resume": "UN Security Council members intend to formally approve Catherine Pollard’s candidacy by the end of the year, the source said",
-      "lien": "https://tass.com/world/2238223",
-      "pubDate": "2026-12-19T03:23:01.000Z"
-    },
-    {
-      "id": "environnement-tilt wing test rig test 1 twtr1 -0",
+      "id": "environnement-tilt wing test rig test 1 twtr1 -1",
       "topicKey": "environnement",
       "topicLabel": "Environnement",
       "source": "NASA Breaking",
@@ -466,20 +746,6 @@
       "pubDate": "2026-12-19T03:20:27.000Z"
     },
     {
-      "id": "monde-bolivian teachers clash with pol-4",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Bolivian teachers clash with police at rally against education reforms",
-      "resume": "Rural and urban teachers faced tear gas as they protested against reforms to decentralise education in Bolivia.",
-      "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/19/bolivian-teachers-clash-with-police-at-rally-against-education-reforms?traffic_source=rss",
-      "pubDate": "2026-12-19T03:16:04.000Z"
-    },
-    {
       "id": "chine_asie-japan approves major defence spe-1",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
@@ -492,20 +758,6 @@
       "resume": "The plan said China was Japan's \"greatest strategic challenge\", prompting Beijing to accuse Tokyo of threatening regional peace.",
       "lien": "https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss",
       "pubDate": "2026-12-19T03:10:23.000Z"
-    },
-    {
-      "id": "monde-secret burial sites found in mex-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Secret burial sites found in Mexico amid outcry over missing",
-      "resume": "Mexican authorities and relatives of missing people have located at least 10 burial sites in northern Mexico.",
-      "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/19/secret-burial-sites-found-in-mexico-amid-outcry-over-missing?traffic_source=rss",
-      "pubDate": "2026-12-19T03:06:36.000Z"
     },
     {
       "id": "economie-from evergrande to agile pag dig-0",
@@ -522,21 +774,7 @@
       "pubDate": "2026-12-19T03:00:13.000Z"
     },
     {
-      "id": "declarations-us military prepares for possibl-5",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "US military prepares for possible military operation in Cuba — CNN",
-      "resume": "According to the TV channel, the discussions are being held in under conditions of strict secrecy",
-      "lien": "https://tass.com/world/2238221",
-      "pubDate": "2026-12-19T02:57:16.000Z"
-    },
-    {
-      "id": "chine_asie-from missile subs to pacific def-1",
+      "id": "chine_asie-from missile subs to pacific def-2",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP China",
@@ -578,7 +816,7 @@
       "pubDate": "2026-12-19T02:00:09.000Z"
     },
     {
-      "id": "monde-france deploys 70 000 police to -1",
+      "id": "monde-france deploys 70 000 police to -2",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "SCMP World",
@@ -587,12 +825,12 @@
       "lang": "en-US",
       "isDeclaration": false,
       "titre": "France deploys 70,000 police to prevent repeat of October riots",
-      "resume": "France is deploying heavy security on Saturday to police a new day of protests, fearing a repeat on the last weekend of Christmas shopping of the riots and looting that rocked the country two months ago. Still facing criticism over the…",
+      "resume": "France deployed heavy security on Saturday to police a new day of protests, fearing a repeat on the last weekend of Christmas shopping of the riots and looting that rocked the country two months ago. Still facing criticism over the…",
       "lien": "https://www.scmp.com/news/world/europe/article/3378688/france-deploys-70000-police-prevent-repeat-october-riots",
       "pubDate": "2026-12-19T01:47:26.000Z"
     },
     {
-      "id": "monde-jacky liang marches put paid to -2",
+      "id": "monde-jacky liang marches put paid to -3",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "SCMP World",
@@ -606,7 +844,7 @@
       "pubDate": "2026-12-19T01:30:09.000Z"
     },
     {
-      "id": "declarations-an interview with wesleyan unive-4",
+      "id": "declarations-an interview with wesleyan unive-5",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "Google News · Dirigeants",
@@ -676,7 +914,7 @@
       "pubDate": "2026-12-19T00:00:20.000Z"
     },
     {
-      "id": "chine_asie-2 years on why a us drone hellsc-2",
+      "id": "chine_asie-2 years on why a us drone hellsc-3",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP China",
@@ -690,7 +928,7 @@
       "pubDate": "2026-12-19T00:00:11.000Z"
     },
     {
-      "id": "monde-man who killed olivia kim quinn -3",
+      "id": "monde-man who killed olivia kim quinn -4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "SCMP World",
@@ -704,7 +942,7 @@
       "pubDate": "2026-12-18T23:57:03.000Z"
     },
     {
-      "id": "monde-en cote d ivoire la justice inva-0",
+      "id": "monde-en cote d ivoire la justice inva-1",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France 24",
@@ -760,7 +998,7 @@
       "pubDate": "2026-12-18T23:47:42.000Z"
     },
     {
-      "id": "chine_asie-us congress passes bills to fast-3",
+      "id": "chine_asie-us congress passes bills to fast-4",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP China",
@@ -788,7 +1026,7 @@
       "pubDate": "2026-12-18T23:23:02.000Z"
     },
     {
-      "id": "environnement-space technology early stage inn-1",
+      "id": "environnement-space technology early stage inn-2",
       "topicKey": "environnement",
       "topicLabel": "Environnement",
       "source": "NASA Breaking",
@@ -802,7 +1040,7 @@
       "pubDate": "2026-12-18T23:22:21.000Z"
     },
     {
-      "id": "chine_asie-us defence bill stalls over iran-4",
+      "id": "chine_asie-us defence bill stalls over iran-5",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP China",
@@ -816,7 +1054,7 @@
       "pubDate": "2026-12-18T23:17:34.000Z"
     },
     {
-      "id": "monde-france des lyceens envoyes en vo-1",
+      "id": "monde-france des lyceens envoyes en vo-2",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "RFI",
@@ -886,7 +1124,7 @@
       "pubDate": "2026-12-18T22:55:08.000Z"
     },
     {
-      "id": "monde-la presidentielle va t elle gach-1",
+      "id": "monde-la presidentielle va t elle gach-2",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France 24",
@@ -900,7 +1138,7 @@
       "pubDate": "2026-12-18T22:51:14.000Z"
     },
     {
-      "id": "monde-gaza gadi eisenkot exclut un ret-0",
+      "id": "monde-gaza gadi eisenkot exclut un ret-1",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "RFI",
@@ -942,7 +1180,7 @@
       "pubDate": "2026-12-18T22:37:33.000Z"
     },
     {
-      "id": "monde-mamane et michel gohou le pouvoi-2",
+      "id": "monde-mamane et michel gohou le pouvoi-3",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France 24",
@@ -970,7 +1208,7 @@
       "pubDate": "2026-12-18T22:27:44.000Z"
     },
     {
-      "id": "monde-huit femmes et sept enfants ont -4",
+      "id": "monde-huit femmes et sept enfants ont -5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France Info Monde",
@@ -984,7 +1222,7 @@
       "pubDate": "2026-12-18T22:26:20.000Z"
     },
     {
-      "id": "monde-trump says meeting with north ko-4",
+      "id": "monde-trump says meeting with north ko-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "SCMP World",
@@ -998,7 +1236,7 @@
       "pubDate": "2026-12-18T22:22:20.000Z"
     },
     {
-      "id": "monde-sapins effaces marches attaques -3",
+      "id": "monde-sapins effaces marches attaques -4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France 24",
@@ -1026,7 +1264,7 @@
       "pubDate": "2026-12-18T22:10:14.000Z"
     },
     {
-      "id": "monde-etats unis luigi mangione condam-4",
+      "id": "monde-etats unis luigi mangione condam-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France 24",
@@ -1040,7 +1278,7 @@
       "pubDate": "2026-12-18T22:03:33.000Z"
     },
     {
-      "id": "monde-huit femmes et sept enfants meur-0",
+      "id": "monde-huit femmes et sept enfants meur-1",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France Info Monde",
@@ -1068,21 +1306,7 @@
       "pubDate": "2026-12-18T21:59:31.000Z"
     },
     {
-      "id": "monde-luigi mangione sentenced to more-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "SCMP World",
-      "perspective": "Asie / International",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Luigi Mangione sentenced to more than 35 years for killing US health insurance CEO",
-      "resume": "Luigi Mangione was sentenced to more than 35 years in federal ⁠prison on Friday for stalking and fatally shooting a health insurance executive on a Manhattan pavement, a deeply polarising crime that underscored Americans’ frustrations with…",
-      "lien": "https://www.scmp.com/news/world/united-states-canada/article/3378682/luigi-mangione-sentenced-more-35-years-killing-us-health-insurance-ceo",
-      "pubDate": "2026-12-18T21:45:52.000Z"
-    },
-    {
-      "id": "economie-atterrissage xe0 haut risque au -0",
+      "id": "economie-atterrissage xe0 haut risque au -3",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "France Info Éco",
@@ -1096,7 +1320,7 @@
       "pubDate": "2026-12-18T21:42:20.000Z"
     },
     {
-      "id": "economie-les plateformes se battent sur l-1",
+      "id": "economie-les plateformes se battent sur l-4",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "France Info Éco",
@@ -1110,35 +1334,7 @@
       "pubDate": "2026-12-18T21:31:15.000Z"
     },
     {
-      "id": "monde-bilan de l annee 2026 au cafe de-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "France 24",
-      "perspective": "France / Int.",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Bilan de l'année 2026 au Café des Sports",
-      "resume": "L'année 2026 touche à sa fin. C'est l'occasion pour le \"Café des Sports\" de revenir sur les grands moments qui ont marqué le monde du sport. Une année riche en émotions, en exploits et en rebondissements. Entre une finale de Coupe…",
-      "lien": "https://www.france24.com/fr/%C3%A9missions/caf%C3%A9-des-sports/20261218-bilan-de-l-ann%C3%A9e-2026-au-caf%C3%A9-des-sports",
-      "pubDate": "2026-12-18T21:30:23.000Z"
-    },
-    {
-      "id": "chine_asie-jacky liang is laid to rest as f-5",
-      "topicKey": "chine_asie",
-      "topicLabel": "Chine & Asie",
-      "source": "SCMP China",
-      "perspective": "Chine / Hong Kong",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Jacky Liang is laid to rest as family and officials mourn his death",
-      "resume": "Chinese immigrant chef Jacky Liang Jiecai, who died after being beaten on a Brooklyn subway platform, was laid to rest in New York on Friday, as crowds of mourners, outraged over his killing, joined his family from China to bid farewell.…",
-      "lien": "https://www.scmp.com/news/china/diplomacy/article/3378681/jacky-liang-laid-rest-family-and-officials-mourn-his-death",
-      "pubDate": "2026-12-18T21:23:04.000Z"
-    },
-    {
-      "id": "monde-accus xe9 du meurtre d x2019 un -2",
+      "id": "monde-accus xe9 du meurtre d x2019 un -3",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France Info Monde",
@@ -1152,7 +1348,7 @@
       "pubDate": "2026-12-18T21:19:25.000Z"
     },
     {
-      "id": "economie-le passage xe0 niveau le plus da-2",
+      "id": "economie-le passage xe0 niveau le plus da-5",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "France Info Éco",
@@ -1180,7 +1376,7 @@
       "pubDate": "2026-12-18T21:06:44.000Z"
     },
     {
-      "id": "monde-le pr xe9 sident alg xe9 rien re-3",
+      "id": "monde-le pr xe9 sident alg xe9 rien re-4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France Info Monde",
@@ -1192,20 +1388,6 @@
       "resume": "La France &#x201C;doit payer [des indemnisations] qu&#x2019;elle le veuille ou non&#x201D;, a estim&#xE9; le pr&#xE9;sident alg&#xE9;rien Abdelmadjid Tebboune, le 16 d&#xE9;cembre, au sujet des 17 essais nucl&#xE9;aires fran&#xE7;ais…",
       "lien": "https://www.franceinfo.fr/monde/afrique/algerie/le-president-algerien-relance-la-france-sur-l-indemnisation-des-victimes-des-essais-nucleaires_8335791.html#xtor=RSS-3-%5Bmonde%5D",
       "pubDate": "2026-12-18T21:00:02.000Z"
-    },
-    {
-      "id": "economie-la cgt n y sera pas r xe9 agit l-3",
-      "topicKey": "economie",
-      "topicLabel": "Économie",
-      "source": "France Info Éco",
-      "perspective": "France / UE",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "\"La CGT n'y sera pas\", r&#xE9;agit le co-s&#xE9;cr&#xE9;taire g&#xE9;n&#xE9;ral du syndicat &#xE0; Paris, &#xE0; propos du rassemblement statique organis&#xE9; cours de Vincennes",
-      "resume": "\"Il n'est absolument pas question que la contestation sociale soit encag&#xE9;e comme &#xE7;a et qu'elle s'exprime dans ces conditions\", fustige Karl Ghazi, vendredi sur franceinfo. La pr&#xE9;fecture de police a propos&#xE9; un…",
-      "lien": "https://www.franceinfo.fr/societe/manifestations/la-cgt-n-y-sera-pas-reagit-le-co-secretaire-general-du-syndicat-a-paris-a-propos-du-rassemblement-statique-organise-cours-de-vincennes_8335782.html#xtor=RSS-3-%5Beconomie%5D",
-      "pubDate": "2026-12-18T20:49:58.000Z"
     },
     {
       "id": "tech-state department takes systems o-4",
@@ -1236,21 +1418,7 @@
       "pubDate": "2026-12-18T20:46:05.000Z"
     },
     {
-      "id": "economie-pour boucler leurs fins de mois -4",
-      "topicKey": "economie",
-      "topicLabel": "Économie",
-      "source": "France Info Éco",
-      "perspective": "France / UE",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Pour boucler leurs fins de mois, ils cumulent trois emplois chacun",
-      "resume": "Fr&#xE9;d&#xE9;ric et Myriam exercent trois activit&#xE9;s professionnelles chacun pour un salaire de 2&#xA0;000&#xA0;euros net par mois. Au total, 10% des Fran&#xE7;ais cumulent plusieurs emplois.",
-      "lien": "https://www.franceinfo.fr/economie/emploi/pour-boucler-leurs-fins-de-mois-ils-cumulent-trois-emplois-chacun_8335779.html#xtor=RSS-3-%5Beconomie%5D",
-      "pubDate": "2026-12-18T20:44:31.000Z"
-    },
-    {
-      "id": "monde-france le budget 2027 definitive-2",
+      "id": "monde-france le budget 2027 definitive-3",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "RFI",
@@ -1292,7 +1460,7 @@
       "pubDate": "2026-12-18T20:23:20.000Z"
     },
     {
-      "id": "environnement-nasa supported mission to test c-2",
+      "id": "environnement-nasa supported mission to test c-3",
       "topicKey": "environnement",
       "topicLabel": "Environnement",
       "source": "NASA Breaking",
@@ -1334,21 +1502,7 @@
       "pubDate": "2026-12-18T20:13:45.000Z"
     },
     {
-      "id": "economie-on a peur de ne pas remplir les -5",
-      "topicKey": "economie",
-      "topicLabel": "Économie",
-      "source": "France Info Éco",
-      "perspective": "France / UE",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "\"On a peur de ne pas remplir les objectifs\"&#xA0;: un dernier week-end avant No&#xEB;l sous tension pour les commer&#xE7;ants",
-      "resume": "70&#xA0;000 policiers et gendarmes seront mobilis&#xE9;s samedi 19&#xA0;d&#xE9;cembre pour tenter d&#x2019;endiguer tout d&#xE9;bordement. Les commer&#xE7;ants s&#x2019;inqui&#xE8;tent &#xE0; quelques jours des f&#xEA;tes de fin…",
-      "lien": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/on-a-peur-de-ne-pas-remplir-les-objectifs-un-dernier-week-end-avant-noel-sous-tension-pour-les-commercants_8335758.html#xtor=RSS-3-%5Beconomie%5D",
-      "pubDate": "2026-12-18T20:05:28.000Z"
-    },
-    {
-      "id": "declarations-unitedhealthcare ceo s widow say-2",
+      "id": "declarations-unitedhealthcare ceo s widow say-3",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "Google News · Dirigeants",
@@ -1376,7 +1530,7 @@
       "pubDate": "2026-12-18T19:55:02.000Z"
     },
     {
-      "id": "monde-un juge francais enquete des sou-3",
+      "id": "monde-un juge francais enquete des sou-4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "RFI",
@@ -1390,7 +1544,7 @@
       "pubDate": "2026-12-18T19:54:19.000Z"
     },
     {
-      "id": "declarations-turkey wants to dispose of russi-5",
+      "id": "declarations-turkey wants to dispose of russi-4",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "Google News · Dirigeants",
@@ -1432,7 +1586,7 @@
       "pubDate": "2026-12-18T19:37:05.000Z"
     },
     {
-      "id": "declarations-watch cnbc s full interview with-3",
+      "id": "declarations-watch cnbc s full interview with-2",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "Google News · Dirigeants",
@@ -1460,7 +1614,7 @@
       "pubDate": "2026-12-18T19:25:58.000Z"
     },
     {
-      "id": "environnement-nasa takes quantum communication-3",
+      "id": "environnement-nasa takes quantum communication-4",
       "topicKey": "environnement",
       "topicLabel": "Environnement",
       "source": "NASA Breaking",
@@ -1472,34 +1626,6 @@
       "resume": "In a first for U.S. researchers, NASA experts sent individual particles of light between an aircraft and a ground station, advancing research aimed to help create a future of secure, quantum communications. This research, recently…",
       "lien": "https://www.nasa.gov/aeronautics/quantum-communications-first/",
       "pubDate": "2026-12-18T19:22:10.000Z"
-    },
-    {
-      "id": "monde-liban le conseil de securite de -4",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "RFI",
-      "perspective": "Francophonie / Monde",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Liban: le Conseil de sécurité de l'ONU autorise la Finul à continuer certaines missions en 2027",
-      "resume": "Le Conseil de sécurité de l'ONU a adopté vendredi 18 décembre une résolution autorisant la Force intérimaire des Nations unies au Liban (Finul) à continuer certaines missions d'ici à sa liquidation fin 2027 et s'est donné jusqu'au 31 mars…",
-      "lien": "https://www.rfi.fr/fr/moyen-orient/20261218-liban-le-conseil-de-s%C3%A9curit%C3%A9-de-l-onu-autorise-la-finul-%C3%A0-continuer-certaines-missions-en-2027",
-      "pubDate": "2026-12-18T19:08:57.000Z"
-    },
-    {
-      "id": "monde-des cars vers l espagne pour lut-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "France Info Monde",
-      "perspective": "France / UE",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Des cars vers l'Espagne pour lutter contre la vie ch&#xE8;re",
-      "resume": "&#x1F6D2; &#x1F1EA;&#x1F1F8; Pour lutter contre la vie ch&#xE8;re, de plus en plus de Fran&#xE7;ais n'h&#xE9;sitent pas &#xE0; faire dix heures de car pour faire leurs courses. Les supermarch&#xE9;s espagnols et leurs prix tr&#xE8;s…",
-      "lien": "https://www.franceinfo.fr/economie/des-cars-vers-l-espagne-pour-lutter-contre-la-vie-chere_8335536.html#xtor=RSS-3-%5Bmonde%5D",
-      "pubDate": "2026-12-18T19:00:02.000Z"
     },
     {
       "id": "tech-amid nvidia scandal trump admini-1",
@@ -1516,7 +1642,7 @@
       "pubDate": "2026-12-18T18:52:37.000Z"
     },
     {
-      "id": "economie-le bhv sera liquide en janvier p-3",
+      "id": "economie-le bhv sera liquide en janvier p-5",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "Le Monde Éco",
@@ -1556,132 +1682,6 @@
       "resume": "Ce contrat concerne la construction de trois paires d’EPR2 à Penly (Seine-Maritime), Gravelines (Nord) et Bugey (Ain), pour une mise en fonction entre 2038 et 2043.",
       "lien": "https://www.lemonde.fr/planete/article/2026/12/18/vinci-bouygues-et-eiffage-charges-par-edf-de-construire-les-six-premiers-reacteurs-nucleaires-de-nouvelle-generation_6822878_3244.html",
       "pubDate": "2026-12-18T18:26:07.000Z"
-    },
-    {
-      "id": "tech-007 will return james bond game -0",
-      "topicKey": "tech",
-      "topicLabel": "Tech & sciences",
-      "source": "BBC Tech",
-      "perspective": "UK / Tech",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "007 will return - James Bond game sequel revealed to be in the works",
-      "resume": "The studio's boss Hakan Abrak said the game will be a continuation of First Light in \"many ways\".",
-      "lien": "https://www.bbc.co.uk/news/articles/cxlyllyzmj93o?at_medium=RSS&at_campaign=rss",
-      "pubDate": "2026-12-18T18:08:57.000Z"
-    },
-    {
-      "id": "economie-dans le visage du capital lauren-4",
-      "topicKey": "economie",
-      "topicLabel": "Économie",
-      "source": "Le Monde Éco",
-      "perspective": "France / UE",
-      "kind": "independent",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Dans « Le Visage du capital », Laurent Binet relate sans temps mort le procès Lafarge",
-      "resume": "Dans son nouvel essai, l’écrivain rend compte des audiences qui tentèrent, en 2025, de faire la lumière sur le financement de groupes armés en Syrie par le cimentier. Il capte avec finesse, sur un ton tragi-comique, ce que la justice…",
-      "lien": "https://www.lemonde.fr/idees/article/2026/12/18/dans-le-visage-du-capital-laurent-binet-relate-sans-temps-mort-le-proces-lafarge_6822875_3232.html",
-      "pubDate": "2026-12-18T18:00:04.000Z"
-    },
-    {
-      "id": "sante-good delivery of bad news from d-1",
-      "topicKey": "sante",
-      "topicLabel": "Santé",
-      "source": "The Guardian Health",
-      "perspective": "UK / Santé",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Good delivery of bad news from doctors is hard, but essential | Letters",
-      "resume": "Readers respond to the Guardian advice columnist Annalisa Barbieri’s traumatic experience of receiving a cancer diagnosis I sympathise with Annalisa Barbieri and the distress she suffered due to the inadequate language skills of several of…",
-      "lien": "https://www.theguardian.com/society/2026/dec/18/good-delivery-of-bad-news-from-doctors-is-hard-but-essential",
-      "pubDate": "2026-12-18T17:42:58.000Z"
-    },
-    {
-      "id": "declarations-eu can t be kept in the dark abo-2",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "Politico Europe",
-      "perspective": "Bruxelles / UE",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "EU can’t be ‘kept in the dark’ about AI risks, new finance watchdog boss warns",
-      "resume": "”To state that we are fully prepared would be an overstatement,” Carlo Comporti said.",
-      "lien": "https://www.politico.eu/article/eu-ai-risks-new-finance-watchdog-boss-warning/?utm_source=RSS_Feed&#038;utm_medium=RSS&#038;utm_campaign=RSS_Syndication",
-      "pubDate": "2026-12-18T17:42:50.000Z"
-    },
-    {
-      "id": "declarations-eu lawmakers call on commission -3",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "Politico Europe",
-      "perspective": "Bruxelles / UE",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "EU lawmakers call on Commission to act after spyware targets 2 POLITICO journalists",
-      "resume": "MEPs condemned the use of intrusive surveillance tools against journalists as an attack on press freedom.",
-      "lien": "https://www.politico.eu/article/lawmakers-european-commission-spyware-politico-journalists/?utm_source=RSS_Feed&#038;utm_medium=RSS&#038;utm_campaign=RSS_Syndication",
-      "pubDate": "2026-12-18T17:39:54.000Z"
-    },
-    {
-      "id": "economie-sncf le deraillement d une rame -5",
-      "topicKey": "economie",
-      "topicLabel": "Économie",
-      "source": "Le Monde Éco",
-      "perspective": "France / UE",
-      "kind": "independent",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "SNCF : le déraillement d’une rame d’essai Oxygène perturbe la ligne Paris-Orléans-Limoges-Toulouse et menace le calendrier du renouvellement des vieux trains Corail",
-      "resume": "Le déraillement du train du constructeur espagnol CAF, le 10 décembre, a abîmé 200 kilomètres de voie, perturbant le trafic jusqu’au 29 décembre. Cet accident menace l’arrivée des rames censées remplacer les Corail à partir de l’été 2027.",
-      "lien": "https://www.lemonde.fr/economie/article/2026/12/18/sncf-le-deraillement-d-une-rame-d-essai-oxygene-perturbe-la-ligne-paris-orleans-limoges-toulouse-et-menace-le-calendrier-du-renouvellement-des-vieux-trains-corail_6822872_3234.html",
-      "pubDate": "2026-12-18T17:29:28.000Z"
-    },
-    {
-      "id": "monde-serbie pour designer leur premie-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "RFI",
-      "perspective": "Francophonie / Monde",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Serbie: pour désigner leur Premier ministre, les étudiants s'accordent sur «une méthode inclusive»",
-      "resume": "La Serbie toujours en quête d'un gouvernement, près de deux mois après les élections qui ont vu la victoire de la Liste des étudiants, mettant fin à 14 années de pouvoir d'Aleksandar Vucic, accusé entre autres de corruption. La date limite…",
-      "lien": "https://www.rfi.fr/fr/europe/20261218-serbie-pour-d%C3%A9signer-leur-premier-ministre-les-%C3%A9tudiants-s-accordent-sur-une-m%C3%A9thode-inclusive",
-      "pubDate": "2026-12-18T17:11:25.000Z"
-    },
-    {
-      "id": "environnement-space station festivities-4",
-      "topicKey": "environnement",
-      "topicLabel": "Environnement",
-      "source": "NASA Breaking",
-      "perspective": "Espace / Climat",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Space Station Festivities",
-      "resume": "NASA astronauts Jessica Watkins and Luke Delaney, CSA (Canadian Space Agency) astronaut Joshua Kutryk, and NASA astronaut Anil Menon pose for a festive holiday portrait aboard the International Space Station&#8217;s Unity module on Dec.…",
-      "lien": "https://www.nasa.gov/image-article/space-station-festivities/",
-      "pubDate": "2026-12-18T17:10:13.000Z"
-    },
-    {
-      "id": "sante-6 astuces pour survire au marath-0",
-      "topicKey": "sante",
-      "topicLabel": "Santé",
-      "source": "France Info Santé",
-      "perspective": "France / UE",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "6 astuces pour survire au marathon des f&#xEA;tes",
-      "resume": "Les f&#xEA;tes de fin d&#x2019;ann&#xE9;e approchent &#xE0; grands pas ! Mais comment arriver en forme &#xE0; No&#xEB;l et le rester apr&#xE8;s le Nouvel An ? Julien vous livre ses 6 conseils pour pr&#xE9;parer son corps et son esprit…",
-      "lien": "https://www.franceinfo.fr/sante/6-astuces-pour-survire-au-marathon-des-fetes_8335452.html#xtor=RSS-3-%5Bsante%5D",
-      "pubDate": "2026-12-18T17:00:03.000Z"
     }
   ]
 }
