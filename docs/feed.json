@@ -1,8 +1,78 @@
 {
-  "generatedAt": "2026-12-20T02:31:59.407Z",
+  "generatedAt": "2026-12-20T03:32:53.930Z",
   "count": 120,
-  "sourcesCount": 32,
+  "sourcesCount": 33,
   "items": [
+    {
+      "id": "monde-de la serbie a la roumanie la ru-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Courrier Int.",
+      "perspective": "Presse internationale",
+      "kind": "independent",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "De la Serbie à la Roumanie, la Russie accusée d’étendre sa guerre à l’Europe",
+      "resume": "Washington pointe le rôle de Moscou après le drame qui a fait au moins seize morts près de Belgrade, chez un fournisseur clé de l’industrie de l’armement européen. Bucarest, de son côté, met en cause le Kremlin pour des attaques de drones…",
+      "lien": "https://www.courrierinternational.com/article/geopolitique-de-la-serbie-a-la-roumanie-la-russie-accusee-d-etendre-sa-guerre-a-l-europe_296640",
+      "pubDate": "2026-12-20T03:20:02.000Z"
+    },
+    {
+      "id": "monde-brazilian justice reduces senten-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Brazilian justice reduces sentences for dozens of Bolsonaro’s supporters",
+      "resume": "Supreme Court justice reduces penalties for 100 cases related to the January 2023 storming of Brasilia.",
+      "lien": "https://www.aljazeera.com/news/2026/12/20/brazilian-justice-reduces-sentences-for-dozens-of-bolsonaros-supporters?traffic_source=rss",
+      "pubDate": "2026-12-20T03:14:20.000Z"
+    },
+    {
+      "id": "tech-as ai flexes maths muscles hong -0",
+      "topicKey": "tech",
+      "topicLabel": "Tech & sciences",
+      "source": "SCMP Tech",
+      "perspective": "Asie / Tech",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "As AI flexes maths muscles, Hong Kong scholar ponders usefulness of human minds",
+      "resume": "In the age of artificial intelligence, the hardest part of applied mathematics is no longer solving equations – it is figuring out what the problems actually are, according to a leading Hong Kong-based scholar. The remark comes after…",
+      "lien": "https://www.scmp.com/tech/tech-trends/article/3378671/ai-flexes-maths-muscles-hong-kong-scholar-ponders-usefulness-human-minds",
+      "pubDate": "2026-12-20T03:00:05.000Z"
+    },
+    {
+      "id": "declarations-russia s special presidential en-0",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Russia’s Special Presidential envoy Dmitriev arrives in Vatican",
+      "resume": "Earlier, Vatican Secretary for Relations with States Archbishop Paul Richard Gallagher visited Moscow",
+      "lien": "https://tass.com/politics/2238407",
+      "pubDate": "2026-12-20T02:51:01.000Z"
+    },
+    {
+      "id": "monde-can a us military aircraft sale -1",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Can a US military aircraft sale to Libya unite its rival forces?",
+      "resume": "Washington’s proposed $6bn package faces deep political divisions and competing foreign interests.",
+      "lien": "https://www.aljazeera.com/news-analysis/2026/12/20/can-a-us-military-aircraft-sale-to-libya-unite-its-rival-forces?traffic_source=rss",
+      "pubDate": "2026-12-20T02:47:23.000Z"
+    },
     {
       "id": "monde-vance confronts hecklers at amer-0",
       "topicKey": "monde",
@@ -18,7 +88,7 @@
       "pubDate": "2026-12-20T02:24:58.000Z"
     },
     {
-      "id": "monde-thousands join israel s biggest -0",
+      "id": "monde-thousands join israel s biggest -2",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -74,7 +144,7 @@
       "pubDate": "2026-12-20T01:51:19.000Z"
     },
     {
-      "id": "monde-13 year old iranian girl invades-1",
+      "id": "monde-13 year old iranian girl invades-3",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -88,7 +158,7 @@
       "pubDate": "2026-12-20T01:41:09.000Z"
     },
     {
-      "id": "declarations-russian president extends congra-0",
+      "id": "declarations-russian president extends congra-1",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -116,7 +186,7 @@
       "pubDate": "2026-12-20T01:30:06.000Z"
     },
     {
-      "id": "monde-why are us servicemen leaving th-2",
+      "id": "monde-why are us servicemen leaving th-4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -130,7 +200,7 @@
       "pubDate": "2026-12-20T01:12:41.000Z"
     },
     {
-      "id": "monde-iraqi militias protest governmen-3",
+      "id": "monde-iraqi militias protest governmen-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -158,21 +228,7 @@
       "pubDate": "2026-12-20T00:55:51.000Z"
     },
     {
-      "id": "monde-jordan to execute three men for -4",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Jordan to execute three men for deadly church attack, state media say",
-      "resume": "The men, two Jordanian brothers and their brother-in-law, were sentenced to death in November.",
-      "lien": "https://www.aljazeera.com/news/2026/12/20/jordan-to-execute-three-men-for-deadly-church-attack-state-media-say?traffic_source=rss",
-      "pubDate": "2026-12-20T00:54:42.000Z"
-    },
-    {
-      "id": "declarations-adequate response to follow no m-1",
+      "id": "declarations-adequate response to follow no m-2",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -200,7 +256,7 @@
       "pubDate": "2026-12-20T00:40:33.000Z"
     },
     {
-      "id": "declarations-foreign intel services resort to-2",
+      "id": "declarations-foreign intel services resort to-3",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -226,20 +282,6 @@
       "resume": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the…",
       "lien": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
       "pubDate": "2026-12-20T00:06:08.000Z"
-    },
-    {
-      "id": "monde-cuban president warns of hell on-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Cuban president warns of ‘Hell on Earth’ if US invades",
-      "resume": "Cuban President Miguel Diaz-Canel says warns that there will be ‘Hell on Earth’ if anyone attacks the island nation.",
-      "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/20/cuban-president-warns-of-hell-on-earth-if-us-invades?traffic_source=rss",
-      "pubDate": "2026-12-20T00:05:33.000Z"
     },
     {
       "id": "monde-israel violents heurts a tel avi-0",
@@ -340,7 +382,7 @@
       "pubDate": "2026-12-19T23:05:29.000Z"
     },
     {
-      "id": "declarations-kiev troops bombard donetsk peop-3",
+      "id": "declarations-kiev troops bombard donetsk peop-4",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -466,7 +508,7 @@
       "pubDate": "2026-12-19T21:46:30.000Z"
     },
     {
-      "id": "declarations-president trump says he ll meet -2",
+      "id": "declarations-president trump says he ll meet -3",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "Google News · Dirigeants",
@@ -578,7 +620,7 @@
       "pubDate": "2026-12-19T21:17:58.000Z"
     },
     {
-      "id": "declarations-trump says taiwan barely came up-3",
+      "id": "declarations-trump says taiwan barely came up-5",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "Google News · Dirigeants",
@@ -592,7 +634,7 @@
       "pubDate": "2026-12-19T21:10:06.000Z"
     },
     {
-      "id": "declarations-slovakia to defend its interests-4",
+      "id": "declarations-slovakia to defend its interests-5",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -632,20 +674,6 @@
       "resume": "Une semaine après l'arrivée de Gadi Eisenkot au pouvoir en Israël, rien n'a changé pour l'heure dans la bande de Gaza. Le frappes se poursuivent sur l'enclave, et la situation humanitaire est toujours extrême. Les trois quarts de la…",
       "lien": "https://www.france24.com/fr/%C3%A9missions/au-c%C5%93ur-de-l-info-l-invit%C3%A9/20261219-rami-abou-jamous-la-population-de-gaza-est-satur%C3%A9e-de-probl%C3%A8mes-et-%C3%A9puis%C3%A9e",
       "pubDate": "2026-12-19T20:53:22.000Z"
-    },
-    {
-      "id": "declarations-thousands of netanyahu supporter-5",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Thousands of Netanyahu supporters protest against new Eisenkot cabinet",
-      "resume": "The demonstration is taking place on Kaplan Street near government buildings in Tel Aviv",
-      "lien": "https://tass.com/world/2238379",
-      "pubDate": "2026-12-19T20:46:00.000Z"
     },
     {
       "id": "monde-us believes russia was behind se-4",
@@ -942,7 +970,7 @@
       "pubDate": "2026-12-19T16:30:04.000Z"
     },
     {
-      "id": "monde-cinq series qui font la part bel-0",
+      "id": "monde-cinq series qui font la part bel-1",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Courrier Int.",
@@ -1110,7 +1138,7 @@
       "pubDate": "2026-12-19T15:39:29.000Z"
     },
     {
-      "id": "monde-tensions avec cuba les etats uni-1",
+      "id": "monde-tensions avec cuba les etats uni-2",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Courrier Int.",
@@ -1222,7 +1250,7 @@
       "pubDate": "2026-12-19T15:00:02.000Z"
     },
     {
-      "id": "monde-ex bot l ia odieuse qui vous aid-2",
+      "id": "monde-ex bot l ia odieuse qui vous aid-3",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Courrier Int.",
@@ -1376,7 +1404,7 @@
       "pubDate": "2026-12-19T13:00:09.000Z"
     },
     {
-      "id": "monde-ces travailleurs indiens qui ont-3",
+      "id": "monde-ces travailleurs indiens qui ont-4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Courrier Int.",
@@ -1502,7 +1530,7 @@
       "pubDate": "2026-12-19T11:21:14.000Z"
     },
     {
-      "id": "monde-au mali pourquoi devient on djih-4",
+      "id": "monde-au mali pourquoi devient on djih-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Courrier Int.",
@@ -1542,20 +1570,6 @@
       "resume": "Banks and financial institutions in Malaysia have imposed a temporary RM10,000 (US$2,400) limit per transaction on selected digital payment services amid rising cyberthreats against the financial sector. The measure, which took effect on…",
       "lien": "https://www.scmp.com/news/asia/southeast-asia/article/3378718/malaysian-banks-limit-digital-payments-amid-cybercrime",
       "pubDate": "2026-12-19T10:54:30.000Z"
-    },
-    {
-      "id": "monde-dune troisieme partie un costume-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Courrier Int.",
-      "perspective": "Presse internationale",
-      "kind": "independent",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "“Dune. Troisième Partie” : un costume inspiré du dalaï-lama et des avant-premières annulées en Chine",
-      "resume": "Les premières projections du troisième volet de l’adaptation par Denis Villeneuve de la saga de Frank Herbert ont été annulées à la dernière minute en Chine, les autorités locales ayant indiqué qu’une “ligne rouge” avait été franchie.…",
-      "lien": "https://www.courrierinternational.com/article/cinema-dune-troisieme-partie-un-costume-inspire-du-dalai-lama-et-des-avant-premieres-annulees-en-chine_296541",
-      "pubDate": "2026-12-19T10:31:39.000Z"
     },
     {
       "id": "chine_asie-china issues first rules for joi-5",
@@ -1668,20 +1682,6 @@
       "resume": "« L’appareil s’est posé normalement à Keflavik à 20 h 11 où les passagers sont actuellement pris en charge », a fait savoir la compagnie aérienne, précisant que les passagers seraient réacheminés à Paris samedi 19 décembre.",
       "lien": "https://www.lemonde.fr/economie/article/2026/12/19/un-avion-d-air-france-reliant-paris-a-miami-a-atterri-en-urgence-en-islande_6823402_3234.html",
       "pubDate": "2026-12-19T09:10:24.000Z"
-    },
-    {
-      "id": "sante-ebola le photographe philemon ba-1",
-      "topicKey": "sante",
-      "topicLabel": "Santé",
-      "source": "Le Monde Santé",
-      "perspective": "France / UE",
-      "kind": "independent",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Ebola : le photographe Philémon Barbier raconte l’épicentre de l’épidémie en République démocratique du Congo",
-      "resume": "Alors que la maladie à virus Ebola a tué plus de 6 400 personnes en République démocratique du Congo depuis mai, le photographe Philémon Barbier nous raconte les photos de son reportage pour « Le Monde » à Bunia et Beni, épicentres de…",
-      "lien": "https://www.lemonde.fr/videos/video/2026/12/19/ebola-le-photographe-philemon-barbier-raconte-l-epicentre-de-l-epidemie-en-republique-democratique-du-congo_6823400_1669088.html",
-      "pubDate": "2026-12-19T09:00:09.000Z"
     }
   ]
 }
