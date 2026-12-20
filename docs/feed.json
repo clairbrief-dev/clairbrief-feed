@@ -1,8 +1,106 @@
 {
-  "generatedAt": "2026-12-20T01:41:42.588Z",
+  "generatedAt": "2026-12-20T02:31:59.407Z",
   "count": 120,
   "sourcesCount": 32,
   "items": [
+    {
+      "id": "monde-vance confronts hecklers at amer-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "SCMP World",
+      "perspective": "Asie / International",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Vance confronts hecklers at AmericaFest as Republican rift deepens over Iran war",
+      "resume": "US Vice-President J.D. Vance faced repeated heckling and scattered boos as he addressed a major gathering of young conservatives in Phoenix on Saturday, laying bare divisions within the Republican Party over the Iran war and its future…",
+      "lien": "https://www.scmp.com/news/world/united-states-canada/article/3378736/vance-confronts-hecklers-americafest-republican-rift-deepens-over-iran-war",
+      "pubDate": "2026-12-20T02:24:58.000Z"
+    },
+    {
+      "id": "monde-thousands join israel s biggest -0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Thousands join Israel’s biggest protest yet against new government",
+      "resume": "Police say 29 officers injured and more than 20 people arrested as demonstrators light bonfires and block a highway.",
+      "lien": "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government?traffic_source=rss",
+      "pubDate": "2026-12-20T02:13:56.000Z"
+    },
+    {
+      "id": "chine_asie-saved at birth denied a family j-0",
+      "topicKey": "chine_asie",
+      "topicLabel": "Chine & Asie",
+      "source": "SCMP Asia",
+      "perspective": "Asie-Pacifique",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Saved at birth, denied a family? Japan’s infant-care subsidies draw fire",
+      "resume": "Child welfare campaigners are challenging Japan’s long-held practice of placing unwanted infants in institutions rather than with foster or adoptive families, after a city in Osaka prefecture announced in July plans to build a new care…",
+      "lien": "https://www.scmp.com/week-asia/people/article/3378578/saved-birth-denied-family-japans-infant-care-subsidies-draw-fire",
+      "pubDate": "2026-12-20T02:00:10.000Z"
+    },
+    {
+      "id": "economie-how hong kong s building cost cr-0",
+      "topicKey": "economie",
+      "topicLabel": "Économie",
+      "source": "SCMP Business",
+      "perspective": "Asie / Économie",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "How Hong Kong’s building cost crunch is forcing a rethink of industrial property projects",
+      "resume": "Hong Kong’s high construction costs are reshaping the economics of property development, squeezing returns on industrial projects and forcing investors, contractors and suppliers to find new ways to make them viable. Building industrial…",
+      "lien": "https://www.scmp.com/business/article/3378501/how-hong-kongs-building-cost-crunch-forcing-rethink-industrial-property-projects",
+      "pubDate": "2026-12-20T02:00:07.000Z"
+    },
+    {
+      "id": "chine_asie-malaysia says bts concerts not d-1",
+      "topicKey": "chine_asie",
+      "topicLabel": "Chine & Asie",
+      "source": "SCMP Asia",
+      "perspective": "Asie-Pacifique",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Malaysia says BTS concerts not direct source of flu, Covid-19 infections",
+      "resume": "Those displaying symptoms of influenza and Covid-19 after attending a BTS concert on December 12 and 13 in Kuala Lumpur cannot attribute their infection to the event, according to Malaysia’s health ministry. In a statement on Saturday, the…",
+      "lien": "https://www.scmp.com/news/asia/southeast-asia/article/3378734/malaysia-says-bts-concerts-not-direct-source-flu-covid-19-infections",
+      "pubDate": "2026-12-20T01:51:19.000Z"
+    },
+    {
+      "id": "monde-13 year old iranian girl invades-1",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "13 year old Iranian girl invades pitch to hug favourite player",
+      "resume": "Crowds have cheered a 13-year-old Iranian girl who ran onto a football pitch to hug her favourite player.",
+      "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/20/13-year-old-iranian-girl-invades-pitch-to-hug-favourite-player?traffic_source=rss",
+      "pubDate": "2026-12-20T01:41:09.000Z"
+    },
+    {
+      "id": "declarations-russian president extends congra-0",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Russian president extends congratulations on Security Agency Worker’s Day",
+      "resume": "Russian President Vladimir Putin thanked the employees of the Russian security agencies for their faithful service, responsibility and personal courage",
+      "lien": "https://tass.com/politics/2238405",
+      "pubDate": "2026-12-20T01:33:01.000Z"
+    },
     {
       "id": "chine_asie-how hong kong can play a vital r-0",
       "topicKey": "chine_asie",
@@ -18,7 +116,7 @@
       "pubDate": "2026-12-20T01:30:06.000Z"
     },
     {
-      "id": "monde-why are us servicemen leaving th-0",
+      "id": "monde-why are us servicemen leaving th-2",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -32,7 +130,7 @@
       "pubDate": "2026-12-20T01:12:41.000Z"
     },
     {
-      "id": "monde-iraqi militias protest governmen-1",
+      "id": "monde-iraqi militias protest governmen-3",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -60,7 +158,7 @@
       "pubDate": "2026-12-20T00:55:51.000Z"
     },
     {
-      "id": "monde-jordan to execute three men for -2",
+      "id": "monde-jordan to execute three men for -4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -74,7 +172,7 @@
       "pubDate": "2026-12-20T00:54:42.000Z"
     },
     {
-      "id": "declarations-adequate response to follow no m-0",
+      "id": "declarations-adequate response to follow no m-1",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -102,7 +200,7 @@
       "pubDate": "2026-12-20T00:40:33.000Z"
     },
     {
-      "id": "declarations-foreign intel services resort to-1",
+      "id": "declarations-foreign intel services resort to-2",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -130,7 +228,7 @@
       "pubDate": "2026-12-20T00:06:08.000Z"
     },
     {
-      "id": "monde-cuban president warns of hell on-3",
+      "id": "monde-cuban president warns of hell on-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -142,20 +240,6 @@
       "resume": "Cuban President Miguel Diaz-Canel says warns that there will be ‘Hell on Earth’ if anyone attacks the island nation.",
       "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/20/cuban-president-warns-of-hell-on-earth-if-us-invades?traffic_source=rss",
       "pubDate": "2026-12-20T00:05:33.000Z"
-    },
-    {
-      "id": "monde-anti govt protests erupt in isra-4",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Anti-govt protests erupt in Israel",
-      "resume": "Former Israeli prime minister Benjamin Netanyahu addressed thousands of anti-government protesters in Tel Aviv.",
-      "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/20/anti-govt-protests-erupt-in-israel?traffic_source=rss",
-      "pubDate": "2026-12-20T00:04:24.000Z"
     },
     {
       "id": "monde-israel violents heurts a tel avi-0",
@@ -172,21 +256,7 @@
       "pubDate": "2026-12-20T00:03:42.000Z"
     },
     {
-      "id": "monde-iran war live tehran warns us of-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Iran war live: Tehran warns US of ‘greater’ risks if fighting resumes",
-      "resume": "Warning comes as Syria and Nepal demand accountability for an Israeli strike that killed four Nepali peacekeepers.",
-      "lien": "https://www.aljazeera.com/news/liveblog/2026/12/20/iran-war-live-tehran-warns-us-of-greater-risks-if-fighting-resumes?traffic_source=rss",
-      "pubDate": "2026-12-20T00:00:26.000Z"
-    },
-    {
-      "id": "chine_asie-south korea s children are turni-0",
+      "id": "chine_asie-south korea s children are turni-2",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP Asia",
@@ -242,7 +312,7 @@
       "pubDate": "2026-12-19T23:40:16.000Z"
     },
     {
-      "id": "monde-melania trump demands apology fr-0",
+      "id": "monde-melania trump demands apology fr-1",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "SCMP World",
@@ -270,7 +340,7 @@
       "pubDate": "2026-12-19T23:05:29.000Z"
     },
     {
-      "id": "declarations-kiev troops bombard donetsk peop-2",
+      "id": "declarations-kiev troops bombard donetsk peop-3",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -312,7 +382,7 @@
       "pubDate": "2026-12-19T22:26:45.000Z"
     },
     {
-      "id": "monde-israel protests turn violent as -1",
+      "id": "monde-israel protests turn violent as -2",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "SCMP World",
@@ -340,7 +410,7 @@
       "pubDate": "2026-12-19T22:05:04.000Z"
     },
     {
-      "id": "monde-china s mine to port supply chai-2",
+      "id": "monde-china s mine to port supply chai-3",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "SCMP World",
@@ -522,7 +592,7 @@
       "pubDate": "2026-12-19T21:10:06.000Z"
     },
     {
-      "id": "declarations-slovakia to defend its interests-3",
+      "id": "declarations-slovakia to defend its interests-4",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -564,7 +634,7 @@
       "pubDate": "2026-12-19T20:53:22.000Z"
     },
     {
-      "id": "declarations-thousands of netanyahu supporter-4",
+      "id": "declarations-thousands of netanyahu supporter-5",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -578,21 +648,7 @@
       "pubDate": "2026-12-19T20:46:00.000Z"
     },
     {
-      "id": "declarations-pentagon sees positive signs in -5",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Pentagon sees positive signs in settlement in Ukraine",
-      "resume": "Under Secretary of Defense for Political Affairs Elbridge Colby cited the exchange of prisoners of war as an example",
-      "lien": "https://tass.com/world/2238377",
-      "pubDate": "2026-12-19T20:27:01.000Z"
-    },
-    {
-      "id": "monde-us believes russia was behind se-3",
+      "id": "monde-us believes russia was behind se-4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "SCMP World",
@@ -928,7 +984,7 @@
       "pubDate": "2026-12-19T16:16:32.000Z"
     },
     {
-      "id": "declarations-agglo du beauvaisis claire marai-3",
+      "id": "declarations-agglo du beauvaisis claire marai-2",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "Google News · France/UE",
@@ -1040,7 +1096,7 @@
       "pubDate": "2026-12-19T15:42:07.000Z"
     },
     {
-      "id": "monde-romania accuses russia over blac-4",
+      "id": "monde-romania accuses russia over blac-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "SCMP World",
@@ -1110,7 +1166,7 @@
       "pubDate": "2026-12-19T15:10:04.000Z"
     },
     {
-      "id": "chine_asie-5 die in bangladesh clashes betw-1",
+      "id": "chine_asie-5 die in bangladesh clashes betw-3",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP Asia",
@@ -1178,20 +1234,6 @@
       "resume": "Mis au point par l’application de rencontre américaine Hily, l’agent conversationnel Ex-Bot se comporte de manière exécrable. Le but : aider celles et ceux qui le sollicitent à ne pas recontacter leur ancien amoureux, raconte le site…",
       "lien": "https://www.courrierinternational.com/stories/love-etc-ex-bot-l-ia-odieuse-qui-vous-aide-a-oublier-votre-ex-toxique_296191",
       "pubDate": "2026-12-19T14:49:41.000Z"
-    },
-    {
-      "id": "monde-who boss again visits ebola hit -5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "SCMP World",
-      "perspective": "Asie / International",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "WHO boss again visits Ebola-hit DRC as violence hinders response",
-      "resume": "The head of the World Health Organization arrived in the eastern Congolese city of Bunia on Saturday to push for a truce, as worsening insecurity hampers efforts to contain the country’s Ebola outbreak. Tedros Adhanom Ghebreyesus had urged…",
-      "lien": "https://www.scmp.com/news/world/africa/article/3378726/who-boss-again-visits-ebola-hit-drc-violence-hinders-response",
-      "pubDate": "2026-12-19T14:28:39.000Z"
     },
     {
       "id": "sante-en pologne les d xe9 put xe9 s s-2",
@@ -1488,7 +1530,7 @@
       "pubDate": "2026-12-19T11:00:13.000Z"
     },
     {
-      "id": "chine_asie-malaysian banks limit digital pa-2",
+      "id": "chine_asie-malaysian banks limit digital pa-4",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP Asia",
@@ -1640,48 +1682,6 @@
       "resume": "Alors que la maladie à virus Ebola a tué plus de 6 400 personnes en République démocratique du Congo depuis mai, le photographe Philémon Barbier nous raconte les photos de son reportage pour « Le Monde » à Bunia et Beni, épicentres de…",
       "lien": "https://www.lemonde.fr/videos/video/2026/12/19/ebola-le-photographe-philemon-barbier-raconte-l-epicentre-de-l-epidemie-en-republique-democratique-du-congo_6823400_1669088.html",
       "pubDate": "2026-12-19T09:00:09.000Z"
-    },
-    {
-      "id": "sante-reportage respecter les libert x-3",
-      "topicKey": "sante",
-      "topicLabel": "Santé",
-      "source": "France Info Santé",
-      "perspective": "France / UE",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "REPORTAGE. \"Respecter les libert&#xE9;s du patient et du personnel\"&#xA0;: comment le CHU de Rennes s'organise pour mettre en place l'aide &#xE0; mourir",
-      "resume": "Alors que la mesure devrait &#xEA;tre effective en janvier&#xA0;2027, les h&#xF4;pitaux se pr&#xE9;parent. Au CHU de Rennes, les r&#xE9;flexions sont men&#xE9;es pour accompagner au mieux les patients, tout en respectant le choix de…",
-      "lien": "https://www.franceinfo.fr/replay-radio/le-choix-franceinfo/reportage-respecter-les-libertes-du-patient-et-du-personnel-comment-le-chu-de-rennes-s-organise-pour-mettre-en-place-l-aide-a-mourir_8315604.html#xtor=RSS-3-%5Bsante%5D",
-      "pubDate": "2026-12-19T08:51:44.000Z"
-    },
-    {
-      "id": "culture-dune troisieme partie l avant pr-3",
-      "topicKey": "culture",
-      "topicLabel": "Culture",
-      "source": "Le Monde Culture",
-      "perspective": "France / UE",
-      "kind": "independent",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "« Dune. Troisième partie » : l’avant-première officielle annulée en Chine après une polémique sur un costume inspiré du dalaï-lama",
-      "resume": "De nombreux cinémas chinois avaient déjà annoncé l’annulation d’avant-premières de la superproduction américaine, dont la sortie est prévue le 31 décembre, au motif que la « ligne rouge » avait été franchie, selon le magazine « The…",
-      "lien": "https://www.lemonde.fr/culture/article/2026/12/19/dune-troisieme-partie-l-avant-premiere-officielle-annulee-en-chine-apres-une-polemique-sur-un-costume-inspire-du-dalai-lama_6823396_3246.html",
-      "pubDate": "2026-12-19T08:24:39.000Z"
-    },
-    {
-      "id": "economie-china s blingiest car zeekr turn-0",
-      "topicKey": "economie",
-      "topicLabel": "Économie",
-      "source": "SCMP Business",
-      "perspective": "Asie / Économie",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "China’s blingiest car? Zeekr turns heads with diamond-studded US$200,000 minivan",
-      "resume": "A limited-edition car assembled by Zeekr, the premium electric vehicle brand from China’s Geely Auto, has attracted attention from celebrities including property CEO Kimbee Chan Hoi-wan with its lavish, jewel-lined interior. The brand is…",
-      "lien": "https://www.scmp.com/business/china-business/article/3378655/chinas-blingiest-car-zeekr-turns-heads-diamond-studded-us200000-minivan",
-      "pubDate": "2026-12-19T08:00:11.000Z"
     }
   ]
 }
