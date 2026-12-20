@@ -1,10 +1,150 @@
 {
-  "generatedAt": "2026-12-20T21:40:08.866Z",
+  "generatedAt": "2026-12-20T22:37:25.860Z",
   "count": 120,
   "sourcesCount": 31,
   "items": [
     {
-      "id": "monde-2026 has exposed america as a gi-0",
+      "id": "monde-israel s pm eisenkot condemns an-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "SCMP World",
+      "perspective": "Asie / International",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Israel’s PM Eisenkot condemns anti-government protest that turned violent",
+      "resume": "Israel’s new prime minister, Gadi Eisenkot, on Sunday condemned the violence that erupted during a mass demonstration by supporters of his predecessor, Benjamin Netanyahu, in which more than five dozen police and protesters were injured.…",
+      "lien": "https://www.scmp.com/news/world/middle-east/article/3378781/israels-pm-eisenkot-condemns-anti-government-protest-turned-violent",
+      "pubDate": "2026-12-20T22:34:35.000Z"
+    },
+    {
+      "id": "declarations-spacex postpones starship launch-0",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "SpaceX postpones Starship launch for one day due to weather, malfunction — Elon Musk",
+      "resume": "The company’s founder reported that some ships were positioned too close to the flight path and mentioned launchpad glitches",
+      "lien": "https://tass.com/science/2238559",
+      "pubDate": "2026-12-20T22:33:31.000Z"
+    },
+    {
+      "id": "monde-la junte malienne interdit les o-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "France 24",
+      "perspective": "France / Int.",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "La junte malienne interdit les ONG critiques des autorités",
+      "resume": "Le Mali où la conduite de la guerre et le recul des libertés publiques en question. Dix civils, dont au moins quatre enfants, ont été tués dans une frappe de drone attribuée à l'armée malienne. Dans le même temps, les autorités militaires…",
+      "lien": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261220-la-junte-malienne-interdit-les-ong-critiques-des-autorit%C3%A9s",
+      "pubDate": "2026-12-20T22:22:30.000Z"
+    },
+    {
+      "id": "monde-fresh strikes on putin s crimean-1",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "BBC World",
+      "perspective": "UK / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+      "resume": "Services across the bridge have been suspended as officials inspect the structure for damage.",
+      "lien": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+      "pubDate": "2026-12-20T22:19:15.000Z"
+    },
+    {
+      "id": "declarations-putin to gather cis leaders for -1",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Putin to gather CIS leaders for informal pre-New Year’s summit",
+      "resume": "The Russian president described the event as an \"informal, friendly meeting\" where participants can discuss \"all current and future issues\"",
+      "lien": "https://tass.com/politics/2238557",
+      "pubDate": "2026-12-20T22:15:44.000Z"
+    },
+    {
+      "id": "culture-slow horses actor says dementia -2",
+      "topicKey": "culture",
+      "topicLabel": "Culture",
+      "source": "BBC Culture",
+      "perspective": "UK / Culture",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Slow Horses actor says dementia diagnosis needs more than a leaflet",
+      "resume": "Sir Jonathan Pryce has called for more support for families and people living with dementia.",
+      "lien": "https://www.bbc.co.uk/news/articles/crz6q5zy4v1go?at_medium=RSS&at_campaign=rss",
+      "pubDate": "2026-12-20T22:03:12.000Z"
+    },
+    {
+      "id": "monde-qui est elizabeth holmes la mill-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "France Info Monde",
+      "perspective": "France / UE",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Qui est Elizabeth Holmes, la milliardaire emprisonn&#xE9;e pour escroquerie qui fait l'objet d'un documentaire ?",
+      "resume": "Un documentaire racontant au plus pr&#xE8;s l&#x2019;histoire d'Elizabeth Holmes sortira le 30 d&#xE9;cembre dans les salles de cin&#xE9;ma fran&#xE7;aises. La fondatrice d&#x2019;une start-up am&#xE9;ricaine, condamn&#xE9;e pour…",
+      "lien": "https://www.franceinfo.fr/culture/cinema/qui-est-elizabeth-holmes-la-milliardaire-emprisonnee-pour-escroquerie-qui-fait-l-objet-d-un-documentaire_8337918.html#xtor=RSS-3-%5Bmonde%5D",
+      "pubDate": "2026-12-20T22:02:20.000Z"
+    },
+    {
+      "id": "chine_asie-artur ekert on ai encryption and-0",
+      "topicKey": "chine_asie",
+      "topicLabel": "Chine & Asie",
+      "source": "SCMP China",
+      "perspective": "Chine / Hong Kong",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Artur Ekert on AI, encryption and why quantum computers are so hard to build",
+      "resume": "Artur Ekert is a professor of quantum physics at the Mathematical Institute, University of Oxford. As both a physicist and cryptologist, he is known for inventing entanglement-based quantum key distribution, a groundbreaking bridge between…",
+      "lien": "https://www.scmp.com/news/china/science/article/3378431/artur-ekert-ai-encryption-and-why-quantum-computers-are-so-hard-build",
+      "pubDate": "2026-12-20T22:00:18.000Z"
+    },
+    {
+      "id": "monde-fuel leak halts launch countdown-1",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "SCMP World",
+      "perspective": "Asie / International",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Fuel leak halts launch countdown for SpaceX’s supersized Starship",
+      "resume": "A fuel leak foiled SpaceX’s attempt to launch its Starship rocket on Sunday afternoon. The world’s biggest and most powerful rocket was almost half-fuelled when leaking ground equipment at the Texas base automatically halted the countdown.…",
+      "lien": "https://www.scmp.com/news/world/united-states-canada/article/3378780/fuel-leak-halts-launch-countdown-spacexs-supersized-starship",
+      "pubDate": "2026-12-20T21:54:25.000Z"
+    },
+    {
+      "id": "declarations-diplomat slams attempts to deny -2",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Diplomat slams attempts to deny authenticity of Macron-Burnham conversation as ‘nonsense’",
+      "resume": "The main problem lies in the substance of the conversation, not the form, given that both leaders had also discussed escalation publicly, Foreign Ministry Spokeswoman Maria Zakharova said",
+      "lien": "https://tass.com/politics/2238555",
+      "pubDate": "2026-12-20T21:44:49.000Z"
+    },
+    {
+      "id": "monde-2026 has exposed america as a gi-2",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "SCMP World",
@@ -32,6 +172,34 @@
       "pubDate": "2026-12-20T21:23:38.000Z"
     },
     {
+      "id": "monde-marie cecile zinsou quand les ar-1",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "France 24",
+      "perspective": "France / Int.",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Marie-Cécile Zinsou : quand les arbres d'Afrique nous racontent le monde",
+      "resume": "Et si les arbres pouvaient nous raconter l'histoire du monde ? C'est dans un jardin à Ouidah, au Bénin, que Marie-Cécile Zinsou, fondatrice de la Fondation Zinsou et figure majeure de l'art contemporain africain, a puisé l'inspiration de…",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261220-marie-c%C3%A9cile-zinsou-quand-les-arbres-d-afrique-nous-racontent-le-monde",
+      "pubDate": "2026-12-20T21:22:42.000Z"
+    },
+    {
+      "id": "monde-karim emile bitar le hezbollah e-2",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "France 24",
+      "perspective": "France / Int.",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Karim Emile Bitar : \"le Hezbollah est d'autant plus défiant envers l'Etat qu'il est affaibli\"",
+      "resume": "Démonstration de force ce dimanche du Hezbollah à Beyrouth, 200 000 partisans rassemblés près du siège du gouvernement. Depuis 3 semaines, le mouvement chiite conteste la volonté gouvernementale de le désarmer, et refuse toute…",
+      "lien": "https://www.france24.com/fr/%C3%A9missions/au-c%C5%93ur-de-l-info-l-invit%C3%A9/20261220-karim-emile-bitar-le-hezbollah-est-d-autant-plus-d%C3%A9fiant-envers-l-etat-qu-il-est-affaibli",
+      "pubDate": "2026-12-20T21:18:12.000Z"
+    },
+    {
       "id": "monde-what will the end of the un miss-0",
       "topicKey": "monde",
       "topicLabel": "Monde",
@@ -46,7 +214,7 @@
       "pubDate": "2026-12-20T21:16:55.000Z"
     },
     {
-      "id": "monde-explosion en serbie xa0 la piste-2",
+      "id": "monde-explosion en serbie xa0 la piste-3",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France Info Monde",
@@ -102,7 +270,7 @@
       "pubDate": "2026-12-20T20:59:48.000Z"
     },
     {
-      "id": "declarations-eisenkot s team discovers empty -0",
+      "id": "declarations-eisenkot s team discovers empty -3",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -144,7 +312,7 @@
       "pubDate": "2026-12-20T20:40:02.000Z"
     },
     {
-      "id": "monde-russia kills 4 in ukraine as kyi-1",
+      "id": "monde-russia kills 4 in ukraine as kyi-3",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "SCMP World",
@@ -158,7 +326,7 @@
       "pubDate": "2026-12-20T20:36:16.000Z"
     },
     {
-      "id": "declarations-russian diplomat accuses osce of-1",
+      "id": "declarations-russian diplomat accuses osce of-4",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -172,7 +340,7 @@
       "pubDate": "2026-12-20T20:33:19.000Z"
     },
     {
-      "id": "declarations-azerbaijani iranian presidents c-2",
+      "id": "declarations-azerbaijani iranian presidents c-5",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -200,7 +368,7 @@
       "pubDate": "2026-12-20T20:19:08.000Z"
     },
     {
-      "id": "monde-il faut beaucoup de courage pour-1",
+      "id": "monde-il faut beaucoup de courage pour-2",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France Info Monde",
@@ -242,20 +410,6 @@
       "pubDate": "2026-12-20T20:05:13.000Z"
     },
     {
-      "id": "declarations-le pen says will not provide kie-3",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Le Pen says will not provide Kiev with additional financing if elected president",
-      "resume": "The National Rally’s presidential candidate added that, in her view, France is on the verge of default",
-      "lien": "https://tass.com/world/2238547",
-      "pubDate": "2026-12-20T20:02:43.000Z"
-    },
-    {
       "id": "monde-us senate fails to pass defence -4",
       "topicKey": "monde",
       "topicLabel": "Monde",
@@ -270,7 +424,7 @@
       "pubDate": "2026-12-20T20:01:23.000Z"
     },
     {
-      "id": "monde-sud liban le dernier no xeb l de-0",
+      "id": "monde-sud liban le dernier no xeb l de-1",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France Info Monde",
@@ -282,20 +436,6 @@
       "resume": "Les Casques bleus partent du Sud-Liban &#xE0; la fin de l&#x2019;ann&#xE9;e, apr&#xE8;s 47 ans dans la r&#xE9;gion, laissant les habitants du village de Marjayoun dans l&#x2019;incertitude. &#xC0; l&#x2019;occasion, les soldats…",
       "lien": "https://www.franceinfo.fr/monde/proche-orient/liban/sud-liban-le-dernier-noel-des-casques-bleus_8335632.html#xtor=RSS-3-%5Bmonde%5D",
       "pubDate": "2026-12-20T20:00:01.000Z"
-    },
-    {
-      "id": "declarations-ukrainian troops stage massive d-4",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Ukrainian troops stage massive drone attack on Valuiki in Belgorod Region",
-      "resume": "As a result of the drone attack, the building of a commercial facility was partially destroyed",
-      "lien": "https://tass.com/defense/2238533",
-      "pubDate": "2026-12-20T19:55:45.000Z"
     },
     {
       "id": "economie-il a commenc xe9 xe0 attaquer av-2",
@@ -312,21 +452,7 @@
       "pubDate": "2026-12-20T19:47:41.000Z"
     },
     {
-      "id": "declarations-lula da silva slams g20 summit p-5",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Lula da Silva slams G20 summit participants for flattering Trump",
-      "resume": "He emphasized that he dislikes sycophancy and prefers to build relationships on an equal footing and without hypocrisy",
-      "lien": "https://tass.com/world/2238545",
-      "pubDate": "2026-12-20T19:47:20.000Z"
-    },
-    {
-      "id": "monde-french police detain 2 teenagers-2",
+      "id": "monde-french police detain 2 teenagers-4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "SCMP World",
@@ -382,7 +508,7 @@
       "pubDate": "2026-12-20T18:52:34.000Z"
     },
     {
-      "id": "monde-la menace russe est r xe9 elle a-3",
+      "id": "monde-la menace russe est r xe9 elle a-4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France Info Monde",
@@ -396,7 +522,7 @@
       "pubDate": "2026-12-20T18:52:34.000Z"
     },
     {
-      "id": "culture-l xe9 crivain pierre lemaitre ap-0",
+      "id": "culture-l xe9 crivain pierre lemaitre ap-1",
       "topicKey": "culture",
       "topicLabel": "Culture",
       "source": "France Info Culture",
@@ -410,21 +536,7 @@
       "pubDate": "2026-12-20T18:42:19.000Z"
     },
     {
-      "id": "declarations-trump claims us report on electi-4",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "Google News · Dirigeants",
-      "perspective": "Interviews & propos",
-      "kind": "aggregator",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Trump claims US report on election fraud and foreign interference submitted - The Guardian",
-      "resume": "Trump claims US report on election fraud and foreign interference submitted &nbsp;&nbsp; The Guardian",
-      "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNbEZXQmdXTW43R1FrbG9VTlBHejlsZU9maldBS1F3alhRM0ItdVRQSEVWV19TbGYwbUxtY08ycjRheEZKeG5NakdTSkdrNHA3cnVyUTBudldkUFR1bkdJZ0RtMHdVcXZaQ2duTE1xM1FsVXppTlF5MHBRNkFINVJINzd4ZEI2WXlRUUstei0yd2llZw?oc=5",
-      "pubDate": "2026-12-20T18:41:00.000Z"
-    },
-    {
-      "id": "monde-handball l equipe de france femi-1",
+      "id": "monde-handball l equipe de france femi-4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France 24",
@@ -438,7 +550,7 @@
       "pubDate": "2026-12-20T18:40:32.000Z"
     },
     {
-      "id": "monde-uk pm burnham says briefings aga-3",
+      "id": "monde-uk pm burnham says briefings aga-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "SCMP World",
@@ -452,7 +564,7 @@
       "pubDate": "2026-12-20T18:23:43.000Z"
     },
     {
-      "id": "monde-emmanuel macron est attendu lund-2",
+      "id": "monde-emmanuel macron est attendu lund-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France 24",
@@ -494,21 +606,7 @@
       "pubDate": "2026-12-20T17:57:08.000Z"
     },
     {
-      "id": "monde-soudan des dizaines de morts don-3",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "France 24",
-      "perspective": "France / Int.",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Soudan : des dizaines de morts, dont enfants tués en plein match de football dans un camp",
-      "resume": "Des dizaines de personnes sont mortes dans un camp de déplacés du Darfour, au Soudan, selon l'ONU. Parmi les victimes, plusieurs enfants qui jouaient au football sur un terrain de Nyala, ont été visés samedi soir par des drones qui ont…",
-      "lien": "https://www.france24.com/fr/afrique/20261220-soudan-des-dizaines-de-morts-dont-enfants-tu%C3%A9s-en-plein-match-de-football-dans-un-camp-d%C3%A9plac%C3%A9es",
-      "pubDate": "2026-12-20T17:56:50.000Z"
-    },
-    {
-      "id": "monde-un homme port xe9 disparu en esp-4",
+      "id": "monde-un homme port xe9 disparu en esp-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France Info Monde",
@@ -536,7 +634,7 @@
       "pubDate": "2026-12-20T17:50:02.000Z"
     },
     {
-      "id": "tech-us senate passes chip export res-0",
+      "id": "tech-us senate passes bills restricti-0",
       "topicKey": "tech",
       "topicLabel": "Tech & sciences",
       "source": "SCMP Tech",
@@ -544,8 +642,8 @@
       "kind": "independent",
       "lang": "en-US",
       "isDeclaration": false,
-      "titre": "US Senate passes chip export restrictions in wake of Nvidia scandal",
-      "resume": "US senators on Sunday passed three bills aimed at tightening controls on chip exports in the wake of the Nvidia scandal, risking retaliation from China and a fresh flare-up in trade tensions between the two powers. The legislation has also…",
+      "titre": "US Senate passes bills restricting AI chip exports amid concerns about Nvidia, China",
+      "resume": "The US Senate on Sunday passed three bills aimed at tightening control over chip exports to China in the wake of the brewing Nvidia scandal, risking a backlash from Beijing and renewed conflict over rare earth and other pressure points…",
       "lien": "https://www.scmp.com/news/world/united-states-canada/article/3378776/us-senate-passes-chip-export-restrictions-wake-nvidia-scandal",
       "pubDate": "2026-12-20T17:31:13.000Z"
     },
@@ -592,21 +690,7 @@
       "pubDate": "2026-12-20T17:25:34.000Z"
     },
     {
-      "id": "monde-quatre b xe9 b xe9 s sont morts -5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "France Info Monde",
-      "perspective": "France / UE",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Quatre b&#xE9;b&#xE9;s sont morts de froid &#xE0; Gaza depuis novembre, selon le minist&#xE8;re de la Sant&#xE9; palestinien",
-      "resume": "Une fillette de 38 jours est morte dimanche dans un h&#xF4;pital de l'enclave palestinienne, selon le porte-parole du minist&#xE8;re de la Sant&#xE9;, plac&#xE9; sous l'autorit&#xE9; du Hamas.",
-      "lien": "https://www.franceinfo.fr/monde/palestine/gaza/quatre-bebes-sont-morts-de-froid-a-gaza-depuis-novembre-selon-le-ministere-de-la-sante-palestinien_8337738.html#xtor=RSS-3-%5Bmonde%5D",
-      "pubDate": "2026-12-20T17:16:30.000Z"
-    },
-    {
-      "id": "culture-christophe willem face xe0 la fr-1",
+      "id": "culture-christophe willem face xe0 la fr-2",
       "topicKey": "culture",
       "topicLabel": "Culture",
       "source": "France Info Culture",
@@ -620,7 +704,7 @@
       "pubDate": "2026-12-20T17:00:03.000Z"
     },
     {
-      "id": "culture-mix tape le conte de no xeb l pa-2",
+      "id": "culture-mix tape le conte de no xeb l pa-3",
       "topicKey": "culture",
       "topicLabel": "Culture",
       "source": "France Info Culture",
@@ -674,34 +758,6 @@
       "resume": "Au 1er janvier, les jeunes Britanniques qui auront 18 ans en 2027 ne pourront plus acheter des cigarettes. Au Royaume-Uni, l’âge légal pour se procurer du tabac va désormais augmenter d’un an chaque année, explique “Bloomberg”. Une…",
       "lien": "https://www.courrierinternational.com/article/societe-au-royaume-uni-l-interdiction-de-fumer-pour-les-personnes-nees-apres-2008-va-entrer-en-vigueur_296739",
       "pubDate": "2026-12-20T16:45:10.000Z"
-    },
-    {
-      "id": "monde-d ou viennent les marches de noe-4",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "France 24",
-      "perspective": "France / Int.",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "D'où viennent les marchés de Noël ?",
-      "resume": "Depuis près de 600 ans, tous les mois de décembre, les marchés de Noël envahissent les rues de nos villes européennes. Mais connaissez-vous l'origine de ces témoins de l'Histoire et de la fin d'année ?",
-      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261220-d-o%C3%B9-viennent-march%C3%A9s-de-no%C3%ABl-histoire-culture-prime",
-      "pubDate": "2026-12-20T16:39:22.000Z"
-    },
-    {
-      "id": "monde-rd congo pres de 7 000 morts d e-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "France 24",
-      "perspective": "France / Int.",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "RD Congo : près de 7 000 morts d’Ebola, le patron de l’OMS sur place",
-      "resume": "La République démocratique du Congo reste confrontée à une grave épidémie d’Ebola. En six mois, plus de 13 500 cas ont été recensés et près de 6 800 personnes sont mortes. Le directeur général de l’OMS s’est rendu dimanche dans l’est du…",
-      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261220-rd-congo-pr%C3%A8s-de-7-000-morts-d-ebola-le-patron-de-l-oms-sur-place",
-      "pubDate": "2026-12-20T16:34:26.000Z"
     },
     {
       "id": "culture-coyote vs acme sur paramount le -0",
@@ -786,20 +842,6 @@
       "resume": "[The content of this article has been produced by our advertising partner.] The Chinese University of Hong Kong’s (CUHK) Co-operative Education Programme, Co-op@CUHK, has won the Silver Award in the Nurturing Employability category at the…",
       "lien": "https://www.scmp.com/presented/business/topics/co-opcuhk-wins-qs-silver-award/article/3378445/co-opcuhk-wins-silver-award-nurturing-employability-qs-reimagine-education-awards-2026",
       "pubDate": "2026-12-20T16:00:11.000Z"
-    },
-    {
-      "id": "monde-fresh strikes on putin s crimean-1",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "BBC World",
-      "perspective": "UK / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
-      "resume": "Services across the bridge have been suspended as officials inspect the structure for damage.",
-      "lien": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
-      "pubDate": "2026-12-20T15:50:30.000Z"
     },
     {
       "id": "monde-pourquoi inde navarrette est la -3",
@@ -1026,7 +1068,7 @@
       "pubDate": "2026-12-20T14:00:10.000Z"
     },
     {
-      "id": "chine_asie-suspected chinese spy satellite -0",
+      "id": "chine_asie-suspected chinese spy satellite -1",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP China",
@@ -1054,7 +1096,7 @@
       "pubDate": "2026-12-20T14:00:07.000Z"
     },
     {
-      "id": "culture-marc lazar xa0 xc9 coutez vous l-3",
+      "id": "culture-marc lazar xa0 xc9 coutez vous l-4",
       "topicKey": "culture",
       "topicLabel": "Culture",
       "source": "France Info Culture",
@@ -1066,6 +1108,20 @@
       "resume": "\"Repas de Famille\" est une BD qui traduit la polarisation politique qui traverse les g&#xE9;n&#xE9;rations. Pourquoi n'arrive-t-on plus &#xE0; se parler&#xA0;? Comment &#xE9;viter trop de d&#xE9;cibels autour de la dinde de…",
       "lien": "https://www.franceinfo.fr/replay-radio/l-invite-culture/marc-lazar-ecoutez-vous-les-uns-les-autres_8294270.html#xtor=RSS-3-%5Bculture%5D",
       "pubDate": "2026-12-20T14:00:01.000Z"
+    },
+    {
+      "id": "declarations-foiled attack targeted political-5",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "Google News · Dirigeants",
+      "perspective": "Interviews & propos",
+      "kind": "aggregator",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Foiled attack targeted political figures and media outlets, French interior minister Nuñez says - France 24",
+      "resume": "Foiled attack targeted political figures and media outlets, French interior minister Nuñez says &nbsp;&nbsp; France 24",
+      "lien": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOLTU0VXdMakhHMTFyUk5Hckt6bE9yZEtYWTd3bzhnYlFhblptVHZpOERvRHZnbklLejNFS25zbEVJTWpjYVpUZWQ5aXRWUzRlblZvRUt1VkVDS1ZGRWJoTm96eHRwLXY0TFI2WE9FQkYyazduWnNfUUdsS2ZOTmQtLXFZbTN1Q1RVZmxXM3gzM2wxSGxySlBJZXRlRWJNMUd1MHpnMHh4bElmb0tudTRpSjcxRE5sMHc4T1JYNmRfWTBMTWJueE14YVF4ZFljZl8zVHc3cXpmazhJYWJPemxj?oc=5",
+      "pubDate": "2026-12-20T13:32:18.000Z"
     },
     {
       "id": "culture-c est une pochette surprise le c-3",
@@ -1082,7 +1138,7 @@
       "pubDate": "2026-12-20T13:30:08.000Z"
     },
     {
-      "id": "culture-il fallait choisir entre les deu-4",
+      "id": "culture-il fallait choisir entre les deu-5",
       "topicKey": "culture",
       "topicLabel": "Culture",
       "source": "France Info Culture",
@@ -1108,20 +1164,6 @@
       "resume": "Its government releases documents dating back to the 16th Century it says support the historic claim.",
       "lien": "https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo?at_medium=RSS&at_campaign=rss",
       "pubDate": "2026-12-20T13:11:23.000Z"
-    },
-    {
-      "id": "culture-genevi xe8 ve bujold la l xe9 ge-5",
-      "topicKey": "culture",
-      "topicLabel": "Culture",
-      "source": "France Info Culture",
-      "perspective": "France / UE",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Genevi&#xE8;ve Bujold, la l&#xE9;gende du cin&#xE9;ma canadien r&#xE9;v&#xE9;l&#xE9;e par \"La Guerre est finie\" et \"Anne des mille jours\", est morte &#xE0; 84 ans",
-      "resume": "La filmographie de l'actrice t&#xE9;moigne de la libert&#xE9; et de l'exigence d'une artiste qui a collabor&#xE9; avec les plus talentueux de ses pairs. Sa carri&#xE8;re avait pris son envol en France.",
-      "lien": "https://www.franceinfo.fr/culture/cinema/genevieve-bujold-la-legende-du-cinema-canadien-revelee-par-la-guerre-est-finie-et-anne-des-mille-jours-est-morte-a-84-ans_8336922.html#xtor=RSS-3-%5Bculture%5D",
-      "pubDate": "2026-12-20T13:11:05.000Z"
     },
     {
       "id": "economie-manifestations du 19 decembre po-4",
@@ -1150,20 +1192,6 @@
       "resume": "As DEA moves to restrict access to certain psychedelics, researchers say they might help treat serious conditions A proposed federal ban on five lesser-known psychedelics could hamper efforts to develop new psychiatric treatments and…",
       "lien": "https://www.theguardian.com/us-news/2026/dec/21/dea-psychedelics-schedule-i-medical-research",
       "pubDate": "2026-12-20T13:00:08.000Z"
-    },
-    {
-      "id": "monde-one killed after hezbollah stage-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "SCMP World",
-      "perspective": "Asie / International",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "One killed after Hezbollah stages largest anti-government rally yet in Lebanon",
-      "resume": "One person was killed and several others wounded in unidentified gunfire in the Lebanese capital on Sunday, soon after a major anti-government rally organised by armed group Hezbollah began breaking up, health ministry officials said. The…",
-      "lien": "https://www.scmp.com/news/world/middle-east/article/3378770/hezbollah-rallies-opposition-lebanese-plans-disarmament",
-      "pubDate": "2026-12-20T12:44:28.000Z"
     },
     {
       "id": "tech-what drove 2026 s extraordinary -0",
@@ -1404,7 +1432,7 @@
       "pubDate": "2026-12-20T10:12:37.000Z"
     },
     {
-      "id": "chine_asie-why african traders are pushing -1",
+      "id": "chine_asie-why african traders are pushing -2",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP China",
@@ -1654,34 +1682,6 @@
       "resume": "Investors from Southeast Asia are actively scouting Hong Kong property deals due to the city’s stabilising home prices and commercial asset conversions, according to executives at the local arm of Singapore-based private real estate…",
       "lien": "https://www.scmp.com/business/money/article/3378673/southeast-asian-investors-looking-cash-hong-kong-property-realvantage",
       "pubDate": "2026-12-20T06:00:12.000Z"
-    },
-    {
-      "id": "chine_asie-china widens science corruption -2",
-      "topicKey": "chine_asie",
-      "topicLabel": "Chine & Asie",
-      "source": "SCMP China",
-      "perspective": "Chine / Hong Kong",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "China widens science corruption net to civilian researchers. So who is next?",
-      "resume": "A flurry of corruption investigations targeting key funding gatekeepers at China’s science ministry and national research fund points to deeper fallout across China’s top scientific ranks, as the historic crackdown expands from defence…",
-      "lien": "https://www.scmp.com/news/china/politics/article/3378441/china-widens-science-corruption-net-civilian-researchers-so-who-next",
-      "pubDate": "2026-12-20T06:00:10.000Z"
-    },
-    {
-      "id": "chine_asie-malaysia calms cyberattack fears-4",
-      "topicKey": "chine_asie",
-      "topicLabel": "Chine & Asie",
-      "source": "SCMP Asia",
-      "perspective": "Asie-Pacifique",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Malaysia calms cyberattack fears, says no bank savings stolen",
-      "resume": "Malaysians’ bank accounts are safe and no cyber intrusion has led to savings being stolen, according to Communications Minister Fahmi Fadzil amid social media talk of attacks on banks. Fahmi said the National Cyber Security Agency (Nacsa)…",
-      "lien": "https://www.scmp.com/news/asia/southeast-asia/article/3378742/malaysia-calms-cyberattack-fears-says-no-bank-savings-stolen",
-      "pubDate": "2026-12-20T05:57:19.000Z"
     }
   ]
 }
