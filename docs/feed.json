@@ -1,8 +1,288 @@
 {
-  "generatedAt": "2026-12-20T11:25:20.023Z",
+  "generatedAt": "2026-12-20T12:36:45.061Z",
   "count": 120,
-  "sourcesCount": 34,
+  "sourcesCount": 33,
   "items": [
+    {
+      "id": "declarations-one person killed four others in-0",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "One person killed, four others injured in Ukrainian attacks on LPR",
+      "resume": "Head of the Republic Leonid Pasechnik reported it on his Telegram channel",
+      "lien": "https://tass.com/emergencies/2238483",
+      "pubDate": "2026-12-20T12:13:01.000Z"
+    },
+    {
+      "id": "monde-how severe is iran s energy cris-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "How severe is Iran’s energy crisis as winter sets in?",
+      "resume": "Iran&#039;s president calls to conserve energy as parts of country faced subzero temperature over the weekend.",
+      "lien": "https://www.aljazeera.com/news/2026/12/20/how-severe-is-irans-energy-crisis-as-winter-sets-in?traffic_source=rss",
+      "pubDate": "2026-12-20T12:08:06.000Z"
+    },
+    {
+      "id": "tech-what drove 2026 s extraordinary -0",
+      "topicKey": "tech",
+      "topicLabel": "Tech & sciences",
+      "source": "Ars Technica",
+      "perspective": "US / Tech",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer.",
+      "resume": "Average global surface air temperature for an entire month was more than 2° Celsius.",
+      "lien": "https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer/",
+      "pubDate": "2026-12-20T12:05:36.000Z"
+    },
+    {
+      "id": "monde-plus de 120 migrants d xe9 couve-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "France Info Monde",
+      "perspective": "France / UE",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Plus de 120 migrants d&#xE9;couverts sur une &#xEE;le inhabit&#xE9;e de Tha&#xEF;lande, une enqu&#xEA;te ouverte pour traite d'&#xEA;tres humains",
+      "resume": "Aucun trafiquant pr&#xE9;sum&#xE9; ni aucun captif n'a &#xE9;t&#xE9; trouv&#xE9; pour l'heure, a ajout&#xE9; la police.",
+      "lien": "https://www.franceinfo.fr/monde/asie/plus-de-120-migrants-decouverts-sur-une-ile-inhabitee-de-thailande-une-enquete-ouverte-pour-traite-d-etres-humains_8337447.html#xtor=RSS-3-%5Bmonde%5D",
+      "pubDate": "2026-12-20T12:02:39.000Z"
+    },
+    {
+      "id": "environnement-the world s most colossal trees -0",
+      "topicKey": "environnement",
+      "topicLabel": "Environnement",
+      "source": "The Guardian Env.",
+      "perspective": "UK / Monde",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "The world’s most colossal trees have survived it all. Now they face an unprecedented foe",
+      "resume": "Can the giant sequoias prevail in an era of megafires? Giant sequoias are the largest trees in the world by volume. From small cones, they sprout to reach astonishing heights – with some soaring taller than the Statue of Liberty. Humans…",
+      "lien": "https://www.theguardian.com/us-news/ng-interactive/2026/dec/20/giant-sequoia-tree-megafires",
+      "pubDate": "2026-12-20T12:00:11.000Z"
+    },
+    {
+      "id": "sante-proposed changes to how personal-0",
+      "topicKey": "sante",
+      "topicLabel": "Santé",
+      "source": "The Guardian Health",
+      "perspective": "UK / Santé",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Proposed changes to how personality disorders are classified could change treatment options",
+      "resume": "Existing treatments for personality disorders primarily draw from research on borderline personality disorder Experts disagree on whether the proposed “dimensional model” of personality disorder diagnosis goes far enough in addressing…",
+      "lien": "https://www.theguardian.com/us-news/2026/dec/20/personality-disorders-dsm-changes-treatment",
+      "pubDate": "2026-12-20T12:00:09.000Z"
+    },
+    {
+      "id": "economie-ev owners on how ditching petrol-1",
+      "topicKey": "economie",
+      "topicLabel": "Économie",
+      "source": "The Guardian Business",
+      "perspective": "UK / Monde",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "EV owners on how ditching petrol has improved their finances: ‘It’s a huge saving’",
+      "resume": "Drivers say lower charging prices have eased cost of living pressure, but the UK government may still slash ZEV target “We don’t pay road tax, we don’t pay certain congestion charges and we also got the electric vehicle grant which took…",
+      "lien": "https://www.theguardian.com/environment/2026/dec/20/ev-electric-cars-ditching-petrol-improved-finances-save-money",
+      "pubDate": "2026-12-20T12:00:08.000Z"
+    },
+    {
+      "id": "economie-how long can organisations keep -2",
+      "topicKey": "economie",
+      "topicLabel": "Économie",
+      "source": "The Guardian Business",
+      "perspective": "UK / Monde",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "How long can organisations keep your data, and should you be concerned?",
+      "resume": "You may have stopped buying from a retailer or closed an account, but your data could still be held for many years Customers of everything from toilet roll brands to football clubs have been caught up in data hacks in recent weeks. Many…",
+      "lien": "https://www.theguardian.com/technology/2026/dec/20/how-long-can-organisations-keep-my-data-and-should-i-be-concerned",
+      "pubDate": "2026-12-20T12:00:05.000Z"
+    },
+    {
+      "id": "declarations-ukrainian forces attack lpr ener-1",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Ukrainian forces attack LPR energy infrastructure again, around 40,000 without power",
+      "resume": "The risk of further strikes remains, Head of the Republic Leonid Pasechnik reported",
+      "lien": "https://tass.com/emergencies/2238481",
+      "pubDate": "2026-12-20T11:59:19.000Z"
+    },
+    {
+      "id": "tech-openai claims to have solved ano-0",
+      "topicKey": "tech",
+      "topicLabel": "Tech & sciences",
+      "source": "The Verge",
+      "perspective": "US / Tech",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+      "resume": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI…",
+      "lien": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+      "pubDate": "2026-12-20T11:59:15.000Z"
+    },
+    {
+      "id": "sante-my brother needed a transplant i-1",
+      "topicKey": "sante",
+      "topicLabel": "Santé",
+      "source": "The Guardian Health",
+      "perspective": "UK / Santé",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "My brother needed a transplant. I had the ‘Rolls Royce of kidneys’ to donate. Would we get the happy ending we wanted?",
+      "resume": "After our double operation, I barely entertained the possibility that something might go wrong On a grey Sunday morning in Paris in November 2021, my brother Matthew called me with an update on his chronic kidney illness. His condition had…",
+      "lien": "https://www.theguardian.com/lifeandstyle/2026/dec/20/my-brother-needed-kidney-transplant-i-donated",
+      "pubDate": "2026-12-20T11:59:04.000Z"
+    },
+    {
+      "id": "monde-a tel aviv une manifestation des-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Courrier Int.",
+      "perspective": "Presse internationale",
+      "kind": "independent",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "À Tel-Aviv, une manifestation des partisans de Nétanyahou tourne à l’émeute",
+      "resume": "Samedi dans la soirée, des heurts violents ont opposé manifestants et policiers à Tel-Aviv lors d’un rassemblement contre le gouvernement Eisenkot organisé à l’initiative de l’ex-Premier ministre Benyamin Nétanyahou. Des slogans racistes…",
+      "lien": "https://www.courrierinternational.com/article/israel-a-tel-aviv-une-manifestation-des-partisans-de-netanyahou-tourne-a-l-emeute_296706",
+      "pubDate": "2026-12-20T11:53:00.000Z"
+    },
+    {
+      "id": "declarations-houthis launch drone attack on g-2",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Houthis launch drone attack on gas company in Saudi city of Jeddah",
+      "resume": "The competent authorities are working at the scene",
+      "lien": "https://tass.com/world/2238479",
+      "pubDate": "2026-12-20T11:43:49.000Z"
+    },
+    {
+      "id": "declarations-russia views canada as neighbor -3",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Russia views Canada as neighbor, not independent military adversary — envoy",
+      "resume": "According to Oleg Stepanov, \"Ottawa continues to regard Russia as one of the key areas of focus in its military and foreign policy strategy, including within the framework of cooperation with the United States\"",
+      "lien": "https://tass.com/politics/2238477",
+      "pubDate": "2026-12-20T11:42:56.000Z"
+    },
+    {
+      "id": "monde-colere sociale en france une mob-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "France 24",
+      "perspective": "France / Int.",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Colère sociale en France : une mobilisation moins forte qu’attendu",
+      "resume": "La mobilisation contre la vie chère a rassemblé 73 000 personnes samedi en France selon le ministère de l’Intérieur, contre 100 000 d’après les organisateurs. Une participation inférieure aux attentes, alors qu’un important dispositif…",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261220-col%C3%A8re-sociale-en-france-une-mobilisation-moins-forte-qu-attendu",
+      "pubDate": "2026-12-20T11:41:30.000Z"
+    },
+    {
+      "id": "declarations-russia canada trade declining to-4",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Russia-Canada trade declining, to fall below $94 mln this year — ambassador",
+      "resume": "Canada ranked 59th among Russia’s foreign trade partners, Oleg Stepanov said",
+      "lien": "https://tass.com/economy/2238475",
+      "pubDate": "2026-12-20T11:40:32.000Z"
+    },
+    {
+      "id": "monde-jordan executes three men over d-2",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "BBC World",
+      "perspective": "UK / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Jordan executes three men over deadly church shooting",
+      "resume": "They were executed alongside six others in what is the country's biggest mass execution in nearly a decade.",
+      "lien": "https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&at_campaign=rss",
+      "pubDate": "2026-12-20T11:32:25.000Z"
+    },
+    {
+      "id": "monde-jordanie l execution de neuf con-5",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "RFI",
+      "perspective": "Francophonie / Monde",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Jordanie: l'exécution de neuf condamnés à mort signe la fin d'un moratoire de neuf ans",
+      "resume": "La Jordanie a exécuté, dimanche 20 décembre, neuf personnes condamnées à mort pour « terrorisme », a annoncé le gouvernement. Il s’agit de la plus importante vague d'exécutions dans le royaume depuis près de dix ans.",
+      "lien": "https://www.rfi.fr/fr/moyen-orient/20261220-jordanie-l-ex%C3%A9cution-de-neuf-condamn%C3%A9s-%C3%A0-mort-signe-la-fin-d-un-moratoire-de-neuf-ans",
+      "pubDate": "2026-12-20T11:31:47.000Z"
+    },
+    {
+      "id": "monde-hezbollah rallies near governmen-1",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Hezbollah rallies near government HQ as Lebanon power struggle intensifies",
+      "resume": "Supporters gather in Riad al-Solh Square before a televised address by Hezbollah Secretary-General Naim Qassem.",
+      "lien": "https://www.aljazeera.com/news/2026/12/20/hezbollah-rallies-near-government-hq-as-lebanon-power-struggle-intensifies?traffic_source=rss",
+      "pubDate": "2026-12-20T11:22:57.000Z"
+    },
+    {
+      "id": "monde-weakened but not finished lebano-2",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Weakened but not finished? Lebanon grapples with Hezbollah’s future",
+      "resume": "Supporters say Hezbollah has filled the state&#039;s void, but critics argue the group has undermined state efforts.",
+      "lien": "https://www.aljazeera.com/news/2026/12/20/weakened-but-not-finished-lebanon-grapples-with-hezbollahs-future?traffic_source=rss",
+      "pubDate": "2026-12-20T11:22:43.000Z"
+    },
     {
       "id": "chine_asie-migrants found on remote thai is-0",
       "topicKey": "chine_asie",
@@ -32,7 +312,7 @@
       "pubDate": "2026-12-20T11:14:22.000Z"
     },
     {
-      "id": "monde-eisenkot says government will no-0",
+      "id": "monde-israeli pm eisenkot says governm-0",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "BBC World",
@@ -40,7 +320,7 @@
       "kind": "public",
       "lang": "en-US",
       "isDeclaration": false,
-      "titre": "Eisenkot says government 'will not surrender' as Israel protests turn violent",
+      "titre": "Israeli PM Eisenkot says government 'will not surrender' as protests turn violent",
       "resume": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
       "lien": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
       "pubDate": "2026-12-20T11:14:22.000Z"
@@ -60,7 +340,7 @@
       "pubDate": "2026-12-20T11:04:24.000Z"
     },
     {
-      "id": "declarations-43 police officers injured 45 ar-0",
+      "id": "declarations-43 police officers injured 45 ar-5",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -74,7 +354,7 @@
       "pubDate": "2026-12-20T11:02:14.000Z"
     },
     {
-      "id": "monde-le tech neck ou quand nos smartp-0",
+      "id": "monde-le tech neck ou quand nos smartp-1",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Courrier Int.",
@@ -86,20 +366,6 @@
       "resume": "Certains utilisateurs des réseaux sociaux s’inquiètent de voir des rides apparaître dans leur cou. Selon “The Washington Post”, “ces sillons horizontaux sont d’autant plus visibles lorsqu’on utilise excessivement son smartphone”. Parce que…",
       "lien": "https://www.courrierinternational.com/stories/video-le-tech-neck-ou-quand-nos-smartphones-nous-font-mal_242931_1",
       "pubDate": "2026-12-20T11:01:09.000Z"
-    },
-    {
-      "id": "declarations-ukraine loses around 8 5 bln in -1",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Ukraine loses around $8.5 bln in five months of port inactivity",
-      "resume": "Commercial merchant vessels continue to boycott the ports of Odessa, Chernomorsk, and Yuzhny",
-      "lien": "https://tass.com/economy/2238471",
-      "pubDate": "2026-12-20T11:00:31.000Z"
     },
     {
       "id": "tech-a sciences po l eloge de l espri-0",
@@ -130,7 +396,7 @@
       "pubDate": "2026-12-20T11:00:05.000Z"
     },
     {
-      "id": "sante-health experts issue christmas w-0",
+      "id": "sante-health experts issue christmas w-2",
       "topicKey": "sante",
       "topicLabel": "Santé",
       "source": "The Guardian Health",
@@ -144,7 +410,7 @@
       "pubDate": "2026-12-20T11:00:03.000Z"
     },
     {
-      "id": "monde-une manifestation pro n xe9 tany-0",
+      "id": "monde-une manifestation pro n xe9 tany-1",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France Info Monde",
@@ -158,7 +424,7 @@
       "pubDate": "2026-12-20T11:00:02.000Z"
     },
     {
-      "id": "monde-new zealand eye drought breaking-0",
+      "id": "monde-new zealand eye drought breaking-3",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -172,21 +438,7 @@
       "pubDate": "2026-12-20T10:59:25.000Z"
     },
     {
-      "id": "monde-jordan executes three men over d-2",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "BBC World",
-      "perspective": "UK / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Jordan executes three men over deadly church shooting",
-      "resume": "They were executed alongside six others in what is the country's biggest mass execution in nearly a decade.",
-      "lien": "https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&at_campaign=rss",
-      "pubDate": "2026-12-20T10:57:22.000Z"
-    },
-    {
-      "id": "monde-a jakarta noel s affiche comme u-0",
+      "id": "monde-a jakarta noel s affiche comme u-1",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France 24",
@@ -200,7 +452,7 @@
       "pubDate": "2026-12-20T10:54:42.000Z"
     },
     {
-      "id": "monde-au bangladesh huit morts dans de-1",
+      "id": "monde-au bangladesh huit morts dans de-2",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France 24",
@@ -214,7 +466,7 @@
       "pubDate": "2026-12-20T10:53:24.000Z"
     },
     {
-      "id": "monde-en israel une manifestation pro -2",
+      "id": "monde-en israel une manifestation pro -3",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France 24",
@@ -228,7 +480,7 @@
       "pubDate": "2026-12-20T10:50:34.000Z"
     },
     {
-      "id": "monde-neuf personnes ex xe9 cut xe9 es-4",
+      "id": "monde-neuf personnes ex xe9 cut xe9 es-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France Info Monde",
@@ -240,20 +492,6 @@
       "resume": "Cette nouvelle s&#xE9;rie constitue la plus importante vague d'ex&#xE9;cutions en Jordanie depuis mars 2017, date &#xE0; laquelle quinze personnes qualifi&#xE9;es de \"terroristes et criminels\" avaient &#xE9;t&#xE9; ex&#xE9;cut&#xE9;es.",
       "lien": "https://www.franceinfo.fr/monde/moyen-orient/neuf-personnes-executees-en-jordanie-dont-les-auteurs-de-l-attaque-d-une-eglise_8337201.html#xtor=RSS-3-%5Bmonde%5D",
       "pubDate": "2026-12-20T10:49:42.000Z"
-    },
-    {
-      "id": "monde-etats unis j d vance interrompu -5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "RFI",
-      "perspective": "Francophonie / Monde",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "États-Unis: J.D. Vance interrompu et hué lors d'un meeting de Turning Point USA en Arizona",
-      "resume": "Le vice-président américain J.D. Vance a été interrompu et hué samedi lors d'un discours à Phoenix dans l'Arizona, alors qu'il exposait sa vision politique pour le Parti républicain, qui peine à se remettre de sa défaite aux élections de…",
-      "lien": "https://www.rfi.fr/fr/am%C3%A9riques/20261220-%C3%A9tats-unis-j-d-vance-interrompu-et-hu%C3%A9-lors-d-un-meeting-de-turning-point-usa-en-arizona",
-      "pubDate": "2026-12-20T10:49:31.000Z"
     },
     {
       "id": "culture-cinq ouvrages jazz et un coffret-0",
@@ -270,7 +508,7 @@
       "pubDate": "2026-12-20T10:48:01.000Z"
     },
     {
-      "id": "monde-plus de 120 migrants decouverts -3",
+      "id": "monde-plus de 120 migrants decouverts -4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France 24",
@@ -312,7 +550,7 @@
       "pubDate": "2026-12-20T10:41:04.000Z"
     },
     {
-      "id": "monde-pakistan and india summon diplom-1",
+      "id": "monde-pakistan and india summon diplom-4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -326,7 +564,7 @@
       "pubDate": "2026-12-20T10:38:22.000Z"
     },
     {
-      "id": "monde-jd vance booed and heckled at co-2",
+      "id": "monde-jd vance booed and heckled at co-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -340,7 +578,7 @@
       "pubDate": "2026-12-20T10:34:46.000Z"
     },
     {
-      "id": "monde-funerailles de raoni statue en o-4",
+      "id": "monde-funerailles de raoni statue en o-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France 24",
@@ -352,62 +590,6 @@
       "resume": "Les funérailles du dirigeant autochtone amazonien Raoni Metuktire, la statue de Donald Trump en or dévoilée lors du G20 à Miami ou encore le retour au pays des soldats ukrainiens libérés par la Russie : retour en images sur les événements…",
       "lien": "https://www.france24.com/fr/am%C3%A9riques/20261220-fun%C3%A9railles-de-raoni-statue-en-or-de-trump-soldats-ukrainiens-lib%C3%A9r%C3%A9s-la-semaine-en-images",
       "pubDate": "2026-12-20T10:33:19.000Z"
-    },
-    {
-      "id": "monde-vie chere en france la mobilisat-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "France 24",
-      "perspective": "France / Int.",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Vie chère en France, la mobilisation s’essouffle à l’approche de Noël",
-      "resume": "Environ 73 000 personnes ont manifesté hier en France contre la vie chère, mais la mobilisation semble perdre en intensité à l’approche des fêtes. Dans plusieurs centres-villes, les forces de l’ordre restent très présentes, avec des…",
-      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261220-vie-ch%C3%A8re-en-france-la-mobilisation-s-essouffle-%C3%A0-l-approche-de-no%C3%ABl",
-      "pubDate": "2026-12-20T10:32:58.000Z"
-    },
-    {
-      "id": "declarations-ukraine s public debt situation -2",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Ukraine’s public debt situation has passed point of no return",
-      "resume": "Meanwhile, Kiev continues to borrow funds \"because tax revenues are insufficient to cover budget expenditures",
-      "lien": "https://tass.com/economy/2238469",
-      "pubDate": "2026-12-20T10:28:14.000Z"
-    },
-    {
-      "id": "declarations-gas reserves in european storage-3",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Gas reserves in European storage facilities fall below 56%",
-      "resume": "This remains the lowest level for that date since records began in 2011",
-      "lien": "https://tass.com/economy/2238467",
-      "pubDate": "2026-12-20T10:25:37.000Z"
-    },
-    {
-      "id": "declarations-new fragment of oldest manuscrip-4",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "New fragment of oldest manuscript of Book of Revelation discovered in Egypt",
-      "resume": "According to the scholar, this particular fragment dates to between 150 and 250 AD",
-      "lien": "https://tass.com/society/2238465",
-      "pubDate": "2026-12-20T10:23:58.000Z"
     },
     {
       "id": "declarations-4 dead and dozens injured follow-0",
@@ -424,7 +606,7 @@
       "pubDate": "2026-12-20T10:21:31.000Z"
     },
     {
-      "id": "monde-reportage en xc9 quateur les hab-1",
+      "id": "monde-reportage en xc9 quateur les hab-2",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France Info Monde",
@@ -438,7 +620,7 @@
       "pubDate": "2026-12-20T10:20:01.000Z"
     },
     {
-      "id": "monde-en direct au liban le hezbollah -0",
+      "id": "monde-en direct au liban pres de 15000-0",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "RFI",
@@ -446,38 +628,10 @@
       "kind": "public",
       "lang": "fr-FR",
       "isDeclaration": false,
-      "titre": "EN DIRECT - Au Liban, le Hezbollah appelle ses partisans à manifester dans tout le pays",
+      "titre": "EN DIRECT - Au Liban, près de 15000 personnes réunies à Beyrouth à l'appel du Hezbollah",
       "resume": "Le Hezbollah maintient la pression au Liban, vingt jours après le début d'un mouvement de contestation contre une décision du gouvernement de déférer devant la Cour de justice une saisie d'explosifs destinés au mouvement pro-iranien. Ce…",
       "lien": "https://www.rfi.fr/fr/moyen-orient/20261220-en-direct-au-liban-le-hezbollah-appelle-ses-partisans-%C3%A0-manifester-dans-tout-le-pays",
       "pubDate": "2026-12-20T10:12:37.000Z"
-    },
-    {
-      "id": "monde-huge storm threatening christmas-3",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Huge storm threatening Christmas travel on US East Coast: What to know",
-      "resume": "Severe weather is sweeping across the United States, increasing the risk of travel disruptions over the holiday period.",
-      "lien": "https://www.aljazeera.com/news/2026/12/20/huge-storm-threatening-xmas-travels-in-us-east-coast-what-to-know?traffic_source=rss",
-      "pubDate": "2026-12-20T10:05:09.000Z"
-    },
-    {
-      "id": "monde-war and poverty put pregnant wom-4",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "War and poverty put pregnant women’s lives at risk in Yemen",
-      "resume": "As conflict intensifies and economic challenges persist, many women are unable to access prenatal care.",
-      "lien": "https://www.aljazeera.com/features/2026/12/20/war-and-poverty-put-pregnant-womens-lives-at-risk-in-yemen?traffic_source=rss",
-      "pubDate": "2026-12-20T10:01:03.000Z"
     },
     {
       "id": "chine_asie-why african traders are pushing -0",
@@ -522,7 +676,7 @@
       "pubDate": "2026-12-20T09:59:52.000Z"
     },
     {
-      "id": "monde-interview tout appareil connect -2",
+      "id": "monde-interview tout appareil connect -3",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France Info Monde",
@@ -536,7 +690,7 @@
       "pubDate": "2026-12-20T09:56:00.000Z"
     },
     {
-      "id": "monde-le vice pr xe9 sident am xe9 ric-3",
+      "id": "monde-le vice pr xe9 sident am xe9 ric-4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France Info Monde",
@@ -548,20 +702,6 @@
       "resume": "Le vice-pr&#xE9;sident est pressenti pour &#xEA;tre candidat &#xE0; la pr&#xE9;sidentielle de 2028.",
       "lien": "https://www.franceinfo.fr/monde/usa/le-vice-president-americain-jd-vance-interrompu-et-hue-lors-d-un-discours-en-arizona_8337360.html#xtor=RSS-3-%5Bmonde%5D",
       "pubDate": "2026-12-20T09:44:32.000Z"
-    },
-    {
-      "id": "monde-in sheikh jarrah the palestinian-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "In Sheikh Jarrah, the Palestinians’ uphill battle to stay is never over",
-      "resume": "Five years after a global campaign stalled evictions in East Jerusalem neighbourhood, the state and settlers are back.",
-      "lien": "https://www.aljazeera.com/news/2026/12/20/in-sheikh-jarrah-the-palestinians-uphill-battle-to-stay-is-never-over?traffic_source=rss",
-      "pubDate": "2026-12-20T09:38:58.000Z"
     },
     {
       "id": "economie-iran bans sale of gta 6 over vio-1",
@@ -578,7 +718,7 @@
       "pubDate": "2026-12-20T09:37:08.000Z"
     },
     {
-      "id": "monde-de sydney a dubai a quoi ressemb-1",
+      "id": "monde-de sydney a dubai a quoi ressemb-2",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Courrier Int.",
@@ -704,7 +844,7 @@
       "pubDate": "2026-12-20T08:27:06.000Z"
     },
     {
-      "id": "monde-les tensions entre politiques et-2",
+      "id": "monde-les tensions entre politiques et-3",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Courrier Int.",
@@ -730,20 +870,6 @@
       "resume": "The Dec. 12 blasts at a plant ‌run by Prva Iskra-Namenska Proizvodnja, a state-owned Serbian defense and chemical manufacturing company, killed 14 people and ruined hundreds of homes.",
       "lien": "https://www.themoscowtimes.com/2026/12/20/us-links-russias-gru-military-intelligence-to-serbia-plant-blasts-nyt-reports-a812577",
       "pubDate": "2026-12-20T08:22:32.000Z"
-    },
-    {
-      "id": "monde-andy burnham a un plan r xe9 vol-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "France Info Monde",
-      "perspective": "France / UE",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Andy Burnham a un plan r&#xE9;volutionnaire pour le Royaume-Uni",
-      "resume": "Quel avenir pour la Chambre des lords au Royaume-Uni ? Le Premier ministre britannique Andy Burnham ambitionne une vaste r&#xE9;forme du pays sur dix ans. Parmi ses pistes, une refonte de la Chambre haute du Parlement ou encore revoir les…",
-      "lien": "https://www.franceinfo.fr/replay-jt/franceinfo/21h-minuit/23-heures/andy-burnham-a-un-plan-revolutionnaire-pour-le-royaume-uni_8337291.html#xtor=RSS-3-%5Bmonde%5D",
-      "pubDate": "2026-12-20T08:05:38.000Z"
     },
     {
       "id": "culture-deux livres reviennent sur le de-1",
@@ -844,7 +970,7 @@
       "pubDate": "2026-12-20T08:00:03.000Z"
     },
     {
-      "id": "sante-slide two hands across the face -1",
+      "id": "sante-slide two hands across the face -3",
       "topicKey": "sante",
       "topicLabel": "Santé",
       "source": "The Guardian Health",
@@ -872,7 +998,7 @@
       "pubDate": "2026-12-20T08:00:02.000Z"
     },
     {
-      "id": "monde-l annee en cartoons le regard de-3",
+      "id": "monde-l annee en cartoons le regard de-4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Courrier Int.",
@@ -984,7 +1110,7 @@
       "pubDate": "2026-12-20T07:00:58.000Z"
     },
     {
-      "id": "monde-noel promet d etre anime une sem-4",
+      "id": "monde-noel promet d etre anime une sem-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Courrier Int.",
@@ -1010,20 +1136,6 @@
       "resume": "Bill for decommissioning Cumbria site now forecast to cost £190.7bn with completion put back from 2120 to 2145 The cost of cleaning up the vast Sellafield nuclear waste dump has jumped by £40bn in a single year, and it will take 25 years…",
       "lien": "https://www.theguardian.com/business/2026/dec/20/sellafield-nuclear-waste-dump-cleanup-cost-jumps-40bn-in-a-year",
       "pubDate": "2026-12-20T07:00:02.000Z"
-    },
-    {
-      "id": "declarations-le gouvernement pourrait geler d-1",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "Google News · France/UE",
-      "perspective": "Déclarations FR/UE",
-      "kind": "aggregator",
-      "lang": "fr-FR",
-      "isDeclaration": true,
-      "titre": "Le gouvernement pourrait geler de nouveaux crédits début 2027 si la situation économique se dégrade, affirme le ministre des Comptes publics - franceinfo",
-      "resume": "Le gouvernement pourrait geler de nouveaux crédits début 2027 si la situation économique se dégrade, affirme le ministre des Comptes publics &nbsp;&nbsp; franceinfo",
-      "lien": "https://news.google.com/rss/articles/CBMinwJBVV95cUxNVGdtbFR6YkpUWDA3Qm5YbktqNzRha0dXMGNFbHhISHFhWDdlTzZ0aDlGMjg5VDhFeUdmbkJJU1pkeG1sMndrRUV1ckZ5VHlWeUM3NHloZUJqU2pReXlVOEVhemVpdlUzWlhlTXFZZTMwbWxlcUNxM2RVME9HazZ5OXo1RUFNLTROMno1TThHckl4V2JvZ3hxd0dNRG95LUxfdTA0QXRaYVpGOXQwNFFLZFVfd0dqZ25mWUtsUmd3Q01xUG9QNll5TktwX1kzdExTQWxKMVY4emlEbVA2bVRFVEJza2FLTHptRTZVcnN6VDZCc09aQUJNUTVPNkN2dU1mbFJfUlZrU21TTGh6dklTVmdLQzhLWEF6WElvcGhCUQ?oc=5",
-      "pubDate": "2026-12-20T06:59:55.000Z"
     },
     {
       "id": "monde-australie le ministere de l inte-3",
@@ -1149,7 +1261,7 @@
       "titre": "Les meilleures séries de 2026 selon les critiques du « Monde »",
       "resume": "L’année a été marquée par des productions de haut niveau, qu’il s’agisse de nouvelles saisons à l’efficacité calibrée ou de créations plus auteuristes, qui vont puiser leur souffle du côté du cinéma.",
       "lien": "https://www.lemonde.fr/culture/article/2026/12/20/les-meilleures-series-de-2026-selon-les-critiques-du-monde_6823689_3246.html",
-      "pubDate": "2026-12-20T05:01:02.000Z"
+      "pubDate": "2026-12-20T05:00:43.000Z"
     },
     {
       "id": "tech-chaines tele pour chiens et chat-3",
@@ -1262,20 +1374,6 @@
       "resume": "Sri Lanka’s president is set to appear as guest of honour at India’s Republic Day parade next month, a rare invitation that analysts say reflects Colombo’s growing tilt towards New Delhi and away from Beijing. Anura Kumara Dissanayake is…",
       "lien": "https://www.scmp.com/week-asia/politics/article/3378687/what-rare-parade-invite-reveals-about-india-sri-lanka-ties",
       "pubDate": "2026-12-20T05:00:07.000Z"
-    },
-    {
-      "id": "monde-du rififi chez les bibendum le g-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Courrier Int.",
-      "perspective": "Presse internationale",
-      "kind": "independent",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Du rififi chez les Bibendum : le guide Michelin manquerait-il cruellement d’inspecteurs ?",
-      "resume": "Soupçons de fiches rédigées par IA, restaurants fermés toujours distingués, expansion financée par des offices du tourisme : selon une enquête du « New York Times », la croissance à marche forcée du guide rouge menace sa crédibilité.",
-      "lien": "https://www.courrierinternational.com/article/gastronomie-du-rififi-chez-les-bibendum-le-guide-michelin-manquerait-il-cruellement-d-inspecteurs_296673",
-      "pubDate": "2026-12-20T04:42:25.000Z"
     },
     {
       "id": "monde-vance calls out hecklers as he s-3",
@@ -1460,7 +1558,7 @@
       "pubDate": "2026-12-20T00:40:33.000Z"
     },
     {
-      "id": "tech-the year ai got better and the b-2",
+      "id": "tech-the year ai got better and the b-3",
       "topicKey": "tech",
       "topicLabel": "Tech & sciences",
       "source": "The Verge",
@@ -1572,7 +1670,7 @@
       "pubDate": "2026-12-19T21:49:01.000Z"
     },
     {
-      "id": "tech-review with dune part iii we hav-0",
+      "id": "tech-review with dune part iii we hav-1",
       "topicKey": "tech",
       "topicLabel": "Tech & sciences",
       "source": "Ars Technica",
@@ -1584,104 +1682,6 @@
       "resume": "The vibes are great. Just don't think too hard about the glaring inconsistencies in plot, Paul Atreides's arc",
       "lien": "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/",
       "pubDate": "2026-12-19T21:46:30.000Z"
-    },
-    {
-      "id": "sante-la judokate fran xe7 aise romane-1",
-      "topicKey": "sante",
-      "topicLabel": "Santé",
-      "source": "France Info Santé",
-      "perspective": "France / UE",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "La judokate fran&#xE7;aise Romane Dicko contrainte de passer un test de f&#xE9;minit&#xE9;",
-      "resume": "La judokate fran&#xE7;aise Romane Dicko a expliqu&#xE9;, sur les r&#xE9;seaux sociaux, s'&#xEA;tre soumise &#xE0; un test de f&#xE9;minit&#xE9;, lors d'une rencontre au Tadjikistan, vendredi 18 d&#xE9;cembre. La pratique est d&#xE9;sormais…",
-      "lien": "https://www.franceinfo.fr/sante/biologie-genetique/tests-genetiques/la-judokate-francaise-romane-dicko-contrainte-de-passer-un-test-de-feminite_8336733.html#xtor=RSS-3-%5Bsante%5D",
-      "pubDate": "2026-12-19T21:00:02.000Z"
-    },
-    {
-      "id": "tech-our favorite installer things of-5",
-      "topicKey": "tech",
-      "topicLabel": "Tech & sciences",
-      "source": "The Verge",
-      "perspective": "US / Tech",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Our favorite Installer things of 2026",
-      "resume": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.) This week, I've been…",
-      "lien": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
-      "pubDate": "2026-12-19T18:42:05.000Z"
-    },
-    {
-      "id": "tech-these are our favorite on sale g-0",
-      "topicKey": "tech",
-      "topicLabel": "Tech & sciences",
-      "source": "The Verge",
-      "perspective": "US / Tech",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "These are our favorite on-sale gifts you can still grab ahead of Christmas",
-      "resume": "With Christmas around the corner and Black Friday behind us, you might think you’ve missed your chance to snag a deal on a would-be holiday gift. Fortunately, that’s not the case. Many of our favorite gifts are getting steep discounts…",
-      "lien": "https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026",
-      "pubDate": "2026-12-19T18:00:18.000Z"
-    },
-    {
-      "id": "russie_eurasie-romania accuses russia of attack-0",
-      "topicKey": "russie_eurasie",
-      "topicLabel": "Russie & Eurasie",
-      "source": "BBC Europe",
-      "perspective": "UK / Europe",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
-      "resume": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
-      "lien": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
-      "pubDate": "2026-12-19T17:22:40.000Z"
-    },
-    {
-      "id": "environnement-au chili la justice ordonne l ar-3",
-      "topicKey": "environnement",
-      "topicLabel": "Environnement",
-      "source": "Le Monde Planète",
-      "perspective": "France / UE",
-      "kind": "independent",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Au Chili, la justice ordonne l’arrêt des activités dans l’une des plus grandes mines de cuivre près de Santiago, en raison d’un déversement polluant",
-      "resume": "L’incident, survenu à la mine de cuivre de Los Bronces, à quelque 65 kilomètres à l’est de Santiago, a contraint à arrêter six usines de traitement de l’eau potable en raison d’un excès de manganèse.",
-      "lien": "https://www.lemonde.fr/international/article/2026/12/19/au-chili-la-justice-ordonne-l-arret-des-activites-dans-l-une-des-plus-grandes-mines-de-cuivre-pres-de-santiago-en-raison-d-un-deversement-polluant_6823438_3210.html",
-      "pubDate": "2026-12-19T17:07:52.000Z"
-    },
-    {
-      "id": "economie-everyone is a target now ai enab-1",
-      "topicKey": "economie",
-      "topicLabel": "Économie",
-      "source": "The Guardian Business",
-      "perspective": "UK / Monde",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "‘Everyone is a target now’: AI-enabled hacks leave cybersecurity firms ‘maxed out’",
-      "resume": "Organisations face a ‘very rough year’ due to emergence of AI systems that can direct attacks, industry experts say A wave of AI-enabled hacking attacks is leaving cybersecurity firms “maxed out”, according to professionals, with one…",
-      "lien": "https://www.theguardian.com/technology/2026/dec/19/ai-enabled-hacks-cybersecurity-firms-maxed-out",
-      "pubDate": "2026-12-19T17:00:41.000Z"
-    },
-    {
-      "id": "sante-addiction a l alcool les etudes -0",
-      "topicKey": "sante",
-      "topicLabel": "Santé",
-      "source": "Le Monde Santé",
-      "perspective": "France / UE",
-      "kind": "independent",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Addiction à l’alcool : « Les études menées chez les femmes sont traitées par les revues scientifiques comme des anomalies »",
-      "resume": "La recherche médicale sur l’addiction à l’alcool reproduit des biais sexistes dénonce, dans une tribune au « Monde », l’addictologue Mickael Naassila, qui déplore l’absence de traitements adaptés aux femmes.",
-      "lien": "https://www.lemonde.fr/idees/article/2026/12/19/addiction-a-l-alcool-les-etudes-menees-chez-les-femmes-sont-traitees-par-les-revues-scientifiques-comme-des-anomalies_6823437_3232.html",
-      "pubDate": "2026-12-19T17:00:08.000Z"
     }
   ]
 }
