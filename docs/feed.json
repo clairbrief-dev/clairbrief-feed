@@ -1,24 +1,150 @@
 {
-  "generatedAt": "2026-12-20T17:45:35.967Z",
+  "generatedAt": "2026-12-20T18:40:44.912Z",
   "count": 120,
   "sourcesCount": 30,
   "items": [
     {
-      "id": "declarations-brics doesn t close door to new -0",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
+      "id": "monde-uk pm burnham says briefings aga-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "SCMP World",
+      "perspective": "Asie / International",
+      "kind": "independent",
       "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "BRICS doesn’t close door to new members, but its expansion less topical now — diplomat",
-      "resume": "According to the senior Russian diplomat, there is now a consensus within BRICS that the priority should be to consolidate the strategic partnership",
-      "lien": "https://tass.com/politics/2238503",
-      "pubDate": "2026-12-20T17:44:57.000Z"
+      "isDeclaration": false,
+      "titre": "UK PM Burnham says briefings against King Charles over House of Lords abolition must stop",
+      "resume": "UK Prime Minister Andy Burnham’s office has said that “unauthorised briefings” against King Charles must “stop immediately” amid fallout over plans to abolish the House of Lords. Labour leader Burnham announced on Thursday that he wanted…",
+      "lien": "https://www.scmp.com/news/world/europe/article/3378777/uk-pm-burnham-says-briefings-against-king-charles-over-house-lords-abolition-must-stop",
+      "pubDate": "2026-12-20T18:23:43.000Z"
     },
     {
-      "id": "declarations-nearly 50 ukrainian drone shot d-1",
+      "id": "monde-emmanuel macron est attendu lund-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "France 24",
+      "perspective": "France / Int.",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Emmanuel Macron est attendu lundi au Liban auprès des troupes françaises de la Finul",
+      "resume": "Emmanuel Macron devrait se rendre lundi au Liban auprès des soldats français de la Finul, selon une source proche du dossier. Ce déplacement, qui n'a pas été officiellement confirmé, intervient après l'adoption par l'ONU d'une résolution…",
+      "lien": "https://www.france24.com/fr/moyen-orient/20261220-emmanuel-macron-est-attendu-lundi-au-liban-aupr%C3%A8s-des-troupes-fran%C3%A7aises-de-la-finul-onu-casques-bleus",
+      "pubDate": "2026-12-20T18:17:58.000Z"
+    },
+    {
+      "id": "monde-chile suspends anglo american co-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Chile suspends Anglo American copper mine after toxic river spill",
+      "resume": "Chile ordered Anglo American&#039;s Los Bronces copper mine to suspend its operations after it polluted the Mapocho river.",
+      "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/20/chile-suspends-anglo-american-copper-mine-after-toxic-river-spill?traffic_source=rss",
+      "pubDate": "2026-12-20T18:09:55.000Z"
+    },
+    {
+      "id": "tech-the verge s 2026 holiday gift gu-0",
+      "topicKey": "tech",
+      "topicLabel": "Tech & sciences",
+      "source": "The Verge",
+      "perspective": "US / Tech",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "The Verge’s 2026 holiday gift guide",
+      "resume": "Gift-giving isn't just about grabbing something solid under a determined spending limit. It's an expression of love, a way to show someone how well you really know them. That doesn't mean you have to do it all on your own, though.…",
+      "lien": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026",
+      "pubDate": "2026-12-20T18:00:23.000Z"
+    },
+    {
+      "id": "monde-au bangladesh les forces de secu-5",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "RFI",
+      "perspective": "Francophonie / Monde",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Au Bangladesh, les forces de sécurité déployées face au possible retour de l'ex-Première ministre",
+      "resume": "Ces derniers jours, huit personnes ont été tuées et plus de 50 blessées lors d’affrontements entre la police et les partisans de l’ex-Première ministre. Ces violences ont éclaté après que celle-ci a promis de rentrer, d’ici la fin du mois…",
+      "lien": "https://www.rfi.fr/fr/asie-pacifique/20261220-au-bangladesh-les-forces-de-s%C3%A9curit%C3%A9-d%C3%A9ploy%C3%A9es-face-au-possible-retour-de-l-ex-premi%C3%A8re-ministre",
+      "pubDate": "2026-12-20T17:57:18.000Z"
+    },
+    {
+      "id": "monde-tens of thousands of hezbollah s-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "BBC World",
+      "perspective": "UK / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+      "resume": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
+      "lien": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+      "pubDate": "2026-12-20T17:57:08.000Z"
+    },
+    {
+      "id": "monde-soudan des dizaines de morts don-1",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "France 24",
+      "perspective": "France / Int.",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Soudan : des dizaines de morts, dont enfants tués en plein match de football dans un camp",
+      "resume": "Des dizaines de personnes sont mortes dans un camp de déplacés du Darfour, au Soudan, selon l'ONU. Parmi les victimes, plusieurs enfants qui jouaient au football sur un terrain de Nyala, ont été visés samedi soir par des drones qui ont…",
+      "lien": "https://www.france24.com/fr/afrique/20261220-soudan-des-dizaines-de-morts-dont-enfants-tu%C3%A9s-en-plein-match-de-football-dans-un-camp-d%C3%A9plac%C3%A9es",
+      "pubDate": "2026-12-20T17:56:50.000Z"
+    },
+    {
+      "id": "monde-bipartisan compromise clears us -1",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Bipartisan compromise clears US spy powers renewal, heads to Trump’s desk",
+      "resume": "US Senate approves FISA renewal, extending spy powers amid heated debates over privacy and national security concerns.",
+      "lien": "https://www.aljazeera.com/news/2026/12/20/bipartisan-compromise-clears-us-spy-powers-renewal-heads-to-trumps-desk?traffic_source=rss",
+      "pubDate": "2026-12-20T17:55:17.000Z"
+    },
+    {
+      "id": "monde-un homme port xe9 disparu en esp-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "France Info Monde",
+      "perspective": "France / UE",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Un homme port&#xE9; disparu en Espagne et des perturbations en France apr&#xE8;s le passage de la temp&#xEA;te Diane",
+      "resume": "Un homme est tomb&#xE9; dans la rivi&#xE8;re Urumea, &#xE0; Saint-S&#xE9;bastien, samedi matin en raison des mauvaises conditions m&#xE9;t&#xE9;orologiques. Les recherches &#xE9;taient toujours suspendues dimanche, dans l'attente d'une…",
+      "lien": "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/un-homme-porte-disparu-en-espagne-et-des-perturbations-en-france-apres-la-tempete-diane_8337780.html#xtor=RSS-3-%5Bmonde%5D",
+      "pubDate": "2026-12-20T17:52:52.000Z"
+    },
+    {
+      "id": "monde-quatre series flashback a binger-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Courrier Int.",
+      "perspective": "Presse internationale",
+      "kind": "independent",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Quatre séries flashback à binger",
+      "resume": "Sport, télévision, gastronomie : ces séries sorties en 2026 se concentrent autour d’un personnage qui a écrit, à sa manière, l’histoire d’un pays. De l’Espagne aux États-Unis en passant par l’Italie et le Brésil, c’est l’heure de réviser…",
+      "lien": "https://www.courrierinternational.com/article/top-2026-quatre-series-flashback-a-binger_294900",
+      "pubDate": "2026-12-20T17:50:02.000Z"
+    },
+    {
+      "id": "declarations-two oil tankers strike mines in -0",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -26,10 +152,108 @@
       "kind": "state",
       "lang": "en-US",
       "isDeclaration": true,
-      "titre": "Nearly 50 Ukrainian drone shot down over Russian regions during day",
-      "resume": "From 8::00 a.m. to 8:00 p.m. Moscow time (5:00 a.m. to 5:00 p.m. GMT), Russian air defense systems intercepted and destroyed 490 Ukrainian fixed-wing unmanned aerial vehicles over Crimea, the Arkhangelsk, Belgorod, Kursk, and Ulyanovsk…",
-      "lien": "https://tass.com/defense/2238527",
-      "pubDate": "2026-12-20T17:44:34.000Z"
+      "titre": "Two oil tankers strike mines in Strait of Hormuz — IRGC",
+      "resume": "According to the IRGC, both vessels are on fire",
+      "lien": "https://tass.com/world/2238529",
+      "pubDate": "2026-12-20T17:49:07.000Z"
+    },
+    {
+      "id": "declarations-russian forces use geran drone t-1",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Russian forces use Geran drone to hit three vessels with cargoes for Ukrainian army",
+      "resume": "\"Footage shows strikes carried out using the Geran-4 Seeker unmanned aerial vehicles against three dry cargo ships in the Black Sea, which were being used to transport military cargo for the Ukrainian army",
+      "lien": "https://tass.com/defense/2238525",
+      "pubDate": "2026-12-20T17:47:31.000Z"
+    },
+    {
+      "id": "declarations-russian forces hit ukrainian dro-2",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Russian forces hit Ukrainian drone control center in Kramatorsk with FAB bombs",
+      "resume": "Footage of an airstrike carried out by the Russian Aerospace Forces’ operational-tactical aviation against a drone control center of the Ukrainian army’s 56th motorized infantry brigade in Kramatorsk with the use of FAB-1500",
+      "lien": "https://tass.com/defense/2238523",
+      "pubDate": "2026-12-20T17:47:11.000Z"
+    },
+    {
+      "id": "declarations-russian diplomat assesses risk o-3",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Russian diplomat assesses risk of war in Europe now higher than during Cold War",
+      "resume": "According to the diplomat, during the Cold War, both sides carefully assessed the risk of a military conflict, \"but today, some politicians in European countries speak of war with Russia as if it were an everyday occurrence.\"",
+      "lien": "https://tass.com/politics/2238519",
+      "pubDate": "2026-12-20T17:46:34.000Z"
+    },
+    {
+      "id": "declarations-turkey working to prevent escala-4",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Turkey working to prevent escalation of Ukrainian conflict — top diplomat",
+      "resume": "Moscow has repeatedly reiterated its readiness for settling the conflict in Ukraine by peaceful means, but warned that if the Kiev regime doesn’t demonstrate such readiness too, the special military operation will continue",
+      "lien": "https://tass.com/world/2238511",
+      "pubDate": "2026-12-20T17:46:18.000Z"
+    },
+    {
+      "id": "monde-cuba ready for dialogue ambassad-2",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Cuba ‘ready for dialogue’, ambassador to UN says",
+      "resume": "The remarks come as speculation grows Washington is planning a military operation to overthrow Cuban government.",
+      "lien": "https://www.aljazeera.com/news/2026/12/20/cuba-ready-for-dialogue-ambassador-to-un-says?traffic_source=rss",
+      "pubDate": "2026-12-20T17:46:07.000Z"
+    },
+    {
+      "id": "declarations-one killed three wounded in clas-5",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "One killed, three wounded in clashes after Hezbollah rally in Beirut",
+      "resume": "Prime Minister Nawaf Salam had previously demanded that security forces immediately put an end to the clashes and arrest those responsible. He warned those responsible of severe punishment",
+      "lien": "https://tass.com/world/2238509",
+      "pubDate": "2026-12-20T17:45:56.000Z"
+    },
+    {
+      "id": "monde-who chief calls for ceasefire du-3",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "WHO chief calls for ceasefire during visit to Ebola-hit eastern DRC",
+      "resume": "The WHO chief calls for a ceasefire during his visit to an Ebola-hit district in eastern DRC.",
+      "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/20/who-chief-calls-for-ceasefire-during-visit-to-ebola-hit-eastern-drc?traffic_source=rss",
+      "pubDate": "2026-12-20T17:39:17.000Z"
     },
     {
       "id": "tech-us senate passes chip export res-0",
@@ -88,7 +312,7 @@
       "pubDate": "2026-12-20T17:25:34.000Z"
     },
     {
-      "id": "monde-quatre b xe9 b xe9 s sont morts -0",
+      "id": "monde-quatre b xe9 b xe9 s sont morts -1",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France Info Monde",
@@ -102,7 +326,7 @@
       "pubDate": "2026-12-20T17:16:30.000Z"
     },
     {
-      "id": "monde-emmanuel macron attendu lundi au-1",
+      "id": "monde-emmanuel macron attendu lundi au-2",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France Info Monde",
@@ -172,7 +396,7 @@
       "pubDate": "2026-12-20T17:00:02.000Z"
     },
     {
-      "id": "monde-russia ukraine war spillover why-0",
+      "id": "monde-russia ukraine war spillover why-4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -186,7 +410,7 @@
       "pubDate": "2026-12-20T16:46:28.000Z"
     },
     {
-      "id": "monde-au royaume uni l interdiction de-0",
+      "id": "monde-au royaume uni l interdiction de-1",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Courrier Int.",
@@ -200,7 +424,7 @@
       "pubDate": "2026-12-20T16:45:10.000Z"
     },
     {
-      "id": "monde-jordan executes nine convicted o-1",
+      "id": "monde-jordan executes nine convicted o-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -214,7 +438,7 @@
       "pubDate": "2026-12-20T16:39:47.000Z"
     },
     {
-      "id": "monde-d ou viennent les marches de noe-0",
+      "id": "monde-d ou viennent les marches de noe-2",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France 24",
@@ -242,7 +466,7 @@
       "pubDate": "2026-12-20T16:38:30.000Z"
     },
     {
-      "id": "monde-rd congo pres de 7 000 morts d e-1",
+      "id": "monde-rd congo pres de 7 000 morts d e-3",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France 24",
@@ -270,7 +494,7 @@
       "pubDate": "2026-12-20T16:30:10.000Z"
     },
     {
-      "id": "monde-le mythe du pere noel est il un -1",
+      "id": "monde-le mythe du pere noel est il un -2",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Courrier Int.",
@@ -284,7 +508,7 @@
       "pubDate": "2026-12-20T16:30:08.000Z"
     },
     {
-      "id": "monde-plus de 150 xa0 000 partisans du-3",
+      "id": "monde-plus de 150 xa0 000 partisans du-4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France Info Monde",
@@ -298,7 +522,7 @@
       "pubDate": "2026-12-20T16:29:33.000Z"
     },
     {
-      "id": "monde-au mali une frappe de drone de l-2",
+      "id": "monde-au mali une frappe de drone de l-4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France 24",
@@ -312,7 +536,7 @@
       "pubDate": "2026-12-20T16:28:47.000Z"
     },
     {
-      "id": "monde-no xeb l au venezuela xa0 avec l-2",
+      "id": "monde-no xeb l au venezuela xa0 avec l-3",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France Info Monde",
@@ -326,34 +550,6 @@
       "pubDate": "2026-12-20T16:20:01.000Z"
     },
     {
-      "id": "monde-israel apres les manifestations -4",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "RFI",
-      "perspective": "Francophonie / Monde",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Israël: après les manifestations pro-Netanyahu, Gadi Eisenkot appelle l'opposition à la responsabilité",
-      "resume": "À Tel-Aviv samedi 19 décembre, des milliers de partisans de Benyamin Netanyahu ont manifesté contre le gouvernement du nouveau Premier ministre, Gadi Eisenkot, investi il y a dix jours à peine. Bilan de la police : 45 interpellations et 43…",
-      "lien": "https://www.rfi.fr/fr/moyen-orient/20261220-isra%C3%ABl-apr%C3%A8s-les-manifestations-pro-netanyahu-gadi-eisenkot-appelle-l-opposition-%C3%A0-la-responsabilit%C3%A9",
-      "pubDate": "2026-12-20T16:19:04.000Z"
-    },
-    {
-      "id": "monde-israeli attacks kill 4 in gaza a-2",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Israeli attacks kill 4 in Gaza as Eisenkot continues Netanyahu’s policies",
-      "resume": "Israeli tanks have advanced into the city of Deir el-Balah and targeted Palestinians.",
-      "lien": "https://www.aljazeera.com/news/2026/12/20/israeli-attacks-kill-4-in-gaza-as-eisenkot-continues-netanyahus-policies?traffic_source=rss",
-      "pubDate": "2026-12-20T16:17:54.000Z"
-    },
-    {
       "id": "environnement-tempete diane en espagne un disp-1",
       "topicKey": "environnement",
       "topicLabel": "Environnement",
@@ -365,24 +561,10 @@
       "titre": "Tempête Diane en Espagne : un disparu au Pays basque et un blessé devant la Sagrada Familia, à Barcelone",
       "resume": "Le phénomène météorologique a provoqué, samedi, dans certaines régions du nord de l’Espagne, des vents de plus de 100 km/h et des vagues de plusieurs mètres.",
       "lien": "https://www.lemonde.fr/international/article/2026/12/20/tempete-diane-en-espagne-un-disparu-au-pays-basque-et-un-blesse-devant-la-sagrada-familia-a-barcelone_6823766_3210.html",
-      "pubDate": "2026-12-20T16:15:15.000Z"
+      "pubDate": "2026-12-20T16:15:14.000Z"
     },
     {
-      "id": "declarations-johnson says trump family financ-3",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "Google News · Dirigeants",
-      "perspective": "Interviews & propos",
-      "kind": "aggregator",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Johnson says Trump family financials ‘hasn’t been my lane’ - The Hill",
-      "resume": "Johnson says Trump family financials ‘hasn’t been my lane’ &nbsp;&nbsp; The Hill",
-      "lien": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbHljVnFtSGViNl81U0ZKSVdIdndXSVlfMW9TQmRpSE1qbW9WTnduVHRSa3IxUFk4TU5lSVJvR1V6WU9yT3cyc3NOSjdQU3FLMS1oTEU0NkRTWEpNbDVueHR1QnVRTWd0MGlMMWtnZ1F3d2plOURQeUJUclBiUHlCTnZzQXhwQi1PY2fSAY8BQVVfeXFMT2FQaE4zUElBOFZZTXJmSFVoY3hMeG44YXl3cFlFWTV0RGJlS0hGY0s0QS1XZHNNVGNULV9pMTRrRWNlT3Bvd3o0RjlnMFdhX0NFQlU4ZVJMamRKMGZFTXdHRldDM2pLeUM1YWtMSm42TzktampFYjNiekxxQm51cGlENEVibGdzYm9LX0hpRk0?oc=5",
-      "pubDate": "2026-12-20T16:10:00.000Z"
-    },
-    {
-      "id": "monde-israel a jerusalem jean noel bar-0",
+      "id": "monde-israel a jerusalem jean noel bar-1",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "RFI",
@@ -396,7 +578,7 @@
       "pubDate": "2026-12-20T16:06:16.000Z"
     },
     {
-      "id": "monde-a beyrouth le hezbollah rassembl-3",
+      "id": "monde-a beyrouth le hezbollah rassembl-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France 24",
@@ -410,21 +592,7 @@
       "pubDate": "2026-12-20T16:04:29.000Z"
     },
     {
-      "id": "monde-fourth baby dies from severe col-3",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Fourth baby dies from severe cold in Gaza",
-      "resume": "NGOs warn that Israel&#039;s obstruction of humanitarian aid into Gaza is putting children and families at risk.",
-      "lien": "https://www.aljazeera.com/news/2026/12/20/fourth-infant-dies-from-severe-cold-in-gaza?traffic_source=rss",
-      "pubDate": "2026-12-20T16:02:09.000Z"
-    },
-    {
-      "id": "monde-en ukraine le maire de sloviansk-4",
+      "id": "monde-en ukraine le maire de sloviansk-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France Info Monde",
@@ -466,48 +634,6 @@
       "pubDate": "2026-12-20T16:00:11.000Z"
     },
     {
-      "id": "monde-tens of thousands of hezbollah s-0",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "BBC World",
-      "perspective": "UK / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
-      "resume": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
-      "lien": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
-      "pubDate": "2026-12-20T15:59:49.000Z"
-    },
-    {
-      "id": "monde-hidden in plain sight true crime-4",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Hidden In Plain Sight | True Crime Reports",
-      "resume": "A house fire leads to a shocking discovery: a 32-year-old man who says his parents hid him away for nearly 20 years.",
-      "lien": "https://www.aljazeera.com/video/true-crime-reports/2026/12/20/hidden-in-plain-sight-true-crime-reports?traffic_source=rss",
-      "pubDate": "2026-12-20T15:58:26.000Z"
-    },
-    {
-      "id": "monde-israel funding palestinian milit-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Israel funding Palestinian militias in Gaza to fight Hamas, Reuters reveals",
-      "resume": "Israel has allegedly provided anti-Hamas militias in Gaza with funds, an investigation by Reuters news agency revealed.",
-      "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/20/israel-funding-palestinian-militias-in-gaza-to-fight-hamas-reuters-reveals?traffic_source=rss",
-      "pubDate": "2026-12-20T15:57:23.000Z"
-    },
-    {
       "id": "monde-fresh strikes on putin s crimean-1",
       "topicKey": "monde",
       "topicLabel": "Monde",
@@ -522,7 +648,7 @@
       "pubDate": "2026-12-20T15:50:30.000Z"
     },
     {
-      "id": "monde-pourquoi inde navarrette est la -2",
+      "id": "monde-pourquoi inde navarrette est la -3",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Courrier Int.",
@@ -536,7 +662,7 @@
       "pubDate": "2026-12-20T15:40:10.000Z"
     },
     {
-      "id": "monde-france deux jeunes mis en examen-5",
+      "id": "monde-france deux jeunes mis en examen-4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "RFI",
@@ -548,20 +674,6 @@
       "resume": "Deux jeunes hommes de 17 et 18 ans ont été mis en examen et écroués en France pour « association de malfaiteurs terroriste ». Ils sont soupçonnés d'avoir préparé une action violente contre plusieurs cibles, dont le siège de La France…",
       "lien": "https://www.rfi.fr/fr/france/20261220-france-deux-jeunes-mis-en-examen-pour-un-projet-terroriste-visant-notamment-le-si%C3%A8ge-de-lfi",
       "pubDate": "2026-12-20T15:39:07.000Z"
-    },
-    {
-      "id": "monde-un site gazier de djeddah vis xe-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "France Info Monde",
-      "perspective": "France / UE",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Un site gazier de Djeddah vis&#xE9; par une attaque des houthis, annonce la coalition dirig&#xE9;e par l'Arabie saoudite",
-      "resume": "La coalition qui combat les alli&#xE9;s de l'Iran au Y&#xE9;men a annonc&#xE9; dimanche une \"r&#xE9;ponse imm&#xE9;diate &#xE0; l'incident\".",
-      "lien": "https://www.franceinfo.fr/monde/moyen-orient/un-site-gazier-a-djeddah-vise-par-une-attaque-houthie-annonce-la-coalition-dirigee-par-l-arabie-saoudite_8337618.html#xtor=RSS-3-%5Bmonde%5D",
-      "pubDate": "2026-12-20T15:36:15.000Z"
     },
     {
       "id": "economie-thousands of jaguar owners face -2",
@@ -620,7 +732,7 @@
       "pubDate": "2026-12-20T15:19:00.000Z"
     },
     {
-      "id": "monde-ukraine le pont de crimee vise p-2",
+      "id": "monde-ukraine le pont de crimee vise p-0",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "RFI",
@@ -648,7 +760,7 @@
       "pubDate": "2026-12-20T15:07:48.000Z"
     },
     {
-      "id": "monde-quand les expats rentrent en fra-3",
+      "id": "monde-quand les expats rentrent en fra-4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Courrier Int.",
@@ -704,48 +816,6 @@
       "pubDate": "2026-12-20T14:51:04.000Z"
     },
     {
-      "id": "declarations-over 130 ambulances attacked by -2",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Over 130 ambulances attacked by Ukrainian troops in 2026 — Russian diplomat",
-      "resume": "Russian Foreign Ministry’s Ambassador at Large Rodion Miroshnik stressed that such methods of warfare are unacceptable under international humanitarian law",
-      "lien": "https://tass.com/defense/2238501",
-      "pubDate": "2026-12-20T14:48:06.000Z"
-    },
-    {
-      "id": "monde-la france en visite diplomatique-4",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "France 24",
-      "perspective": "France / Int.",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "La France en visite diplomatique espère retisser des liens dégradés avec Israël",
-      "resume": "En visite en Israël, Jean-Noël Barrot a affirmé qu’un \"chemin vers la paix\" restait ouvert et a tenté de relancer une relation franco-israélienne fortement dégradée ces derniers mois. Une première divergence est toutefois apparue sur la…",
-      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261220-la-france-en-visite-diplomatique-esp%C3%A8re-retisser-des-liens-d%C3%A9grad%C3%A9s-avec-isra%C3%ABl",
-      "pubDate": "2026-12-20T14:46:24.000Z"
-    },
-    {
-      "id": "monde-replay jean noel barrot rencontr-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "France 24",
-      "perspective": "France / Int.",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Replay - Jean-Noël Barrot rencontre Yaïr Lapid en Israël",
-      "resume": "En visite en Israël, le ministre français des Affaires étrangères Jean-Noël Barrot a rencontré Yaïr Lapid dans un contexte de relations dégradées entre Paris et le gouvernement israélien précédent. La France espère profiter de la nouvelle…",
-      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261220-replay-en-isra%C3%ABl-jean-no%C3%ABl-barrot-veut-relancer-le-dialogue-avec-la-france",
-      "pubDate": "2026-12-20T14:42:12.000Z"
-    },
-    {
       "id": "declarations-french teenagers arrested over t-0",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
@@ -760,7 +830,7 @@
       "pubDate": "2026-12-20T14:37:02.000Z"
     },
     {
-      "id": "monde-you can see everything pourquoi -4",
+      "id": "monde-you can see everything pourquoi -5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Courrier Int.",
@@ -774,21 +844,7 @@
       "pubDate": "2026-12-20T14:35:15.000Z"
     },
     {
-      "id": "declarations-british maritime agency reports -3",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "British maritime agency reports attack on tanker off Iraq",
-      "resume": "Two oil tankers had been attacked by drones while transferring oil in the port of Iraq’s Basra, Reuters reported",
-      "lien": "https://tass.com/world/2238499",
-      "pubDate": "2026-12-20T14:32:23.000Z"
-    },
-    {
-      "id": "declarations-indian federation owes 5 61 mill-5",
+      "id": "declarations-indian federation owes 5 61 mill-2",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "Google News · Dirigeants",
@@ -800,34 +856,6 @@
       "resume": "Indian federation owes $5.61 million in unpaid dues from international friendlies, president says &nbsp;&nbsp; Reuters",
       "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNc0t2SEVSRWFVcWtodUxWZkJhbGxfekFjZmRFWjAwaWt4OGhPUk9lTDk1bTZ5VFNNcEE1a2hzTFRBOHBMQ2l3VzJ0ZWpLS2ctZG9QZVJDSzRoQWxuci1iQjd2bHVGRk90Z1VidmZsYjBpamlNRndqMWFLSHRyT3FxUEpxbjF3ZjJERGVYN0hlc3hEV0daNGNDZl9Yc1VIYWZXMXNiODRNZDVxbG0xUFpkT1pNeWtkZk9seTZoQl9B?oc=5",
       "pubDate": "2026-12-20T14:22:01.000Z"
-    },
-    {
-      "id": "declarations-pope leo xiv hails ceasefire bet-4",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Pope Leo XIV hails ceasefire between Russia, Ukraine",
-      "resume": "The pontiff said he prays this truce may \"open the way to a definitive ceasefire and to dialogue leading to a just and lasting peace\"",
-      "lien": "https://tass.com/world/2238497",
-      "pubDate": "2026-12-20T14:20:33.000Z"
-    },
-    {
-      "id": "declarations-tasnim iranian high tech special-5",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Tasnim: iranian high-tech specialist killed in car blast near Tehran",
-      "resume": "The incident was a deliberate attack targeting this man, whose name and the area of activities were not disclosed, the agency reported",
-      "lien": "https://tass.com/world/2238495",
-      "pubDate": "2026-12-20T14:02:33.000Z"
     },
     {
       "id": "sante-are you emotionally hoarding how-1",
@@ -898,20 +926,6 @@
       "resume": "Un peu partout en France, une nouvelle génération de chanteurs, comédiens et danseurs fait une percée offensive et frondeuse, déployant un nuancier chatoyant, entre chansons et musique, cirque parfois, transformisme, strip-tease toujours,…",
       "lien": "https://www.lemonde.fr/culture/article/2026/12/20/c-est-une-pochette-surprise-le-cabaret-sort-de-la-nuit-avec-une-offre-particulierement-florissante_6823748_3246.html",
       "pubDate": "2026-12-20T13:30:08.000Z"
-    },
-    {
-      "id": "monde-pour l intelligence artificielle-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Courrier Int.",
-      "perspective": "Presse internationale",
-      "kind": "independent",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Pour l’intelligence artificielle, la Chine a fait le pari de l’open source",
-      "resume": "En mettant leurs modèles à disposition gratuitement, les laboratoires d’IA chinois ont séduit les développeurs et réussi à rattraper leur retard sur leurs concurrents américains, explique la “MIT Technology Review”. Une stratégie qui a ses…",
-      "lien": "https://www.courrierinternational.com/article/technologie-pour-l-intelligence-artificielle-la-chine-a-fait-le-pari-de-l-open-source_288233",
-      "pubDate": "2026-12-20T13:28:41.000Z"
     },
     {
       "id": "culture-il fallait choisir entre les deu-3",
@@ -998,7 +1012,7 @@
       "pubDate": "2026-12-20T13:00:02.000Z"
     },
     {
-      "id": "monde-2 killed after hezbollah stages -1",
+      "id": "monde-2 killed after hezbollah stages -2",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "SCMP World",
@@ -1068,7 +1082,7 @@
       "pubDate": "2026-12-20T12:00:05.000Z"
     },
     {
-      "id": "tech-openai claims to have solved ano-2",
+      "id": "tech-openai claims to have solved ano-3",
       "topicKey": "tech",
       "topicLabel": "Tech & sciences",
       "source": "The Verge",
@@ -1124,7 +1138,7 @@
       "pubDate": "2026-12-20T11:17:44.000Z"
     },
     {
-      "id": "declarations-israeli pm eisenkot says governm-4",
+      "id": "declarations-israeli pm eisenkot says governm-3",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "Google News · Dirigeants",
@@ -1132,8 +1146,8 @@
       "kind": "aggregator",
       "lang": "en-US",
       "isDeclaration": true,
-      "titre": "Israeli PM Eisenkot says government 'will not surrender' as protests turn violent - BBC",
-      "resume": "Israeli PM Eisenkot says government 'will not surrender' as protests turn violent &nbsp;&nbsp; BBC",
+      "titre": "Israeli PM Eisenkot says government 'will not surrender' after protests turn violent - BBC",
+      "resume": "Israeli PM Eisenkot says government 'will not surrender' after protests turn violent &nbsp;&nbsp; BBC",
       "lien": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE44MjVMZHYtQmh1cmNxdEF4S1Z5UFBTOXNKN0I2VkpXUWtNM3pKNUZ0TXUtcHhheGlybWZGTS1XdlF5MFU5SUI1azM3UEZKTU82dElkLWVnTXRJOUk?oc=5",
       "pubDate": "2026-12-20T11:14:22.000Z"
     },
@@ -1250,7 +1264,7 @@
       "pubDate": "2026-12-20T10:21:31.000Z"
     },
     {
-      "id": "monde-liban le hezbollah defie le gouv-1",
+      "id": "monde-liban le hezbollah defie le gouv-2",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "RFI",
@@ -1292,7 +1306,7 @@
       "pubDate": "2026-12-20T10:00:03.000Z"
     },
     {
-      "id": "monde-us breaks 65 year streak does no-2",
+      "id": "monde-us breaks 65 year streak does no-3",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "SCMP World",
@@ -1668,20 +1682,6 @@
       "resume": "Les postures sur la question environnementale adoptées par le candidat Nouvelle Energie sont le fruit de vingt ans d’un lent basculement à droite, observe dans sa chronique Stéphane Foucart, journaliste au « Monde ».",
       "lien": "https://www.lemonde.fr/idees/article/2026/12/20/presidentielle-2027-david-lisnard-surjoue-l-ecolophobie-en-sacrifiant-aux-mises-en-scene-caracteristiques-des-droites-extremes_6823682_3232.html",
       "pubDate": "2026-12-20T05:00:21.000Z"
-    },
-    {
-      "id": "environnement-pierre lemaitre ecrit aux boomeu-4",
-      "topicKey": "environnement",
-      "topicLabel": "Environnement",
-      "source": "Le Monde Planète",
-      "perspective": "France / UE",
-      "kind": "independent",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Pierre Lemaitre écrit aux « boomeurs » : « La jeunesse est en grande partie révoltée contre le monde que nous avons fabriqué »",
-      "resume": "Dans une tribune au « Monde », l’écrivain demande aux membres de sa génération de se ranger du côté des jeunes qui manifestent et qui devront vivre dans le monde plus chaotique que leur laissent les plus âgés.",
-      "lien": "https://www.lemonde.fr/idees/article/2026/12/20/pierre-lemaitre-ecrit-aux-boomeurs-la-jeunesse-est-en-grande-partie-revoltee-contre-le-monde-que-nous-avons-fabrique_6823678_3232.html",
-      "pubDate": "2026-12-20T05:00:11.000Z"
     }
   ]
 }
