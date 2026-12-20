@@ -1,8 +1,162 @@
 {
-  "generatedAt": "2026-12-20T08:36:24.551Z",
+  "generatedAt": "2026-12-20T09:29:05.394Z",
   "count": 120,
-  "sourcesCount": 31,
+  "sourcesCount": 34,
   "items": [
+    {
+      "id": "monde-eisenkot says government will no-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "BBC World",
+      "perspective": "UK / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Eisenkot says government 'will not surrender' as Israel protests turn violent",
+      "resume": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
+      "lien": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+      "pubDate": "2026-12-20T09:24:29.000Z"
+    },
+    {
+      "id": "monde-rhetoric vs reality israel s new-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Rhetoric vs reality: Israel’s new PR offensive",
+      "resume": "Israel’s new government tries to rehabilitate the state’s image as violence against Palestinians continues.",
+      "lien": "https://www.aljazeera.com/video/the-listening-post/2026/12/20/rhetoric-vs-reality-israels-new-pr-offensive?traffic_source=rss",
+      "pubDate": "2026-12-20T09:08:59.000Z"
+    },
+    {
+      "id": "monde-de sydney a dubai a quoi ressemb-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Courrier Int.",
+      "perspective": "Presse internationale",
+      "kind": "independent",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "De Sydney à Dubaï, à quoi ressemblent les fêtes quand la famille est éparpillée ?",
+      "resume": "Des Irlandais s’envolent pour l’Australie ou Dubaï, une Mexicaine attend sa famille aux Émirats, une Philippine verra ses parents sur Zoom. “The Irish Times” et “Gulf News” racontent comment des expats et leurs familles s’organisent pour…",
+      "lien": "https://www.courrierinternational.com/article/temoignages-de-sydney-a-dubai-a-quoi-ressemblent-les-fetes-quand-la-famille-est-eparpillee_295914",
+      "pubDate": "2026-12-20T09:05:11.000Z"
+    },
+    {
+      "id": "monde-cyberattack hits australia s hom-1",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Cyberattack hits Australia’s Home Affairs Department",
+      "resume": "Department says it is \"responding ​to a cyber incident affecting a limited number of non-core online services\".",
+      "lien": "https://www.aljazeera.com/news/2026/12/20/cyberattack-hits-australias-home-affairs-department?traffic_source=rss",
+      "pubDate": "2026-12-20T09:04:55.000Z"
+    },
+    {
+      "id": "tech-la chaise gaming fete ses 20 ans-0",
+      "topicKey": "tech",
+      "topicLabel": "Tech & sciences",
+      "source": "Le Monde Pixels",
+      "perspective": "France / UE",
+      "kind": "independent",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "La « chaise gaming » fête ses 20 ans : comment cet objet est passé de la course automobile à Twitch",
+      "resume": "La première « chaise gaming » a été commercialisée en 2006. Cet accessoire indissociable de l’e-sport et du streaming a été, à l’origine, conçu par un fabricant de fauteuils de voitures de course.",
+      "lien": "https://www.lemonde.fr/pixels/article/2026/12/20/la-chaise-gaming-fete-ses-20-ans-comment-cet-objet-est-passe-de-la-course-automobile-a-twitch_6823726_4408996.html",
+      "pubDate": "2026-12-20T09:00:14.000Z"
+    },
+    {
+      "id": "economie-la crise grecque de 2010 n a str-0",
+      "topicKey": "economie",
+      "topicLabel": "Économie",
+      "source": "Le Monde Éco",
+      "perspective": "France / UE",
+      "kind": "independent",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "« La crise grecque de 2010 n’a strictement rien à voir avec la situation économique de la France »",
+      "resume": "Le professeur d’économie Bertrand Roudaut déplore, dans une tribune au « Monde », les comparaisons entre les exemples français et grec et fustige les candidats à l’élection présidentielle qui se présentent en père la rigueur en espérant se…",
+      "lien": "https://www.lemonde.fr/idees/article/2026/12/20/la-crise-grecque-de-2010-n-a-strictement-rien-a-voir-avec-la-situation-economique-de-la-france_6823724_3232.html",
+      "pubDate": "2026-12-20T09:00:09.000Z"
+    },
+    {
+      "id": "monde-en irak l eventuelle fermeture d-5",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "RFI",
+      "perspective": "Francophonie / Monde",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "En Irak, l'éventuelle fermeture des postes-frontières avec l'Irak inquiète les voyageurs",
+      "resume": "Pour réduire l’influence de Téhéran en Irak, Washington espère une restriction des échanges commerciaux entre les deux voisins ainsi que la fermeture des postes-frontières. Des points de passage parfois vitaux pour les populations locales,…",
+      "lien": "https://www.rfi.fr/fr/moyen-orient/20261220-en-irak-l-%C3%A9ventuelle-fermeture-des-postes-fronti%C3%A8res-avec-l-irak-inqui%C3%A8te-les-voyageurs",
+      "pubDate": "2026-12-20T08:44:07.000Z"
+    },
+    {
+      "id": "declarations-security sunday wie ki den krieg-0",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "Politico Europe",
+      "perspective": "Bruxelles / UE",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Security Sunday: Wie KI den Krieg verändert – mit General Michael Vetter",
+      "resume": "Der Krieg der Zukunft wird nicht nur mit Panzern, sondern mit Algorithmen gewonnen. Während die politische Zeitenwende in aller Munde ist, vollzieht sich auf dem digitalen Gefechtsfeld längst eine technologische Revolution. Wie die…",
+      "lien": "https://www.politico.eu/podcast/berlin-playbook-podcast/security-sunday-wie-ki-den-krieg-verandert-mit-general-michael-vetter/?utm_source=RSS_Feed&#038;utm_medium=RSS&#038;utm_campaign=RSS_Syndication",
+      "pubDate": "2026-12-20T08:42:35.000Z"
+    },
+    {
+      "id": "economie-reportage tout est plus cher il -0",
+      "topicKey": "economie",
+      "topicLabel": "Économie",
+      "source": "France Info Éco",
+      "perspective": "France / UE",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "REPORTAGE. \"Tout est plus cher, il faut &#xEA;tre malin\"&#xA0;: pour les f&#xEA;tes, les chefs cherchent des solutions pour proposer des menus abordables",
+      "resume": "Saumon, foie gras, volaille&#x2026; &#xC0; quelques jours de No&#xEB;l, les restaurateurs cherchent les bons compromis pour proposer des menus de f&#xEA;te sans faire exploser les prix.",
+      "lien": "https://www.franceinfo.fr/culture/noel-fetes-de-fin-annees/reportage-tout-est-plus-cher-il-faut-etre-malin-pour-les-fetes-les-chefs-cherchent-des-solutions-pour-proposer-des-menus-abordables_8336760.html#xtor=RSS-3-%5Beconomie%5D",
+      "pubDate": "2026-12-20T08:40:34.000Z"
+    },
+    {
+      "id": "russie_eurasie-ukraine says it hit oil refinery-0",
+      "topicKey": "russie_eurasie",
+      "topicLabel": "Russie & Eurasie",
+      "source": "The Moscow Times",
+      "perspective": "Russie / Indépendant",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Ukraine Says It Hit Oil Refinery in Southern Russia’s Krasnodar Region",
+      "resume": "Ukraine's military said on Saturday it had struck the Ilsky oil refinery in Russia's southern Krasnodar region, causing multiple explosions and fires at the facility.",
+      "lien": "https://www.themoscowtimes.com/2026/12/20/ukraine-says-it-hit-oil-refinery-in-southern-russias-krasnodar-region-a812578",
+      "pubDate": "2026-12-20T08:39:51.000Z"
+    },
+    {
+      "id": "culture-i play rocky xa0 dans les coulis-1",
+      "topicKey": "culture",
+      "topicLabel": "Culture",
+      "source": "France Info Culture",
+      "perspective": "France / UE",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "\"I Play Rocky\"&#xA0;: dans les coulisses du premier film de Sylvester Stallone incarn&#xE9; par un Anthony Ippolito plus vrai que nature",
+      "resume": "L'acteur Anthony Ippolito, qui cr&#xE8;ve l'&#xE9;cran dans l'excellent biopic de Peter Farrelly, rencontre ici l'un de ces r&#xF4;les qui d&#xE9;finissent une carri&#xE8;re.",
+      "lien": "https://www.franceinfo.fr/culture/cinema/sorties-de-films/i-play-rocky-dans-les-coulisses-du-premier-film-de-sylvester-stallone-incarne-par-un-anthony-ippolito-plus-vrai-que-nature_8319006.html#xtor=RSS-3-%5Bculture%5D",
+      "pubDate": "2026-12-20T08:37:14.000Z"
+    },
     {
       "id": "economie-jac recalls over 25 000 huawei b-0",
       "topicKey": "economie",
@@ -32,7 +186,7 @@
       "pubDate": "2026-12-20T08:30:53.000Z"
     },
     {
-      "id": "tech-l iran interdit gta vi au motif -0",
+      "id": "tech-l iran interdit gta vi en raison-1",
       "topicKey": "tech",
       "topicLabel": "Tech & sciences",
       "source": "Le Monde Pixels",
@@ -40,13 +194,13 @@
       "kind": "independent",
       "lang": "fr-FR",
       "isDeclaration": false,
-      "titre": "L’Iran interdit « GTA VI » au motif des scènes de nudité, de consommation de drogues et d’activités criminelles",
+      "titre": "L’Iran interdit « GTA VI » en raison de scènes de nudité, de consommation de drogues et d’activités criminelles",
       "resume": "Faire respecter cette interdiction pourrait toutefois se révéler difficile, car le jeu, qui a connu un succès planétaire depuis sa sortie, en novembre, est disponible en version numérique sur les boutiques en ligne des consoles.",
       "lien": "https://www.lemonde.fr/pixels/article/2026/12/20/l-iran-interdit-gta-vi-au-motif-des-scenes-de-nudite-de-consommation-de-drogues-et-d-activites-criminelles_6823721_4408996.html",
-      "pubDate": "2026-12-20T08:27:08.000Z"
+      "pubDate": "2026-12-20T08:27:06.000Z"
     },
     {
-      "id": "monde-les tensions entre politiques et-0",
+      "id": "monde-les tensions entre politiques et-1",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Courrier Int.",
@@ -60,7 +214,7 @@
       "pubDate": "2026-12-20T08:25:06.000Z"
     },
     {
-      "id": "russie_eurasie-u s links russia s gru military -0",
+      "id": "russie_eurasie-u s links russia s gru military -1",
       "topicKey": "russie_eurasie",
       "topicLabel": "Russie & Eurasie",
       "source": "The Moscow Times",
@@ -144,7 +298,7 @@
       "pubDate": "2026-12-20T08:00:08.000Z"
     },
     {
-      "id": "economie-en instrumentalisant la peur d u-0",
+      "id": "economie-en instrumentalisant la peur d u-1",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "Le Monde Éco",
@@ -158,7 +312,7 @@
       "pubDate": "2026-12-20T08:00:07.000Z"
     },
     {
-      "id": "economie-100 xa0 d xe9 fis pour devenir j-0",
+      "id": "economie-100 xa0 d xe9 fis pour devenir j-1",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "France Info Éco",
@@ -186,7 +340,7 @@
       "pubDate": "2026-12-20T08:00:04.000Z"
     },
     {
-      "id": "economie-les actifs sont nettement moins -1",
+      "id": "economie-les actifs sont nettement moins -2",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "France Info Éco",
@@ -242,7 +396,7 @@
       "pubDate": "2026-12-20T08:00:02.000Z"
     },
     {
-      "id": "monde-l annee en cartoons le regard de-1",
+      "id": "monde-l annee en cartoons le regard de-2",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Courrier Int.",
@@ -256,7 +410,7 @@
       "pubDate": "2026-12-20T07:58:13.000Z"
     },
     {
-      "id": "culture-l iran interdit gta vi au motif -2",
+      "id": "culture-l iran interdit gta vi au motif -4",
       "topicKey": "culture",
       "topicLabel": "Culture",
       "source": "France Info Culture",
@@ -265,12 +419,12 @@
       "lang": "fr-FR",
       "isDeclaration": false,
       "titre": "L'Iran interdit \"GTA VI\" au motif de sa violence et de sc&#xE8;nes de nudit&#xE9;",
-      "resume": "La pr&#xE9;c&#xE9;dente &#xE9;dition \"GTA V\" avait d&#xE9;j&#xE0; &#xE9;t&#xE9; interdite pour les m&#xEA;mes raisons.",
+      "resume": "La pr&#xE9;c&#xE9;dente &#xE9;dition, \"GTA V\", avait d&#xE9;j&#xE0; &#xE9;t&#xE9; interdite pour les m&#xEA;mes raisons.",
       "lien": "https://www.franceinfo.fr/culture/jeux-video/gta-vi/l-iran-interdit-gta-vi-au-motif-de-sa-violence-et-de-scenes-de-nudite_8337192.html#xtor=RSS-3-%5Bculture%5D",
       "pubDate": "2026-12-20T07:47:56.000Z"
     },
     {
-      "id": "monde-british universities can no long-0",
+      "id": "monde-british universities can no long-2",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -298,7 +452,7 @@
       "pubDate": "2026-12-20T07:46:55.000Z"
     },
     {
-      "id": "monde-travis head offered record 15m d-1",
+      "id": "monde-travis head offered record 15m d-3",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -312,7 +466,7 @@
       "pubDate": "2026-12-20T07:43:34.000Z"
     },
     {
-      "id": "economie-en raison de la mobilisation du -2",
+      "id": "economie-en raison de la mobilisation du -3",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "France Info Éco",
@@ -340,7 +494,7 @@
       "pubDate": "2026-12-20T07:30:05.000Z"
     },
     {
-      "id": "economie-bhv le grand magasin historique -3",
+      "id": "economie-bhv le grand magasin historique -4",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "France Info Éco",
@@ -368,7 +522,7 @@
       "pubDate": "2026-12-20T07:20:50.000Z"
     },
     {
-      "id": "economie-repas de no xeb l un panier moye-4",
+      "id": "economie-repas de no xeb l un panier moye-5",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "France Info Éco",
@@ -410,7 +564,7 @@
       "pubDate": "2026-12-20T07:00:58.000Z"
     },
     {
-      "id": "monde-noel promet d etre anime une sem-2",
+      "id": "monde-noel promet d etre anime une sem-3",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Courrier Int.",
@@ -424,21 +578,35 @@
       "pubDate": "2026-12-20T07:00:08.000Z"
     },
     {
-      "id": "economie-le gouvernement pourrait geler d-5",
+      "id": "economie-sellafield nuclear waste dump cl-0",
       "topicKey": "economie",
       "topicLabel": "Économie",
-      "source": "France Info Éco",
-      "perspective": "France / UE",
-      "kind": "public",
-      "lang": "fr-FR",
+      "source": "The Guardian Business",
+      "perspective": "UK / Monde",
+      "kind": "independent",
+      "lang": "en-US",
       "isDeclaration": false,
-      "titre": "Le gouvernement pourrait geler de nouveaux cr&#xE9;dits d&#xE9;but 2027 si la situation &#xE9;conomique se d&#xE9;grade, affirme le ministre des Comptes publics",
-      "resume": "Pour autant, a soulign&#xE9; David Amiel, \"gr&#xE2;ce &#xE0; une gestion quotidienne, la d&#xE9;pense des minist&#xE8;res en 2026, malgr&#xE9; les crises, sera inf&#xE9;rieure d'un milliard d'euros &#xE0; ce qui avait &#xE9;t&#xE9;…",
-      "lien": "https://www.franceinfo.fr/economie/budget/le-gouvernement-pourrait-geler-de-nouveaux-credits-debut-2027-si-la-situation-economique-se-degrade-affirme-le-ministre-des-comptes-publics_8337216.html#xtor=RSS-3-%5Beconomie%5D",
+      "titre": "Sellafield nuclear waste dump cleanup cost jumps £40bn in a year",
+      "resume": "Bill for decommissioning Cumbria site now forecast to cost £190.7bn with completion put back from 2120 to 2145 The cost of cleaning up the vast Sellafield nuclear waste dump has jumped by £40bn in a single year, and it will take 25 years…",
+      "lien": "https://www.theguardian.com/business/2026/dec/20/sellafield-nuclear-waste-dump-cleanup-cost-jumps-40bn-in-a-year",
+      "pubDate": "2026-12-20T07:00:02.000Z"
+    },
+    {
+      "id": "declarations-le gouvernement pourrait geler d-0",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "Google News · France/UE",
+      "perspective": "Déclarations FR/UE",
+      "kind": "aggregator",
+      "lang": "fr-FR",
+      "isDeclaration": true,
+      "titre": "Le gouvernement pourrait geler de nouveaux crédits début 2027 si la situation économique se dégrade, affirme le ministre des Comptes publics - franceinfo",
+      "resume": "Le gouvernement pourrait geler de nouveaux crédits début 2027 si la situation économique se dégrade, affirme le ministre des Comptes publics &nbsp;&nbsp; franceinfo",
+      "lien": "https://news.google.com/rss/articles/CBMinwJBVV95cUxNVGdtbFR6YkpUWDA3Qm5YbktqNzRha0dXMGNFbHhISHFhWDdlTzZ0aDlGMjg5VDhFeUdmbkJJU1pkeG1sMndrRUV1ckZ5VHlWeUM3NHloZUJqU2pReXlVOEVhemVpdlUzWlhlTXFZZTMwbWxlcUNxM2RVME9HazZ5OXo1RUFNLTROMno1TThHckl4V2JvZ3hxd0dNRG95LUxfdTA0QXRaYVpGOXQwNFFLZFVfd0dqZ25mWUtsUmd3Q01xUG9QNll5TktwX1kzdExTQWxKMVY4emlEbVA2bVRFVEJza2FLTHptRTZVcnN6VDZCc09aQUJNUTVPNkN2dU1mbFJfUlZrU21TTGh6dklTVmdLQzhLWEF6WElvcGhCUQ?oc=5",
       "pubDate": "2026-12-20T06:59:55.000Z"
     },
     {
-      "id": "monde-raphinha brace helps 10 man barc-2",
+      "id": "monde-raphinha brace helps 10 man barc-4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -452,7 +620,7 @@
       "pubDate": "2026-12-20T06:59:54.000Z"
     },
     {
-      "id": "monde-africa is not poor but much of i-3",
+      "id": "monde-africa is not poor but much of i-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -464,20 +632,6 @@
       "resume": "The global rush for Congo’s minerals risks overlooking the need to pay artisanal miners fairly.",
       "lien": "https://www.aljazeera.com/opinions/2026/12/20/africa-is-not-poor-but-much-of-its-wealth-goes-uncounted?traffic_source=rss",
       "pubDate": "2026-12-20T06:58:01.000Z"
-    },
-    {
-      "id": "monde-mexico s zapatistas join march f-4",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Mexico’s Zapatistas join march for the country’s disappeared",
-      "resume": "More than 1,500 members of the EZLN marched with families of the disappeared demanding more action and accountability.",
-      "lien": "https://www.aljazeera.com/news/2026/12/20/mexicos-zapatistas-join-march-for-the-countrys-disappeared?traffic_source=rss",
-      "pubDate": "2026-12-20T06:57:25.000Z"
     },
     {
       "id": "monde-reportage on s accroche xe0 nos -5",
@@ -494,7 +648,7 @@
       "pubDate": "2026-12-20T06:49:54.000Z"
     },
     {
-      "id": "monde-ukraine en direct kiev a de nouv-1",
+      "id": "monde-ukraine en direct au moins quatr-1",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France 24",
@@ -502,8 +656,8 @@
       "kind": "public",
       "lang": "fr-FR",
       "isDeclaration": false,
-      "titre": "Ukraine en direct : Kiev a de nouveau attaqué le pont de Crimée, la circulation suspendue",
-      "resume": "Le trafic ferroviaire sur le pont de Crimée a été interrompu dimanche après une nouvelle attaque ukrainienne, a annoncé un responsable russe. L'infrastructure, hautement stratégique et symbolique pour Moscou, avait déjà été visée vendredi.…",
+      "titre": "Ukraine en direct : au moins quatre morts dans des frappes russes à Zaporijjia",
+      "resume": "Des bombardements russes ont fait au moins quatre morts et 65 blessés à Zaporijjia, dans le sud-est de l'Ukraine, au cours des dernières 24 heures, a annoncé dimanche le président Volodymyr Zelensky. De l'autre côté de la frontière, le…",
       "lien": "https://www.france24.com/fr/europe/20261220-le-pont-de-crimee-de-nouveau-cible-par-une-attaque-ukrainienne-selon-moscou-guerre-ukraine-russie",
       "pubDate": "2026-12-20T06:49:21.000Z"
     },
@@ -520,20 +674,6 @@
       "resume": "Le ministère de l'Intérieur australien a annoncé, dimanche 20 décembre, enquêter sur une cyberattaque contre certains de ses services. Il s’agit de la dernière en date d'une liste croissante d'incidents qui ont touché depuis le début du…",
       "lien": "https://www.rfi.fr/fr/asie-pacifique/20261220-australie-le-minist%C3%A8re-de-l-int%C3%A9rieur-cibl%C3%A9-par-une-nouvelle-cyberattaque-dans-le-pays",
       "pubDate": "2026-12-20T06:44:28.000Z"
-    },
-    {
-      "id": "monde-heavy rain triggers powerful mud-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Heavy rain triggers powerful mudslide in Ecuador",
-      "resume": "Rescue workers are trying to find survivors after torrents of heavy rain swept away streets and homes in Ecuador.",
-      "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/20/heavy-rain-triggers-powerful-mudslide-in-ecuador?traffic_source=rss",
-      "pubDate": "2026-12-20T06:26:42.000Z"
     },
     {
       "id": "monde-explosion en serbie les renseign-1",
@@ -606,20 +746,6 @@
       "pubDate": "2026-12-20T05:48:54.000Z"
     },
     {
-      "id": "monde-dozens injured as israel anti go-0",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "BBC World",
-      "perspective": "UK / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Dozens injured as Israel anti-government protests turn violent",
-      "resume": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
-      "lien": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
-      "pubDate": "2026-12-20T05:48:41.000Z"
-    },
-    {
       "id": "monde-a kharkiv le collectif some peop-2",
       "topicKey": "monde",
       "topicLabel": "Monde",
@@ -632,20 +758,6 @@
       "resume": "À Kharkiv, à moins de 30 kilomètres du front avec la Russie, la guerre a poussé de nombreux habitants à l'exode. En 2023, pour retenir la jeunesse créative de la deuxième plus grande ville d'Ukraine, le collectif Some People a ouvert le…",
       "lien": "https://www.france24.com/fr/europe/20261220-kharkiv-some-people-culture-guerre-ukraine",
       "pubDate": "2026-12-20T05:46:53.000Z"
-    },
-    {
-      "id": "monde-israel jean noel barrot en visit-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "RFI",
-      "perspective": "Francophonie / Monde",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Israël: Jean-Noël Barrot en visite dans l'État hébreu pour renouer des relations dégradées",
-      "resume": "Le ministre français des Affaires étrangères, Jean-Noël Barrot, est en visite en Israël ce dimanche 20 décembre. Il y rencontrera notamment son homologue Yair Lapid, récemment entré en fonction dans le nouveau gouvernement de l'État hébreu…",
-      "lien": "https://www.rfi.fr/fr/moyen-orient/20261220-isra%C3%ABl-jean-no%C3%ABl-barrot-en-visite-dans-l-%C3%A9tat-h%C3%A9breu-pour-renouer-des-relations-d%C3%A9grad%C3%A9es",
-      "pubDate": "2026-12-20T05:30:50.000Z"
     },
     {
       "id": "monde-australia s home affairs departm-2",
@@ -674,6 +786,20 @@
       "resume": "US Secretary of State Marco Rubio mentioned 3,000 people who were released in an exchange",
       "lien": "https://tass.com/world/2238417",
       "pubDate": "2026-12-20T05:25:31.000Z"
+    },
+    {
+      "id": "environnement-apod 2026 december 20 solstice a-0",
+      "topicKey": "environnement",
+      "topicLabel": "Environnement",
+      "source": "NASA Breaking",
+      "perspective": "Espace / Climat",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "APOD: 2026 December 20 – Solstice: A Year of California Sunsets",
+      "resume": "APOD Science APOD APOD: 2026 December 20 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our…",
+      "lien": "https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets/",
+      "pubDate": "2026-12-20T05:05:00.000Z"
     },
     {
       "id": "culture-les meilleures series de 2026 se-1",
@@ -718,7 +844,7 @@
       "pubDate": "2026-12-20T05:00:39.000Z"
     },
     {
-      "id": "tech-chaines tele pour chiens et chat-1",
+      "id": "tech-chaines tele pour chiens et chat-2",
       "topicKey": "tech",
       "topicLabel": "Tech & sciences",
       "source": "Le Monde Pixels",
@@ -746,7 +872,7 @@
       "pubDate": "2026-12-20T05:00:30.000Z"
     },
     {
-      "id": "economie-presidentielle 2027 d edouard ph-1",
+      "id": "economie-presidentielle 2027 d edouard ph-2",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "Le Monde Éco",
@@ -757,10 +883,10 @@
       "titre": "Présidentielle 2027 : d’Edouard Philippe à David Lisnard, l’errance des patrons en quête de leur champion",
       "resume": "Le CAC 40 cherche depuis un an une option libérale susceptible d’éviter le duel entre Marine Le Pen et Jean-Luc Mélenchon au second tour de la présidentielle. Edouard Philippe a déçu. Jordan Bardella a été testé. C’est désormais le tour de…",
       "lien": "https://www.lemonde.fr/economie/article/2026/12/20/presidentielle-2027-d-edouard-philippe-a-david-lisnard-l-errance-des-patrons-en-quete-de-leur-champion_6823681_3234.html",
-      "pubDate": "2026-12-20T05:00:26.000Z"
+      "pubDate": "2026-12-20T05:00:21.000Z"
     },
     {
-      "id": "economie-dans les medicaments la souverai-2",
+      "id": "economie-dans les medicaments la souverai-3",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "Le Monde Éco",
@@ -772,20 +898,6 @@
       "resume": "« La France sous dépendances » (4/8). Malgré quelques avancées, le bilan des plans d’action lancés après la crise liée au Covid-19, qui avait mis en lumière la perte de contrôle des approvisionnements en médicaments et produits critiques…",
       "lien": "https://www.lemonde.fr/economie/article/2026/12/20/dans-les-medicaments-la-souverainete-promise-par-emmanuel-macron-se-fait-attendre_6823679_3234.html",
       "pubDate": "2026-12-20T05:00:14.000Z"
-    },
-    {
-      "id": "culture-la koutia une dessert typique de-4",
-      "topicKey": "culture",
-      "topicLabel": "Culture",
-      "source": "France Info Culture",
-      "perspective": "France / UE",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "La koutia, une dessert typique des f&#xEA;tes de No&#xEB;l ukrainienne",
-      "resume": "En Ukraine, le r&#xE9;veillon de No&#xEB;l se concentre autour de 12 plats. Et celui qui ouvre et ferme le repas c'est la koutia, un dessert &#xE0; base de bl&#xE9;, pavot, noix et miel. Dans son restaurant @oranta.paris, Alina Wolf nous…",
-      "lien": "https://www.franceinfo.fr/monde/la-koutia-une-dessert-typique-des-fetes-de-noel-ukrainienne_8335608.html#xtor=RSS-3-%5Bculture%5D",
-      "pubDate": "2026-12-20T05:00:12.000Z"
     },
     {
       "id": "environnement-pierre lemaitre ecrit aux boomeu-2",
@@ -800,20 +912,6 @@
       "resume": "Dans une tribune au « Monde », l’écrivain demande aux membres de sa génération de se ranger du côté des jeunes qui manifestent et qui devront vivre dans le monde plus chaotique que leur laissent les plus âgés.",
       "lien": "https://www.lemonde.fr/idees/article/2026/12/20/pierre-lemaitre-ecrit-aux-boomeurs-la-jeunesse-est-en-grande-partie-revoltee-contre-le-monde-que-nous-avons-fabrique_6823678_3232.html",
       "pubDate": "2026-12-20T05:00:11.000Z"
-    },
-    {
-      "id": "culture-portrait je ne vais pas casser d-5",
-      "topicKey": "culture",
-      "topicLabel": "Culture",
-      "source": "France Info Culture",
-      "perspective": "France / UE",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "PORTRAIT. \"Je ne vais pas casser des gueules toute ma vie&#xA0;!\"&#xA0;: Alban Lenoir, l'homme qui voulait semer son ombre, incarne Lucky Luke dans la s&#xE9;rie de France T&#xE9;l&#xE9;visions",
-      "resume": "Alors qu'il campe le c&#xE9;l&#xE8;bre cow-boy sur le petit &#xE9;cran, l'acteur est aussi &#xE0; l'affiche de \"Mariage au go&#xFB;t d'orange\" de Christophe Honor&#xE9; et fait une apparition dans \"Changer l'eau des fleurs\" de Jean-Pierre…",
-      "lien": "https://www.franceinfo.fr/culture/series/portrait-je-ne-vais-pas-casser-des-gueules-toute-ma-vie-alban-lenoir-l-homme-qui-voulait-semer-son-ombre-incarne-lucky-luke-dans-la-serie-de-france-televisions_8325429.html#xtor=RSS-3-%5Bculture%5D",
-      "pubDate": "2026-12-20T05:00:10.000Z"
     },
     {
       "id": "chine_asie-what a rare parade invite reveal-2",
@@ -844,7 +942,7 @@
       "pubDate": "2026-12-20T04:50:00.000Z"
     },
     {
-      "id": "monde-du rififi chez les bibendum le g-3",
+      "id": "monde-du rififi chez les bibendum le g-4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Courrier Int.",
@@ -872,7 +970,7 @@
       "pubDate": "2026-12-20T04:25:46.000Z"
     },
     {
-      "id": "monde-elle etait assez jeune pour etre-4",
+      "id": "monde-elle etait assez jeune pour etre-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Courrier Int.",
@@ -884,20 +982,6 @@
       "resume": "Chaque semaine, la chronique phénomène du “New York Times” sur l’amour vous est proposée en exclusivité, traduite en français par “Courrier international”. Ce dimanche, une autrice relate sa relation compliquée avec une jeune femme dont…",
       "lien": "https://www.courrierinternational.com/article/modern-love-elle-etait-assez-jeune-pour-etre-ma-fille-avais-je-le-droit-de-la-desirer_293310",
       "pubDate": "2026-12-20T04:23:16.000Z"
-    },
-    {
-      "id": "monde-une piece surchauffee donne t el-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Courrier Int.",
-      "perspective": "Presse internationale",
-      "kind": "independent",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Une pièce surchauffée donne-t-elle forcément envie de dormir ?",
-      "resume": "Dans sa rubrique Est-il vrai que… ?, le quotidien britannique “The Guardian” tente de répondre aux questions que l’on s’est toutes et tous déjà posées. Cette semaine, on évite les atmosphères étouffantes pour trouver le sommeil.",
-      "lien": "https://www.courrierinternational.com/article/vrai-ou-faux-une-piece-surchauffee-donne-t-elle-forcement-envie-de-dormir_291439",
-      "pubDate": "2026-12-20T04:16:12.000Z"
     },
     {
       "id": "monde-vance calls out hecklers as he s-3",
@@ -1040,7 +1124,7 @@
       "pubDate": "2026-12-20T02:24:58.000Z"
     },
     {
-      "id": "monde-liban le hezbollah organise une -4",
+      "id": "monde-au liban le hezbollah appelle a -4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France 24",
@@ -1048,9 +1132,9 @@
       "kind": "public",
       "lang": "fr-FR",
       "isDeclaration": false,
-      "titre": "Liban: le Hezbollah organise une démonstration de force dans le centre de Beyrouth",
-      "resume": "Le Hezbollah libanais a appelé ses partisans à se rassembler massivement dimanche dans le centre de Beyrouth, une démonstration de force après trois semaines d'un mouvement de contestation face aux autorités déterminées à le désarmer.",
-      "lien": "https://www.france24.com/fr/info-en-continu/20261220-liban-le-hezbollah-organise-une-d%C3%A9monstration-de-force-dans-le-centre-de-beyrouth",
+      "titre": "Au Liban, le Hezbollah appelle à une démonstration de force dans le centre de Beyrouth",
+      "resume": "Le Hezbollah libanais entend démontrer l'étendue de sa base populaire dimanche en appelant ses partisans à un rassemblement inédit dans le centre de Beyrouth. Une première depuis le début du bras de fer avec le gouvernement, qui souhaite…",
+      "lien": "https://www.france24.com/fr/moyen-orient/20261220-liban-le-hezbollah-organise-une-d%C3%A9monstration-de-force-dans-le-centre-de-beyrouth",
       "pubDate": "2026-12-20T02:11:53.000Z"
     },
     {
@@ -1138,11 +1222,11 @@
       "pubDate": "2026-12-20T00:55:51.000Z"
     },
     {
-      "id": "tech-i asked an ai bot to make my pho-0",
-      "topicKey": "tech",
-      "topicLabel": "Tech & sciences",
-      "source": "BBC Tech",
-      "perspective": "UK / Tech",
+      "id": "economie-i asked an ai bot to make my pho-0",
+      "topicKey": "economie",
+      "topicLabel": "Économie",
+      "source": "BBC Business",
+      "perspective": "UK / Monde",
       "kind": "public",
       "lang": "en-US",
       "isDeclaration": false,
@@ -1250,7 +1334,7 @@
       "pubDate": "2026-12-19T22:00:09.000Z"
     },
     {
-      "id": "declarations-le president cubain affirme que -0",
+      "id": "declarations-le president cubain affirme que -1",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "Google News · France/UE",
@@ -1292,7 +1376,7 @@
       "pubDate": "2026-12-19T21:46:30.000Z"
     },
     {
-      "id": "declarations-president trump says he ll meet -5",
+      "id": "declarations-trump says taiwan barely came up-5",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "Google News · Dirigeants",
@@ -1300,10 +1384,10 @@
       "kind": "aggregator",
       "lang": "en-US",
       "isDeclaration": true,
-      "titre": "President Trump says he’ll meet next year with Kim Jong Un while threatening to pull troops from South Korea - Chicago Tribune",
-      "resume": "President Trump says he’ll meet next year with Kim Jong Un while threatening to pull troops from South Korea &nbsp;&nbsp; Chicago Tribune",
-      "lien": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOci1tMEZJSU5DV2RpRkotVlJ1VFowQVR2N0gzZzlzV0pPT3RxYm5UbzJfUE54Vm05Ung4WU13NGtpMzNreGs1UElhNUV2WnpLdXg1TmhDaGZQbURMSldPaEd5RHFCbjdtaENIUXNQWWNfSWo3eTJvNjdfM2xJYTdmUERPcU4?oc=5",
-      "pubDate": "2026-12-19T21:44:27.000Z"
+      "titre": "Trump Says Taiwan Barely Came Up With Xi, Pushing Back on Beijing's Claim He Distanced U.S. From Taipei's Leader - Latin Times",
+      "resume": "Trump Says Taiwan Barely Came Up With Xi, Pushing Back on Beijing's Claim He Distanced U.S. From Taipei's Leader &nbsp;&nbsp; Latin Times",
+      "lien": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOLWVxRGdZYVUycGpoQzlCMmR1LVd5U2k1WUhqa0Y0aVZEVGVNV2lkdWJULW8yU3QxdDJQcVRlanVLclNET1FtYjB1dUVCc2pZSnEybFNVNFFWTTA5anM4UHN6eEdwZEwwTkhDakxWQVl6aTJNMldCZWZJa0xnZnE5QmR6TQ?oc=5",
+      "pubDate": "2026-12-19T21:10:06.000Z"
     },
     {
       "id": "sante-la judokate fran xe7 aise romane-1",
@@ -1376,20 +1460,6 @@
       "pubDate": "2026-12-19T18:00:18.000Z"
     },
     {
-      "id": "economie-an act of war why a crypto mogul-2",
-      "topicKey": "economie",
-      "topicLabel": "Économie",
-      "source": "The Guardian Business",
-      "perspective": "UK / Monde",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "‘An act of war’: why a crypto mogul’s plan for a private Caribbean enclave is causing outrage",
-      "resume": "Residents of Nevis say plans for a ‘Monaco-Dubai’, with its own criminal procedure and security, would create a ‘state within a state’ Palatial villas cascade down the mountainside to meet the ocean, each with its own pool and…",
-      "lien": "https://www.theguardian.com/world/2026/dec/19/an-act-of-war-why-a-crypto-moguls-plan-for-a-private-caribbean-enclave-is-causing-outrage",
-      "pubDate": "2026-12-19T17:46:33.000Z"
-    },
-    {
       "id": "monde-romania accuses russia of attack-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
@@ -1418,7 +1488,7 @@
       "pubDate": "2026-12-19T17:07:52.000Z"
     },
     {
-      "id": "economie-everyone is a target now ai enab-0",
+      "id": "economie-everyone is a target now ai enab-1",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "The Guardian Business",
@@ -1446,7 +1516,7 @@
       "pubDate": "2026-12-19T17:00:08.000Z"
     },
     {
-      "id": "declarations-rugby un cap clairement affirme -1",
+      "id": "declarations-rugby un cap clairement affirme -2",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "Google News · France/UE",
@@ -1488,7 +1558,7 @@
       "pubDate": "2026-12-19T16:16:32.000Z"
     },
     {
-      "id": "declarations-agglo du beauvaisis claire marai-3",
+      "id": "declarations-agglo du beauvaisis claire marai-4",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "Google News · France/UE",
@@ -1502,7 +1572,7 @@
       "pubDate": "2026-12-19T16:13:58.000Z"
     },
     {
-      "id": "russie_eurasie-at least 9 injured in fire at mo-1",
+      "id": "russie_eurasie-at least 9 injured in fire at mo-2",
       "topicKey": "russie_eurasie",
       "topicLabel": "Russie & Eurasie",
       "source": "The Moscow Times",
@@ -1516,7 +1586,7 @@
       "pubDate": "2026-12-19T16:07:27.000Z"
     },
     {
-      "id": "economie-en coree du sud la grande ruee s-3",
+      "id": "economie-en coree du sud la grande ruee s-4",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "Le Monde Éco",
@@ -1612,76 +1682,6 @@
       "resume": "Two Australians tell how being monitored at home rather than in rehab helped them recover • NHS to trial ‘game-changing’ treatment for alcohol dependence The UK’s NHS is going to trial a new way of treating people with alcohol addiction ,…",
       "lien": "https://www.theguardian.com/society/2026/dec/19/case-studies-australia-alcohol-addiction-scheme-trial-nhs",
       "pubDate": "2026-12-19T15:00:40.000Z"
-    },
-    {
-      "id": "sante-nhs to trial game changing treat-2",
-      "topicKey": "sante",
-      "topicLabel": "Santé",
-      "source": "The Guardian Health",
-      "perspective": "UK / Santé",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "NHS to trial ‘game-changing’ treatment for alcohol dependence",
-      "resume": "About 500 problem drinkers in Kent, Surrey and Sussex to take part in £2m trial of Australia programme • You’re getting your life back’: success stories from alcohol addiction scheme Dependent drinkers in England will be offered a…",
-      "lien": "https://www.theguardian.com/society/2026/dec/19/nhs-to-trial-game-changing-treatment-for-alcohol-dependence",
-      "pubDate": "2026-12-19T15:00:40.000Z"
-    },
-    {
-      "id": "tech-les bois de rennes un tr xe9 sor-1",
-      "topicKey": "tech",
-      "topicLabel": "Tech & sciences",
-      "source": "France Info Sciences",
-      "perspective": "France / UE",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Les bois de rennes : un tr&#xE9;sor incroyable pour la m&#xE9;decine",
-      "resume": "Derri&#xE8;re leurs airs de compagnons du p&#xE8;re No&#xEB;l, les rennes cachent des capacit&#xE9;s &#xE9;tonnantes. Leurs bois repoussent &#xE0; toute vitesse et leur squelette se r&#xE9;g&#xE9;n&#xE8;re. Des prouesses qui pourraient…",
-      "lien": "https://www.franceinfo.fr/sciences/les-bois-de-rennes-un-tresor-incroyable-pour-la-medecine_8335386.html#xtor=RSS-3-%5Bsciences%5D",
-      "pubDate": "2026-12-19T15:00:02.000Z"
-    },
-    {
-      "id": "sante-en pologne les d xe9 put xe9 s s-3",
-      "topicKey": "sante",
-      "topicLabel": "Santé",
-      "source": "France Info Santé",
-      "perspective": "France / UE",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "En Pologne, les d&#xE9;put&#xE9;s s&#x2019;attaquent aux dangers de l&#x2019;alcool avec une nouvelle l&#xE9;gislation pour encadrer sa vente et sa promotion",
-      "resume": "Ces restrictions visent &#xE0; lutter contre un v&#xE9;ritable probl&#xE8;me de sant&#xE9; publique dans le pays, qui enregistre 56&#xA0;000 d&#xE9;c&#xE8;s li&#xE9;s &#xE0; l&#x2019;alcool chaque ann&#xE9;e.",
-      "lien": "https://www.franceinfo.fr/monde/europe/en-pologne-les-deputes-s-attaquent-aux-dangers-de-l-alcool-avec-une-nouvelle-legislation-pour-encadrer-sa-vente-et-sa-promotion_8336304.html#xtor=RSS-3-%5Bsante%5D",
-      "pubDate": "2026-12-19T14:03:22.000Z"
-    },
-    {
-      "id": "economie-modelling agencies urge fashion -1",
-      "topicKey": "economie",
-      "topicLabel": "Économie",
-      "source": "The Guardian Business",
-      "perspective": "UK / Monde",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Modelling agencies urge fashion brands to disclose use of AI-generated models",
-      "resume": "Models said to be worried for their futures as brands turn to the technology due to mounting cost pressures Leading modelling agencies say they are increasingly losing bookings because brand are choosing to use AI-generated images and are…",
-      "lien": "https://www.theguardian.com/technology/2026/dec/19/modelling-agencies-fears-fashion-brands-ai-generated-models",
-      "pubDate": "2026-12-19T14:00:38.000Z"
-    },
-    {
-      "id": "chine_asie-china s fujian carrier expands l-4",
-      "topicKey": "chine_asie",
-      "topicLabel": "Chine & Asie",
-      "source": "SCMP China",
-      "perspective": "Chine / Hong Kong",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "China’s Fujian carrier expands long-range strike mix with YJ-15 supersonic missile",
-      "resume": "China appears to have begun arming its carrier-based fighters with a new supersonic anti-ship missile, marking another step in the expansion of its naval aviation strike capabilities. The move could boost the ability of the PLA Navy’s…",
-      "lien": "https://www.scmp.com/news/china/military/article/3378483/chinas-fujian-carrier-expands-long-range-strike-mix-yj-15-supersonic-missile",
-      "pubDate": "2026-12-19T14:00:10.000Z"
     }
   ]
 }
