@@ -1,10 +1,318 @@
 {
-  "generatedAt": "2026-12-20T07:44:30.997Z",
+  "generatedAt": "2026-12-20T08:36:24.551Z",
   "count": 120,
-  "sourcesCount": 32,
+  "sourcesCount": 31,
   "items": [
     {
-      "id": "economie-en raison de la mobilisation du -0",
+      "id": "economie-jac recalls over 25 000 huawei b-0",
+      "topicKey": "economie",
+      "topicLabel": "Économie",
+      "source": "SCMP Business",
+      "perspective": "Asie / Économie",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "JAC recalls over 25,000 Huawei-backed Maextro luxury EVs over brake pedal flaw",
+      "resume": "Chinese carmaker Anhui Jianghuai Automobile Group (JAC) has begun recalling more than 25,000 luxury vehicles after regulators confirmed a brake pedal design flaw, dealing a blow to its push into China’s premium electric-vehicle (EV)…",
+      "lien": "https://www.scmp.com/business/china-business/article/3378749/jac-recalls-over-25000-huawei-backed-maextro-luxury-evs-over-brake-pedal-flaw",
+      "pubDate": "2026-12-20T08:31:25.000Z"
+    },
+    {
+      "id": "monde-le chef de la diplomatie francai-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "France 24",
+      "perspective": "France / Int.",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Le chef de la diplomatie française en Israël pour tenter de relancer les relations bilatérales",
+      "resume": "Le ministre français des Affaires étrangères Jean-Noël Barrot est attendu dimanche à Jérusalem pour une rencontre avec son homologue Yaïr Lapid. Paris souhaite renouer avec Israël après l'arrivée au pouvoir de Gadi Eisenkot, malgré des…",
+      "lien": "https://www.france24.com/fr/moyen-orient/20261220-le-chef-de-la-diplomatie-fran%C3%A7aise-barrot-en-israel-pour-tenter-de-relancer-les-relations-bilaterales-eisenkot-netanyahu",
+      "pubDate": "2026-12-20T08:30:53.000Z"
+    },
+    {
+      "id": "tech-l iran interdit gta vi au motif -0",
+      "topicKey": "tech",
+      "topicLabel": "Tech & sciences",
+      "source": "Le Monde Pixels",
+      "perspective": "France / UE",
+      "kind": "independent",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "L’Iran interdit « GTA VI » au motif des scènes de nudité, de consommation de drogues et d’activités criminelles",
+      "resume": "Faire respecter cette interdiction pourrait toutefois se révéler difficile, car le jeu, qui a connu un succès planétaire depuis sa sortie, en novembre, est disponible en version numérique sur les boutiques en ligne des consoles.",
+      "lien": "https://www.lemonde.fr/pixels/article/2026/12/20/l-iran-interdit-gta-vi-au-motif-des-scenes-de-nudite-de-consommation-de-drogues-et-d-activites-criminelles_6823721_4408996.html",
+      "pubDate": "2026-12-20T08:27:08.000Z"
+    },
+    {
+      "id": "monde-les tensions entre politiques et-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Courrier Int.",
+      "perspective": "Presse internationale",
+      "kind": "independent",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "“Les tensions entre politiques et médias existent en Suède, mais le ton est bien plus agressif en France”",
+      "resume": "En France, “il semble être devenu normal cette année de culpabiliser les médias pour le simple fait de publier une information”, estime Erik de la Reguera, journaliste, auteur et correspondant à Paris du quotidien suédois “Dagens Nyheter”.…",
+      "lien": "https://www.courrierinternational.com/article/ici-et-ailleurs-les-tensions-entre-politiques-et-medias-existent-en-suede-mais-le-ton-est-bien-plus-agressif-en-france_296181",
+      "pubDate": "2026-12-20T08:25:06.000Z"
+    },
+    {
+      "id": "russie_eurasie-u s links russia s gru military -0",
+      "topicKey": "russie_eurasie",
+      "topicLabel": "Russie & Eurasie",
+      "source": "The Moscow Times",
+      "perspective": "Russie / Indépendant",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "U.S. Links Russia's GRU Military Intelligence to Serbia Plant Blasts, NYT Reports",
+      "resume": "The Dec. 12 blasts at a plant ‌run by Prva Iskra-Namenska Proizvodnja, a state-owned Serbian defense and chemical manufacturing company, killed 14 people and ruined hundreds of homes.",
+      "lien": "https://www.themoscowtimes.com/2026/12/20/us-links-russias-gru-military-intelligence-to-serbia-plant-blasts-nyt-reports-a812577",
+      "pubDate": "2026-12-20T08:22:32.000Z"
+    },
+    {
+      "id": "monde-neuf personnes ex xe9 cut xe9 es-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "France Info Monde",
+      "perspective": "France / UE",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Neuf personnes ex&#xE9;cut&#xE9;es en Jordanie, dont les auteurs de l'attaque d'une &#xE9;glise",
+      "resume": "Cette nouvelle s&#xE9;rie constitue la plus importante vague d'ex&#xE9;cutions en Jordanie depuis mars 2017, date &#xE0; laquelle quinze personnes qualifi&#xE9;es de \"terroristes et criminels\" avaient &#xE9;t&#xE9; ex&#xE9;cut&#xE9;es.",
+      "lien": "https://www.franceinfo.fr/monde/moyen-orient/neuf-personnes-executees-en-jordanie-dont-les-auteurs-de-l-attaque-d-une-eglise_8337201.html#xtor=RSS-3-%5Bmonde%5D",
+      "pubDate": "2026-12-20T08:19:16.000Z"
+    },
+    {
+      "id": "declarations-russian oil supplies to china ri-0",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Russian oil supplies to China rise by 17.5% in January-November",
+      "resume": "Russia ranks first in terms of oil exports to China by volume",
+      "lien": "https://tass.com/economy/2238435",
+      "pubDate": "2026-12-20T08:06:04.000Z"
+    },
+    {
+      "id": "monde-andy burnham a un plan r xe9 vol-1",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "France Info Monde",
+      "perspective": "France / UE",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Andy Burnham a un plan r&#xE9;volutionnaire pour le Royaume-Uni",
+      "resume": "Quel avenir pour la Chambre des lords au Royaume-Uni ? Le Premier ministre britannique Andy Burnham ambitionne une vaste r&#xE9;forme du pays sur dix ans. Parmi ses pistes, une refonte de la Chambre haute du Parlement ou encore revoir les…",
+      "lien": "https://www.franceinfo.fr/replay-jt/franceinfo/21h-minuit/23-heures/andy-burnham-a-un-plan-revolutionnaire-pour-le-royaume-uni_8337291.html#xtor=RSS-3-%5Bmonde%5D",
+      "pubDate": "2026-12-20T08:05:38.000Z"
+    },
+    {
+      "id": "culture-deux livres reviennent sur le de-0",
+      "topicKey": "culture",
+      "topicLabel": "Culture",
+      "source": "Le Monde Culture",
+      "perspective": "France / UE",
+      "kind": "independent",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Deux livres reviennent sur le destin tragique de Corinne Luchaire, actrice et fille du journaliste collaborationniste Jean Luchaire",
+      "resume": "Cédric Meletta, déjà auteur d’une enquête sur son père, et Alexandre Révérend développent leurs vues sur un personnage dont la faculté de fascination n’est pas nouvelle mais semble inépuisable.",
+      "lien": "https://www.lemonde.fr/livres/article/2026/12/20/deux-livres-reviennent-sur-le-destin-tragique-de-corinne-luchaire-actrice-et-fille-du-journaliste-collaborationniste-jean-luchaire_6823719_3260.html",
+      "pubDate": "2026-12-20T08:00:12.000Z"
+    },
+    {
+      "id": "economie-chinese own over half of south k-1",
+      "topicKey": "economie",
+      "topicLabel": "Économie",
+      "source": "SCMP Business",
+      "perspective": "Asie / Économie",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Chinese own over half of South Korea’s foreign-held homes. Where are they settling down?",
+      "resume": "Chinese businesses dominate a block south of Bucheon Station in Gyeonggi province. Restaurants serving Sichuan specialities, northeastern Chinese dishes and street food sit alongside karaoke bars, billiard halls and mahjong parlours. But…",
+      "lien": "https://www.scmp.com/economy/policy/article/3378334/chinese-own-over-half-south-koreas-foreign-held-homes-where-are-they-settling-down",
+      "pubDate": "2026-12-20T08:00:08.000Z"
+    },
+    {
+      "id": "economie-en instrumentalisant la peur d u-0",
+      "topicKey": "economie",
+      "topicLabel": "Économie",
+      "source": "Le Monde Éco",
+      "perspective": "France / UE",
+      "kind": "independent",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "« En instrumentalisant la peur d’une crise de la dette, les rentiers réclament, et obtiennent, un rendement plus élevé sur les titres souverains »",
+      "resume": "Trente-deux économistes, parmi lesquels Thomas Lagoarde-Ségot, Léo Malherbe et Alban Mathieu, expliquent, dans une tribune au « Monde », que l’endettement de la France doit moins nous inquiéter que la crainte irrationnelle qu’il suscite.",
+      "lien": "https://www.lemonde.fr/idees/article/2026/12/20/en-instrumentalisant-la-peur-d-une-crise-de-la-dette-les-rentiers-reclament-et-obtiennent-un-rendement-plus-eleve-sur-les-titres-souverains_6823717_3232.html",
+      "pubDate": "2026-12-20T08:00:07.000Z"
+    },
+    {
+      "id": "economie-100 xa0 d xe9 fis pour devenir j-0",
+      "topicKey": "economie",
+      "topicLabel": "Économie",
+      "source": "France Info Éco",
+      "perspective": "France / UE",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "100&#xA0;d&#xE9;fis pour devenir journaliste de sport",
+      "resume": "Une jeune Fran&#xE7;aise est en train de gagner des milliers d&#x2019;abonn&#xE9;s sur Instagram et sur TikTok. Elle s&#x2019;appelle Ismahane et elle veut devenir journaliste de sport. Pour r&#xE9;aliser son r&#xEA;ve, elle s'est…",
+      "lien": "https://www.franceinfo.fr/replay-radio/l-il-de-julie/100-defis-pour-devenir-journaliste-de-sport_8294288.html#xtor=RSS-3-%5Beconomie%5D",
+      "pubDate": "2026-12-20T08:00:04.000Z"
+    },
+    {
+      "id": "monde-atlas subjectif du monde une col-2",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "France Info Monde",
+      "perspective": "France / UE",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "\"Atlas subjectif du monde\", une collection exceptionnelle de cartes de propagande",
+      "resume": "Dans un ouvrage imposant, sont r&#xE9;unies des dizaines de cartes anciennes qui montrent comment on peut utiliser la g&#xE9;ographie et le dessin pour imposer une vision du monde.",
+      "lien": "https://www.franceinfo.fr/replay-radio/livre-actu/atlas-subjectif-du-monde-une-collection-exceptionnelle-de-cartes-de-propagande_8294300.html#xtor=RSS-3-%5Bmonde%5D",
+      "pubDate": "2026-12-20T08:00:04.000Z"
+    },
+    {
+      "id": "economie-les actifs sont nettement moins -1",
+      "topicKey": "economie",
+      "topicLabel": "Économie",
+      "source": "France Info Éco",
+      "perspective": "France / UE",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Les actifs sont nettement moins confiants dans leur avenir professionnel",
+      "resume": "Est-ce &#xE0; cause de la situation &#xE9;conomique qui se d&#xE9;grade&#xA0;? Des m&#xE9;tiers qui changent plus vite avec l'intelligence artificielle&#xA0;? D'apr&#xE8;s le nouveau barom&#xE8;tre de la formation et de l'emploi des…",
+      "lien": "https://www.franceinfo.fr/replay-radio/c-est-mon-boulot/les-actifs-sont-nettement-moins-confiants-dans-leur-avenir-professionnel_8294282.html#xtor=RSS-3-%5Beconomie%5D",
+      "pubDate": "2026-12-20T08:00:03.000Z"
+    },
+    {
+      "id": "tech-comment sauver les xe9 pic xe9 a-0",
+      "topicKey": "tech",
+      "topicLabel": "Tech & sciences",
+      "source": "France Info Sciences",
+      "perspective": "France / UE",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Comment sauver les &#xE9;pic&#xE9;as de la s&#xE9;cheresse&#xA0;?",
+      "resume": "Cette ann&#xE9;e, des biologistes de l&#x2019;institut Max Planck ont identifi&#xE9; une v&#xE9;ritable guerre qui se joue sous l&#x2019;&#xE9;corce des &#xE9;pic&#xE9;as. Un conflit entre insectes et champignons, qui pourrait aider &#xE0;…",
+      "lien": "https://www.franceinfo.fr/replay-radio/le-billet-sciences-du-week-end/comment-sauver-les-epiceas-de-la-secheresse_8294267.html#xtor=RSS-3-%5Bsciences%5D",
+      "pubDate": "2026-12-20T08:00:03.000Z"
+    },
+    {
+      "id": "sante-slide two hands across the face -0",
+      "topicKey": "sante",
+      "topicLabel": "Santé",
+      "source": "The Guardian Health",
+      "perspective": "UK / Santé",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Slide two hands across the face: how experts create AI-related signs for BSL",
+      "resume": "A team of 46 deaf scientists, educators and linguists share their process for adding 100 new terms, which included AI slop, chatbot and deepfake Inventing new signs for British Sign Language users is no easy feat, especially when you’re…",
+      "lien": "https://www.theguardian.com/society/2026/dec/20/slide-two-hands-across-the-face-how-experts-create-ai-related-signs-for-bsl",
+      "pubDate": "2026-12-20T08:00:03.000Z"
+    },
+    {
+      "id": "sante-offrir une bonne sant xe9 xe0 se-0",
+      "topicKey": "sante",
+      "topicLabel": "Santé",
+      "source": "France Info Santé",
+      "perspective": "France / UE",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Offrir une bonne sant&#xE9; &#xE0; ses proches",
+      "resume": "Alors que les f&#xEA;tes arrivent, s'il vous manque une ou deux id&#xE9;es de cadeaux, voici des suggestions pour que vos proches gardent la sant&#xE9; et le moral.",
+      "lien": "https://www.franceinfo.fr/replay-radio/c-est-ma-sante/offrir-une-bonne-sante-a-ses-proches_8294264.html#xtor=RSS-3-%5Bsante%5D",
+      "pubDate": "2026-12-20T08:00:02.000Z"
+    },
+    {
+      "id": "monde-l annee en cartoons le regard de-1",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Courrier Int.",
+      "perspective": "Presse internationale",
+      "kind": "independent",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "L’année en cartoons : le regard des dessinateurs du monde entier sur 2026",
+      "resume": "2026 avait commencé par le coup de force des États-Unis au Venezuela, elle s’achève avec la chute de Benyamin Nétanyahou. Entre-temps, l’année aura été marqué par les guerres en Iran, en Ukraine, la crise humanitaire à Gaza toujours, la…",
+      "lien": "https://www.courrierinternational.com/long-format/retrospective-l-annee-en-cartoons-le-regard-des-dessinateurs-du-monde-entier-sur-2026_286180",
+      "pubDate": "2026-12-20T07:58:13.000Z"
+    },
+    {
+      "id": "culture-l iran interdit gta vi au motif -2",
+      "topicKey": "culture",
+      "topicLabel": "Culture",
+      "source": "France Info Culture",
+      "perspective": "France / UE",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "L'Iran interdit \"GTA VI\" au motif de sa violence et de sc&#xE8;nes de nudit&#xE9;",
+      "resume": "La pr&#xE9;c&#xE9;dente &#xE9;dition \"GTA V\" avait d&#xE9;j&#xE0; &#xE9;t&#xE9; interdite pour les m&#xEA;mes raisons.",
+      "lien": "https://www.franceinfo.fr/culture/jeux-video/gta-vi/l-iran-interdit-gta-vi-au-motif-de-sa-violence-et-de-scenes-de-nudite_8337192.html#xtor=RSS-3-%5Bculture%5D",
+      "pubDate": "2026-12-20T07:47:56.000Z"
+    },
+    {
+      "id": "monde-british universities can no long-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "British universities can no longer take international students for granted",
+      "resume": "The United Kingdom can no longer rely solely on its historical reputation to attract international students.",
+      "lien": "https://www.aljazeera.com/opinions/2026/12/20/british-universities-can-no-longer-take-international-students-for-granted?traffic_source=rss",
+      "pubDate": "2026-12-20T07:47:06.000Z"
+    },
+    {
+      "id": "monde-el ni xf1 o fait des ravages en -3",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "France Info Monde",
+      "perspective": "France / UE",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "El Ni&#xF1;o fait des ravages en Am&#xE9;rique latine",
+      "resume": "Les effets du ph&#xE9;nom&#xE8;ne climatique El Ni&#xF1;o continuent de se faire sentir, notamment en Am&#xE9;rique du Sud. En &#xC9;quateur, au moins onze personnes sont mortes apr&#xE8;s des fortes pluies. Une vingtaine d'autres ont…",
+      "lien": "https://www.franceinfo.fr/replay-jt/franceinfo/21h-minuit/23-heures/el-nino-fait-des-ravages-en-amerique-latine_8337288.html#xtor=RSS-3-%5Bmonde%5D",
+      "pubDate": "2026-12-20T07:46:55.000Z"
+    },
+    {
+      "id": "monde-travis head offered record 15m d-1",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Travis Head offered record $15m deal by PSL’s Multan Sultans – reports",
+      "resume": "Should Head agree to the reported offer, it would go down as the biggest deal in global franchise cricket history.",
+      "lien": "https://www.aljazeera.com/sports/2026/12/20/travis-head-record-15-million-deal-pakistan-super-league-psl-multan-sultans?traffic_source=rss",
+      "pubDate": "2026-12-20T07:43:34.000Z"
+    },
+    {
+      "id": "economie-en raison de la mobilisation du -2",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "France Info Éco",
@@ -32,7 +340,7 @@
       "pubDate": "2026-12-20T07:30:05.000Z"
     },
     {
-      "id": "economie-bhv le grand magasin historique -1",
+      "id": "economie-bhv le grand magasin historique -3",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "France Info Éco",
@@ -46,7 +354,7 @@
       "pubDate": "2026-12-20T07:28:45.000Z"
     },
     {
-      "id": "declarations-ukrainian troops attack crimean -0",
+      "id": "declarations-ukrainian troops attack crimean -1",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -60,7 +368,7 @@
       "pubDate": "2026-12-20T07:20:50.000Z"
     },
     {
-      "id": "economie-repas de no xeb l un panier moye-2",
+      "id": "economie-repas de no xeb l un panier moye-4",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "France Info Éco",
@@ -74,7 +382,7 @@
       "pubDate": "2026-12-20T07:10:30.000Z"
     },
     {
-      "id": "monde-le pont de crim xe9 e de nouveau-0",
+      "id": "monde-le pont de crim xe9 e de nouveau-4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France Info Monde",
@@ -102,7 +410,7 @@
       "pubDate": "2026-12-20T07:00:58.000Z"
     },
     {
-      "id": "monde-noel promet d etre anime une sem-0",
+      "id": "monde-noel promet d etre anime une sem-2",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Courrier Int.",
@@ -116,7 +424,7 @@
       "pubDate": "2026-12-20T07:00:08.000Z"
     },
     {
-      "id": "economie-le gouvernement pourrait geler d-3",
+      "id": "economie-le gouvernement pourrait geler d-5",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "France Info Éco",
@@ -130,7 +438,7 @@
       "pubDate": "2026-12-20T06:59:55.000Z"
     },
     {
-      "id": "monde-raphinha brace helps 10 man barc-0",
+      "id": "monde-raphinha brace helps 10 man barc-2",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -144,7 +452,7 @@
       "pubDate": "2026-12-20T06:59:54.000Z"
     },
     {
-      "id": "monde-africa is not poor but much of i-1",
+      "id": "monde-africa is not poor but much of i-3",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -158,7 +466,7 @@
       "pubDate": "2026-12-20T06:58:01.000Z"
     },
     {
-      "id": "monde-mexico s zapatistas join march f-2",
+      "id": "monde-mexico s zapatistas join march f-4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -172,7 +480,7 @@
       "pubDate": "2026-12-20T06:57:25.000Z"
     },
     {
-      "id": "monde-reportage on s accroche xe0 nos -1",
+      "id": "monde-reportage on s accroche xe0 nos -5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France Info Monde",
@@ -186,7 +494,7 @@
       "pubDate": "2026-12-20T06:49:54.000Z"
     },
     {
-      "id": "monde-ukraine en direct kiev a de nouv-0",
+      "id": "monde-ukraine en direct kiev a de nouv-1",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France 24",
@@ -198,20 +506,6 @@
       "resume": "Le trafic ferroviaire sur le pont de Crimée a été interrompu dimanche après une nouvelle attaque ukrainienne, a annoncé un responsable russe. L'infrastructure, hautement stratégique et symbolique pour Moscou, avait déjà été visée vendredi.…",
       "lien": "https://www.france24.com/fr/europe/20261220-le-pont-de-crimee-de-nouveau-cible-par-une-attaque-ukrainienne-selon-moscou-guerre-ukraine-russie",
       "pubDate": "2026-12-20T06:49:21.000Z"
-    },
-    {
-      "id": "monde-une frappe russe endommage une a-2",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "France Info Monde",
-      "perspective": "France / UE",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Une frappe russe endommage une Alliance fran&#xE7;aise dans le centre de l'Ukraine",
-      "resume": "\"Heureusement, personne ne s'y trouvait au moment de l'attaque\", a pr&#xE9;cis&#xE9; le ministre des Affaires &#xE9;trang&#xE8;res ukrainien.",
-      "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/une-frappe-russe-endommage-une-alliance-francaise-dans-le-centre-de-l-ukraine_8337213.html#xtor=RSS-3-%5Bmonde%5D",
-      "pubDate": "2026-12-20T06:45:52.000Z"
     },
     {
       "id": "monde-australie le ministere de l inte-2",
@@ -228,21 +522,7 @@
       "pubDate": "2026-12-20T06:44:28.000Z"
     },
     {
-      "id": "monde-explosion dans une usine en serb-3",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "France Info Monde",
-      "perspective": "France / UE",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Explosion dans une usine en Serbie&#xA0;: le renseignement am&#xE9;ricain pointe la Russie, selon le \"New York Times\"",
-      "resume": "La Serbie entretient historiquement de bonnes relations avec la Russie, qui l'a toutefois accus&#xE9;e l'an dernier de vendre des munitions &#xE0; l'Ukraine.",
-      "lien": "https://www.franceinfo.fr/monde/europe/explosion-meurtriere-dans-une-usine-en-serbie/explosion-dans-une-usine-en-serbie-le-renseignement-americain-pointe-la-russie-selon-le-new-york-times_8337198.html#xtor=RSS-3-%5Bmonde%5D",
-      "pubDate": "2026-12-20T06:36:01.000Z"
-    },
-    {
-      "id": "monde-heavy rain triggers powerful mud-3",
+      "id": "monde-heavy rain triggers powerful mud-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -256,21 +536,7 @@
       "pubDate": "2026-12-20T06:26:42.000Z"
     },
     {
-      "id": "monde-une manifestation pro n xe9 tany-4",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "France Info Monde",
-      "perspective": "France / UE",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Une manifestation pro-N&#xE9;tanyahou d&#xE9;g&#xE9;n&#xE8;re en Isra&#xEB;l, 29 policiers bless&#xE9;s",
-      "resume": "L'ancien Premier ministre isra&#xE9;lien multiplie les appels &#xE0; la mobilisation pour renverser le nouveau gouvernement de son rival, Gadi Eisenkot.",
-      "lien": "https://www.franceinfo.fr/monde/israel/une-manifestation-pro-netanyahou-degenere-en-israel-29-policiers-blesses_8337204.html#xtor=RSS-3-%5Bmonde%5D",
-      "pubDate": "2026-12-20T06:24:41.000Z"
-    },
-    {
-      "id": "monde-explosion en serbie les renseign-0",
+      "id": "monde-explosion en serbie les renseign-1",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "RFI",
@@ -284,21 +550,7 @@
       "pubDate": "2026-12-20T06:08:59.000Z"
     },
     {
-      "id": "monde-video cela nous a fait xe9 norm -5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "France Info Monde",
-      "perspective": "France / UE",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "VIDEO. \"Cela nous a fait &#xE9;norm&#xE9;ment de tort\"&#xA0;: en Slov&#xE9;nie, l'ombre d'une op&#xE9;ration d'ing&#xE9;rence &#xE9;trang&#xE8;re sur les derni&#xE8;res &#xE9;lections l&#xE9;gislatives",
-      "resume": "Dans le nouveau num&#xE9;ro de \"La Fabrique du mensonge\", diffus&#xE9; dimanche &#xE0; 21&#xA0;heures sur France&#xA0;5, le documentaire \"Elections sous influence\" s'int&#xE9;resse notamment &#xE0; un scandale politique qui a…",
-      "lien": "https://www.franceinfo.fr/politique/ingerence/video-cela-nous-a-fait-enormement-de-tort-en-slovenie-l-ombre-d-une-operation-d-ingerence-etrangere-sur-les-dernieres-elections-legislatives_8315157.html#xtor=RSS-3-%5Bmonde%5D",
-      "pubDate": "2026-12-20T06:02:18.000Z"
-    },
-    {
-      "id": "economie-southeast asian investors lookin-0",
+      "id": "economie-southeast asian investors lookin-2",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "SCMP Business",
@@ -368,7 +620,7 @@
       "pubDate": "2026-12-20T05:48:41.000Z"
     },
     {
-      "id": "monde-a kharkiv le collectif some peop-1",
+      "id": "monde-a kharkiv le collectif some peop-2",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France 24",
@@ -380,20 +632,6 @@
       "resume": "À Kharkiv, à moins de 30 kilomètres du front avec la Russie, la guerre a poussé de nombreux habitants à l'exode. En 2023, pour retenir la jeunesse créative de la deuxième plus grande ville d'Ukraine, le collectif Some People a ouvert le…",
       "lien": "https://www.france24.com/fr/europe/20261220-kharkiv-some-people-culture-guerre-ukraine",
       "pubDate": "2026-12-20T05:46:53.000Z"
-    },
-    {
-      "id": "monde-virat kohli shubman gill tons gu-4",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Virat Kohli, Shubman Gill tons guide India to ODI series win over Sri Lanka",
-      "resume": "India lost the opener of the three-match series but bounced back in the next two to clinch victory in style.",
-      "lien": "https://www.aljazeera.com/sports/2026/12/20/virat-kohli-shubman-gill-india-sri-lanka-odi-series-win-cricket?traffic_source=rss",
-      "pubDate": "2026-12-20T05:44:55.000Z"
     },
     {
       "id": "monde-israel jean noel barrot en visit-5",
@@ -424,7 +662,7 @@
       "pubDate": "2026-12-20T05:26:43.000Z"
     },
     {
-      "id": "declarations-russia ukraine still have work o-1",
+      "id": "declarations-russia ukraine still have work o-2",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -438,35 +676,7 @@
       "pubDate": "2026-12-20T05:25:31.000Z"
     },
     {
-      "id": "monde-operation lame muslims targeted -5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "‘Operation Lame’: Muslims targeted as police in India shoot suspects in leg",
-      "resume": "Police across Uttar Pradesh shoot the accused in &#039;half encounters&#039; as part of a pattern of extrajudicial punishment.",
-      "lien": "https://www.aljazeera.com/features/2026/12/20/operation-lame-muslims-targeted-as-police-in-india-shoot-suspects-in-leg?traffic_source=rss",
-      "pubDate": "2026-12-20T05:17:46.000Z"
-    },
-    {
-      "id": "environnement-apod 2026 december 20 solstice a-0",
-      "topicKey": "environnement",
-      "topicLabel": "Environnement",
-      "source": "NASA Breaking",
-      "perspective": "Espace / Climat",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "APOD: 2026 December 20 – Solstice: A Year of California Sunsets",
-      "resume": "APOD Science APOD APOD: 2026 December 20 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our…",
-      "lien": "https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets/",
-      "pubDate": "2026-12-20T05:05:00.000Z"
-    },
-    {
-      "id": "culture-les meilleures series de 2026 se-0",
+      "id": "culture-les meilleures series de 2026 se-1",
       "topicKey": "culture",
       "topicLabel": "Culture",
       "source": "Le Monde Culture",
@@ -494,7 +704,7 @@
       "pubDate": "2026-12-20T05:00:41.000Z"
     },
     {
-      "id": "culture-plus on repete a cappella plus q-1",
+      "id": "culture-plus on repete a cappella plus q-2",
       "topicKey": "culture",
       "topicLabel": "Culture",
       "source": "Le Monde Culture",
@@ -508,7 +718,7 @@
       "pubDate": "2026-12-20T05:00:39.000Z"
     },
     {
-      "id": "tech-chaines tele pour chiens et chat-0",
+      "id": "tech-chaines tele pour chiens et chat-1",
       "topicKey": "tech",
       "topicLabel": "Tech & sciences",
       "source": "Le Monde Pixels",
@@ -536,7 +746,7 @@
       "pubDate": "2026-12-20T05:00:30.000Z"
     },
     {
-      "id": "economie-presidentielle 2027 d edouard ph-0",
+      "id": "economie-presidentielle 2027 d edouard ph-1",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "Le Monde Éco",
@@ -550,7 +760,7 @@
       "pubDate": "2026-12-20T05:00:26.000Z"
     },
     {
-      "id": "economie-dans les medicaments la souverai-1",
+      "id": "economie-dans les medicaments la souverai-2",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "Le Monde Éco",
@@ -564,7 +774,7 @@
       "pubDate": "2026-12-20T05:00:14.000Z"
     },
     {
-      "id": "culture-la koutia une dessert typique de-1",
+      "id": "culture-la koutia une dessert typique de-4",
       "topicKey": "culture",
       "topicLabel": "Culture",
       "source": "France Info Culture",
@@ -592,7 +802,7 @@
       "pubDate": "2026-12-20T05:00:11.000Z"
     },
     {
-      "id": "culture-portrait je ne vais pas casser d-2",
+      "id": "culture-portrait je ne vais pas casser d-5",
       "topicKey": "culture",
       "topicLabel": "Culture",
       "source": "France Info Culture",
@@ -620,21 +830,7 @@
       "pubDate": "2026-12-20T05:00:07.000Z"
     },
     {
-      "id": "culture-l x153 il dans le r xe9 tro xa0 -3",
-      "topicKey": "culture",
-      "topicLabel": "Culture",
-      "source": "France Info Culture",
-      "perspective": "France / UE",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "L'&#x153;il dans le r&#xE9;tro&#xA0;: 26&#xA0;&#xE9;v&#xE9;nements culturels qui ont marqu&#xE9;&#xA0;2026",
-      "resume": "Du voyage &#xE0; haut risque de la tapisserie de Bayeux &#xE0; l'affaire Th&#xE9;lyson Or&#xE9;lien, en passant par la longue r&#xE9;sidence parisienne de C&#xE9;line Dion, reparcourez l'ann&#xE9;e culturelle &#xE9;coul&#xE9;e&#xA0;:…",
-      "lien": "https://www.franceinfo.fr/culture/l-il-dans-le-retro-26-evenements-culturels-qui-ont-marque-2026_8276321.html#xtor=RSS-3-%5Bculture%5D",
-      "pubDate": "2026-12-20T05:00:02.000Z"
-    },
-    {
-      "id": "declarations-russia remains major global econ-2",
+      "id": "declarations-russia remains major global econ-3",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -648,7 +844,7 @@
       "pubDate": "2026-12-20T04:50:00.000Z"
     },
     {
-      "id": "monde-du rififi chez les bibendum le g-1",
+      "id": "monde-du rififi chez les bibendum le g-3",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Courrier Int.",
@@ -662,7 +858,7 @@
       "pubDate": "2026-12-20T04:42:25.000Z"
     },
     {
-      "id": "monde-le renseignement americain soupc-2",
+      "id": "monde-le renseignement americain soupc-3",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France 24",
@@ -676,7 +872,7 @@
       "pubDate": "2026-12-20T04:25:46.000Z"
     },
     {
-      "id": "monde-elle etait assez jeune pour etre-2",
+      "id": "monde-elle etait assez jeune pour etre-4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Courrier Int.",
@@ -690,7 +886,7 @@
       "pubDate": "2026-12-20T04:23:16.000Z"
     },
     {
-      "id": "monde-une piece surchauffee donne t el-3",
+      "id": "monde-une piece surchauffee donne t el-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Courrier Int.",
@@ -718,35 +914,7 @@
       "pubDate": "2026-12-20T04:15:07.000Z"
     },
     {
-      "id": "monde-l histoire d homo sapiens le pro-4",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Courrier Int.",
-      "perspective": "Presse internationale",
-      "kind": "independent",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "L’histoire d’“Homo sapiens” le prouve : les humains sont des gens bien",
-      "resume": "À rebours de la petite musique portée par l’extrême droite populiste, selon laquelle l’empathie serait une faiblesse et pourrait précipiter la chute de l’Occident, “Die Zeit” explique que cette vision du monde repose sur une interprétation…",
-      "lien": "https://www.courrierinternational.com/long-format/idees-l-histoire-d-homo-sapiens-le-prouve-les-humains-sont-des-gens-bien_244336",
-      "pubDate": "2026-12-20T04:09:11.000Z"
-    },
-    {
-      "id": "monde-avec ses restrictions a l emport-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Courrier Int.",
-      "perspective": "Presse internationale",
-      "kind": "independent",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Avec ses “restrictions à l’emporte-pièce”, l’Europe contredit ses valeurs, selon ce journal russe",
-      "resume": "Afin de se prémunir contre les opérations de déstabilisation menées par le Kremlin sur le continent – et condamner la guerre menée contre l’Ukraine –, les pays européens réduisent l’octroi de visas aux citoyens russes. D’autres,…",
-      "lien": "https://www.courrierinternational.com/article/vu-de-moscou-avec-ses-restrictions-a-l-emporte-piece-l-europe-contredit-ses-valeurs-selon-ce-journal-russe_294108",
-      "pubDate": "2026-12-20T04:02:13.000Z"
-    },
-    {
-      "id": "culture-nos choix de documentaires a voi-2",
+      "id": "culture-nos choix de documentaires a voi-3",
       "topicKey": "culture",
       "topicLabel": "Culture",
       "source": "Le Monde Culture",
@@ -816,7 +984,7 @@
       "pubDate": "2026-12-20T03:45:05.000Z"
     },
     {
-      "id": "declarations-west s attempts to block kalinin-3",
+      "id": "declarations-west s attempts to block kalinin-4",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -844,7 +1012,7 @@
       "pubDate": "2026-12-20T03:00:05.000Z"
     },
     {
-      "id": "declarations-russia s special presidential en-4",
+      "id": "declarations-russia s special presidential en-5",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -870,6 +1038,20 @@
       "resume": "US Vice-President J.D. Vance faced repeated heckling and scattered boos as he addressed a major gathering of young conservatives in Phoenix on Saturday, laying bare divisions within the Republican Party over the Iran war and its future…",
       "lien": "https://www.scmp.com/news/world/united-states-canada/article/3378736/vance-confronts-hecklers-americafest-republican-rift-deepens-over-iran-war",
       "pubDate": "2026-12-20T02:24:58.000Z"
+    },
+    {
+      "id": "monde-liban le hezbollah organise une -4",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "France 24",
+      "perspective": "France / Int.",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Liban: le Hezbollah organise une démonstration de force dans le centre de Beyrouth",
+      "resume": "Le Hezbollah libanais a appelé ses partisans à se rassembler massivement dimanche dans le centre de Beyrouth, une démonstration de force après trois semaines d'un mouvement de contestation face aux autorités déterminées à le désarmer.",
+      "lien": "https://www.france24.com/fr/info-en-continu/20261220-liban-le-hezbollah-organise-une-d%C3%A9monstration-de-force-dans-le-centre-de-beyrouth",
+      "pubDate": "2026-12-20T02:11:53.000Z"
     },
     {
       "id": "monde-serbia seeks international help -1",
@@ -900,7 +1082,7 @@
       "pubDate": "2026-12-20T02:00:10.000Z"
     },
     {
-      "id": "economie-how hong kong s building cost cr-1",
+      "id": "economie-how hong kong s building cost cr-3",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "SCMP Business",
@@ -926,20 +1108,6 @@
       "resume": "Those displaying symptoms of influenza and Covid-19 after attending a BTS concert on December 12 and 13 in Kuala Lumpur cannot attribute their infection to the event, according to Malaysia’s health ministry. In a statement on Saturday, the…",
       "lien": "https://www.scmp.com/news/asia/southeast-asia/article/3378734/malaysia-says-bts-concerts-not-direct-source-flu-covid-19-infections",
       "pubDate": "2026-12-20T01:51:19.000Z"
-    },
-    {
-      "id": "declarations-russian president extends congra-5",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Russian president extends congratulations on Security Agency Worker’s Day",
-      "resume": "Russian President Vladimir Putin thanked the employees of the Russian security agencies for their faithful service, responsibility and personal courage",
-      "lien": "https://tass.com/politics/2238405",
-      "pubDate": "2026-12-20T01:33:01.000Z"
     },
     {
       "id": "chine_asie-how hong kong can play a vital r-3",
@@ -998,7 +1166,7 @@
       "pubDate": "2026-12-20T00:06:08.000Z"
     },
     {
-      "id": "monde-israel violents heurts a tel avi-1",
+      "id": "monde-israel violents heurts a tel avi-0",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "RFI",
@@ -1012,7 +1180,7 @@
       "pubDate": "2026-12-20T00:03:42.000Z"
     },
     {
-      "id": "monde-l ukraine rave encore on voulait-3",
+      "id": "monde-l ukraine rave encore on voulait-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France 24",
@@ -1024,20 +1192,6 @@
       "resume": "Après cinq ans de guerre en Ukraine, Mélina Huet et Assiya Hamza ont choisi de montrer la vie à travers de la scène underground et de la culture rave.",
       "lien": "https://www.france24.com/fr/vid%C3%A9o/20261219-l-ukraine-rave-encore-on-voulait-montrer-cette-soif-de-vivre-en-ukraine",
       "pubDate": "2026-12-19T23:57:31.000Z"
-    },
-    {
-      "id": "monde-a table le chef nicolas cloiseau-4",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "France 24",
-      "perspective": "France / Int.",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "A table ! Le chef Nicolas Cloiseau présente ses bûches de Noël",
-      "resume": "Le chef de la Maison du Chocolat, Nicolas Cloiseau, présente ses dernières créations à quelques jours du réveillon de Noël !",
-      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261219-a-table-le-chef-nicolas-cloiseau-pr%C3%A9sente-ses-b%C3%BBches-de-no%C3%ABl",
-      "pubDate": "2026-12-19T23:40:16.000Z"
     },
     {
       "id": "monde-melania trump demands apology fr-2",
@@ -1080,20 +1234,6 @@
       "resume": "Demonstrators clashed with police in Tel Aviv on Saturday as thousands gathered for protests against Israel’s new government, encouraged by former prime minister Benjamin Netanyahu. Israeli police said protesters hurled stones, lit…",
       "lien": "https://www.scmp.com/news/world/middle-east/article/3378731/israel-protests-turn-violent-netanyahu-calls-toppling-eisenkots-government",
       "pubDate": "2026-12-19T22:07:15.000Z"
-    },
-    {
-      "id": "culture-parfums au bois de oud des sente-4",
-      "topicKey": "culture",
-      "topicLabel": "Culture",
-      "source": "France Info Culture",
-      "perspective": "France / UE",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Parfums au bois de oud : des senteurs puissantes et envo&#xFB;tantes qui s&#xE9;duisent toujours plus de clients",
-      "resume": "L'essence de oud est devenue l&#x2019;une des plus recherch&#xE9;es, notamment pour les parfumeurs. Surnomm&#xE9;e l'or liquide en raison de son tarif qui ne cesse d&#x2019;augmenter, sa popularit&#xE9; est aliment&#xE9;e par la tendance…",
-      "lien": "https://www.franceinfo.fr/culture/parfums-au-bois-de-oud-des-senteurs-puissantes-et-envoutantes-qui-seduisent-toujours-plus-de-clients_8336907.html#xtor=RSS-3-%5Bculture%5D",
-      "pubDate": "2026-12-19T22:05:04.000Z"
     },
     {
       "id": "monde-china s mine to port supply chai-4",
@@ -1166,49 +1306,7 @@
       "pubDate": "2026-12-19T21:44:27.000Z"
     },
     {
-      "id": "economie-face xe0 l inqui xe9 tude des xe-4",
-      "topicKey": "economie",
-      "topicLabel": "Économie",
-      "source": "France Info Éco",
-      "perspective": "France / UE",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Face &#xE0; l'inqui&#xE9;tude des &#xE9;leveurs, le gouvernement assouplit les r&#xE8;gles d'abattage pour les loups",
-      "resume": "La population du loup a augment&#xE9; de 25% en un an : 1 360 sp&#xE9;cimens ont &#xE9;t&#xE9; recens&#xE9;s. Face &#xE0; la col&#xE8;re des &#xE9;leveurs victimes d&#x2019;attaques, le gouvernement vient de prendre deux arr&#xEA;t&#xE9;s…",
-      "lien": "https://www.franceinfo.fr/environnement/biodiversite/animaux/face-a-l-inquietude-des-eleveurs-le-gouvernement-assouplit-les-regles-d-abattage-pour-les-loups_8336883.html#xtor=RSS-3-%5Beconomie%5D",
-      "pubDate": "2026-12-19T21:43:22.000Z"
-    },
-    {
-      "id": "monde-le mandat de la monusco prolonge-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "France 24",
-      "perspective": "France / Int.",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Le mandat de la Monusco prolongé d’un an",
-      "resume": "L'ONU prolonge d'un an le mandat de ses Casques bleus en République démocratique du Congo.",
-      "lien": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261219-le-mandat-de-la-monusco-prolong%C3%A9-d-un-an",
-      "pubDate": "2026-12-19T21:30:34.000Z"
-    },
-    {
-      "id": "economie-on a d xfb sortir en catastrophe-5",
-      "topicKey": "economie",
-      "topicLabel": "Économie",
-      "source": "France Info Éco",
-      "perspective": "France / UE",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "\"On a d&#xFB; sortir en catastrophe, dans des conditions horribles\"&#xA0;: un vol Air France Paris-Miami d&#xE9;rout&#xE9;",
-      "resume": "309 passagers et membres d&#x2019;&#xE9;quipage du vol Air France Paris-Miami ont &#xE9;t&#xE9; d&#xE9;rout&#xE9;s vers l&#x2019;Islande, vendredi 18&#xA0;d&#xE9;cembre. Une alarme incendie se serait d&#xE9;clench&#xE9;e dans le Boeing 777.",
-      "lien": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/on-a-du-sortir-en-catastrophe-dans-des-conditions-horribles-un-vol-air-france-paris-miami-deroute_8336838.html#xtor=RSS-3-%5Beconomie%5D",
-      "pubDate": "2026-12-19T21:17:58.000Z"
-    },
-    {
-      "id": "sante-la judokate fran xe7 aise romane-0",
+      "id": "sante-la judokate fran xe7 aise romane-1",
       "topicKey": "sante",
       "topicLabel": "Santé",
       "source": "France Info Santé",
@@ -1234,20 +1332,6 @@
       "resume": "US intelligence believes that Russia’s military spy agency, known as the GRU, was responsible for last weekend’s blast at an explosives factory in Serbia that killed 16 people, The New York Times reported on Saturday. The December 12 blast…",
       "lien": "https://www.scmp.com/news/world/europe/article/3378730/us-believes-russia-was-behind-serbia-explosives-factory-blast-report-says",
       "pubDate": "2026-12-19T20:19:05.000Z"
-    },
-    {
-      "id": "culture-romans photos le vintage revient-5",
-      "topicKey": "culture",
-      "topicLabel": "Culture",
-      "source": "France Info Culture",
-      "perspective": "France / UE",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "ROMANS-PHOTOS : le vintage revient en force",
-      "resume": "Longtemps incontournable puis d&#xE9;laiss&#xE9;, le roman-photo revient sur le devant de la sc&#xE8;ne et s&#x2019;invite &#xE0; nouveau dans les rayons des librairies. Un petit go&#xFB;t de nostalgie, une touche de kitsch assum&#xE9;e et…",
-      "lien": "https://www.franceinfo.fr/culture/romans-photos-le-vintage-revient-en-force_8335593.html#xtor=RSS-3-%5Bculture%5D",
-      "pubDate": "2026-12-19T20:00:02.000Z"
     },
     {
       "id": "monde-top democrat outraged by us plan-4",
@@ -1376,7 +1460,7 @@
       "pubDate": "2026-12-19T17:00:00.000Z"
     },
     {
-      "id": "culture-phony sur disney la crise d adol-3",
+      "id": "culture-phony sur disney la crise d adol-4",
       "topicKey": "culture",
       "topicLabel": "Culture",
       "source": "Le Monde Culture",
@@ -1390,7 +1474,7 @@
       "pubDate": "2026-12-19T16:30:04.000Z"
     },
     {
-      "id": "sante-la viande v xe9 g xe9 tale est e-1",
+      "id": "sante-la viande v xe9 g xe9 tale est e-2",
       "topicKey": "sante",
       "topicLabel": "Santé",
       "source": "France Info Santé",
@@ -1418,7 +1502,7 @@
       "pubDate": "2026-12-19T16:13:58.000Z"
     },
     {
-      "id": "russie_eurasie-at least 9 injured in fire at mo-0",
+      "id": "russie_eurasie-at least 9 injured in fire at mo-1",
       "topicKey": "russie_eurasie",
       "topicLabel": "Russie & Eurasie",
       "source": "The Moscow Times",
@@ -1432,7 +1516,7 @@
       "pubDate": "2026-12-19T16:07:27.000Z"
     },
     {
-      "id": "economie-en coree du sud la grande ruee s-2",
+      "id": "economie-en coree du sud la grande ruee s-3",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "Le Monde Éco",
@@ -1516,7 +1600,7 @@
       "pubDate": "2026-12-19T15:10:04.000Z"
     },
     {
-      "id": "sante-you re getting your life back su-0",
+      "id": "sante-you re getting your life back su-1",
       "topicKey": "sante",
       "topicLabel": "Santé",
       "source": "The Guardian Health",
@@ -1530,7 +1614,7 @@
       "pubDate": "2026-12-19T15:00:40.000Z"
     },
     {
-      "id": "sante-nhs to trial game changing treat-1",
+      "id": "sante-nhs to trial game changing treat-2",
       "topicKey": "sante",
       "topicLabel": "Santé",
       "source": "The Guardian Health",
@@ -1544,7 +1628,7 @@
       "pubDate": "2026-12-19T15:00:40.000Z"
     },
     {
-      "id": "tech-les bois de rennes un tr xe9 sor-0",
+      "id": "tech-les bois de rennes un tr xe9 sor-1",
       "topicKey": "tech",
       "topicLabel": "Tech & sciences",
       "source": "France Info Sciences",
@@ -1558,7 +1642,7 @@
       "pubDate": "2026-12-19T15:00:02.000Z"
     },
     {
-      "id": "sante-en pologne les d xe9 put xe9 s s-2",
+      "id": "sante-en pologne les d xe9 put xe9 s s-3",
       "topicKey": "sante",
       "topicLabel": "Santé",
       "source": "France Info Santé",
@@ -1598,90 +1682,6 @@
       "resume": "China appears to have begun arming its carrier-based fighters with a new supersonic anti-ship missile, marking another step in the expansion of its naval aviation strike capabilities. The move could boost the ability of the PLA Navy’s…",
       "lien": "https://www.scmp.com/news/china/military/article/3378483/chinas-fujian-carrier-expands-long-range-strike-mix-yj-15-supersonic-missile",
       "pubDate": "2026-12-19T14:00:10.000Z"
-    },
-    {
-      "id": "environnement-eprouve par le changement climat-5",
-      "topicKey": "environnement",
-      "topicLabel": "Environnement",
-      "source": "Le Monde Planète",
-      "perspective": "France / UE",
-      "kind": "independent",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Eprouvé par le changement climatique, le « système Neste », un réseau hydraulique crucial pour alimenter les départements aux pieds des Pyrénées, atteint ses limites",
-      "resume": "Mis en place sous Napoléon III, le détournement d’une partie des eaux de la rivière Neste vers la Gascogne a permis le développement de l’irrigation agricole dans six départements, dont le Gers. Mais, face au manque de neige dans les…",
-      "lien": "https://www.lemonde.fr/planete/article/2026/12/19/eprouve-par-le-changement-climatique-le-systeme-neste-un-reseau-hydraulique-crucial-pour-alimenter-les-departements-aux-pieds-des-pyrenees-atteint-ses-limites_6823427_3244.html",
-      "pubDate": "2026-12-19T14:00:08.000Z"
-    },
-    {
-      "id": "russie_eurasie-7 russian soldiers killed in fir-1",
-      "topicKey": "russie_eurasie",
-      "topicLabel": "Russie & Eurasie",
-      "source": "The Moscow Times",
-      "perspective": "Russie / Indépendant",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "7 Russian Soldiers Killed in Fire at Volgograd Military Hospital",
-      "resume": "The facility is part of the Defense Ministry’s 413th Military Hospital, which has served as one of Russia’s key treatment and rehabilitation centers for wounded and ill soldiers since the full-scale invasion of Ukraine.",
-      "lien": "https://www.themoscowtimes.com/2026/12/19/7-russian-soldiers-killed-in-fire-at-volgograd-military-hospital-a812575",
-      "pubDate": "2026-12-19T13:54:15.000Z"
-    },
-    {
-      "id": "chine_asie-wang yi calls for joint ai guard-5",
-      "topicKey": "chine_asie",
-      "topicLabel": "Chine & Asie",
-      "source": "SCMP China",
-      "perspective": "Chine / Hong Kong",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Wang Yi calls for joint AI guard rails as China-led body holds first plenary session",
-      "resume": "Chinese Foreign Minister Wang Yi called for joint efforts to avoid unrestrained AI development as the World Artificial Intelligence Cooperation Organisation (Waico) held its inaugural council meeting in Shanghai on Saturday. The…",
-      "lien": "https://www.scmp.com/news/china/diplomacy/article/3378722/wang-yi-calls-joint-ai-guard-rails-china-led-body-holds-first-plenary-session",
-      "pubDate": "2026-12-19T13:49:50.000Z"
-    },
-    {
-      "id": "sante-what the iowa lead detonation re-2",
-      "topicKey": "sante",
-      "topicLabel": "Santé",
-      "source": "The Guardian Health",
-      "perspective": "UK / Santé",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "What the Iowa lead detonation reveals about misinformation and trust in the Trump age",
-      "resume": "The Trump administration’s politicized approach to crises fuels chaos and misinformation during critical moments With a poorly handled hantavirus outbreak, rumors of Siberian plague and the hasty detonation of lead azide in Iowa, 2026 was…",
-      "lien": "https://www.theguardian.com/us-news/2026/dec/19/iowa-lead-bomb-analysis",
-      "pubDate": "2026-12-19T13:00:36.000Z"
-    },
-    {
-      "id": "economie-toulouse perpetuellement emboute-3",
-      "topicKey": "economie",
-      "topicLabel": "Économie",
-      "source": "Le Monde Éco",
-      "perspective": "France / UE",
-      "kind": "independent",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Toulouse, perpétuellement embouteillée, cherche des voies de sortie",
-      "resume": "Avec la constante hausse de sa population, la ville doit accélérer la diversification de ses modes de transport pour diminuer la place de la voiture.",
-      "lien": "https://www.lemonde.fr/economie/article/2026/12/19/toulouse-perpetuellement-embouteillee-cherche-des-voies-de-sortie_6823426_3234.html",
-      "pubDate": "2026-12-19T13:00:29.000Z"
-    },
-    {
-      "id": "culture-etre un bandit c est presque un -4",
-      "topicKey": "culture",
-      "topicLabel": "Culture",
-      "source": "Le Monde Culture",
-      "perspective": "France / UE",
-      "kind": "independent",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "« Etre un bandit, c’est presque un honneur » : le cinéaste Rabah Ameur-Zaïmeche dévoile ses « paysages alternatifs »",
-      "resume": "Le réalisateur de « Route algéricaine » raconte comment son cinéma est né à la cité des Bosquets, à Montfermeil, en Seine-Saint-Denis, où il a grandi.",
-      "lien": "https://www.lemonde.fr/culture/article/2026/12/19/etre-un-bandit-c-est-presque-un-honneur-le-cineaste-rabah-ameur-zaimeche-devoile-ses-paysages-alternatifs_6823425_3246.html",
-      "pubDate": "2026-12-19T13:00:27.000Z"
     }
   ]
 }
