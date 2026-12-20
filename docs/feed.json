@@ -1,10 +1,108 @@
 {
-  "generatedAt": "2026-12-20T00:35:25.605Z",
+  "generatedAt": "2026-12-20T01:41:42.588Z",
   "count": 120,
   "sourcesCount": 32,
   "items": [
     {
-      "id": "declarations-foreign intel services resort to-0",
+      "id": "chine_asie-how hong kong can play a vital r-0",
+      "topicKey": "chine_asie",
+      "topicLabel": "Chine & Asie",
+      "source": "SCMP China",
+      "perspective": "Chine / Hong Kong",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "How Hong Kong can play a vital role in China’s reunification project",
+      "resume": "The commemorations in China marking the 160th anniversary of Dr Sun Yat-sen’s birth offered an occasion to honour one of its most celebrated historical figures, and an opportunity to reflect on the unfinished task of national reunification…",
+      "lien": "https://www.scmp.com/opinion/china-opinion/article/3378356/how-hong-kong-can-play-vital-role-chinas-reunification-project",
+      "pubDate": "2026-12-20T01:30:06.000Z"
+    },
+    {
+      "id": "monde-why are us servicemen leaving th-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Why are US servicemen leaving the military?",
+      "resume": "A US Airforce pilot, Alejandro Muniz, quit over the war on Iran and he’s far from alone.",
+      "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/20/why-are-us-servicemen-leaving-the-military?traffic_source=rss",
+      "pubDate": "2026-12-20T01:12:41.000Z"
+    },
+    {
+      "id": "monde-iraqi militias protest governmen-1",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Iraqi militias protest government disarmament order",
+      "resume": "Supporters of Iraq’s Kataib Hezbollah rallied in Basra after the government issued a disarmament order.",
+      "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/20/iraqi-militias-protest-government-disarmament-order?traffic_source=rss",
+      "pubDate": "2026-12-20T01:00:05.000Z"
+    },
+    {
+      "id": "declarations-extreme fear property manager sa-1",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "Google News · Dirigeants",
+      "perspective": "Interviews & propos",
+      "kind": "aggregator",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "‘Extreme fear’: Property manager says Carrier411 CEO pointed gun at his forehead - Chattanooga Times Free Press",
+      "resume": "‘Extreme fear’: Property manager says Carrier411 CEO pointed gun at his forehead &nbsp;&nbsp; Chattanooga Times Free Press",
+      "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQVHdXanBGbkdjX3pvTlo1Z1pVWXB6c3NKTXhESmkxV3BOWE9xMXgtRXVCNlZ5TG9LenNzUDVCWGVWUm1XWGlaX1F1NTA1TGV3dlFwWnNOTi11bldVcFc0TlFKMDlLVmNrbGJKVmhqM0xLeDJpbXJPcGpaaHhjR3ZCV0VQbkotb25VQzVSdzUtdE5ERlZqQzVwWW0tcE8yaXYxM3hpbml4cEd1am50dEg4WmNocG9seGVUTVlucjJLZlhhVjc5?oc=5",
+      "pubDate": "2026-12-20T00:55:51.000Z"
+    },
+    {
+      "id": "monde-jordan to execute three men for -2",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Jordan to execute three men for deadly church attack, state media say",
+      "resume": "The men, two Jordanian brothers and their brother-in-law, were sentenced to death in November.",
+      "lien": "https://www.aljazeera.com/news/2026/12/20/jordan-to-execute-three-men-for-deadly-church-attack-state-media-say?traffic_source=rss",
+      "pubDate": "2026-12-20T00:54:42.000Z"
+    },
+    {
+      "id": "declarations-adequate response to follow no m-0",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Adequate response to follow no matter who tries testing &#039;Russia’s limits&#039; — Putin",
+      "resume": "The guarantee of this is the unity of the people, the strength of civil society, political system and the great potential of Russian domestic special services, Vladimir Putin said",
+      "lien": "https://tass.com/politics/2238403",
+      "pubDate": "2026-12-20T00:42:01.000Z"
+    },
+    {
+      "id": "tech-i asked an ai bot to make my pho-0",
+      "topicKey": "tech",
+      "topicLabel": "Tech & sciences",
+      "source": "BBC Tech",
+      "perspective": "UK / Tech",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "I asked an AI bot to make my phone calls. Here's what happened",
+      "resume": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning.",
+      "lien": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
+      "pubDate": "2026-12-20T00:40:33.000Z"
+    },
+    {
+      "id": "declarations-foreign intel services resort to-1",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -32,6 +130,34 @@
       "pubDate": "2026-12-20T00:06:08.000Z"
     },
     {
+      "id": "monde-cuban president warns of hell on-3",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Cuban president warns of ‘Hell on Earth’ if US invades",
+      "resume": "Cuban President Miguel Diaz-Canel says warns that there will be ‘Hell on Earth’ if anyone attacks the island nation.",
+      "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/20/cuban-president-warns-of-hell-on-earth-if-us-invades?traffic_source=rss",
+      "pubDate": "2026-12-20T00:05:33.000Z"
+    },
+    {
+      "id": "monde-anti govt protests erupt in isra-4",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Anti-govt protests erupt in Israel",
+      "resume": "Former Israeli prime minister Benjamin Netanyahu addressed thousands of anti-government protesters in Tel Aviv.",
+      "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/20/anti-govt-protests-erupt-in-israel?traffic_source=rss",
+      "pubDate": "2026-12-20T00:04:24.000Z"
+    },
+    {
       "id": "monde-israel violents heurts a tel avi-0",
       "topicKey": "monde",
       "topicLabel": "Monde",
@@ -44,6 +170,20 @@
       "resume": "Pour le deuxième samedi consécutif, les partisans de Benyamin Netanyahu ont manifesté à Tel-Aviv contre le nouveau gouvernement de Gadi Eisenkot. Dans un message vidéo, l'ancien Premier ministre a promis de continuer à se « battre » contre…",
       "lien": "https://www.rfi.fr/fr/moyen-orient/20261220-isra%C3%ABl-violents-heurts-%C3%A0-tel-aviv-lors-d-une-manifestation-pro-netanyahu-contre-le-gouvernement-eisenkot",
       "pubDate": "2026-12-20T00:03:42.000Z"
+    },
+    {
+      "id": "monde-iran war live tehran warns us of-5",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Iran war live: Tehran warns US of ‘greater’ risks if fighting resumes",
+      "resume": "Warning comes as Syria and Nepal demand accountability for an Israeli strike that killed four Nepali peacekeepers.",
+      "lien": "https://www.aljazeera.com/news/liveblog/2026/12/20/iran-war-live-tehran-warns-us-of-greater-risks-if-fighting-resumes?traffic_source=rss",
+      "pubDate": "2026-12-20T00:00:26.000Z"
     },
     {
       "id": "chine_asie-south korea s children are turni-0",
@@ -88,48 +228,6 @@
       "pubDate": "2026-12-19T23:57:31.000Z"
     },
     {
-      "id": "monde-why has nigeria s national power-0",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Why has Nigeria’s national power grid crashed again?",
-      "resume": "Electricity cuts hit Africa&#039;s most populous nation and largest oil producer.",
-      "lien": "https://www.aljazeera.com/video/inside-story/2026/12/19/why-has-nigerias-national-power-grid-crashed?traffic_source=rss",
-      "pubDate": "2026-12-19T23:48:26.000Z"
-    },
-    {
-      "id": "monde-seven killed as hasina s support-1",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Seven killed as Hasina’s supporters clash with Bangladeshi security forces",
-      "resume": "More than 60 injured after security forces open fire to disperse protesters blocking highways in central Bangladesh.",
-      "lien": "https://www.aljazeera.com/news/2026/12/19/seven-killed-as-hasinas-supporters-clash-with-bangladeshi-security-forces?traffic_source=rss",
-      "pubDate": "2026-12-19T23:46:30.000Z"
-    },
-    {
-      "id": "monde-iran claims the us is arming dis-2",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Iran claims the US is arming dissidents. Is it true?",
-      "resume": "Iran said nearly 500 smuggled weapons have been discovered and seized by the Ministry of Intelligence in the past month.",
-      "lien": "https://www.aljazeera.com/news/2026/12/19/iran-claims-the-us-is-arming-dissidents-is-it-true?traffic_source=rss",
-      "pubDate": "2026-12-19T23:44:32.000Z"
-    },
-    {
       "id": "monde-a table le chef nicolas cloiseau-1",
       "topicKey": "monde",
       "topicLabel": "Monde",
@@ -158,21 +256,7 @@
       "pubDate": "2026-12-19T23:28:29.000Z"
     },
     {
-      "id": "monde-un set for caretaker leader here-3",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "UN set for caretaker leader: Here’s what we know",
-      "resume": "Members of the UN Security Council will meet on Monday to formalise their choice for the interim leader.",
-      "lien": "https://www.aljazeera.com/news/2026/12/19/un-set-for-caretaker-leader-heres-what-we-know?traffic_source=rss",
-      "pubDate": "2026-12-19T23:11:19.000Z"
-    },
-    {
-      "id": "tech-his stunning exam results sparke-0",
+      "id": "tech-his stunning exam results sparke-1",
       "topicKey": "tech",
       "topicLabel": "Tech & sciences",
       "source": "BBC Tech",
@@ -186,7 +270,7 @@
       "pubDate": "2026-12-19T23:05:29.000Z"
     },
     {
-      "id": "declarations-kiev troops bombard donetsk peop-1",
+      "id": "declarations-kiev troops bombard donetsk peop-2",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -228,20 +312,6 @@
       "pubDate": "2026-12-19T22:26:45.000Z"
     },
     {
-      "id": "monde-arsenal vs manchester united pre-4",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Arsenal vs Manchester United: Premier League – teams, prediction, lineups",
-      "resume": "Man United could spend Christmas at the bottom of the EPL table, but Arsenal manager says rivals will not be relegated.",
-      "lien": "https://www.aljazeera.com/sports/2026/12/19/arsenal-vs-manchester-united-premier-league-teams-prediction-lineups?traffic_source=rss",
-      "pubDate": "2026-12-19T22:11:36.000Z"
-    },
-    {
       "id": "monde-israel protests turn violent as -1",
       "topicKey": "monde",
       "topicLabel": "Monde",
@@ -268,20 +338,6 @@
       "resume": "L'essence de oud est devenue l&#x2019;une des plus recherch&#xE9;es, notamment pour les parfumeurs. Surnomm&#xE9;e l'or liquide en raison de son tarif qui ne cesse d&#x2019;augmenter, sa popularit&#xE9; est aliment&#xE9;e par la tendance…",
       "lien": "https://www.franceinfo.fr/culture/parfums-au-bois-de-oud-des-senteurs-puissantes-et-envoutantes-qui-seduisent-toujours-plus-de-clients_8336907.html#xtor=RSS-3-%5Bculture%5D",
       "pubDate": "2026-12-19T22:05:04.000Z"
-    },
-    {
-      "id": "monde-bangladeshi forces kill five and-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Bangladeshi forces kill five and injure 61 at pro-Sheikh Hasina protests",
-      "resume": "Security forces in Bangladesh clashed with supporters of ousted leader Sheikh Hasina at a protest.",
-      "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/19/bangladeshi-forces-kill-five-and-injure-61-at-pro-sheikh-hasina-protests?traffic_source=rss",
-      "pubDate": "2026-12-19T22:00:39.000Z"
     },
     {
       "id": "monde-china s mine to port supply chai-2",
@@ -338,6 +394,20 @@
       "resume": "The vibes are great. Just don't think too hard about the glaring inconsistencies in plot, Paul Atreides's arc",
       "lien": "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/",
       "pubDate": "2026-12-19T21:46:30.000Z"
+    },
+    {
+      "id": "declarations-president trump says he ll meet -2",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "Google News · Dirigeants",
+      "perspective": "Interviews & propos",
+      "kind": "aggregator",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "President Trump says he’ll meet next year with Kim Jong Un while threatening to pull troops from South Korea - Chicago Tribune",
+      "resume": "President Trump says he’ll meet next year with Kim Jong Un while threatening to pull troops from South Korea &nbsp;&nbsp; Chicago Tribune",
+      "lien": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOci1tMEZJSU5DV2RpRkotVlJ1VFowQVR2N0gzZzlzV0pPT3RxYm5UbzJfUE54Vm05Ung4WU13NGtpMzNreGs1UElhNUV2WnpLdXg1TmhDaGZQbURMSldPaEd5RHFCbjdtaENIUXNQWWNfSWo3eTJvNjdfM2xJYTdmUERPcU4?oc=5",
+      "pubDate": "2026-12-19T21:44:27.000Z"
     },
     {
       "id": "economie-face xe0 l inqui xe9 tude des xe-0",
@@ -438,7 +508,7 @@
       "pubDate": "2026-12-19T21:17:58.000Z"
     },
     {
-      "id": "declarations-trump says taiwan barely came up-2",
+      "id": "declarations-trump says taiwan barely came up-3",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "Google News · Dirigeants",
@@ -452,7 +522,7 @@
       "pubDate": "2026-12-19T21:10:06.000Z"
     },
     {
-      "id": "declarations-slovakia to defend its interests-2",
+      "id": "declarations-slovakia to defend its interests-3",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -494,7 +564,7 @@
       "pubDate": "2026-12-19T20:53:22.000Z"
     },
     {
-      "id": "declarations-thousands of netanyahu supporter-3",
+      "id": "declarations-thousands of netanyahu supporter-4",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -508,7 +578,7 @@
       "pubDate": "2026-12-19T20:46:00.000Z"
     },
     {
-      "id": "declarations-pentagon sees positive signs in -4",
+      "id": "declarations-pentagon sees positive signs in -5",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -534,20 +604,6 @@
       "resume": "US intelligence believes that Russia’s military spy agency, known as the GRU, was responsible for last weekend’s blast at an explosives factory in Serbia that killed 16 people, The New York Times reported on Saturday. The December 12 blast…",
       "lien": "https://www.scmp.com/news/world/europe/article/3378730/us-believes-russia-was-behind-serbia-explosives-factory-blast-report-says",
       "pubDate": "2026-12-19T20:19:05.000Z"
-    },
-    {
-      "id": "declarations-pentagon does not see us stuck i-5",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Pentagon does not see US stuck in war against Iran",
-      "resume": "Deputy Secretary of War for Political Affairs Elbridge Colby noted that the US have achieved in degrading Iran&#039;s ability to project military force in the region",
-      "lien": "https://tass.com/world/2238375",
-      "pubDate": "2026-12-19T20:17:07.000Z"
     },
     {
       "id": "culture-romans photos le vintage revient-1",
@@ -909,9 +965,9 @@
       "lang": "fr-FR",
       "isDeclaration": false,
       "titre": "En Corée du Sud, la grande ruée sur les calendriers des banques, censés porter chance",
-      "resume": "Comme chaque année, les Sud-Coréens s’arrachent les calendriers offerts dans les agences des cinq plus grandes banques du pays, au motif qu’en posséder un dans son domicile porte chance et profite aux finances des foyers.",
+      "resume": "Comme chaque année, les Sud-Coréens s’arrachent les calendriers offerts dans les agences des cinq plus grands établissements du pays, au motif qu’en posséder un dans son domicile profite aux finances du foyer.",
       "lien": "https://www.lemonde.fr/economie/article/2026/12/19/en-coree-du-sud-la-grande-ruee-sur-les-calendriers-des-banques-censes-porter-chance_6823432_3234.html",
-      "pubDate": "2026-12-19T16:00:16.000Z"
+      "pubDate": "2026-12-19T16:00:12.000Z"
     },
     {
       "id": "environnement-d ou vient l uranium dont a beso-1",
@@ -1166,7 +1222,7 @@
       "pubDate": "2026-12-19T14:00:38.000Z"
     },
     {
-      "id": "chine_asie-china s fujian carrier expands l-0",
+      "id": "chine_asie-china s fujian carrier expands l-1",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP China",
@@ -1208,7 +1264,7 @@
       "pubDate": "2026-12-19T13:54:15.000Z"
     },
     {
-      "id": "chine_asie-wang yi calls for joint ai guard-1",
+      "id": "chine_asie-wang yi calls for joint ai guard-2",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP China",
@@ -1348,7 +1404,7 @@
       "pubDate": "2026-12-19T12:00:38.000Z"
     },
     {
-      "id": "chine_asie-china could lose the lead in hum-2",
+      "id": "chine_asie-china could lose the lead in hum-3",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP China",
@@ -1390,7 +1446,7 @@
       "pubDate": "2026-12-19T11:30:10.000Z"
     },
     {
-      "id": "chine_asie-could china s gj 12 stealth dron-3",
+      "id": "chine_asie-could china s gj 12 stealth dron-4",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP China",
@@ -1460,7 +1516,7 @@
       "pubDate": "2026-12-19T10:31:39.000Z"
     },
     {
-      "id": "chine_asie-china issues first rules for joi-4",
+      "id": "chine_asie-china issues first rules for joi-5",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP China",
@@ -1626,62 +1682,6 @@
       "resume": "A limited-edition car assembled by Zeekr, the premium electric vehicle brand from China’s Geely Auto, has attracted attention from celebrities including property CEO Kimbee Chan Hoi-wan with its lavish, jewel-lined interior. The brand is…",
       "lien": "https://www.scmp.com/business/china-business/article/3378655/chinas-blingiest-car-zeekr-turns-heads-diamond-studded-us200000-minivan",
       "pubDate": "2026-12-19T08:00:11.000Z"
-    },
-    {
-      "id": "sante-comment passer de bonnes f xea t-4",
-      "topicKey": "sante",
-      "topicLabel": "Santé",
-      "source": "France Info Santé",
-      "perspective": "France / UE",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Comment passer de bonnes f&#xEA;tes&#xA0;?",
-      "resume": "Exc&#xE8;s alimentaires, fatigue corporelle, parfois stress psychologique. Voici quelques astuces pour rester en forme durant et apr&#xE8;s les f&#xEA;tes, qui peuvent &#xEA;tre parfois d&#xE9;licates &#xE0; surmonter.",
-      "lien": "https://www.franceinfo.fr/replay-radio/c-est-ma-sante/comment-passer-de-bonnes-fetes_8315598.html#xtor=RSS-3-%5Bsante%5D",
-      "pubDate": "2026-12-19T08:00:02.000Z"
-    },
-    {
-      "id": "declarations-trump says to meet north korea s-1",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "Google News · Dirigeants",
-      "perspective": "Interviews & propos",
-      "kind": "aggregator",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Trump says to meet North Korea's Kim 'sometime next year' - AFP.com",
-      "resume": "Trump says to meet North Korea's Kim 'sometime next year' &nbsp;&nbsp; AFP.com",
-      "lien": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1FREUwNTdPaFlRZmgzRWRyV0N3TDNVRDUwR1VkM2REb25FS05ncG5oc3BQNWJBYlM3VmhTVnphZXA2RHVZeTNTN0hxRjBET2VEQ2ptaHZkYTBaXzc1WktBN0xFQzl0YTlFdFlIX3AtMWRCSTVQNlVmT3dtUWhGVGM?oc=5",
-      "pubDate": "2026-12-19T07:53:52.000Z"
-    },
-    {
-      "id": "chine_asie-singapore unveils first f 35b je-3",
-      "topicKey": "chine_asie",
-      "topicLabel": "Chine & Asie",
-      "source": "SCMP Asia",
-      "perspective": "Asie-Pacifique",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Singapore unveils first F-35B jet in US under F-16 replacement plan",
-      "resume": "Singapore unveiled the first of 20 F-35 fighter jets it is acquiring at Lockheed Martin’s production facility in Fort Worth, Texas, on Friday. The aircraft is the first of 12 F-35Bs that Singapore is acquiring, alongside eight F-35As, as…",
-      "lien": "https://www.scmp.com/news/asia/southeast-asia/article/3378703/singapore-unveils-first-f-35b-jet-us-under-f-16-replacement-plan",
-      "pubDate": "2026-12-19T07:46:47.000Z"
-    },
-    {
-      "id": "monde-us says thousands of somali refu-4",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "BBC World",
-      "perspective": "UK / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "US says thousands of Somali refugees could be deported",
-      "resume": "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US.",
-      "lien": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
-      "pubDate": "2026-12-19T07:27:23.000Z"
     }
   ]
 }
