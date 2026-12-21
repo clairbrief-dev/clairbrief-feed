@@ -1,8 +1,134 @@
 {
-  "generatedAt": "2026-12-21T22:32:38.778Z",
+  "generatedAt": "2026-12-21T23:28:33.961Z",
   "count": 120,
-  "sourcesCount": 29,
+  "sourcesCount": 30,
   "items": [
+    {
+      "id": "declarations-iran hit us patriot sam system i-0",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Iran hit US Patriot SAM system in Kuwait — IRGC",
+      "resume": "Surface-to-surface missiles were used during the operation, the Iranian military reported",
+      "lien": "https://tass.com/world/2239083",
+      "pubDate": "2026-12-21T23:24:41.000Z"
+    },
+    {
+      "id": "declarations-il 76 aircraft squawked emergenc-1",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Il-76 aircraft squawked emergency amid air defense operations in Kuwait",
+      "resume": "According to Flightradar, the plane took off from Cairo and is circling over the city",
+      "lien": "https://tass.com/emergencies/2239081",
+      "pubDate": "2026-12-21T23:17:57.000Z"
+    },
+    {
+      "id": "economie-le congres americain approuve de-0",
+      "topicKey": "economie",
+      "topicLabel": "Économie",
+      "source": "Le Monde Éco",
+      "perspective": "France / UE",
+      "kind": "independent",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Le Congrès américain approuve des restrictions sur l’exportation de puces informatiques ; Pékin promet une réponse « vigoureuse »",
+      "resume": "Les mesures prises par les parlementaires américains risquent de raviver les tensions entre les deux premières économies mondiales, tandis qu’elles sont aussi critiquées par les alliés européens. Le projet de loi doit encore être promulgué…",
+      "lien": "https://www.lemonde.fr/international/article/2026/12/22/le-congres-americain-approuve-des-restrictions-sur-l-exportation-de-puces-informatiques-pekin-promet-une-reponse-vigoureuse_6824140_3210.html",
+      "pubDate": "2026-12-21T23:09:40.000Z"
+    },
+    {
+      "id": "tech-nvidia scandal propels congress -0",
+      "topicKey": "tech",
+      "topicLabel": "Tech & sciences",
+      "source": "The Verge",
+      "perspective": "US / Tech",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Nvidia scandal propels Congress to crack down on chip exports",
+      "resume": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on Monday to send a package…",
+      "lien": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+      "pubDate": "2026-12-21T23:05:26.000Z"
+    },
+    {
+      "id": "declarations-nato countries deploy anti drone-2",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "NATO countries deploy anti-drone systems in Romania — Reuters",
+      "resume": "A government source told the news agency that the equipment will become operational by January 2027",
+      "lien": "https://tass.com/world/2239079",
+      "pubDate": "2026-12-21T23:04:24.000Z"
+    },
+    {
+      "id": "monde-dans le sud du liban la finul s -5",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "RFI",
+      "perspective": "Francophonie / Monde",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Dans le sud du Liban, la Finul s'apprête à se retirer malgré la poursuite des bombardements israéliens",
+      "resume": "La Finul, la Force intérimaire des Nations unies au Liban, est chargée du maintien de la paix dans la région sud du pays, frappée par la guerre entre Israël et le Hezbollah. Son mandat s’achève le 31 décembre prochain, mais les missions…",
+      "lien": "https://www.rfi.fr/fr/podcasts/reportage-international/20261221-dans-le-sud-du-liban-la-finul-s-appr%C3%AAte-%C3%A0-se-retirer-malgr%C3%A9-la-poursuite-des-bombardements-isra%C3%A9liens",
+      "pubDate": "2026-12-21T23:00:39.000Z"
+    },
+    {
+      "id": "economie-byd prepares to roll out ti7 suv-0",
+      "topicKey": "economie",
+      "topicLabel": "Économie",
+      "source": "SCMP Business",
+      "perspective": "Asie / Économie",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "BYD prepares to roll out Ti7 SUV in Australia even as dispute with JLR escalates",
+      "resume": "Electric car giant BYD has announced plans to begin selling its premium sport-utility vehicle in Australia despite an escalating legal dispute with Jaguar Land Rover (JLR) over the model. The Australia launch for the Fang Cheng Bao Ti7…",
+      "lien": "https://www.scmp.com/business/china-evs/article/3378886/byd-prepares-roll-out-ti7-suv-australia-even-dispute-jlr-escalates",
+      "pubDate": "2026-12-21T23:00:06.000Z"
+    },
+    {
+      "id": "monde-board of peace says gaza demilit-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "SCMP World",
+      "perspective": "Asie / International",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Board of Peace says Gaza demilitarisation has chance to succeed after Eisenkot talks",
+      "resume": "US President Donald Trump’s Board of Peace said on Monday that efforts to demilitarise Gaza through diplomatic means would have a “genuine, time-bound opportunity to succeed” after a meeting with Israeli Prime Minister Gadi Eisenkot. The…",
+      "lien": "https://www.scmp.com/news/world/middle-east/article/3378910/board-peace-says-gaza-demilitarisation-has-chance-succeed-after-eisenkot-talks",
+      "pubDate": "2026-12-21T22:56:20.000Z"
+    },
+    {
+      "id": "monde-elon musk et spacex dotent les c-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "France Info Monde",
+      "perspective": "France / UE",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Elon Musk et SpaceX dotent les \"comptes Trump\" pour les enfants am&#xE9;ricains de 20&#xA0;milliards d'euros en actions",
+      "resume": "Donald Trump a annonc&#xE9; lundi que chaque \"compte Trump\", un portefeuille d'investissement destin&#xE9; aux mineurs des Etats-Unis, se voit dot&#xE9; de deux actions de l'entreprise spatiale am&#xE9;ricaine.",
+      "lien": "https://www.franceinfo.fr/monde/usa/elon-musk-et-spacex-dotent-les-comptes-trump-pour-les-enfants-americains-de-20-milliards-d-euros-en-actions_8339210.html#xtor=RSS-3-%5Bmonde%5D",
+      "pubDate": "2026-12-21T22:53:07.000Z"
+    },
     {
       "id": "economie-us congress passes ai chip expor-0",
       "topicKey": "economie",
@@ -15,7 +141,91 @@
       "titre": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
       "resume": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
       "lien": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-      "pubDate": "2026-12-21T22:31:20.000Z"
+      "pubDate": "2026-12-21T22:52:24.000Z"
+    },
+    {
+      "id": "economie-openai shuts down ai model after-3",
+      "topicKey": "economie",
+      "topicLabel": "Économie",
+      "source": "BBC Business",
+      "perspective": "UK / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+      "resume": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
+      "lien": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
+      "pubDate": "2026-12-21T22:46:57.000Z"
+    },
+    {
+      "id": "monde-israeli strikes in gaza kill sev-3",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "BBC World",
+      "perspective": "UK / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
+      "resume": "Israel's military says it was targeting Hamas fighters in the strikes, one of which killed a child sheltering in a closed UN office building.",
+      "lien": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
+      "pubDate": "2026-12-21T22:44:35.000Z"
+    },
+    {
+      "id": "chine_asie-chinese state think tank accuses-0",
+      "topicKey": "chine_asie",
+      "topicLabel": "Chine & Asie",
+      "source": "SCMP China",
+      "perspective": "Chine / Hong Kong",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Chinese state think tank accuses US-backed rivals of secret talks over High Seas Treaty",
+      "resume": "A Chinese government think tank has accused Chile and Belgium of secret negotiations to host the High Seas Treaty secretariat, sharpening Beijing’s criticism of a US-backed bid competing with the Chinese city of Xiamen. A report released…",
+      "lien": "https://www.scmp.com/news/china/diplomacy/article/3378909/chinese-state-think-tank-accuses-us-backed-rivals-secret-talks-over-high-seas-treaty",
+      "pubDate": "2026-12-21T22:42:02.000Z"
+    },
+    {
+      "id": "tech-congress approves warrantless su-1",
+      "topicKey": "tech",
+      "topicLabel": "Tech & sciences",
+      "source": "The Verge",
+      "perspective": "US / Tech",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Congress approves warrantless surveillance — but swears change is coming",
+      "resume": "After a long, drawn-out battle and a late-night vote, Congress finally succeeded in reauthorizing Section 702 of the Foreign Intelligence Surveillance Act, a controversial spying authority that lets the federal government intercept…",
+      "lien": "https://www.theverge.com/tech/1060653/fisa-section-702-extension-passed",
+      "pubDate": "2026-12-21T22:41:50.000Z"
+    },
+    {
+      "id": "chine_asie-us congress passes sweeping chip-1",
+      "topicKey": "chine_asie",
+      "topicLabel": "Chine & Asie",
+      "source": "SCMP China",
+      "perspective": "Chine / Hong Kong",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "US Congress passes sweeping chip export controls targeting China, pending Trump’s signature",
+      "resume": "The US Congress stepped up efforts to tighten Beijing’s access to advanced semiconductors by passing a sweeping export-control bill on Monday and sending it to President Donald Trump for his signature, amid heightened tensions over Nvidia…",
+      "lien": "https://www.scmp.com/news/china/diplomacy/article/3378908/us-congress-passes-sweeping-chip-export-controls-targeting-china-pending-trumps-signature",
+      "pubDate": "2026-12-21T22:41:37.000Z"
+    },
+    {
+      "id": "monde-l australie met en garde contre -0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "France 24",
+      "perspective": "France / Int.",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "L'Australie met en garde contre une deuxième vague de cyberattaques",
+      "resume": "Le ministre australien de l'Intérieur, Tony Burke, a averti mardi qu'une nouvelle série de cyberattaques pourrait frapper le pays, les données volées lors de la vague actuelle pouvant servir à tromper les victimes avec des voix générées…",
+      "lien": "https://www.france24.com/fr/asie-pacifique/20261221-l-australie-met-en-garde-contre-une-deuxi%C3%A8me-vague-de-cyberattaques",
+      "pubDate": "2026-12-21T22:31:46.000Z"
     },
     {
       "id": "economie-le congr xe8 s am xe9 ricain res-0",
@@ -32,7 +242,21 @@
       "pubDate": "2026-12-21T22:25:19.000Z"
     },
     {
-      "id": "declarations-kuwait s air defenses thwart mis-0",
+      "id": "declarations-the power interview newcleo ceo -4",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "Google News · Dirigeants",
+      "perspective": "Interviews & propos",
+      "kind": "aggregator",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "The POWER Interview: newcleo CEO Discusses Design, Deployment of SMRs - POWER Magazine",
+      "resume": "The POWER Interview: newcleo CEO Discusses Design, Deployment of SMRs &nbsp;&nbsp; POWER Magazine",
+      "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOM2N6aHUtS1FJVVZVNDBXbUVHN2d4alVDTkxYcWhWd1FGcUFodUhtYVR2bUZxT3BPM3l1bTl1emU3enpNeEJ6SlQtbXlDSVQ1N3ZiY2F6MTNkWFVUcDAzUVdTNUkxLXBaVklqUmVBYlJUVTF1ZDV2UGItOS1DNVNTOVFjVWsta21zdVBhQ0c1UDg3NW5PTENNcw?oc=5",
+      "pubDate": "2026-12-21T22:18:52.000Z"
+    },
+    {
+      "id": "declarations-kuwait s air defenses thwart mis-3",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -46,7 +270,7 @@
       "pubDate": "2026-12-21T22:18:34.000Z"
     },
     {
-      "id": "declarations-putin to take part in activities-1",
+      "id": "declarations-putin to take part in activities-4",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -88,7 +312,7 @@
       "pubDate": "2026-12-21T22:11:56.000Z"
     },
     {
-      "id": "monde-une d xe9 couverte magnifique xa-3",
+      "id": "monde-une d xe9 couverte magnifique xa-4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France Info Monde",
@@ -96,13 +320,27 @@
       "kind": "public",
       "lang": "fr-FR",
       "isDeclaration": false,
-      "titre": "\"Une d&#xE9;couverte magnifique\"&#xA0;: les tombes d'une &#xE9;pouse de Rams&#xE8;s II, et de son fils, retrouv&#xE9;es au sud du&#xA0;Caire",
-      "resume": "Au sud du&#xA0;Caire, des arch&#xE9;ologues ont d&#xE9;couvert &#xE0; Saqqarah un tombeau vieux de 3&#xA0;000 ans contenant les sarcophages en granite rose de la reine Isis-N&#xE9;f&#xE9;ret et de son fils Kh&#xE2;emouaset, issus de la…",
+      "titre": "\"Une d&#xE9;couverte magnifique\"&#xA0;: les tombes d'une &#xE9;pouse de Rams&#xE8;s II et de son fils retrouv&#xE9;es au sud du Caire",
+      "resume": "Au sud du Caire, des arch&#xE9;ologues ont d&#xE9;couvert &#xE0; Saqqarah un tombeau vieux de 3&#xA0;000 ans contenant les sarcophages en granite rose de la reine Isis-N&#xE9;f&#xE9;ret et de son fils Kh&#xE2;emouaset, issus de la famille…",
       "lien": "https://www.franceinfo.fr/monde/afrique/egypte/une-decouverte-magnifique-les-tombes-d-une-epouse-de-ramses-ii-et-de-son-fils-retrouvees-au-sud-du-caire_8339183.html#xtor=RSS-3-%5Bmonde%5D",
       "pubDate": "2026-12-21T22:09:40.000Z"
     },
     {
-      "id": "monde-musk and spacex begin distributi-0",
+      "id": "monde-boat carrying over a dozen migra-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Boat carrying ‘over a dozen migrants’ reaches San Diego beach",
+      "resume": "A boat allegedly carrying “over a dozen migrants” has reached a San Diego beach, where people were seen running.",
+      "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/21/boat-carrying-over-a-dozen-migrants-reaches-san-diego-beach?traffic_source=rss",
+      "pubDate": "2026-12-21T22:07:32.000Z"
+    },
+    {
+      "id": "monde-musk and spacex begin distributi-1",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "SCMP World",
@@ -130,7 +368,7 @@
       "pubDate": "2026-12-21T22:06:50.000Z"
     },
     {
-      "id": "monde-le fils du marechal haftar prend-0",
+      "id": "monde-le fils du marechal haftar prend-1",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France 24",
@@ -144,7 +382,7 @@
       "pubDate": "2026-12-21T22:04:16.000Z"
     },
     {
-      "id": "monde-la diplomate du guyana catherine-1",
+      "id": "monde-la diplomate du guyana catherine-2",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France Info Monde",
@@ -158,7 +396,7 @@
       "pubDate": "2026-12-21T22:03:13.000Z"
     },
     {
-      "id": "declarations-astronomic winter starts in russ-2",
+      "id": "declarations-astronomic winter starts in russ-5",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -172,7 +410,7 @@
       "pubDate": "2026-12-21T22:01:52.000Z"
     },
     {
-      "id": "chine_asie-where will trump s tripp route i-0",
+      "id": "chine_asie-where will trump s tripp route i-2",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP China",
@@ -186,7 +424,7 @@
       "pubDate": "2026-12-21T22:00:08.000Z"
     },
     {
-      "id": "monde-une temp xea te de neige frappe -2",
+      "id": "monde-une temp xea te de neige frappe -3",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France Info Monde",
@@ -214,18 +452,18 @@
       "pubDate": "2026-12-21T21:58:20.000Z"
     },
     {
-      "id": "declarations-us special envoy links security -3",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
+      "id": "monde-us house votes to tighten ai chi-1",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
       "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "US special envoy links security guarantees for Ukraine with European security system",
-      "resume": "Jared Kushner added that before the guarantees can be provided, the US expects Europe and Russia to reach an agreement to avert future conflicts",
-      "lien": "https://tass.com/world/2239067",
-      "pubDate": "2026-12-21T21:56:14.000Z"
+      "isDeclaration": false,
+      "titre": "US House votes to tighten AI chip exports to China amid Nvidia scandal",
+      "resume": "The new measures would give Congress greater oversight of AI chip exports and require companies to track certain chips.",
+      "lien": "https://www.aljazeera.com/news/2026/12/21/us-house-votes-to-tighten-ai-chip-exports-to-china-amid-nvidia-scandal?traffic_source=rss",
+      "pubDate": "2026-12-21T21:55:59.000Z"
     },
     {
       "id": "monde-nigeria 27 morts dans une fusill-4",
@@ -270,20 +508,6 @@
       "pubDate": "2026-12-21T21:48:04.000Z"
     },
     {
-      "id": "declarations-rosatom expands international re-4",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Rosatom expands international research cooperation — CEO",
-      "resume": "Alexey Likhachev noted that the corporation invites researchers to work both in traditional nuclear fields and in new areas of activity",
-      "lien": "https://tass.com/economy/2239065",
-      "pubDate": "2026-12-21T21:46:10.000Z"
-    },
-    {
       "id": "tech-vibe coders take on strava 039 s-1",
       "topicKey": "tech",
       "topicLabel": "Tech & sciences",
@@ -298,7 +522,7 @@
       "pubDate": "2026-12-21T21:44:38.000Z"
     },
     {
-      "id": "tech-linux 7 4 launches with hdmi 2 1-0",
+      "id": "tech-linux 7 4 launches with hdmi 2 1-2",
       "topicKey": "tech",
       "topicLabel": "Tech & sciences",
       "source": "The Verge",
@@ -312,7 +536,7 @@
       "pubDate": "2026-12-21T21:42:20.000Z"
     },
     {
-      "id": "monde-famine threatens south sudan as -0",
+      "id": "monde-famine threatens south sudan as -2",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -326,7 +550,7 @@
       "pubDate": "2026-12-21T21:41:29.000Z"
     },
     {
-      "id": "monde-spacex launches starship rocket -1",
+      "id": "monde-spacex starship blasts off on a -2",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "SCMP World",
@@ -334,13 +558,13 @@
       "kind": "independent",
       "lang": "en-US",
       "isDeclaration": false,
-      "titre": "SpaceX launches Starship rocket eyeing first double-catch",
-      "resume": "SpaceX’s behemoth Starship rocket lifted off on Monday for its 16th test flight, with Elon Musk’s company aiming this time to catch both the booster and upper stages back at the Texas launch site. A SpaceX live stream showed the rocket,…",
+      "titre": "SpaceX Starship blasts off on a test flight re-do, booster returns to pad this time",
+      "resume": "SpaceX’s enormous Starship blasted into orbit on Monday with Elon Musk closer than ever to achieving a double catch back at the launch pad for the first time. The first-stage booster pulled a perfect U-turn shortly after lift-off from…",
       "lien": "https://www.scmp.com/news/world/united-states-canada/article/3378906/spacex-launches-starship-rocket-eyeing-first-double-catch",
       "pubDate": "2026-12-21T21:37:21.000Z"
     },
     {
-      "id": "monde-venezuela s jailed dissidents ab-1",
+      "id": "monde-venezuela s jailed dissidents ab-3",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -352,20 +576,6 @@
       "resume": "Venezuelan families have marked Christmas with empty chairs for political prisoners still behind bars.",
       "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/21/venezuelas-jailed-dissidents-absent-from-christmas-celebrations?traffic_source=rss",
       "pubDate": "2026-12-21T21:37:11.000Z"
-    },
-    {
-      "id": "declarations-un security council recommends a-5",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "UN Security Council recommends appointing Pollard as acting Secretary-General",
-      "resume": "China&#039;s Permanent Representative to the UN Fu Cong announced the decision, adding that China fully supports nomination",
-      "lien": "https://tass.com/world/2239063",
-      "pubDate": "2026-12-21T21:33:34.000Z"
     },
     {
       "id": "sante-no xeb l xa0 pourquoi les colis -0",
@@ -396,7 +606,7 @@
       "pubDate": "2026-12-21T21:31:05.000Z"
     },
     {
-      "id": "chine_asie-from shenzhen to doral how china-1",
+      "id": "chine_asie-from shenzhen to doral how china-3",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP China",
@@ -421,10 +631,10 @@
       "titre": "Lance Henriksen, figure du cinéma fantastique et héros de la série « Millennium », est mort",
       "resume": "L’acteur, qui avait tourné sous la direction de James Cameron, Kathryn Bigelow, Sidney Lumet ou encore Steven Spielberg, avait plus de cinquante ans de carrière et quelque 250 rôles à son actif.",
       "lien": "https://www.lemonde.fr/disparitions/article/2026/12/21/lance-henriksen-figure-du-cinema-fantastique-et-heros-de-la-serie-millennium-est-mort_6824137_3382.html",
-      "pubDate": "2026-12-21T21:29:24.000Z"
+      "pubDate": "2026-12-21T21:29:21.000Z"
     },
     {
-      "id": "monde-manchester united go rock bottom-2",
+      "id": "monde-manchester united go rock bottom-4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -466,7 +676,7 @@
       "pubDate": "2026-12-21T21:27:20.000Z"
     },
     {
-      "id": "chine_asie-us senate fails to pass defence -2",
+      "id": "chine_asie-us senate fails to pass defence -4",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP China",
@@ -480,7 +690,7 @@
       "pubDate": "2026-12-21T21:24:38.000Z"
     },
     {
-      "id": "tech-the final images from nasa s mar-1",
+      "id": "tech-the final images from nasa s mar-3",
       "topicKey": "tech",
       "topicLabel": "Tech & sciences",
       "source": "The Verge",
@@ -494,7 +704,7 @@
       "pubDate": "2026-12-21T21:22:53.000Z"
     },
     {
-      "id": "monde-israel orders palestinians near -3",
+      "id": "monde-israel orders palestinians near -5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -508,7 +718,7 @@
       "pubDate": "2026-12-21T21:21:22.000Z"
     },
     {
-      "id": "monde-le conseil de securite de l onu -2",
+      "id": "monde-le conseil de securite de l onu -3",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France 24",
@@ -522,7 +732,7 @@
       "pubDate": "2026-12-21T21:18:24.000Z"
     },
     {
-      "id": "economie-apres la hausse de la tva canal -0",
+      "id": "economie-apres la hausse de la tva canal -1",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "Le Monde Éco",
@@ -592,20 +802,6 @@
       "pubDate": "2026-12-21T21:08:03.000Z"
     },
     {
-      "id": "monde-four people killed in drone atta-4",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Four people killed in drone attack on Iraq highway",
-      "resume": "At least four people were killed in a car explosion on a highway in Al-Batha, southern Iraq.",
-      "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/21/four-people-killed-in-drone-attack-on-iraq-highway?traffic_source=rss",
-      "pubDate": "2026-12-21T21:05:29.000Z"
-    },
-    {
       "id": "environnement-nasa looks ahead to moon base mi-2",
       "topicKey": "environnement",
       "topicLabel": "Environnement",
@@ -620,7 +816,7 @@
       "pubDate": "2026-12-21T21:05:16.000Z"
     },
     {
-      "id": "monde-soumission chimique un ex xe9 lu-4",
+      "id": "monde-soumission chimique un ex xe9 lu-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France Info Monde",
@@ -648,35 +844,7 @@
       "pubDate": "2026-12-21T21:00:37.000Z"
     },
     {
-      "id": "monde-soumission chimique un britanniq-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "France Info Monde",
-      "perspective": "France / UE",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Soumission chimique : un Britannique condamn&#xE9; &#xE0; perp&#xE9;tuit&#xE9;",
-      "resume": "Il a dr0gu&#xE9; et vi0l&#xE9; sa femme pendant des ann&#xE9;es et l'a livr&#xE9;e &#xE0; des inconnus recrut&#xE9;s en ligne : le Britannique Philip Young a &#xE9;t&#xE9; condamn&#xE9; lundi &#xE0; la prison &#xE0; vie dans une affaire au…",
-      "lien": "https://www.franceinfo.fr/societe/justice/soumission-chimique-un-britannique-condamne-a-perpetuite_8339123.html#xtor=RSS-3-%5Bmonde%5D",
-      "pubDate": "2026-12-21T21:00:02.000Z"
-    },
-    {
-      "id": "monde-british court sentences man to l-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "British court sentences man to life for raping ex-wife in Pelicot-like case",
-      "resume": "Joanne Young chose to waive her anonymity, saying she hoped case would encourage other victims to come forward.",
-      "lien": "https://www.aljazeera.com/news/2026/12/21/british-court-sentences-man-to-life-for-raping-ex-wife-in-pelicot-like-case?traffic_source=rss",
-      "pubDate": "2026-12-21T20:59:07.000Z"
-    },
-    {
-      "id": "monde-eu hits china with wto challenge-2",
+      "id": "monde-eu hits china with wto challenge-3",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "SCMP World",
@@ -704,7 +872,7 @@
       "pubDate": "2026-12-21T20:46:23.000Z"
     },
     {
-      "id": "tech-anthropic debuts new models with-2",
+      "id": "tech-anthropic debuts new models with-4",
       "topicKey": "tech",
       "topicLabel": "Tech & sciences",
       "source": "The Verge",
@@ -718,7 +886,7 @@
       "pubDate": "2026-12-21T20:35:21.000Z"
     },
     {
-      "id": "monde-d ou vient le pain d epices-3",
+      "id": "monde-d ou vient le pain d epices-4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France 24",
@@ -730,20 +898,6 @@
       "resume": "C'est un incontournable pour les fêtes de fin d'année. Mais connaissez-vous l'origine du pain d'épices, une recette moins européenne que ce que l'on pourrait croire ?",
       "lien": "https://www.france24.com/fr/vid%C3%A9o/20261221-d-o%C3%B9-vient-pain-d-%C3%A9pices-no%C3%ABl-histoire-chine-asie-culture-prime",
       "pubDate": "2026-12-21T20:33:23.000Z"
-    },
-    {
-      "id": "tech-coinbase customers identity veri-4",
-      "topicKey": "tech",
-      "topicLabel": "Tech & sciences",
-      "source": "The Verge",
-      "perspective": "US / Tech",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Coinbase customers’ identity verification data was exposed in a data breach",
-      "resume": "Hackers accessed Coinbase customers' personal data stored by a third-party identity verification provider, including names, birth dates, and government ID numbers, and the company is warning that the exposed data could be used to…",
-      "lien": "https://www.theverge.com/tech/1060239/coinbase-data-breach-au10tix",
-      "pubDate": "2026-12-21T20:30:30.000Z"
     },
     {
       "id": "tech-robots build solar farms as us s-4",
@@ -788,7 +942,7 @@
       "pubDate": "2026-12-21T20:25:40.000Z"
     },
     {
-      "id": "declarations-penn state president neeli benda-4",
+      "id": "declarations-penn state president neeli benda-5",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "Google News · Dirigeants",
@@ -816,7 +970,7 @@
       "pubDate": "2026-12-21T20:05:16.000Z"
     },
     {
-      "id": "monde-explosion en serbie une enquete -4",
+      "id": "monde-explosion en serbie une enquete -5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France 24",
@@ -828,20 +982,6 @@
       "resume": "Après une catastrophe industrielle d'une ampleur inégalée à Baric, la Serbie accueille une équipe d'enquêteurs européens lundi, alors que les renseignements américains ont accusé la Russie d'avoir saboté une usine d'explosifs. L'événement…",
       "lien": "https://www.france24.com/fr/europe/20261221-explosion-serbie-enqu%C3%AAte-internationale-pour-redonner-confiance-justice-et-union-europeenne-ue-russie",
       "pubDate": "2026-12-21T20:02:51.000Z"
-    },
-    {
-      "id": "monde-israeli strikes in gaza kill sev-3",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "BBC World",
-      "perspective": "UK / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
-      "resume": "Israel's military says it was targeting Hamas fighters in the strikes, one of which killed a child sheltering in a closed UN office building.",
-      "lien": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
-      "pubDate": "2026-12-21T19:58:49.000Z"
     },
     {
       "id": "environnement-spacex super heavy booster heads-5",
@@ -858,7 +998,7 @@
       "pubDate": "2026-12-21T19:56:24.000Z"
     },
     {
-      "id": "monde-us strips chinese community lead-3",
+      "id": "monde-us strips chinese community lead-4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "SCMP World",
@@ -870,20 +1010,6 @@
       "resume": "Washington accused Chinese community leaders from Panama and Jamaica of working for the Communist Party on Monday and revoked their US visas along with those of former officials across the region, including the man who ran Panama’s…",
       "lien": "https://www.scmp.com/news/world/united-states-canada/article/3378902/us-revokes-visas-9-latin-americans-accused-aiding-beijings-interests",
       "pubDate": "2026-12-21T19:56:23.000Z"
-    },
-    {
-      "id": "chine_asie-how do us china ai tech paths di-5",
-      "topicKey": "chine_asie",
-      "topicLabel": "Chine & Asie",
-      "source": "SCMP China",
-      "perspective": "Chine / Hong Kong",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "How do US-China AI tech paths differ and what does the future hold for humanity?",
-      "resume": "It seems like such a simple artificial intelligence (AI) dichotomy. The US, closed and expensive. And China open and cheap. But it's not that easy, say experts versed in the inner workings of AI models. To outside observers, US-China AI…",
-      "lien": "https://www.scmp.com/news/china/diplomacy/article/3378903/how-do-us-china-ai-tech-paths-differ-and-what-does-future-hold-humanity",
-      "pubDate": "2026-12-21T19:54:56.000Z"
     },
     {
       "id": "sante-ne me le donnez pas dans six moi-2",
@@ -898,20 +1024,6 @@
       "resume": "Les malades du cancer du pancr&#xE9;as sont en col&#xE8;re et dans l'incompr&#xE9;hension. Pourquoi n'ont-ils pas encore acc&#xE8;s au nouveau traitement r&#xE9;volutionnaire, pourtant disponible chez certains de nos voisins europ&#xE9;ens…",
       "lien": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/ne-me-le-donnez-pas-dans-six-mois-des-patients-reclament-l-acces-au-nouveau-traitement-contre-le-cancer-du-pancreas_8339078.html#xtor=RSS-3-%5Bsante%5D",
       "pubDate": "2026-12-21T19:46:26.000Z"
-    },
-    {
-      "id": "monde-un marche de noel a t il ete att-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "France 24",
-      "perspective": "France / Int.",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Un marché de Noël a-t-il été attaqué en France lors des manifestations du 19 décembre ?",
-      "resume": "À la suite des mobilisations du samedi 19 décembre, une vidéo montrant des installations de Noël incendiées ont circulé sur les réseaux sociaux. Si des utilisateurs affirment que ces images sont tournées en France, elles ont en réalité été…",
-      "lien": "https://www.france24.com/fr/france/20261221-march%C3%A9-de-no%C3%ABl-a-t-il-%C3%A9t%C3%A9-attaqu%C3%A9-france-manifestations-19-d%C3%A9cembre-intox",
-      "pubDate": "2026-12-21T19:34:22.000Z"
     },
     {
       "id": "culture-banksy artwork covered by wooden-2",
@@ -970,7 +1082,7 @@
       "pubDate": "2026-12-21T19:11:18.000Z"
     },
     {
-      "id": "monde-russia s putin praises giant arc-4",
+      "id": "monde-russia s putin praises giant arc-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "SCMP World",
@@ -984,7 +1096,7 @@
       "pubDate": "2026-12-21T19:06:10.000Z"
     },
     {
-      "id": "tech-l ia a t elle une influence sur -0",
+      "id": "tech-l ia a t elle une influence sur -1",
       "topicKey": "tech",
       "topicLabel": "Tech & sciences",
       "source": "Le Monde Pixels",
@@ -1082,20 +1194,6 @@
       "pubDate": "2026-12-21T18:44:38.000Z"
     },
     {
-      "id": "monde-algeria says 6 chinese nationals-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "SCMP World",
-      "perspective": "Asie / International",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Algeria says 6 Chinese nationals freed after Mali kidnapping",
-      "resume": "Six Chinese nationals kidnapped more than a year ago in Mali by militants affiliated with Islamic State in the Sahel have been handed over to Algerian authorities, the Algerian defence ministry said on Monday. The six were taken into the…",
-      "lien": "https://www.scmp.com/news/china/article/3378900/algeria-says-6-chinese-nationals-freed-after-mali-kidnapping",
-      "pubDate": "2026-12-21T18:44:35.000Z"
-    },
-    {
       "id": "monde-ukrainians in tormented city see-1",
       "topicKey": "monde",
       "topicLabel": "Monde",
@@ -1110,7 +1208,7 @@
       "pubDate": "2026-12-21T18:35:49.000Z"
     },
     {
-      "id": "economie-les soldes d hiver seront prolon-1",
+      "id": "economie-les soldes d hiver seront prolon-2",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "Le Monde Éco",
@@ -1180,7 +1278,7 @@
       "pubDate": "2026-12-21T18:15:27.000Z"
     },
     {
-      "id": "tech-cyberattaque contre la commissio-1",
+      "id": "tech-cyberattaque contre la commissio-2",
       "topicKey": "tech",
       "topicLabel": "Tech & sciences",
       "source": "Le Monde Pixels",
@@ -1222,7 +1320,7 @@
       "pubDate": "2026-12-21T18:00:06.000Z"
     },
     {
-      "id": "economie-intercites paris toulouse repris-2",
+      "id": "economie-intercites paris toulouse repris-3",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "Le Monde Éco",
@@ -1250,7 +1348,7 @@
       "pubDate": "2026-12-21T17:59:27.000Z"
     },
     {
-      "id": "tech-the kindle paperwhite is still o-3",
+      "id": "tech-the kindle paperwhite is still o-5",
       "topicKey": "tech",
       "topicLabel": "Tech & sciences",
       "source": "The Verge",
@@ -1320,7 +1418,7 @@
       "pubDate": "2026-12-21T17:08:38.000Z"
     },
     {
-      "id": "tech-ia et politique une etude de sci-2",
+      "id": "tech-ia et politique une etude de sci-3",
       "topicKey": "tech",
       "topicLabel": "Tech & sciences",
       "source": "Le Monde Pixels",
@@ -1362,7 +1460,7 @@
       "pubDate": "2026-12-21T17:00:04.000Z"
     },
     {
-      "id": "economie-budget assainir nos finances pub-3",
+      "id": "economie-budget assainir nos finances pub-4",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "Le Monde Éco",
@@ -1572,7 +1670,7 @@
       "pubDate": "2026-12-21T15:58:53.000Z"
     },
     {
-      "id": "tech-china vows measures against us l-1",
+      "id": "tech-china vows measures against us l-2",
       "topicKey": "tech",
       "topicLabel": "Tech & sciences",
       "source": "BBC Tech",
@@ -1584,104 +1682,6 @@
       "resume": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
       "lien": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
       "pubDate": "2026-12-21T15:54:41.000Z"
-    },
-    {
-      "id": "declarations-u s dairy statement on greg ibac-5",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "Google News · Dirigeants",
-      "perspective": "Interviews & propos",
-      "kind": "aggregator",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "U.S. Dairy Statement on Greg Ibach Confirmation - NMPF",
-      "resume": "U.S. Dairy Statement on Greg Ibach Confirmation &nbsp;&nbsp; NMPF",
-      "lien": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA0WXF4SC1sQ0RYdk5MNndKdDNfRWtRLVp2WktGMldYOWNHeHAzMW95NXN6X2dvd2dMUFljSjJPc3hEUExNOWFSZTNENHhWNVFZRTU3ZzViSjloUG9YMDJLdy1USTJ4UlhPeHZwZ2hlQ2JfN09YS09r?oc=5",
-      "pubDate": "2026-12-21T15:54:30.000Z"
-    },
-    {
-      "id": "tech-more xbox elite 3 controller lea-5",
-      "topicKey": "tech",
-      "topicLabel": "Tech & sciences",
-      "source": "The Verge",
-      "perspective": "US / Tech",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "More Xbox Elite 3 controller leaks reveal customizable faceplates",
-      "resume": "New leaks of Microsoft's upcoming Xbox Elite 3 controller reveal an easy way to customize the gamepad. Three renders of the Elite 3 shared to Windows Central by \"verified sources unauthorized to share Microsoft's plans\" show the controller…",
-      "lien": "https://www.theverge.com/tech/1060167/microsoft-xbox-elite-3-controller-gamepad-leak-customizable-faceplate",
-      "pubDate": "2026-12-21T15:45:26.000Z"
-    },
-    {
-      "id": "declarations-uk and eu strike deal to dodge b-5",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "Politico Europe",
-      "perspective": "Bruxelles / UE",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "UK and EU strike deal to dodge Brexit EV tariff cliff edge",
-      "resume": "Without the changes, around 70% of the two-way electric vehicle trade would have faced new duties, the industry estimates.​",
-      "lien": "https://www.politico.eu/article/uk-eu-deal-brexit-ev-tariff/?utm_source=RSS_Feed&#038;utm_medium=RSS&#038;utm_campaign=RSS_Syndication",
-      "pubDate": "2026-12-21T15:40:07.000Z"
-    },
-    {
-      "id": "russie_eurasie-russian stocks fall after centra-1",
-      "topicKey": "russie_eurasie",
-      "topicLabel": "Russie & Eurasie",
-      "source": "The Moscow Times",
-      "perspective": "Russie / Indépendant",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Russian Stocks Fall After Central Bank Signals Possible Rate Hike",
-      "resume": "The market was ready for the key rate to be held, but not for news of a possible key rate hike in 2027, said one analyst.",
-      "lien": "https://www.themoscowtimes.com/2026/12/21/russian-stocks-fall-after-central-bank-signals-possible-rate-hike-a812587",
-      "pubDate": "2026-12-21T15:36:12.000Z"
-    },
-    {
-      "id": "economie-tobacco firm imperial brands rej-2",
-      "topicKey": "economie",
-      "topicLabel": "Économie",
-      "source": "The Guardian Business",
-      "perspective": "UK / Monde",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Tobacco firm Imperial Brands rejects fresh £29bn bid from US and Japanese rivals",
-      "resume": "FTSE 100 company that owns Davidoff cigarettes has rejected three offers from Altria and Japan Tobacco Nils Pratley: Imperial Brands can afford to tell bidders to cough up a proper price or go away Imperial Brands has rejected a fourth…",
-      "lien": "https://www.theguardian.com/business/2026/dec/21/tobacco-group-imperial-brands-bid-ftse-100-altria-japan-tobacco",
-      "pubDate": "2026-12-21T15:27:50.000Z"
-    },
-    {
-      "id": "monde-royaume uni prison a vie pour le-3",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "RFI",
-      "perspective": "Francophonie / Monde",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Royaume-Uni: prison à vie pour le principal accusé de l'«affaire Pelicot» britannique",
-      "resume": "Philip Young, un Britannique reconnu coupable d'avoir drogué et violé son ex-femme, Joanne Young, et de l'avoir livrée à des inconnus pendant treize ans, a été condamné, lundi 21 décembre, à la prison à vie, assortie d'une période de…",
-      "lien": "https://www.rfi.fr/fr/europe/20261221-royaume-uni-prison-%C3%A0-vie-pour-le-principal-accus%C3%A9-de-l-affaire-pelicot-britannique",
-      "pubDate": "2026-12-21T15:25:20.000Z"
-    },
-    {
-      "id": "declarations-argentina receives 1 8 billion f-3",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "Google News · Dirigeants",
-      "perspective": "Interviews & propos",
-      "kind": "aggregator",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Argentina receives $1.8 billion from China swap, minister says - Reuters",
-      "resume": "Argentina receives $1.8 billion from China swap, minister says &nbsp;&nbsp; Reuters",
-      "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObTFaSGktUUFFdzdSTmlySmRXczY1b0RSZjdHTjZPNHcyUzZWRUFIRnVEaW1TQkk5OXNHaGtSdER0SGhualRfVy1PWm0yNElOY29ZYXZ1cElwS2lmbzV4c3ZULU5GazZjeXhlVlM0am1JQTVZSm43c05QOXhla1ZZRk5RNUZoREVuaGFLRWtYR1FjejFWUlZQd2pFeFpHN3dCb1IxazIxVFU?oc=5",
-      "pubDate": "2026-12-21T15:13:59.000Z"
     }
   ]
 }
