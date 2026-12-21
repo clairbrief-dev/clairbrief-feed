@@ -1,10 +1,248 @@
 {
-  "generatedAt": "2026-12-20T23:32:59.077Z",
+  "generatedAt": "2026-12-21T01:03:54.737Z",
   "count": 120,
-  "sourcesCount": 31,
+  "sourcesCount": 32,
   "items": [
     {
-      "id": "declarations-lebanese pm proposes referendum -0",
+      "id": "declarations-over 20 earthquakes rock russia -0",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Over 20 earthquakes rock Russia’s Kamchatka over past week",
+      "resume": "Three of them reached a magnitude of four",
+      "lien": "https://tass.com/emergencies/2238573",
+      "pubDate": "2026-12-21T01:01:55.000Z"
+    },
+    {
+      "id": "chine_asie-china to hike pensions despite l-0",
+      "topicKey": "chine_asie",
+      "topicLabel": "Chine & Asie",
+      "source": "SCMP China",
+      "perspective": "Chine / Hong Kong",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "China to hike pensions despite looming retirement wave, tilt towards those on low payouts",
+      "resume": "China will raise pensions next year for both salaried retirees and urban and rural residents outside employer-backed schemes, with increases favouring those on lower payouts, a senior official has said. Han Wenxiu, deputy director of the…",
+      "lien": "https://www.scmp.com/news/china/science/article/3378769/china-hike-pensions-despite-looming-retirement-wave-tilt-towards-those-low-payouts",
+      "pubDate": "2026-12-21T01:00:10.000Z"
+    },
+    {
+      "id": "monde-hezbollah chief naim qassem says-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Hezbollah chief Naim Qassem says 10,000 killed by Israel",
+      "resume": "Hezbollah leader Naim Qassem says 10,000 people have been killed and at least 30,000 wounded in less than two years.",
+      "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/21/hezbollah-chief-naim-qassem-says-10000-killed-by-israel?traffic_source=rss",
+      "pubDate": "2026-12-21T00:51:23.000Z"
+    },
+    {
+      "id": "declarations-rosatom ceo to discuss safety me-1",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Rosatom CEO to discuss safety measures at Zaporozhye NPP with IAEA chief",
+      "resume": "The Russian negotiating team will include representatives from Rosatom, the Foreign Ministry, the Defense Ministry, the Russian National Guard, and the nuclear and environmental watchdog",
+      "lien": "https://tass.com/politics/2238571",
+      "pubDate": "2026-12-21T00:46:05.000Z"
+    },
+    {
+      "id": "monde-cyberattack targets libya s gove-1",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Cyberattack targets Libya’s government websites, disrupts services",
+      "resume": "Technical teams are investigating the cyberattack on Libya&#039;s servers as its origins and full impact remain unclear.",
+      "lien": "https://www.aljazeera.com/news/2026/12/21/cyberattack-targets-libyas-government-websites-disrupts-services?traffic_source=rss",
+      "pubDate": "2026-12-21T00:37:47.000Z"
+    },
+    {
+      "id": "economie-tencent backed wedoctor to reviv-0",
+      "topicKey": "economie",
+      "topicLabel": "Économie",
+      "source": "SCMP Business",
+      "perspective": "Asie / Économie",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Tencent-backed WeDoctor to revive Hong Kong IPO plan, could raise US$1 billion: sources",
+      "resume": "WeDoctor, a digital healthcare platform backed by Tencent Holdings Ltd, is considering reviving its plans for a Hong Kong initial public offering (IPO) that may take place in the second half of next year, according to sources with…",
+      "lien": "https://www.scmp.com/business/banking-finance/article/3378784/tencent-backed-wedoctor-revive-hong-kong-ipo-plan-could-raise-us1-billion-sources",
+      "pubDate": "2026-12-21T00:31:22.000Z"
+    },
+    {
+      "id": "declarations-dry cargo ship catches fire afte-2",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Dry cargo ship catches fire after being shelled in Strait of Hormuz — UKMTO",
+      "resume": "There is no information on casualties. The name of the vessel and its port of registry have not been specified",
+      "lien": "https://tass.com/world/2238569",
+      "pubDate": "2026-12-21T00:15:40.000Z"
+    },
+    {
+      "id": "chine_asie-toddler at centre of one of aust-0",
+      "topicKey": "chine_asie",
+      "topicLabel": "Chine & Asie",
+      "source": "BBC Asia",
+      "perspective": "UK / Asie",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Toddler at centre of one of Australia's biggest cold cases is dead, coroner rules",
+      "resume": "William Tyrrell, whose body has never been found, vanished while playing with his sister and foster mum in 2014.",
+      "lien": "https://www.bbc.co.uk/news/articles/cmd99d7pvz74o?at_medium=RSS&at_campaign=rss",
+      "pubDate": "2026-12-21T00:13:01.000Z"
+    },
+    {
+      "id": "monde-why mahamid arabs are fleeing ni-2",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Why Mahamid Arabs are fleeing Niger for Nigeria",
+      "resume": "Families sheltering in northeastern Nigeria say they were forced to abandon their homes and livelihoods.",
+      "lien": "https://www.aljazeera.com/news/2026/12/21/why-mahamid-arabs-are-fleeing-niger-for-nigeria?traffic_source=rss",
+      "pubDate": "2026-12-21T00:10:26.000Z"
+    },
+    {
+      "id": "declarations-west helped kiev attack crimean -3",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "West helped Kiev attack Crimean Bridge to prolong conflict — DPR head",
+      "resume": "Denis Pushilin said that Russia’s opponents \"set aside the option of a diplomatic settlement\"",
+      "lien": "https://tass.com/politics/2238567",
+      "pubDate": "2026-12-21T00:04:08.000Z"
+    },
+    {
+      "id": "chine_asie-time to act can singapore get as-0",
+      "topicKey": "chine_asie",
+      "topicLabel": "Chine & Asie",
+      "source": "SCMP Asia",
+      "perspective": "Asie-Pacifique",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Time to act: can Singapore get Asean trading with itself?",
+      "resume": "Southeast Asia’s economies closed the year by signing a digital pact and concluding talks on a Canadian trade deal, proving the bloc can still strike agreements even as global commerce fractures. Yet as Singapore takes the Asean helm from…",
+      "lien": "https://www.scmp.com/week-asia/politics/article/3378630/time-act-can-singapore-get-asean-trading-itself",
+      "pubDate": "2026-12-21T00:00:14.000Z"
+    },
+    {
+      "id": "monde-iran war live araghchi says iran-3",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Iran war live: Araghchi says Iranians will not kneel despite US sanctions",
+      "resume": "Top diplomat&#039;s comments come as Iranian forces said two more tankers had hit mines and caught fire in Hormuz Strait.",
+      "lien": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions?traffic_source=rss",
+      "pubDate": "2026-12-21T00:00:00.000Z"
+    },
+    {
+      "id": "monde-2 saudi diplomats fled uk after -0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "SCMP World",
+      "perspective": "Asie / International",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "2 ‘Saudi diplomats’ fled UK after police received rape allegations: reports",
+      "resume": "Two Saudi diplomats have reportedly fled the UK after police received allegations of rape from two women in London. The Sun on Sunday said both suspects were diplomats from Saudi Arabia who returned home after the allegations were made.…",
+      "lien": "https://www.scmp.com/news/world/europe/article/3378783/two-saudi-diplomats-fled-uk-after-police-received-rape-allegations-reports",
+      "pubDate": "2026-12-20T23:57:28.000Z"
+    },
+    {
+      "id": "monde-russie sous la menace constante -5",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "RFI",
+      "perspective": "Francophonie / Monde",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Russie: sous la menace constante des frappes ukrainiennes, Belgorod, ville usée et transformée",
+      "resume": "C’est une ville symbole des conséquences sur le territoire russe du conflit en Ukraine. À 40 km de la frontière, en face de Kharkiv, Belgorod, 340 000 habitants en 2021, est régulièrement visée par des attaques de drones et de missiles…",
+      "lien": "https://www.rfi.fr/fr/podcasts/reportage-international/20261220-russie-sous-la-menace-constante-des-frappes-ukrainiennes-belgorod-ville-us%C3%A9e-et-transform%C3%A9e",
+      "pubDate": "2026-12-20T23:50:17.000Z"
+    },
+    {
+      "id": "monde-students narrowly escape univers-4",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Students narrowly escape university fire in Hama, Syria",
+      "resume": "Videos show the chaos as students escaped a fire at a university housing complex in Hama, Syria.",
+      "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/20/students-narrowly-escape-university-fire-in-hama-syria?traffic_source=rss",
+      "pubDate": "2026-12-20T23:46:22.000Z"
+    },
+    {
+      "id": "declarations-houthis attack pier in port of s-4",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Houthis attack pier in port of Saudi city of Jazan",
+      "resume": "Riyadh-led Arab coalition Spokesman Turki al-Maliki emphasized that the military will respond decisively to any rebel attacks on civilians and civilian infrastructure",
+      "lien": "https://tass.com/world/2238565",
+      "pubDate": "2026-12-20T23:44:50.000Z"
+    },
+    {
+      "id": "monde-lebanon s pm reacts after shooti-5",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Lebanon’s PM reacts after shooting death at Hezbollah protest",
+      "resume": "Lebanese Prime Minister Nawaf Salam called for national unity after shots were fired at Hezbollah supporters in Beirut.",
+      "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/20/lebanons-pm-reacts-after-shooting-death-at-hezbollah-protest?traffic_source=rss",
+      "pubDate": "2026-12-20T23:32:15.000Z"
+    },
+    {
+      "id": "declarations-lebanese pm proposes referendum -5",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -32,21 +270,7 @@
       "pubDate": "2026-12-20T23:17:37.000Z"
     },
     {
-      "id": "declarations-colombian rebels learning how to-1",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Colombian rebels learning how to operate drones in Ukrainian army — newspaper",
-      "resume": "According to a report by The Times, about 7,000 Colombian mercenaries are currently fighting in Ukraine",
-      "lien": "https://tass.com/world/2238561",
-      "pubDate": "2026-12-20T23:02:38.000Z"
-    },
-    {
-      "id": "economie-as financial sector maps out 202-0",
+      "id": "economie-as financial sector maps out 202-1",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "SCMP Business",
@@ -60,21 +284,7 @@
       "pubDate": "2026-12-20T23:00:12.000Z"
     },
     {
-      "id": "monde-en syrie la livre syrienne impos-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "RFI",
-      "perspective": "Francophonie / Monde",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "En Syrie, la livre syrienne imposée à la place des dollars dans les commerces",
-      "resume": "Dans les rues et les boutiques de la capitale, la fin du dollar et des autres devises étrangères fait grincer des dents. Un décret officiel interdit désormais les paiements en monnaies étrangères - dollar, euro ou livre turque - sous peine…",
-      "lien": "https://www.rfi.fr/fr/moyen-orient/20261220-en-syrie-la-livre-syrienne-impos%C3%A9e-%C3%A0-la-place-des-dollars-dans-les-commerces",
-      "pubDate": "2026-12-20T22:38:14.000Z"
-    },
-    {
-      "id": "monde-israel s pm eisenkot condemns an-0",
+      "id": "monde-israel s pm eisenkot condemns an-1",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "SCMP World",
@@ -86,34 +296,6 @@
       "resume": "Israel’s new prime minister, Gadi Eisenkot, on Sunday condemned the violence that erupted during a mass demonstration by supporters of his predecessor, Benjamin Netanyahu, in which more than five dozen police and protesters were injured.…",
       "lien": "https://www.scmp.com/news/world/middle-east/article/3378781/israels-pm-eisenkot-condemns-anti-government-protest-turned-violent",
       "pubDate": "2026-12-20T22:34:35.000Z"
-    },
-    {
-      "id": "declarations-spacex postpones starship launch-2",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "SpaceX postpones Starship launch for one day due to weather, malfunction — Elon Musk",
-      "resume": "The company’s founder reported that some ships were positioned too close to the flight path and mentioned launchpad glitches",
-      "lien": "https://tass.com/science/2238559",
-      "pubDate": "2026-12-20T22:33:31.000Z"
-    },
-    {
-      "id": "monde-indian mine blast death toll ris-0",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Indian mine blast death toll rises to 50 as rescue enters final phase",
-      "resume": "Authorities urged families of missing miners to prepare for the worst, a week after coal mine explosion in West Bengal.",
-      "lien": "https://www.aljazeera.com/news/2026/12/20/indian-mine-blast-death-toll-rises-to-50-as-rescue-enters-final-phase?traffic_source=rss",
-      "pubDate": "2026-12-20T22:28:58.000Z"
     },
     {
       "id": "monde-la junte malienne interdit les o-0",
@@ -144,20 +326,6 @@
       "pubDate": "2026-12-20T22:19:15.000Z"
     },
     {
-      "id": "declarations-putin to gather cis leaders for -3",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Putin to gather CIS leaders for informal pre-New Year’s summit",
-      "resume": "The Russian president described the event as an \"informal, friendly meeting\" where participants can discuss \"all current and future issues\"",
-      "lien": "https://tass.com/politics/2238557",
-      "pubDate": "2026-12-20T22:15:44.000Z"
-    },
-    {
       "id": "culture-sir jonathan pryce says dementia-2",
       "topicKey": "culture",
       "topicLabel": "Culture",
@@ -186,7 +354,7 @@
       "pubDate": "2026-12-20T22:02:20.000Z"
     },
     {
-      "id": "chine_asie-artur ekert on ai encryption and-0",
+      "id": "chine_asie-artur ekert on ai encryption and-1",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP China",
@@ -200,7 +368,7 @@
       "pubDate": "2026-12-20T22:00:18.000Z"
     },
     {
-      "id": "monde-fuel leak halts launch countdown-1",
+      "id": "monde-fuel leak halts launch countdown-2",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "SCMP World",
@@ -214,21 +382,7 @@
       "pubDate": "2026-12-20T21:54:25.000Z"
     },
     {
-      "id": "declarations-diplomat slams attempts to deny -4",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Diplomat slams attempts to deny authenticity of Macron-Burnham conversation as ‘nonsense’",
-      "resume": "The main problem lies in the substance of the conversation, not the form, given that both leaders had also discussed escalation publicly, Foreign Ministry Spokeswoman Maria Zakharova said",
-      "lien": "https://tass.com/politics/2238555",
-      "pubDate": "2026-12-20T21:44:49.000Z"
-    },
-    {
-      "id": "monde-2026 has exposed america as a gi-2",
+      "id": "monde-2026 has exposed america as a gi-3",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "SCMP World",
@@ -284,20 +438,6 @@
       "pubDate": "2026-12-20T21:18:12.000Z"
     },
     {
-      "id": "monde-what will the end of the un miss-1",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "What will the end of the UN mission in Lebanon mean?",
-      "resume": "United Nations peacekeepers are to leave Lebanon in a phased withdrawal, but the UN mission in Syria has been extended.",
-      "lien": "https://www.aljazeera.com/video/inside-story/2026/12/20/what-will-the-end-of-the-un-mission-in-lebanon-mean?traffic_source=rss",
-      "pubDate": "2026-12-20T21:16:55.000Z"
-    },
-    {
       "id": "monde-explosion en serbie xa0 la piste-3",
       "topicKey": "monde",
       "topicLabel": "Monde",
@@ -340,49 +480,7 @@
       "pubDate": "2026-12-20T21:00:10.000Z"
     },
     {
-      "id": "declarations-eisenkot s team discovers empty -5",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Eisenkot’s team discovers empty files, formatted hard disk drivers in PM’s office — TV",
-      "resume": "According to a separate report, lawmaker Moshe Radman has filed an inquiry with the prosecutor general asking to investigate the possible destruction of records and documents",
-      "lien": "https://tass.com/world/2238553",
-      "pubDate": "2026-12-20T20:55:12.000Z"
-    },
-    {
-      "id": "monde-jerusalem s latin patriarch lead-2",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Jerusalem’s Latin Patriarch leads pre-Christmas Mass in Gaza amid war",
-      "resume": "Jerusalem&#039;s Latin Patriarch Cardinal Pizzaballa led Gaza&#039;s pre-Christmas Mass.",
-      "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalems-latin-patriarch-leads-pre-christmas-mass-in-gaza-amid-war?traffic_source=rss",
-      "pubDate": "2026-12-20T20:47:08.000Z"
-    },
-    {
-      "id": "monde-local new york governments sue t-3",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Local New York governments sue Trump over Lake Ontario name change",
-      "resume": "The lake lies along the US-Canada border and its Indigenous name predates both countries by more than a century.",
-      "lien": "https://www.aljazeera.com/news/2026/12/20/local-new-york-governments-sue-trump-over-lake-ontario-name-change?traffic_source=rss",
-      "pubDate": "2026-12-20T20:40:02.000Z"
-    },
-    {
-      "id": "monde-russia kills 4 in ukraine as kyi-3",
+      "id": "monde-russia kills 4 in ukraine as kyi-4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "SCMP World",
@@ -394,20 +492,6 @@
       "resume": "Russian attacks killed several people in Ukraine’s southeast, officials said on Sunday, as Kyiv struck Russia’s landmark Kerch Bridge to occupied Crimea for the second time in three days. With the front line at a virtual stalemate, both…",
       "lien": "https://www.scmp.com/news/world/russia-central-asia/article/3378779/russia-kills-4-ukraine-kyiv-attacks-crimeas-kerch-bridge-drones-and-missiles",
       "pubDate": "2026-12-20T20:36:16.000Z"
-    },
-    {
-      "id": "monde-who is iran s new oil minister h-4",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Who is Iran’s new oil minister, Hamid Bovard?",
-      "resume": "Iran&#039;s parliament approves Hamid Bovard as oil minister amid mounting US sanctions and energy pressures.",
-      "lien": "https://www.aljazeera.com/news/2026/12/20/who-is-irans-new-oil-minister-hamid-bovard?traffic_source=rss",
-      "pubDate": "2026-12-20T20:19:08.000Z"
     },
     {
       "id": "monde-il faut beaucoup de courage pour-2",
@@ -452,20 +536,6 @@
       "pubDate": "2026-12-20T20:05:13.000Z"
     },
     {
-      "id": "monde-us senate fails to pass defence -5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "US Senate fails to pass defence policy budget maybe breaking 65-year streak",
-      "resume": "Lawmakers rejected the $1.15 trillion defence bill, marking its fourth congressional defeat this month.",
-      "lien": "https://www.aljazeera.com/news/2026/12/20/us-senate-fails-to-pass-defence-policy-budget-maybe-breaking-65-year-streak?traffic_source=rss",
-      "pubDate": "2026-12-20T20:01:23.000Z"
-    },
-    {
       "id": "monde-sud liban le dernier no xeb l de-1",
       "topicKey": "monde",
       "topicLabel": "Monde",
@@ -494,7 +564,7 @@
       "pubDate": "2026-12-20T19:47:41.000Z"
     },
     {
-      "id": "monde-french police detain 2 teenagers-4",
+      "id": "monde-french police detain 2 teenagers-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "SCMP World",
@@ -578,20 +648,6 @@
       "pubDate": "2026-12-20T18:40:32.000Z"
     },
     {
-      "id": "monde-uk pm burnham says briefings aga-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "SCMP World",
-      "perspective": "Asie / International",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "UK PM Burnham says briefings against King Charles over House of Lords abolition must stop",
-      "resume": "UK Prime Minister Andy Burnham’s office has said that “unauthorised briefings” against King Charles must “stop immediately” amid fallout over plans to abolish the House of Lords. Labour leader Burnham announced on Thursday that he wanted…",
-      "lien": "https://www.scmp.com/news/world/europe/article/3378777/uk-pm-burnham-says-briefings-against-king-charles-over-house-lords-abolition-must-stop",
-      "pubDate": "2026-12-20T18:23:43.000Z"
-    },
-    {
       "id": "monde-emmanuel macron est attendu lund-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
@@ -671,7 +727,7 @@
       "lang": "en-US",
       "isDeclaration": false,
       "titre": "US Senate passes bills restricting AI chip exports amid concerns about Nvidia, China",
-      "resume": "The US Senate on Sunday passed three bills aimed at tightening control over chip exports to China in the wake of the brewing Nvidia scandal, risking a backlash from Beijing and renewed conflict over rare earth and other pressure points…",
+      "resume": "The US Senate on Sunday passed three bills aimed at tightening control over chip exports to China in the wake of the brewing Nvidia scandal, risking a backlash from Beijing and renewed conflict over rare earths and other pressure points…",
       "lien": "https://www.scmp.com/news/world/united-states-canada/article/3378776/us-senate-passes-chip-export-restrictions-wake-nvidia-scandal",
       "pubDate": "2026-12-20T17:31:13.000Z"
     },
@@ -716,6 +772,20 @@
       "resume": "Des bus de substitution sont mis en place entre Bourg-la-Reine et Orsay-Ville. La RATP conseille aux usagers de privilégier le télétravail ou de reporter leurs déplacements.",
       "lien": "https://www.lemonde.fr/economie/article/2026/12/20/la-circulation-du-rer-b-restera-fortement-perturbee-dans-les-prochains-jours-apres-un-incendie-a-massy-palaiseau_6823776_3234.html",
       "pubDate": "2026-12-20T17:25:34.000Z"
+    },
+    {
+      "id": "declarations-israel s prime minister condemns-3",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "Google News · Dirigeants",
+      "perspective": "Interviews & propos",
+      "kind": "aggregator",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Israel's prime minister condemns anti-government protest that turned violent - PBS",
+      "resume": "Israel's prime minister condemns anti-government protest that turned violent &nbsp;&nbsp; PBS",
+      "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVWZxVERpX2RxdlJvdHA3ei1wVEhqRjhRVVpvbHpkLVREUnVlMmE3aF9ONUdsWmgxMnlpOVR6ZG9HaTNJZHV0M0hXeDgwcFlNMnpheTVuT3BYejhEUURKVVFmNjI2c3lCX3dTcWxZdm01a2UwUjFMUzdoZ3FyNTdNNmVFUENMb2J5UWUwT29uYkwyaFdBYkNaU3JlOElXR19aY1RYTktCQVptcjdMaElN?oc=5",
+      "pubDate": "2026-12-20T17:16:27.000Z"
     },
     {
       "id": "culture-christophe willem face xe0 la fr-2",
@@ -844,7 +914,7 @@
       "pubDate": "2026-12-20T16:00:21.000Z"
     },
     {
-      "id": "economie-co op cuhk wins silver award for-1",
+      "id": "economie-co op cuhk wins silver award for-2",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "SCMP Business",
@@ -956,7 +1026,7 @@
       "pubDate": "2026-12-20T15:09:49.000Z"
     },
     {
-      "id": "chine_asie-bangladesh tensions mount as has-0",
+      "id": "chine_asie-bangladesh tensions mount as has-1",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP Asia",
@@ -1082,7 +1152,7 @@
       "pubDate": "2026-12-20T14:00:10.000Z"
     },
     {
-      "id": "chine_asie-suspected chinese spy satellite -1",
+      "id": "chine_asie-suspected chinese spy satellite -2",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP China",
@@ -1124,7 +1194,7 @@
       "pubDate": "2026-12-20T14:00:01.000Z"
     },
     {
-      "id": "declarations-foiled attack targeted political-3",
+      "id": "declarations-foiled attack targeted political-4",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "Google News · Dirigeants",
@@ -1306,7 +1376,7 @@
       "pubDate": "2026-12-20T11:32:25.000Z"
     },
     {
-      "id": "chine_asie-migrants found on remote thai is-1",
+      "id": "chine_asie-migrants found on remote thai is-2",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP Asia",
@@ -1320,7 +1390,7 @@
       "pubDate": "2026-12-20T11:17:44.000Z"
     },
     {
-      "id": "declarations-israeli pm eisenkot says governm-4",
+      "id": "declarations-israeli pm eisenkot says governm-5",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "Google News · Dirigeants",
@@ -1390,7 +1460,7 @@
       "pubDate": "2026-12-20T11:00:05.000Z"
     },
     {
-      "id": "chine_asie-families wait for worst as india-2",
+      "id": "chine_asie-families wait for worst as india-3",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP Asia",
@@ -1446,7 +1516,7 @@
       "pubDate": "2026-12-20T10:12:37.000Z"
     },
     {
-      "id": "chine_asie-why african traders are pushing -2",
+      "id": "chine_asie-why african traders are pushing -3",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP China",
@@ -1558,7 +1628,7 @@
       "pubDate": "2026-12-20T08:39:51.000Z"
     },
     {
-      "id": "economie-jac recalls over 25 000 huawei b-2",
+      "id": "economie-jac recalls over 25 000 huawei b-3",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "SCMP Business",
@@ -1612,76 +1682,6 @@
       "resume": "Cédric Meletta, déjà auteur d’une enquête sur son père, et Alexandre Révérend développent leurs vues sur un personnage dont la faculté de fascination n’est pas nouvelle mais semble inépuisable.",
       "lien": "https://www.lemonde.fr/livres/article/2026/12/20/deux-livres-reviennent-sur-le-destin-tragique-de-corinne-luchaire-actrice-et-fille-du-journaliste-collaborationniste-jean-luchaire_6823719_3260.html",
       "pubDate": "2026-12-20T08:00:12.000Z"
-    },
-    {
-      "id": "economie-chinese own over half of south k-3",
-      "topicKey": "economie",
-      "topicLabel": "Économie",
-      "source": "SCMP Business",
-      "perspective": "Asie / Économie",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Chinese own over half of South Korea’s foreign-held homes. Where are they settling down?",
-      "resume": "Chinese businesses dominate a block south of Bucheon Station in Gyeonggi province. Restaurants serving Sichuan specialities, northeastern Chinese dishes and street food sit alongside karaoke bars, billiard halls and mahjong parlours. But…",
-      "lien": "https://www.scmp.com/economy/policy/article/3378334/chinese-own-over-half-south-koreas-foreign-held-homes-where-are-they-settling-down",
-      "pubDate": "2026-12-20T08:00:08.000Z"
-    },
-    {
-      "id": "tech-comment sauver les xe9 pic xe9 a-1",
-      "topicKey": "tech",
-      "topicLabel": "Tech & sciences",
-      "source": "France Info Sciences",
-      "perspective": "France / UE",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Comment sauver les &#xE9;pic&#xE9;as de la s&#xE9;cheresse&#xA0;?",
-      "resume": "Cette ann&#xE9;e, des biologistes de l&#x2019;institut Max Planck ont identifi&#xE9; une v&#xE9;ritable guerre qui se joue sous l&#x2019;&#xE9;corce des &#xE9;pic&#xE9;as. Un conflit entre insectes et champignons, qui pourrait aider &#xE0;…",
-      "lien": "https://www.franceinfo.fr/replay-radio/le-billet-sciences-du-week-end/comment-sauver-les-epiceas-de-la-secheresse_8294267.html#xtor=RSS-3-%5Bsciences%5D",
-      "pubDate": "2026-12-20T08:00:03.000Z"
-    },
-    {
-      "id": "sante-offrir une bonne sant xe9 xe0 se-4",
-      "topicKey": "sante",
-      "topicLabel": "Santé",
-      "source": "France Info Santé",
-      "perspective": "France / UE",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Offrir une bonne sant&#xE9; &#xE0; ses proches",
-      "resume": "Alors que les f&#xEA;tes arrivent, s'il vous manque une ou deux id&#xE9;es de cadeaux, voici des suggestions pour que vos proches gardent la sant&#xE9; et le moral.",
-      "lien": "https://www.franceinfo.fr/replay-radio/c-est-ma-sante/offrir-une-bonne-sante-a-ses-proches_8294264.html#xtor=RSS-3-%5Bsante%5D",
-      "pubDate": "2026-12-20T08:00:02.000Z"
-    },
-    {
-      "id": "chine_asie-inflation tax gap char japan s a-3",
-      "topicKey": "chine_asie",
-      "topicLabel": "Chine & Asie",
-      "source": "SCMP Asia",
-      "perspective": "Asie-Pacifique",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Inflation, tax gap char Japan’s all-you-can-eat barbecue joints",
-      "resume": "Bankruptcies among Japan’s yakiniku barbecue restaurants, a national favourite alongside ramen eateries, remain elevated amid rising costs, with a food tax cut possibly further threatening venues where young people have traditionally…",
-      "lien": "https://www.scmp.com/news/asia/east-asia/article/3378745/inflation-tax-gap-char-japans-all-you-can-eat-barbecue-joints",
-      "pubDate": "2026-12-20T07:30:05.000Z"
-    },
-    {
-      "id": "economie-sellafield nuclear waste dump cl-0",
-      "topicKey": "economie",
-      "topicLabel": "Économie",
-      "source": "The Guardian Business",
-      "perspective": "UK / Monde",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Sellafield nuclear waste dump cleanup cost jumps £40bn in a year",
-      "resume": "Bill for decommissioning Cumbria site now forecast to cost £190.7bn with completion put back from 2120 to 2145 The cost of cleaning up the vast Sellafield nuclear waste dump has jumped by £40bn in a single year, and it will take 25 years…",
-      "lien": "https://www.theguardian.com/business/2026/dec/20/sellafield-nuclear-waste-dump-cleanup-cost-jumps-40bn-in-a-year",
-      "pubDate": "2026-12-20T07:00:02.000Z"
     }
   ]
 }
