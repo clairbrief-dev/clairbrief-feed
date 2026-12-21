@@ -1,24 +1,136 @@
 {
-  "generatedAt": "2026-12-21T02:49:10.617Z",
+  "generatedAt": "2026-12-21T03:48:40.167Z",
   "count": 120,
   "sourcesCount": 32,
   "items": [
     {
-      "id": "economie-hong kong s investment entrant s-0",
-      "topicKey": "economie",
-      "topicLabel": "Économie",
-      "source": "SCMP Business",
-      "perspective": "Asie / Économie",
+      "id": "monde-tens of thousands of hezbollah s-1",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "BBC World",
+      "perspective": "UK / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+      "resume": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
+      "lien": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+      "pubDate": "2026-12-21T03:20:39.000Z"
+    },
+    {
+      "id": "chine_asie-15 scientists and experts who le-0",
+      "topicKey": "chine_asie",
+      "topicLabel": "Chine & Asie",
+      "source": "SCMP China",
+      "perspective": "Chine / Hong Kong",
       "kind": "independent",
       "lang": "en-US",
       "isDeclaration": false,
-      "titre": "Hong Kong's investment entrant scheme drives demand for wealth planning",
-      "resume": "[The content of this article has been produced by our advertising partner.] Hong Kong's investment opportunities, straightforward tax regime and international connections are attracting growing interest from wealthy families seeking a base…",
-      "lien": "https://www.scmp.com/presented/business/topics/new-capital-investment-entrant-scheme/article/3375864/hong-kongs-investment-entrant-scheme-drives-demand-wealth-planning",
-      "pubDate": "2026-12-21T02:45:27.000Z"
+      "titre": "15 scientists and experts who left the United States to pursue careers in China in 2026",
+      "resume": "With more scientists and experts leaving the United States for China this year, we have put together 15 of them whose stories resonated with our readers. If you would like to see more of our reporting, please consider subscribing. 1. Top…",
+      "lien": "https://www.scmp.com/news/china/science/article/3377402/15-scientists-and-experts-who-left-united-states-pursue-careers-china-2026",
+      "pubDate": "2026-12-21T03:20:08.000Z"
     },
     {
-      "id": "declarations-over 2 200 houses damaged in exp-0",
+      "id": "monde-the giant winter waves of nazare-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "The giant winter waves of Nazare, Portugal are back",
+      "resume": "Surfers from all over the world are battling massive waves off Portugal’s Nazare coast that could swell to 20 metres.",
+      "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/21/the-giant-winter-waves-of-nazare-portugal-are-back?traffic_source=rss",
+      "pubDate": "2026-12-21T03:19:13.000Z"
+    },
+    {
+      "id": "monde-copper mine in chile still spill-1",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Copper mine in Chile still spilling contaminated water into river",
+      "resume": "Mine operator, UK-based Anglo American, blames the spill on increased water flow from snowmelt in the Andes.",
+      "lien": "https://www.aljazeera.com/news/2026/12/21/copper-mine-in-chile-still-spilling-contaminated-water-into-river?traffic_source=rss",
+      "pubDate": "2026-12-21T03:15:23.000Z"
+    },
+    {
+      "id": "declarations-ukrainian forces shell dpr eight-0",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Ukrainian forces shell DPR eight times over past 24 hours — authorities",
+      "resume": "No reports of civilian casualties have been received",
+      "lien": "https://tass.com/defense/2238583",
+      "pubDate": "2026-12-21T03:11:20.000Z"
+    },
+    {
+      "id": "monde-over 120 migrants found on thai -5",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "BBC World",
+      "perspective": "UK / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Over 120 migrants found on Thai island sparks trafficking investigation",
+      "resume": "The foreigners paid smugglers to go to Malaysia but they were taken to a Thai camp instead.",
+      "lien": "https://www.bbc.co.uk/news/articles/ck9qqgn3gy10o?at_medium=RSS&at_campaign=rss",
+      "pubDate": "2026-12-21T03:07:43.000Z"
+    },
+    {
+      "id": "monde-openai says it paused use of mod-2",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "OpenAI says it paused use of model after it began training ‘daughter’",
+      "resume": "ChatGPT creator says agents created by experimental model took steps to preserve &#039;self and collective identity&#039;.",
+      "lien": "https://www.aljazeera.com/economy/2026/12/21/openai-says-it-paused-use-of-model-after-it-began-training-daughter?traffic_source=rss",
+      "pubDate": "2026-12-21T03:03:25.000Z"
+    },
+    {
+      "id": "declarations-lisnard s online reach catches u-0",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "Politico Europe",
+      "perspective": "Bruxelles / UE",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Lisnard’s online reach catches up with Le Pen and Mélenchon, study finds",
+      "resume": "France's three presidential contenders are far ahead of their rivals when it comes to online influence.",
+      "lien": "https://www.politico.eu/article/lisnard-online-reach-catches-up-le-pen-melenchon-study/?utm_source=RSS_Feed&#038;utm_medium=RSS&#038;utm_campaign=RSS_Syndication",
+      "pubDate": "2026-12-21T03:00:00.000Z"
+    },
+    {
+      "id": "monde-stanford student charged with ra-2",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "BBC World",
+      "perspective": "UK / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Stanford student charged with rape is back in class - many on campus want to know why",
+      "resume": "It comes after a case at another elite US university, Cornell, went viral and reignited a nationwide conversation about campus sexual assault.",
+      "lien": "https://www.bbc.co.uk/news/articles/cw1mdmrekrjeo?at_medium=RSS&at_campaign=rss",
+      "pubDate": "2026-12-21T02:48:47.000Z"
+    },
+    {
+      "id": "declarations-over 2 200 houses damaged in exp-1",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -32,6 +144,20 @@
       "pubDate": "2026-12-21T02:45:23.000Z"
     },
     {
+      "id": "monde-el nino en equateur a san vicent-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "France 24",
+      "perspective": "France / Int.",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "El Niño en Équateur : à San Vicente, des inondations meurtrières emportent le cimetière",
+      "resume": "Quatre cours d'eau ont débordé vendredi à San Vicente, un village du Pacifique en Équateur, provoquant des torrents de boue qui ont emporté maisons, véhicules et même le cimetière. Le bilan s'est alourdi à 19 morts et un disparu. Le pays…",
+      "lien": "https://www.france24.com/fr/am%C3%A9riques/20261221-el-ni%C3%B1o-en-%C3%A9quateur-%C3%A0-san-vicente-des-inondations-meurtri%C3%A8res-emportent-le-cimeti%C3%A8re",
+      "pubDate": "2026-12-21T02:43:45.000Z"
+    },
+    {
       "id": "chine_asie-malaysia s barisan nasional quit-0",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
@@ -41,7 +167,7 @@
       "lang": "en-US",
       "isDeclaration": false,
       "titre": "Malaysia’s Barisan Nasional quits PM Anwar’s government",
-      "resume": "Malaysia’s Umno-led Barisan Nasional (BN) coalition announced on Monday that it was ⁠withdrawing support from Prime Minister Anwar Ibrahim’s government, with all its ministers set to resign their cabinet positions. Its chairman, Deputy…",
+      "resume": "Malaysia’s Umno-led Barisan Nasional (BN) coalition announced on Monday that it was ⁠withdrawing support from Prime Minister Anwar Ibrahim’s government, with all its ministers and deputy ministers set to resign their cabinet positions. Its…",
       "lien": "https://www.scmp.com/week-asia/politics/article/3378790/malaysias-barisan-nasional-quits-pm-anwars-government",
       "pubDate": "2026-12-21T02:37:28.000Z"
     },
@@ -60,7 +186,7 @@
       "pubDate": "2026-12-21T02:30:04.000Z"
     },
     {
-      "id": "chine_asie-russian chinese scientists excha-1",
+      "id": "chine_asie-russian chinese scientists excha-2",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP China",
@@ -74,7 +200,7 @@
       "pubDate": "2026-12-21T02:29:19.000Z"
     },
     {
-      "id": "monde-saudi led coalition releases vid-0",
+      "id": "monde-saudi led coalition releases vid-3",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -88,7 +214,7 @@
       "pubDate": "2026-12-21T02:25:07.000Z"
     },
     {
-      "id": "declarations-poll reveals over half of japan -1",
+      "id": "declarations-poll reveals over half of japan -2",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -114,6 +240,20 @@
       "resume": "William Tyrrell, whose body has never been found, vanished while playing with his sister and foster mum in 2014.",
       "lien": "https://www.bbc.co.uk/news/articles/cmd99d7pvz74o?at_medium=RSS&at_campaign=rss",
       "pubDate": "2026-12-21T02:10:32.000Z"
+    },
+    {
+      "id": "monde-us braces for storm that could b-3",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "BBC World",
+      "perspective": "UK / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "US braces for storm that could bring Christmas travel disruption",
+      "resume": "Rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.",
+      "lien": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
+      "pubDate": "2026-12-21T02:09:25.000Z"
     },
     {
       "id": "tech-openai says an experimental ai m-0",
@@ -144,7 +284,7 @@
       "pubDate": "2026-12-21T02:07:30.000Z"
     },
     {
-      "id": "economie-hong kong s ipo boom is back can-1",
+      "id": "economie-hong kong s ipo boom is back can-0",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "SCMP Business",
@@ -158,7 +298,7 @@
       "pubDate": "2026-12-21T02:00:10.000Z"
     },
     {
-      "id": "monde-us senate passes chip export con-1",
+      "id": "monde-us senate passes chip export con-4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -172,7 +312,21 @@
       "pubDate": "2026-12-21T01:46:28.000Z"
     },
     {
-      "id": "declarations-polish carriers 039 position won-2",
+      "id": "monde-moyen orient en direct emmanuel -1",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "France 24",
+      "perspective": "France / Int.",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Moyen-Orient en direct : Emmanuel Macron attendu au Liban pour fêter Noël avec les troupes",
+      "resume": "Emmanuel Macron doit se rendre lundi auprès des Casques bleus français déployés au Liban pour célébrer les fêtes de fin d'année, dans un climat de fortes tensions entre le mouvement pro-iranien Hezbollah et les autorités déterminées à le…",
+      "lien": "https://www.france24.com/fr/moyen-orient/20261221-moyen-orient-en-direct-emmanuel-macron-attendu-liban-noel-finul-ormuz-iran",
+      "pubDate": "2026-12-21T01:43:51.000Z"
+    },
+    {
+      "id": "declarations-polish carriers 039 position won-3",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -200,7 +354,7 @@
       "pubDate": "2026-12-21T01:30:05.000Z"
     },
     {
-      "id": "monde-us senate confirms more than 100-2",
+      "id": "monde-us senate confirms more than 100-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -214,7 +368,7 @@
       "pubDate": "2026-12-21T01:19:57.000Z"
     },
     {
-      "id": "declarations-ukrainian attack on crimean brid-3",
+      "id": "declarations-ukrainian attack on crimean brid-4",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -228,7 +382,7 @@
       "pubDate": "2026-12-21T01:15:32.000Z"
     },
     {
-      "id": "declarations-over 20 earthquakes rock russia -4",
+      "id": "declarations-over 20 earthquakes rock russia -5",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -242,7 +396,7 @@
       "pubDate": "2026-12-21T01:01:55.000Z"
     },
     {
-      "id": "chine_asie-china to hike pensions despite l-2",
+      "id": "chine_asie-china to hike pensions despite l-3",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP China",
@@ -256,49 +410,7 @@
       "pubDate": "2026-12-21T01:00:10.000Z"
     },
     {
-      "id": "monde-hezbollah chief naim qassem says-3",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Hezbollah chief Naim Qassem says 10,000 killed by Israel",
-      "resume": "Hezbollah leader Naim Qassem says 10,000 people have been killed and at least 30,000 wounded in less than two years.",
-      "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/21/hezbollah-chief-naim-qassem-says-10000-killed-by-israel?traffic_source=rss",
-      "pubDate": "2026-12-21T00:51:23.000Z"
-    },
-    {
-      "id": "declarations-rosatom ceo to discuss safety me-5",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Rosatom CEO to discuss safety measures at Zaporozhye NPP with IAEA chief",
-      "resume": "The Russian negotiating team will include representatives from Rosatom, the Foreign Ministry, the Defense Ministry, the Russian National Guard, and the nuclear and environmental watchdog",
-      "lien": "https://tass.com/politics/2238571",
-      "pubDate": "2026-12-21T00:46:05.000Z"
-    },
-    {
-      "id": "monde-cyberattack targets libya s gove-4",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Cyberattack targets Libya’s government websites, disrupts services",
-      "resume": "Technical teams are investigating the cyberattack on Libya&#039;s servers as its origins and full impact remain unclear.",
-      "lien": "https://www.aljazeera.com/news/2026/12/21/cyberattack-targets-libyas-government-websites-disrupts-services?traffic_source=rss",
-      "pubDate": "2026-12-21T00:37:47.000Z"
-    },
-    {
-      "id": "economie-tencent backed wedoctor to reviv-2",
+      "id": "economie-tencent backed wedoctor to reviv-1",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "SCMP Business",
@@ -310,20 +422,6 @@
       "resume": "WeDoctor, a digital healthcare platform backed by Tencent Holdings Ltd, is considering reviving its plans for a Hong Kong initial public offering (IPO) that may take place in the second half of next year, according to sources with…",
       "lien": "https://www.scmp.com/business/banking-finance/article/3378784/tencent-backed-wedoctor-revive-hong-kong-ipo-plan-could-raise-us1-billion-sources",
       "pubDate": "2026-12-21T00:31:22.000Z"
-    },
-    {
-      "id": "monde-why mahamid arabs are fleeing ni-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Why Mahamid Arabs are fleeing Niger for Nigeria",
-      "resume": "Families sheltering in northeastern Nigeria say they were forced to abandon their homes and livelihoods.",
-      "lien": "https://www.aljazeera.com/news/2026/12/21/why-mahamid-arabs-are-fleeing-niger-for-nigeria?traffic_source=rss",
-      "pubDate": "2026-12-21T00:10:26.000Z"
     },
     {
       "id": "chine_asie-time to act can singapore get as-2",
@@ -368,7 +466,7 @@
       "pubDate": "2026-12-20T23:50:17.000Z"
     },
     {
-      "id": "monde-presidentielle 2027 nos invites -0",
+      "id": "monde-presidentielle 2027 nos invites -2",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France 24",
@@ -396,7 +494,7 @@
       "pubDate": "2026-12-20T23:17:37.000Z"
     },
     {
-      "id": "economie-as financial sector maps out 202-3",
+      "id": "economie-as financial sector maps out 202-2",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "SCMP Business",
@@ -424,7 +522,7 @@
       "pubDate": "2026-12-20T22:34:35.000Z"
     },
     {
-      "id": "monde-la junte malienne interdit les o-1",
+      "id": "monde-la junte malienne interdit les o-3",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France 24",
@@ -438,7 +536,7 @@
       "pubDate": "2026-12-20T22:22:30.000Z"
     },
     {
-      "id": "monde-fresh strikes on putin s crimean-1",
+      "id": "monde-fresh strikes on putin s crimean-0",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "BBC World",
@@ -480,7 +578,7 @@
       "pubDate": "2026-12-20T22:02:20.000Z"
     },
     {
-      "id": "chine_asie-artur ekert on ai encryption and-3",
+      "id": "chine_asie-artur ekert on ai encryption and-4",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP China",
@@ -536,7 +634,7 @@
       "pubDate": "2026-12-20T21:23:38.000Z"
     },
     {
-      "id": "monde-marie cecile zinsou quand les ar-2",
+      "id": "monde-marie cecile zinsou quand les ar-4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France 24",
@@ -550,7 +648,7 @@
       "pubDate": "2026-12-20T21:22:42.000Z"
     },
     {
-      "id": "monde-karim emile bitar le hezbollah e-3",
+      "id": "monde-karim emile bitar le hezbollah e-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France 24",
@@ -576,6 +674,20 @@
       "resume": "L'explosion d'une usine en Serbie, qui a fait 16 morts et plus de 1&#xA0;700 bless&#xE9;s, porte-t-elle la marque de Moscou&#xA0;? C&#x2019;est ce qu&#x2019;&#xE9;voque le \"New York Times\", reprenant des informations de la CIA.",
       "lien": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/explosion-en-serbie-la-piste-d-un-sabotage-russe-evoquee-par-le-renseignement-americain_8337870.html#xtor=RSS-3-%5Bmonde%5D",
       "pubDate": "2026-12-20T21:09:36.000Z"
+    },
+    {
+      "id": "monde-uk warns saudi arabia that diplo-4",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "BBC World",
+      "perspective": "UK / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "UK warns Saudi Arabia that diplomats must obey law after report two fled country",
+      "resume": "The Sun on Sunday reports the two diplomats fled the UK after allegations of rape from two women in London.",
+      "lien": "https://www.bbc.co.uk/news/articles/cw98859qnl0do?at_medium=RSS&at_campaign=rss",
+      "pubDate": "2026-12-20T21:06:14.000Z"
     },
     {
       "id": "economie-que valent les masques led cens -0",
@@ -746,20 +858,6 @@
       "pubDate": "2026-12-20T18:42:19.000Z"
     },
     {
-      "id": "monde-handball l equipe de france femi-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "France 24",
-      "perspective": "France / Int.",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Handball : l'équipe de France féminine sacrée championne d'Europe",
-      "resume": "L'équipe de France féminine de handball a décroché dimanche en Pologne son ⁠deuxième titre européen, ‌huit ans après ⁠le premier, grâce à sa ​large victoire ‌en finale de l'Euro féminin 2026 de handball contre l'Allemagne.",
-      "lien": "https://www.france24.com/fr/sports/20261220-handball-l-%C3%A9quipe-de-france-f%C3%A9minine-championne-d-europe-pour-la-2e-fois-de-son-histoire-bat-allemagne-bleues-euro-f%C3%A9minin",
-      "pubDate": "2026-12-20T18:40:32.000Z"
-    },
-    {
       "id": "tech-the verge s 2026 holiday gift gu-1",
       "topicKey": "tech",
       "topicLabel": "Tech & sciences",
@@ -772,20 +870,6 @@
       "resume": "Gift-giving isn't just about grabbing something solid under a determined spending limit. It's an expression of love, a way to show someone how well you really know them. That doesn't mean you have to do it all on your own, though.…",
       "lien": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026",
       "pubDate": "2026-12-20T18:00:23.000Z"
-    },
-    {
-      "id": "monde-tens of thousands of hezbollah s-0",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "BBC World",
-      "perspective": "UK / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
-      "resume": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
-      "lien": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
-      "pubDate": "2026-12-20T17:57:08.000Z"
     },
     {
       "id": "monde-un homme port xe9 disparu en esp-5",
@@ -928,6 +1012,20 @@
       "pubDate": "2026-12-20T17:00:02.000Z"
     },
     {
+      "id": "declarations-europe s us charm offensive face-1",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "Politico Europe",
+      "perspective": "Bruxelles / UE",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Europe’s US charm offensive faces reality check",
+      "resume": "EU lawmakers will head to Washington to talk trade, AI and Ukraine, but are unsure what reception they will receive.",
+      "lien": "https://www.politico.eu/article/europe-us-charm-offensive-reality-check-trade-ai-ukraine/?utm_source=RSS_Feed&#038;utm_medium=RSS&#038;utm_campaign=RSS_Syndication",
+      "pubDate": "2026-12-20T17:00:00.000Z"
+    },
+    {
       "id": "monde-au royaume uni l interdiction de-1",
       "topicKey": "monde",
       "topicLabel": "Monde",
@@ -998,7 +1096,7 @@
       "pubDate": "2026-12-20T16:00:21.000Z"
     },
     {
-      "id": "economie-co op cuhk wins silver award for-4",
+      "id": "economie-co op cuhk wins silver award for-3",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "SCMP Business",
@@ -1180,7 +1278,7 @@
       "pubDate": "2026-12-20T14:51:04.000Z"
     },
     {
-      "id": "declarations-french teenagers arrested over t-0",
+      "id": "declarations-french teenagers arrested over t-2",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "Politico Europe",
@@ -1236,7 +1334,7 @@
       "pubDate": "2026-12-20T14:00:10.000Z"
     },
     {
-      "id": "chine_asie-suspected chinese spy satellite -4",
+      "id": "chine_asie-suspected chinese spy satellite -5",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP China",
@@ -1318,20 +1416,6 @@
       "resume": "Sortis le m&#xEA;me jour, les deux blockbusters attirent d&#xE9;j&#xE0; les spectateurs et pourraient donner un coup d'acc&#xE9;l&#xE9;rateur &#xE0; la fr&#xE9;quentation des salles de cin&#xE9;ma en cette fin d'ann&#xE9;e.",
       "lien": "https://www.franceinfo.fr/culture/cinema/il-fallait-choisir-entre-les-deux-entre-dune-et-avengers-la-bataille-du-box-office-est-lancee_8337330.html#xtor=RSS-3-%5Bculture%5D",
       "pubDate": "2026-12-20T13:12:27.000Z"
-    },
-    {
-      "id": "monde-maldives says it has documents s-4",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "BBC World",
-      "perspective": "UK / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Maldives says it has documents showing historic claim to Chagos Islands",
-      "resume": "Its government releases documents dating back to the 16th Century it says support the historic claim.",
-      "lien": "https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo?at_medium=RSS&at_campaign=rss",
-      "pubDate": "2026-12-20T13:11:23.000Z"
     },
     {
       "id": "economie-manifestations du 19 decembre po-5",
@@ -1446,20 +1530,6 @@
       "pubDate": "2026-12-20T11:59:04.000Z"
     },
     {
-      "id": "monde-jordan executes three men over d-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "BBC World",
-      "perspective": "UK / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Jordan executes three men over deadly church shooting",
-      "resume": "They were executed alongside six others in what is the country's biggest mass execution in nearly a decade.",
-      "lien": "https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&at_campaign=rss",
-      "pubDate": "2026-12-20T11:32:25.000Z"
-    },
-    {
       "id": "chine_asie-migrants found on remote thai is-4",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
@@ -1472,20 +1542,6 @@
       "resume": "Thai authorities have found more than 120 migrants from Bangladesh and Myanmar, including ethnic Rohingya, on an uninhabited island off Thailand’s coast, police said on Sunday, prompting a human trafficking probe. Forty-two migrants,…",
       "lien": "https://www.scmp.com/news/asia/southeast-asia/article/3378764/migrants-found-remote-thai-island-prompt-human-trafficking-probe",
       "pubDate": "2026-12-20T11:17:44.000Z"
-    },
-    {
-      "id": "monde-israeli pm eisenkot says governm-2",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "BBC World",
-      "perspective": "UK / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Israeli PM Eisenkot says government 'will not surrender' after protests turn violent",
-      "resume": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
-      "lien": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
-      "pubDate": "2026-12-20T11:14:22.000Z"
     },
     {
       "id": "tech-chinese robot vacuum maker dream-2",
@@ -1558,7 +1614,7 @@
       "pubDate": "2026-12-20T10:41:04.000Z"
     },
     {
-      "id": "declarations-4 dead and dozens injured follow-1",
+      "id": "declarations-4 dead and dozens injured follow-3",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "Politico Europe",
@@ -1586,20 +1642,6 @@
       "pubDate": "2026-12-20T10:12:37.000Z"
     },
     {
-      "id": "chine_asie-why african traders are pushing -5",
-      "topicKey": "chine_asie",
-      "topicLabel": "Chine & Asie",
-      "source": "SCMP China",
-      "perspective": "Chine / Hong Kong",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Why African traders are pushing back against Chinese discount retailers",
-      "resume": "Customers swarmed Chinese discount retailer Haoduobao when it opened in Nigeria’s northern city of Kano in August, drawn by a simple pitch: every item for 1,900 naira (about US$1.40). But Nigerian merchants who make their living selling…",
-      "lien": "https://www.scmp.com/news/china/diplomacy/article/3378663/why-african-traders-are-pushing-back-against-chinese-discount-retailers",
-      "pubDate": "2026-12-20T10:00:09.000Z"
-    },
-    {
       "id": "economie-it s booming coach travel to ste-3",
       "topicKey": "economie",
       "topicLabel": "Économie",
@@ -1614,6 +1656,20 @@
       "pubDate": "2026-12-20T10:00:03.000Z"
     },
     {
+      "id": "declarations-santa bringing smart glasses pri-4",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "Politico Europe",
+      "perspective": "Bruxelles / UE",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Santa bringing smart glasses? Privacy authorities have a warning for you.",
+      "resume": "Only St. Nick should see you when you're sleeping.",
+      "lien": "https://www.politico.eu/article/santa-bringing-smart-glasses-privacy-authorities-have-a-warning-for-you/?utm_source=RSS_Feed&#038;utm_medium=RSS&#038;utm_campaign=RSS_Syndication",
+      "pubDate": "2026-12-20T10:00:00.000Z"
+    },
+    {
       "id": "economie-iran bans sale of gta 6 over vio-1",
       "topicKey": "economie",
       "topicLabel": "Économie",
@@ -1626,62 +1682,6 @@
       "resume": "The country's gaming regulator says it also features \"unconventional relationships\" unsuitable for children.",
       "lien": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss",
       "pubDate": "2026-12-20T09:37:08.000Z"
-    },
-    {
-      "id": "tech-la chaise gaming fete ses 20 ans-2",
-      "topicKey": "tech",
-      "topicLabel": "Tech & sciences",
-      "source": "Le Monde Pixels",
-      "perspective": "France / UE",
-      "kind": "independent",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "La « chaise gaming » fête ses 20 ans : comment cet objet est passé de la course automobile à Twitch",
-      "resume": "La première « chaise gaming » a été commercialisée en 2006. Cet accessoire indissociable de l’e-sport et du streaming a été, à l’origine, conçu par un fabricant de fauteuils de voitures de course.",
-      "lien": "https://www.lemonde.fr/pixels/article/2026/12/20/la-chaise-gaming-fete-ses-20-ans-comment-cet-objet-est-passe-de-la-course-automobile-a-twitch_6823726_4408996.html",
-      "pubDate": "2026-12-20T09:00:14.000Z"
-    },
-    {
-      "id": "declarations-security sunday wie ki den krieg-2",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "Politico Europe",
-      "perspective": "Bruxelles / UE",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Security Sunday: Wie KI den Krieg verändert – mit General Michael Vetter",
-      "resume": "Der Krieg der Zukunft wird nicht nur mit Panzern, sondern mit Algorithmen gewonnen. Während die politische Zeitenwende in aller Munde ist, vollzieht sich auf dem digitalen Gefechtsfeld längst eine technologische Revolution. Wie die…",
-      "lien": "https://www.politico.eu/podcast/berlin-playbook-podcast/security-sunday-wie-ki-den-krieg-verandert-mit-general-michael-vetter/?utm_source=RSS_Feed&#038;utm_medium=RSS&#038;utm_campaign=RSS_Syndication",
-      "pubDate": "2026-12-20T08:42:35.000Z"
-    },
-    {
-      "id": "economie-reportage tout est plus cher il -5",
-      "topicKey": "economie",
-      "topicLabel": "Économie",
-      "source": "France Info Éco",
-      "perspective": "France / UE",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "REPORTAGE. \"Tout est plus cher, il faut &#xEA;tre malin\"&#xA0;: pour les f&#xEA;tes, les chefs cherchent des solutions pour proposer des menus abordables",
-      "resume": "Saumon, foie gras, volaille&#x2026; &#xC0; quelques jours de No&#xEB;l, les restaurateurs cherchent les bons compromis pour proposer des menus de f&#xEA;te sans faire exploser les prix.",
-      "lien": "https://www.franceinfo.fr/culture/noel-fetes-de-fin-annees/reportage-tout-est-plus-cher-il-faut-etre-malin-pour-les-fetes-les-chefs-cherchent-des-solutions-pour-proposer-des-menus-abordables_8336760.html#xtor=RSS-3-%5Beconomie%5D",
-      "pubDate": "2026-12-20T08:40:34.000Z"
-    },
-    {
-      "id": "russie_eurasie-ukraine says it hit oil refinery-1",
-      "topicKey": "russie_eurasie",
-      "topicLabel": "Russie & Eurasie",
-      "source": "The Moscow Times",
-      "perspective": "Russie / Indépendant",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Ukraine Says It Hit Oil Refinery in Southern Russia’s Krasnodar Region",
-      "resume": "Ukraine's military said on Saturday it had struck the Ilsky oil refinery in Russia's southern Krasnodar region, causing multiple explosions and fires at the facility.",
-      "lien": "https://www.themoscowtimes.com/2026/12/20/ukraine-says-it-hit-oil-refinery-in-southern-russias-krasnodar-region-a812578",
-      "pubDate": "2026-12-20T08:39:51.000Z"
     }
   ]
 }
