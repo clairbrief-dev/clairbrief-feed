@@ -1,10 +1,318 @@
 {
-  "generatedAt": "2026-12-21T17:34:37.780Z",
+  "generatedAt": "2026-12-21T18:38:20.291Z",
   "count": 120,
-  "sourcesCount": 33,
+  "sourcesCount": 31,
   "items": [
     {
-      "id": "monde-cyberattaques la bce recommande -0",
+      "id": "economie-les soldes d hiver seront prolon-0",
+      "topicKey": "economie",
+      "topicLabel": "Économie",
+      "source": "Le Monde Éco",
+      "perspective": "France / UE",
+      "kind": "independent",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Les soldes d’hiver seront prolongés d’une semaine en soutien aux commerçants touchés par les dégradations cet automne",
+      "resume": "Cet arrêté complétera « deux circulaires prises à l’automne (…) pour favoriser les ouvertures dominicales et mettre en œuvre un accompagnement renforcé des commerçants touchés par les troubles urbains », a annoncé Sébastien Lecornu.",
+      "lien": "https://www.lemonde.fr/economie/article/2026/12/21/les-soldes-d-hiver-seront-prolonges-d-une-semaine-en-soutien-aux-commercants-touches-par-les-degradations-cet-automne_6824126_3234.html",
+      "pubDate": "2026-12-21T18:35:05.000Z"
+    },
+    {
+      "id": "declarations-cis nations right to maintain co-0",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "CIS nations right to maintain cooperation — Putin",
+      "resume": "The Russian president thanked the heads of state for accepting the invitation to visit St. Petersburg for what has become a traditional pre-New Year’s meeting",
+      "lien": "https://tass.com/politics/2239023",
+      "pubDate": "2026-12-21T18:32:15.000Z"
+    },
+    {
+      "id": "declarations-uzbek president notes growth in -1",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Uzbek President notes growth in trade turnover between Uzbekistan and Russia",
+      "resume": "According to the Uzbek leader’s press service, the heads of state exchanged views on the international agenda and discussed the schedule of bilateral events for 2027",
+      "lien": "https://tass.com/world/2239021",
+      "pubDate": "2026-12-21T18:30:42.000Z"
+    },
+    {
+      "id": "declarations-putin proposes cis declare 2027 -2",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Putin proposes CIS declare 2027 70th anniversary of &#039;dawn of space age&#039;",
+      "resume": "The Russian leader noted that the CIS \"has accumulated a substantial body of joint achievements, experience, and traditions\"",
+      "lien": "https://tass.com/politics/2239019",
+      "pubDate": "2026-12-21T18:29:58.000Z"
+    },
+    {
+      "id": "declarations-iran seeks to sign rasht astara -3",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Iran seeks to sign Rasht-Astara railway construction contract with Russia in early 2027",
+      "resume": "Iranian Ambassador to Russia Kazem Jalali specified that three years had been allotted for the project’s implementation",
+      "lien": "https://tass.com/economy/2239017",
+      "pubDate": "2026-12-21T18:25:59.000Z"
+    },
+    {
+      "id": "declarations-russian consumers to receive gas-4",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Russian consumers to receive gas from Kharasavey field until 2131",
+      "resume": "Gas from the Kharasavey field is primarily intended to meet demand during the heating season, the Gazprom CEO emphasized",
+      "lien": "https://tass.com/economy/2239009",
+      "pubDate": "2026-12-21T18:24:32.000Z"
+    },
+    {
+      "id": "declarations-russia s trade turnover with cis-5",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Russia’s trade turnover with CIS countries may exceed $120 bln in 2026 — Putin",
+      "resume": "The positive momentum in mutual trade undoubtedly contributes to economic growth across the Commonwealth and improves the well-being of its population, the Russian president said",
+      "lien": "https://tass.com/politics/2239007",
+      "pubDate": "2026-12-21T18:22:51.000Z"
+    },
+    {
+      "id": "economie-les soldes d hiver seront prolon-0",
+      "topicKey": "economie",
+      "topicLabel": "Économie",
+      "source": "France Info Éco",
+      "perspective": "France / UE",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Les soldes d'hiver seront prolong&#xE9;s d'une semaine pour soutenir les commer&#xE7;ants, annonce le Premier ministre",
+      "resume": "Le gouvernement prendra avant No&#xEB;l un arr&#xEA;t&#xE9; pour que la p&#xE9;riode des promotions d'hiver, qui s'ouvre le 6 janvier, dure cinq semaines au lieu de quatre.",
+      "lien": "https://www.franceinfo.fr/economie/soldes/les-soldes-d-hiver-seront-prolonges-d-une-semaine-pour-soutenir-les-commercants-annonce-le-premier-ministre_8339024.html#xtor=RSS-3-%5Beconomie%5D",
+      "pubDate": "2026-12-21T18:19:08.000Z"
+    },
+    {
+      "id": "declarations-german carolers won t sing for n-0",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "Politico Europe",
+      "perspective": "Bruxelles / UE",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "German carolers won’t sing for new far-right leader",
+      "resume": "Joy to the world! (But not the AfD)",
+      "lien": "https://www.politico.eu/article/german-carol-singers-wont-sing-for-new-far-right-leader/?utm_source=RSS_Feed&#038;utm_medium=RSS&#038;utm_campaign=RSS_Syndication",
+      "pubDate": "2026-12-21T18:18:50.000Z"
+    },
+    {
+      "id": "sante-info radio france une patiente s-0",
+      "topicKey": "sante",
+      "topicLabel": "Santé",
+      "source": "France Info Santé",
+      "perspective": "France / UE",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "INFO RADIO FRANCE. Une patiente souffrant d'un cancer du pancr&#xE9;as annonce avoir d&#xE9;pos&#xE9; plainte &#xE0; la CJR contre la ministre de la Sant&#xE9; St&#xE9;phanie Rist pour \"non-assistance &#xE0; personne en p&#xE9;ril\"",
+      "resume": "Val&#xE9;rie Paecht entend saisir la Cour de Justice de la R&#xE9;publique dans l'espoir d'avoir acc&#xE8;s au Daraxonrasib, un m&#xE9;dicament d&#xE9;j&#xE0; d&#xE9;velopp&#xE9; en Allemagne, en Italie ou encore aux Etats-Unis qui…",
+      "lien": "https://www.franceinfo.fr/societe/justice/info-radio-france-une-patiente-souffrant-d-un-cancer-du-pancreas-veut-saisir-la-cjr-contre-la-ministre-de-la-sante-stephanie-rist-pour-non-assistance-a-personne-en-peril_8339018.html#xtor=RSS-3-%5Bsante%5D",
+      "pubDate": "2026-12-21T18:15:27.000Z"
+    },
+    {
+      "id": "monde-penuries d energie en iran un tr-3",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "RFI",
+      "perspective": "Francophonie / Monde",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Pénuries d'énergie en Iran: un troisième jour férié annoncé, la vie quotidienne des habitants perturbée",
+      "resume": "Le gouvernement iranien a annoncé que ce mardi 22 décembre sera la troisième journée fériée pour cause de manque d’énergie. La vie quotidienne des habitants se retrouve perturbée.",
+      "lien": "https://www.rfi.fr/fr/moyen-orient/20261221-p%C3%A9nuries-d-%C3%A9nergie-en-iran-un-troisi%C3%A8me-jour-f%C3%A9ri%C3%A9-annonc%C3%A9-la-vie-quotidienne-des-habitants-perturb%C3%A9e",
+      "pubDate": "2026-12-21T18:10:51.000Z"
+    },
+    {
+      "id": "tech-cyberattaque contre la commissio-0",
+      "topicKey": "tech",
+      "topicLabel": "Tech & sciences",
+      "source": "Le Monde Pixels",
+      "perspective": "France / UE",
+      "kind": "independent",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Cyberattaque contre la Commission de la carte de presse : les informations personnelles de milliers de journalistes divulguées",
+      "resume": "Un hackeur a revendiqué lundi le piratage de l’organisme qui délivre chaque année plus de 35 000 cartes de presse. Nom, prénom, numéro de téléphone, mais aussi photographie, adresse postale et pseudonyme utilisé sont concernés. Le parquet…",
+      "lien": "https://www.lemonde.fr/pixels/article/2026/12/21/cyberattaque-contre-la-commission-de-la-carte-de-presse-les-informations-personnelles-de-milliers-de-journalistes-divulguees_6824125_4408996.html",
+      "pubDate": "2026-12-21T18:05:56.000Z"
+    },
+    {
+      "id": "economie-manchester city owners received -1",
+      "topicKey": "economie",
+      "topicLabel": "Économie",
+      "source": "The Guardian Business",
+      "perspective": "UK / Monde",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Manchester City owners received £110m in taxpayer-funded property loans",
+      "resume": "Exclusive: Sum criticised as ‘sweetheart’ deal that failed to deliver single affordable home The billionaire owners of Manchester City received £110m in taxpayer-funded loans as part of a “sweetheart” property deal that failed to deliver a…",
+      "lien": "https://www.theguardian.com/uk-news/2026/dec/21/manchester-city-owners-received-110m-in-taxpayer-funded-property-loans",
+      "pubDate": "2026-12-21T18:00:41.000Z"
+    },
+    {
+      "id": "monde-a la frontiere du pakistan et de-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Courrier Int.",
+      "perspective": "Presse internationale",
+      "kind": "independent",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "À la frontière du Pakistan et de l’Inde, une “crise du narcotrafic dans les cieux”",
+      "resume": "Les saisies de drones acheminant de l’héroïne depuis le Pakistan se multiplient ces dernières années du côté indien de la frontière, relate un reportage de la “BBC” dans l’État du Pendjab.",
+      "lien": "https://www.courrierinternational.com/article/drones-a-la-frontiere-du-pakistan-et-de-l-inde-une-crise-du-narcotrafic-dans-les-cieux_297038",
+      "pubDate": "2026-12-21T18:00:06.000Z"
+    },
+    {
+      "id": "economie-intercites paris toulouse repris-1",
+      "topicKey": "economie",
+      "topicLabel": "Économie",
+      "source": "Le Monde Éco",
+      "perspective": "France / UE",
+      "kind": "independent",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Intercités Paris-Toulouse : reprise du trafic prévue pour le 24 décembre",
+      "resume": "Après le déraillement d’une rame test le 10 décembre, les travaux sont allés plus vite que prévu et le trafic reprendra jeudi, veille de Noël.",
+      "lien": "https://www.lemonde.fr/economie/article/2026/12/21/intercites-paris-toulouse-reprise-du-trafic-prevue-pour-le-24-decembre_6824120_3234.html",
+      "pubDate": "2026-12-21T17:59:41.000Z"
+    },
+    {
+      "id": "tech-the kindle paperwhite is still o-0",
+      "topicKey": "tech",
+      "topicLabel": "Tech & sciences",
+      "source": "The Verge",
+      "perspective": "US / Tech",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "The Kindle Paperwhite is still on sale for an all-time low ahead of Christmas",
+      "resume": "With Christmas just days away, it’s getting harder to find gifts on sale that’ll actually arrive by Friday, December 25th. Thankfully, some of our favorite gadgets are still on sale, including Amazon’s newest Kindle Paperwhite. Right now,…",
+      "lien": "https://www.theverge.com/gadgets/1060237/amazon-kindle-paperwhite-13th-gen-holiday-2026-deal-sale",
+      "pubDate": "2026-12-21T17:57:29.000Z"
+    },
+    {
+      "id": "monde-mali 22 associations et ong loca-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "France 24",
+      "perspective": "France / Int.",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Mali : 22 associations et ONG locales interdites par les autorités",
+      "resume": "🇲🇱 Au Mali, 22 associations, la plupart critiques du pouvoir, perdent leur autorisation d’exercer. Les autorités militaires invoquent des infractions à la réglementation. Après les partis politiques et plusieurs médias, la société civile…",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261221-mali-22-associations-et-ong-locales-interdites-par-les-autorit%C3%A9s",
+      "pubDate": "2026-12-21T17:50:24.000Z"
+    },
+    {
+      "id": "monde-liban emmanuel macron va feter n-1",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "France 24",
+      "perspective": "France / Int.",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Liban : Emmanuel Macron va fêter Noël avec des soldats de la Finul",
+      "resume": "Pour la dernière fois de son mandat, Emmanuel Macron s'est rendu auprès des Casques bleus français déployés au Liban pour célébrer les fêtes de fin d'année.",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261221-liban-emmanuel-macron-va-f%C3%AAter-no%C3%ABl-avec-des-soldats-de-la-finul",
+      "pubDate": "2026-12-21T17:46:45.000Z"
+    },
+    {
+      "id": "environnement-chasse quatre accidents mortels -0",
+      "topicKey": "environnement",
+      "topicLabel": "Environnement",
+      "source": "Le Monde Planète",
+      "perspective": "France / UE",
+      "kind": "independent",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Chasse : quatre accidents mortels depuis le début de la saison, selon l’Office français de la biodiversité",
+      "resume": "L’an dernier à la même époque, 54 accidents de chasse, dont 3 mortels, avaient été constatés par l’organisme public. La saison complète 2025-2026 s’était soldée par 92 accidents, dont 4 mortels.",
+      "lien": "https://www.lemonde.fr/planete/article/2026/12/21/chasse-quatre-accidents-mortels-depuis-le-debut-de-la-saison-selon-l-office-francais-de-la-biodiversite_6824118_3244.html",
+      "pubDate": "2026-12-21T17:42:39.000Z"
+    },
+    {
+      "id": "sante-la ministre de la sant xe9 enten-1",
+      "topicKey": "sante",
+      "topicLabel": "Santé",
+      "source": "France Info Santé",
+      "perspective": "France / UE",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "La ministre de la Sant&#xE9; entend \"renforcer\" l'offre de soins en amont des urgences pour lutter contre les &#xE9;pid&#xE9;mies de grippe, Covid et bronchiolite",
+      "resume": "Face aux infections respiratoires hivernales, St&#xE9;phanie Rist a aussi insist&#xE9; sur la vaccination et les gestes barri&#xE8;res, appelant \"chacun &#xE0; la vigilance et &#xE0; la responsabilit&#xE9;\".",
+      "lien": "https://www.franceinfo.fr/sante/maladie/grippe/la-ministre-de-la-sante-entend-renforcer-l-offre-de-soins-en-amont-des-urgences-pour-lutter-contre-les-epidemies-de-grippe-covid-et-bronchiolite_8338952.html#xtor=RSS-3-%5Bsante%5D",
+      "pubDate": "2026-12-21T17:42:23.000Z"
+    },
+    {
+      "id": "monde-lebanon begins legal action agai-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "SCMP World",
+      "perspective": "Asie / International",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Lebanon begins legal action against ex-president Michel Aoun over 2020 port blast",
+      "resume": "Lebanon’s judiciary launched proceedings on Monday against ex-president Michel Aoun over Beirut’s deadly 2020 port blast, a first for the country, as a judge also ordered the arrest of an ex-premier and high-ranking army figures, a…",
+      "lien": "https://www.scmp.com/news/world/middle-east/article/3378899/lebanon-begins-legal-action-against-ex-president-michel-aoun-over-2020-port-blast",
+      "pubDate": "2026-12-21T17:38:11.000Z"
+    },
+    {
+      "id": "monde-sudan gold mine collapse kills a-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Sudan gold mine collapse kills at least 30 people",
+      "resume": "The Sudanese ⁠Mineral Resources Company says deadly incident occurred after a ladder inside the shaft broke.",
+      "lien": "https://www.aljazeera.com/news/2026/12/21/sudan-gold-mine-collapse-kills-at-least-30-people?traffic_source=rss",
+      "pubDate": "2026-12-21T17:32:06.000Z"
+    },
+    {
+      "id": "monde-cyberattaques la bce recommande -2",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France 24",
@@ -18,7 +326,7 @@
       "pubDate": "2026-12-21T17:29:04.000Z"
     },
     {
-      "id": "monde-chine l avant premiere de dune 3-1",
+      "id": "monde-chine l avant premiere de dune 3-3",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France 24",
@@ -32,35 +340,7 @@
       "pubDate": "2026-12-21T17:28:10.000Z"
     },
     {
-      "id": "declarations-strengthening cooperation at cis-0",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Strengthening cooperation at CIS remains Russia’s foreign policy priority — Putin",
-      "resume": "Over the past three decades and a half, the Commonwealth has established itself as a prestigious regional integration association, the Russian president stressed",
-      "lien": "https://tass.com/politics/2238973",
-      "pubDate": "2026-12-21T17:24:11.000Z"
-    },
-    {
-      "id": "declarations-gazprom neft to start production-1",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Gazprom Neft to start production at Yamal’s largest oil field in 30 years in 2027",
-      "resume": "Gazprom Neft also reported that it would continue developing production facilities for hard-to-recover oil at the Urengoy field",
-      "lien": "https://tass.com/economy/2238971",
-      "pubDate": "2026-12-21T17:22:31.000Z"
-    },
-    {
-      "id": "tech-coinbase customers identity veri-0",
+      "id": "tech-coinbase customers identity veri-1",
       "topicKey": "tech",
       "topicLabel": "Tech & sciences",
       "source": "The Verge",
@@ -74,21 +354,7 @@
       "pubDate": "2026-12-21T17:22:16.000Z"
     },
     {
-      "id": "declarations-wealth of world s richest family-2",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Wealth of world’s richest family rises to $576 billion — Bloomberg",
-      "resume": "The Waltons’ wealth grew by $62.7 billion over the past year, with the family’s revenue for the last fiscal year reaching $713.2 billion",
-      "lien": "https://tass.com/economy/2238967",
-      "pubDate": "2026-12-21T17:20:36.000Z"
-    },
-    {
-      "id": "monde-australie a melbourne une foule -0",
+      "id": "monde-australie a melbourne une foule -1",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Courrier Int.",
@@ -116,7 +382,7 @@
       "pubDate": "2026-12-21T17:08:38.000Z"
     },
     {
-      "id": "monde-russia accused of involvement in-0",
+      "id": "monde-russia accused of involvement in-1",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -130,7 +396,7 @@
       "pubDate": "2026-12-21T17:08:05.000Z"
     },
     {
-      "id": "monde-armes du hezbollah au liban seul-2",
+      "id": "monde-armes du hezbollah au liban seul-4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France 24",
@@ -144,35 +410,7 @@
       "pubDate": "2026-12-21T17:07:47.000Z"
     },
     {
-      "id": "declarations-informal meeting of cis leaders -3",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Informal meeting of CIS leaders begins in St. Petersburg",
-      "resume": "An informal lunch is scheduled for the heads of delegations after the meeting",
-      "lien": "https://tass.com/politics/2238955",
-      "pubDate": "2026-12-21T17:03:57.000Z"
-    },
-    {
-      "id": "declarations-greenland pm says feared he migh-4",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Greenland PM says feared he might be kidnapped like Maduro",
-      "resume": "Jens-Frederik Nielsen said this in an interview with Danmarks Radio",
-      "lien": "https://tass.com/world/2238953",
-      "pubDate": "2026-12-21T17:01:10.000Z"
-    },
-    {
-      "id": "tech-ia et politique une etude de sci-0",
+      "id": "tech-ia et politique une etude de sci-1",
       "topicKey": "tech",
       "topicLabel": "Tech & sciences",
       "source": "Le Monde Pixels",
@@ -186,7 +424,7 @@
       "pubDate": "2026-12-21T17:00:16.000Z"
     },
     {
-      "id": "monde-les etats unis accuses d avoir i-1",
+      "id": "monde-les etats unis accuses d avoir i-2",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Courrier Int.",
@@ -214,7 +452,7 @@
       "pubDate": "2026-12-21T17:00:04.000Z"
     },
     {
-      "id": "economie-porte claqu xe9 e comment xe9 vi-0",
+      "id": "economie-porte claqu xe9 e comment xe9 vi-1",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "France Info Éco",
@@ -228,7 +466,7 @@
       "pubDate": "2026-12-21T17:00:02.000Z"
     },
     {
-      "id": "economie-budget assainir nos finances pub-0",
+      "id": "economie-budget assainir nos finances pub-2",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "Le Monde Éco",
@@ -256,7 +494,7 @@
       "pubDate": "2026-12-21T17:00:02.000Z"
     },
     {
-      "id": "monde-rory stewart the united states m-1",
+      "id": "monde-rory stewart the united states m-2",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -270,21 +508,7 @@
       "pubDate": "2026-12-21T17:00:00.000Z"
     },
     {
-      "id": "declarations-meteor spotted over urals was pr-5",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Meteor spotted over Urals was probably about three feet wide — scientists",
-      "resume": "Small fragments may have reached Earth, but nobody will ever find them",
-      "lien": "https://tass.com/science/2238949",
-      "pubDate": "2026-12-21T16:59:25.000Z"
-    },
-    {
-      "id": "monde-explosion au port de beyrouth qu-3",
+      "id": "monde-explosion au port de beyrouth qu-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France 24",
@@ -296,20 +520,6 @@
       "resume": "Un juge d'instruction libanais a rendu l'acte ⁠d'accusation dans l'enquête sur l'explosion du port de Beyrouth. Les précisions de notre correspondant Serge Berberi.",
       "lien": "https://www.france24.com/fr/vid%C3%A9o/20261221-explosion-au-port-de-beyrouth-que-contient-l-acte-d-accusation",
       "pubDate": "2026-12-21T16:57:33.000Z"
-    },
-    {
-      "id": "sante-la ministre de la sant xe9 enten-0",
-      "topicKey": "sante",
-      "topicLabel": "Santé",
-      "source": "France Info Santé",
-      "perspective": "France / UE",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "La ministre de la Sant&#xE9; entend \"renforcer\" l'offre de soins en amont des urgences pour lutter contre les &#xE9;pid&#xE9;mies de grippe, Covid et bronchiolite",
-      "resume": "Face aux infections respiratoires hivernales, St&#xE9;phanie Rist a aussi insist&#xE9; sur la vaccination et les gestes barri&#xE8;res, appelant \"chacun &#xE0; la vigilance et &#xE0; la responsabilit&#xE9;\".",
-      "lien": "https://www.franceinfo.fr/sante/maladie/grippe/la-ministre-de-la-sante-entend-renforcer-l-offre-de-soins-en-amont-des-urgences-pour-lutter-contre-les-epidemies-de-grippe-covid-et-bronchiolite_8338952.html#xtor=RSS-3-%5Bsante%5D",
-      "pubDate": "2026-12-21T16:55:47.000Z"
     },
     {
       "id": "tech-we may have spotted a cluster of-0",
@@ -326,21 +536,7 @@
       "pubDate": "2026-12-21T16:54:31.000Z"
     },
     {
-      "id": "declarations-northern ireland budget talks re-5",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "Google News · Dirigeants",
-      "perspective": "Interviews & propos",
-      "kind": "aggregator",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Northern Ireland budget talks reach 'successful outcome', says finance minister - BBC",
-      "resume": "Northern Ireland budget talks reach 'successful outcome', says finance minister &nbsp;&nbsp; BBC",
-      "lien": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAxYXZNSUlvLW9SOWhNR3R1dHZtOU1hbG9PNEJRSVhLaWxZUlZ6NXJRXy1UUGJwT0NrTDYzWS0zMjRiOW5GMlBqVlZXQ2JBOFVoZlh1RXNIaGEwam8?oc=5",
-      "pubDate": "2026-12-21T16:51:12.000Z"
-    },
-    {
-      "id": "monde-jerusalem daily israeli teens ch-2",
+      "id": "monde-jerusalem daily israeli teens ch-3",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -354,21 +550,7 @@
       "pubDate": "2026-12-21T16:51:09.000Z"
     },
     {
-      "id": "monde-aux philippines le vide juridiqu-4",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "France 24",
-      "perspective": "France / Int.",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Aux Philippines, le vide juridique autour de la GPA livre les mères porteuses aux abus",
-      "resume": "Sur l'archipel philippin, la gestation pour autrui n'est ni interdite ni autorisée. Des femmes en situation de précarité, repérées sur les réseaux sociaux, deviennent mères porteuses dans des conditions souvent abusives, entre arnaques et…",
-      "lien": "https://www.france24.com/fr/asie-pacifique/20261221-philippines-vide-juridique-autour-gpa-livre-meres-porteuses-abus-precarite",
-      "pubDate": "2026-12-21T16:49:29.000Z"
-    },
-    {
-      "id": "monde-france s foreign minister briefl-3",
+      "id": "monde-france s foreign minister briefl-4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -382,7 +564,7 @@
       "pubDate": "2026-12-21T16:47:53.000Z"
     },
     {
-      "id": "monde-lance henriksen star of aliens a-0",
+      "id": "monde-lance henriksen star of aliens a-1",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "SCMP World",
@@ -396,7 +578,7 @@
       "pubDate": "2026-12-21T16:47:25.000Z"
     },
     {
-      "id": "declarations-belgium puts us fighter jet purc-0",
+      "id": "declarations-belgium puts us fighter jet purc-1",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "Politico Europe",
@@ -424,7 +606,7 @@
       "pubDate": "2026-12-21T16:46:12.000Z"
     },
     {
-      "id": "monde-en pleine penurie d eau aux iles-2",
+      "id": "monde-en pleine penurie d eau aux iles-3",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Courrier Int.",
@@ -438,7 +620,7 @@
       "pubDate": "2026-12-21T16:44:59.000Z"
     },
     {
-      "id": "monde-le nouveau drame migratoire de l-3",
+      "id": "monde-le nouveau drame migratoire de l-4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Courrier Int.",
@@ -452,7 +634,7 @@
       "pubDate": "2026-12-21T16:41:27.000Z"
     },
     {
-      "id": "sante-je veux la v xe9 rit xe9 pour mo-1",
+      "id": "sante-je veux la v xe9 rit xe9 pour mo-2",
       "topicKey": "sante",
       "topicLabel": "Santé",
       "source": "France Info Santé",
@@ -522,7 +704,7 @@
       "pubDate": "2026-12-21T16:30:13.000Z"
     },
     {
-      "id": "environnement-en savoie la route des gorges de-0",
+      "id": "environnement-en savoie la route des gorges de-1",
       "topicKey": "environnement",
       "topicLabel": "Environnement",
       "source": "Le Monde Planète",
@@ -550,21 +732,7 @@
       "pubDate": "2026-12-21T16:30:00.000Z"
     },
     {
-      "id": "monde-explosion d une usine en serbie -5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "RFI",
-      "perspective": "Francophonie / Monde",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Explosion d'une usine en Serbie: une équipe d'experts européens attendue pour aider sur l'enquête",
-      "resume": "En Serbie, l’enquête sur l’explosion meurtrière d’une usine d’armement de Prva Iskra prend une dimension internationale. Des enquêteurs européens étaient attendus dans le pays ce lundi 21 décembre pour aider la justice serbe à déterminer…",
-      "lien": "https://www.rfi.fr/fr/europe/20261221-explosion-d-une-usine-en-serbie-une-%C3%A9quipe-d-experts-europ%C3%A9ens-attendue-pour-aider-sur-l-enqu%C3%AAte",
-      "pubDate": "2026-12-21T16:29:48.000Z"
-    },
-    {
-      "id": "economie-les donn xe9 es personnelles de -4",
+      "id": "economie-les donn xe9 es personnelles de -5",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "France Info Éco",
@@ -592,7 +760,7 @@
       "pubDate": "2026-12-21T16:25:56.000Z"
     },
     {
-      "id": "monde-mort de mohamed mounir de la nub-4",
+      "id": "monde-mort de mohamed mounir de la nub-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Courrier Int.",
@@ -606,7 +774,7 @@
       "pubDate": "2026-12-21T16:25:00.000Z"
     },
     {
-      "id": "declarations-czech government fires cyber chi-1",
+      "id": "declarations-czech government fires cyber chi-2",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "Politico Europe",
@@ -620,7 +788,7 @@
       "pubDate": "2026-12-21T16:24:39.000Z"
     },
     {
-      "id": "economie-le groupe fnac darty vis xe9 par-2",
+      "id": "economie-le groupe fnac darty vis xe9 par-3",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "France Info Éco",
@@ -634,7 +802,7 @@
       "pubDate": "2026-12-21T16:11:30.000Z"
     },
     {
-      "id": "monde-serbian police arrest former pm -4",
+      "id": "monde-serbian police arrest former pm -5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -646,48 +814,6 @@
       "resume": "The detainees are being held on suspicion of abuse of office, money laundering and tax evasion.",
       "lien": "https://www.aljazeera.com/news/2026/12/21/serbian-police-arrest-former-pm-and-eight-others-over-corruption?traffic_source=rss",
       "pubDate": "2026-12-21T16:08:26.000Z"
-    },
-    {
-      "id": "monde-netanyahu says israel must strik-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Netanyahu says Israel must strike Iran ‘with or without the US’",
-      "resume": "Former Israeli PM Benjamin Netanyahu is urging a strike on Iran ‘with or without US support’.",
-      "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/21/netanyahu-says-israel-must-strike-iran-with-or-without-the?traffic_source=rss",
-      "pubDate": "2026-12-21T16:08:03.000Z"
-    },
-    {
-      "id": "monde-en thailande 240 migrants retrou-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "France 24",
-      "perspective": "France / Int.",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "En Thaïlande, 240 migrants retrouvés retenus par des trafiquants dans des camps clandestins",
-      "resume": "La police thaïlandaise a annoncé lundi avoir découvert 240 migrants retenus par des trafiquants dans des camps clandestins sur des îles inhabités, au large du pays. Une enquête pour traite d'êtres humains a été ouverte.",
-      "lien": "https://www.france24.com/fr/asie-pacifique/20261221-tha%C3%AFlande-240-migrants-retrouv%C3%A9s-retenus-trafiquants-camps-clandestins-rohingya-birmanie-bangladesh-traite-etres-humains",
-      "pubDate": "2026-12-21T16:06:59.000Z"
-    },
-    {
-      "id": "declarations-statement by who director genera-2",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "Google News · Dirigeants",
-      "perspective": "Interviews & propos",
-      "kind": "aggregator",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Statement by WHO Director-General, Dr Tedros Adhanom Ghebreyesus, after meeting Ugandan Vice President Jessica Alupo - World Health Organization (WHO)",
-      "resume": "Statement by WHO Director-General, Dr Tedros Adhanom Ghebreyesus, after meeting Ugandan Vice President Jessica Alupo &nbsp;&nbsp; World Health Organization (WHO)",
-      "lien": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNaDVfbHdTQWhFbEhOemVSTldDT0JVMDlPdjBDNUVSQmJoVTBhekh6Y2ZzQ05PXzNwWDVWQ2dOMUdNRFpiMHZ1dHVDT2xPX01lRi1rNTNFNHg3MDhLcWxQaTVoOEt0T0NqRjFKMTAyMzNUaVVRYkhMTGdqdFdhbjIyWjJqNXc3WnVjc1FzTGd1aWFNRVZmZ1QzeGtzNUY5YXFPbW1NSFM3MHBtbExUY1FocmRITDMwTk1pN2h2eDYtWjR1WWFOLVVZNnZDUGJsZ05uV2x3alFGbFBFeEh6TlBiT3ZiQTU2Y3pGbjFwMVF3?oc=5",
-      "pubDate": "2026-12-21T16:03:20.000Z"
     },
     {
       "id": "culture-saint jacques volaille r xf4 tie-2",
@@ -716,20 +842,6 @@
       "resume": "Cet ancien &#xE9;lu conservateur administrait de fortes doses de m&#xE9;dicaments &#xE0; son ex-femme et recrutait en ligne des hommes pour l'agresser.",
       "lien": "https://www.franceinfo.fr/faits-divers/affaire-des-viols-de-mazan/philip-young-condamne-a-la-prison-a-vie-pour-avoir-drogue-viole-et-livre-sa-femme-joanne-a-des-inconnus-pendant-treize-ans_8338802.html#xtor=RSS-3-%5Bmonde%5D",
       "pubDate": "2026-12-21T16:01:39.000Z"
-    },
-    {
-      "id": "economie-highlands rewilding warns scient-5",
-      "topicKey": "economie",
-      "topicLabel": "Économie",
-      "source": "The Guardian Business",
-      "perspective": "UK / Monde",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Highlands Rewilding warns scientific staff they could lose jobs amid fears firm could close",
-      "resume": "‘Profit for purpose’ company set up in 2021 aimed to sell biodiversity and carbon credits and ecosystem services to fund projects A rewilding company that once owned three Highland estates has told its scientific staff they could be laid…",
-      "lien": "https://www.theguardian.com/environment/2026/dec/21/highlands-rewilding-scientific-staff-jobs-fears-scotland",
-      "pubDate": "2026-12-21T16:00:39.000Z"
     },
     {
       "id": "tech-divisive styling divine dynamics-1",
@@ -788,20 +900,6 @@
       "pubDate": "2026-12-21T15:57:58.000Z"
     },
     {
-      "id": "monde-la porte de gaza s est ouverte j-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Courrier Int.",
-      "perspective": "Presse internationale",
-      "kind": "independent",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "“La porte de Gaza s’est ouverte” : Jean-Noël Barrot en visite symbolique dans l’enclave",
-      "resume": "Alors que le chef de la diplomatie française est entré “quelques minutes”, ce lundi 21 décembre, dans le territoire palestinien dévasté par la guerre, Israël a mené de nouvelles frappes dans l’enclave, tuant huit personnes.",
-      "lien": "https://www.courrierinternational.com/article/diplomatie-la-porte-de-gaza-s-est-ouverte-jean-noel-barrot-en-visite-symbolique-dans-l-enclave_297103",
-      "pubDate": "2026-12-21T15:55:34.000Z"
-    },
-    {
       "id": "economie-china vows measures against us l-0",
       "topicKey": "economie",
       "topicLabel": "Économie",
@@ -816,7 +914,7 @@
       "pubDate": "2026-12-21T15:54:41.000Z"
     },
     {
-      "id": "monde-uk man who raped wife in pelicot-1",
+      "id": "monde-uk man jailed for life for drugg-2",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "SCMP World",
@@ -824,13 +922,13 @@
       "kind": "independent",
       "lang": "en-US",
       "isDeclaration": false,
-      "titre": "UK man who raped wife in Pelicot-like case gets life sentence",
-      "resume": "A British man who raped his unconscious wife and invited strangers found online to sexually abuse her was told on Monday by a British judge sentencing him that he would receive “life imprisonment”. In a case with echoes of the Gisèle…",
+      "titre": "UK man jailed for life for drugging, raping wife and offering her for sex with strangers",
+      "resume": "A British man who raped his unconscious wife and invited strangers he found online to sexually abuse her was jailed on Monday for at least 24 years, as a judge branded him extremely dangerous. In a case with echoes of France’s Gisele…",
       "lien": "https://www.scmp.com/news/world/europe/article/3378897/uk-man-who-raped-wife-pelicot-case-gets-life-sentence",
       "pubDate": "2026-12-21T15:51:52.000Z"
     },
     {
-      "id": "tech-more xbox elite 3 controller lea-1",
+      "id": "tech-more xbox elite 3 controller lea-2",
       "topicKey": "tech",
       "topicLabel": "Tech & sciences",
       "source": "The Verge",
@@ -858,7 +956,7 @@
       "pubDate": "2026-12-21T15:44:24.000Z"
     },
     {
-      "id": "tech-the airpods max 2 are still down-2",
+      "id": "tech-the airpods max 2 are still down-3",
       "topicKey": "tech",
       "topicLabel": "Tech & sciences",
       "source": "The Verge",
@@ -872,7 +970,7 @@
       "pubDate": "2026-12-21T15:42:24.000Z"
     },
     {
-      "id": "declarations-uk and eu strike deal to dodge b-2",
+      "id": "declarations-uk and eu strike deal to dodge b-3",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "Politico Europe",
@@ -886,7 +984,7 @@
       "pubDate": "2026-12-21T15:40:07.000Z"
     },
     {
-      "id": "monde-france apres le projet d attenta-4",
+      "id": "monde-france apres le projet d attenta-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "RFI",
@@ -914,7 +1012,7 @@
       "pubDate": "2026-12-21T15:36:12.000Z"
     },
     {
-      "id": "economie-tobacco firm imperial brands rej-1",
+      "id": "economie-tobacco firm imperial brands rej-2",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "The Guardian Business",
@@ -923,7 +1021,7 @@
       "lang": "en-US",
       "isDeclaration": false,
       "titre": "Tobacco firm Imperial Brands rejects fresh £29bn bid from US and Japanese rivals",
-      "resume": "FTSE 100 company that owns Davidoff cigarettes has rejected three offers from Altria and Japan Tobacco Business live – latest updates Imperial Brands has rejected a fourth takeover offer from its rivals Altria and Japan Tobacco, saying…",
+      "resume": "FTSE 100 company that owns Davidoff cigarettes has rejected three offers from Altria and Japan Tobacco Nils Pratley: Imperial Brands can afford to tell bidders to cough up a proper price or go away Imperial Brands has rejected a fourth…",
       "lien": "https://www.theguardian.com/business/2026/dec/21/tobacco-group-imperial-brands-bid-ftse-100-altria-japan-tobacco",
       "pubDate": "2026-12-21T15:27:50.000Z"
     },
@@ -942,7 +1040,7 @@
       "pubDate": "2026-12-21T15:25:20.000Z"
     },
     {
-      "id": "sante-comment retenir un proche qui a -2",
+      "id": "sante-comment retenir un proche qui a -3",
       "topicKey": "sante",
       "topicLabel": "Santé",
       "source": "France Info Santé",
@@ -956,7 +1054,7 @@
       "pubDate": "2026-12-21T15:19:39.000Z"
     },
     {
-      "id": "tech-nilay patel answers your questio-3",
+      "id": "tech-nilay patel answers your questio-4",
       "topicKey": "tech",
       "topicLabel": "Tech & sciences",
       "source": "The Verge",
@@ -1054,7 +1152,7 @@
       "pubDate": "2026-12-21T15:00:02.000Z"
     },
     {
-      "id": "economie-voitures xe9 lectriques xa0 le b-1",
+      "id": "economie-voitures xe9 lectriques xa0 le b-2",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "France Info Éco",
@@ -1068,7 +1166,7 @@
       "pubDate": "2026-12-21T14:56:17.000Z"
     },
     {
-      "id": "economie-automobile les pays de l ue echo-1",
+      "id": "economie-automobile les pays de l ue echo-3",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "Le Monde Éco",
@@ -1124,7 +1222,21 @@
       "pubDate": "2026-12-21T14:41:07.000Z"
     },
     {
-      "id": "economie-gaz xa0 les stocks fran xe7 ais -3",
+      "id": "monde-rdc kinshasa debute sa mediation-4",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "RFI",
+      "perspective": "Francophonie / Monde",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "RDC: Kinshasa débute sa médiation pour le retour d'exilés politiques et politico-militaires tchadiens",
+      "resume": "Le Tchad veut ramener ses exilés au pays. Pour y parvenir, N'Djamena sollicite une nouvelle fois l’entremise de Kinshasa qui avait déjà notamment permis le retour de l’opposant Succès Masra, avant que celui-ci ne soit à nouveau condamné et…",
+      "lien": "https://www.rfi.fr/fr/afrique/20261221-rdc-kinshasa-d%C3%A9bute-sa-m%C3%A9diation-pour-le-retour-d-exil%C3%A9s-politiques-et-politico-militaires-tchadiens",
+      "pubDate": "2026-12-21T14:41:06.000Z"
+    },
+    {
+      "id": "economie-gaz xa0 les stocks fran xe7 ais -4",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "France Info Éco",
@@ -1138,7 +1250,7 @@
       "pubDate": "2026-12-21T14:39:55.000Z"
     },
     {
-      "id": "monde-ex prince andrew tells court bal-2",
+      "id": "monde-ex prince andrew tells court bal-3",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "SCMP World",
@@ -1152,7 +1264,7 @@
       "pubDate": "2026-12-21T14:38:41.000Z"
     },
     {
-      "id": "declarations-eu says it 8217 s perturbed by r-3",
+      "id": "declarations-eu says it 8217 s perturbed by r-4",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "Politico Europe",
@@ -1166,7 +1278,7 @@
       "pubDate": "2026-12-21T14:36:04.000Z"
     },
     {
-      "id": "environnement-en islande deux ours polaires ab-1",
+      "id": "environnement-en islande deux ours polaires ab-2",
       "topicKey": "environnement",
       "topicLabel": "Environnement",
       "source": "Le Monde Planète",
@@ -1178,20 +1290,6 @@
       "resume": "Classé vulnérable par l’Union internationale pour la conservation de la nature, l’ours polaire est protégé en Islande, où la loi permet toutefois de l’abattre s’il représente un danger pour les personnes ou le bétail.",
       "lien": "https://www.lemonde.fr/planete/article/2026/12/21/en-islande-deux-ours-polaires-abattus-apres-avoir-ete-apercus-pres-d-une-ferme-au-nord-de-l-ile_6824091_3244.html",
       "pubDate": "2026-12-21T14:32:26.000Z"
-    },
-    {
-      "id": "declarations-interview palau president says t-4",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "Google News · Dirigeants",
-      "perspective": "Interviews & propos",
-      "kind": "aggregator",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "INTERVIEW: Palau president says Taiwan ties \"for life\" amid China pressure - Japan Wire by Kyodo News",
-      "resume": "INTERVIEW: Palau president says Taiwan ties \"for life\" amid China pressure &nbsp;&nbsp; Japan Wire by Kyodo News",
-      "lien": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9kbTNWNWNxZFg0eC1mN0dTMGV3TWVyYlRsMzFSZVR6NW52WHVsSWZDNlZab3NOczlLcXNCd1ZqU2J1Y3gtSU4wQ2lsVGx4aU1EWXZaa2s2c2Rrdw?oc=5",
-      "pubDate": "2026-12-21T14:29:00.000Z"
     },
     {
       "id": "monde-six ans apres la normalisation d-2",
@@ -1222,20 +1320,6 @@
       "pubDate": "2026-12-21T14:19:15.000Z"
     },
     {
-      "id": "economie-un narcotrafiquant rattrap xe9 p-5",
-      "topicKey": "economie",
-      "topicLabel": "Économie",
-      "source": "France Info Éco",
-      "perspective": "France / UE",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Un narcotrafiquant rattrap&#xE9; par le fisc, qui lui r&#xE9;clame pr&#xE8;s de 5 millions d'euros issus du trafic qui l'a fait condamner",
-      "resume": "C'est une information qui pourrait surprendre&#xA0;: m&#xEA;me l'argent de la drogue est imposable. &#xC0; Lyon (Rh&#xF4;ne), un trafiquant de cannabis a &#xE9;cop&#xE9; d'un redressement fiscal de plus de quatre millions d'euros.",
-      "lien": "https://www.franceinfo.fr/societe/justice/un-narcotrafiquant-rattrape-par-le-fisc-qui-lui-reclame-pres-de-5-millions-d-euros-issus-du-trafic-qui-l-a-fait-condamner_8338697.html#xtor=RSS-3-%5Beconomie%5D",
-      "pubDate": "2026-12-21T14:10:56.000Z"
-    },
-    {
       "id": "tech-deepseek plans to charge website-0",
       "topicKey": "tech",
       "topicLabel": "Tech & sciences",
@@ -1250,7 +1334,7 @@
       "pubDate": "2026-12-21T14:04:43.000Z"
     },
     {
-      "id": "sante-comment swann 15 ans a t il pu s-4",
+      "id": "sante-comment swann 15 ans a t il pu s-5",
       "topicKey": "sante",
       "topicLabel": "Santé",
       "source": "France Info Santé",
@@ -1306,7 +1390,7 @@
       "pubDate": "2026-12-21T14:00:08.000Z"
     },
     {
-      "id": "economie-derriere les investissements en -2",
+      "id": "economie-derriere les investissements en -4",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "Le Monde Éco",
@@ -1334,20 +1418,6 @@
       "pubDate": "2026-12-21T14:00:02.000Z"
     },
     {
-      "id": "declarations-le groenland affirme avoir redou-5",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "Google News · France/UE",
-      "perspective": "Déclarations FR/UE",
-      "kind": "aggregator",
-      "lang": "fr-FR",
-      "isDeclaration": true,
-      "titre": "Le Groenland affirme avoir redouté l’enlèvement de son Premier ministre par Donald Trump - Le Soir",
-      "resume": "Le Groenland affirme avoir redouté l’enlèvement de son Premier ministre par Donald Trump &nbsp;&nbsp; Le Soir",
-      "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOYUQ4N0JidndkWjVjUmIxSGpCT3V3TlIxU2ViVjU4VU1WT3dFTWZlN1NUaVMwSDRTR0VJUUZ1dTVQWTc4R05nUmZGNXJ4S0g2Mll5U3JTSEpULUs5Ym1xU2FFelZtcXoza19acVVPM3dEcFBnZl9fV2tkOFZZUXotRTNaWVlUUXpYYXF2UE9LcmlSbjljVGRtaTNmbzlIbTJjSXZvOVVwQ1dIcm1SREx3WWhBS1NZRGxudTJtaWVSNA?oc=5",
-      "pubDate": "2026-12-21T13:59:37.000Z"
-    },
-    {
       "id": "tech-us defence bill stalls but bundl-1",
       "topicKey": "tech",
       "topicLabel": "Tech & sciences",
@@ -1362,7 +1432,7 @@
       "pubDate": "2026-12-21T13:54:44.000Z"
     },
     {
-      "id": "sante-grippe covid bronchiolite xa0 le-3",
+      "id": "sante-grippe covid bronchiolite xa0 le-4",
       "topicKey": "sante",
       "topicLabel": "Santé",
       "source": "France Info Santé",
@@ -1390,20 +1460,6 @@
       "pubDate": "2026-12-21T13:41:01.000Z"
     },
     {
-      "id": "tech-when we look at ai all we see is-5",
-      "topicKey": "tech",
-      "topicLabel": "Tech & sciences",
-      "source": "The Verge",
-      "perspective": "US / Tech",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "When we look at AI all we see is ourselves",
-      "resume": "Most of the time, when people talk about AI, the only thing they see is themselves. It is why Mark Zuckerberg imagines automating his personal and family life; why Dario Amodei and Sam Altman imagine a god-machine that, not coincidentally,…",
-      "lien": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
-      "pubDate": "2026-12-21T13:39:12.000Z"
-    },
-    {
       "id": "sante-new york doctor fired after preg-2",
       "topicKey": "sante",
       "topicLabel": "Santé",
@@ -1418,7 +1474,7 @@
       "pubDate": "2026-12-21T13:37:32.000Z"
     },
     {
-      "id": "tech-instinct is the first ai agent g-4",
+      "id": "tech-instinct is the first ai agent g-5",
       "topicKey": "tech",
       "topicLabel": "Tech & sciences",
       "source": "The Verge",
@@ -1446,7 +1502,7 @@
       "pubDate": "2026-12-21T13:26:08.000Z"
     },
     {
-      "id": "declarations-8216 completely macabre 8217 gre-4",
+      "id": "declarations-8216 completely macabre 8217 gre-5",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "Politico Europe",
@@ -1544,7 +1600,7 @@
       "pubDate": "2026-12-21T12:46:00.000Z"
     },
     {
-      "id": "economie-openai shuts down test model aft-4",
+      "id": "economie-openai shuts down test model aft-5",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "The Guardian Business",
@@ -1572,7 +1628,7 @@
       "pubDate": "2026-12-21T12:35:30.000Z"
     },
     {
-      "id": "monde-christmas day truce set for ukra-3",
+      "id": "monde-christmas day truce set for ukra-4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "SCMP World",
@@ -1626,62 +1682,6 @@
       "resume": "The disruptions have spanned at least seven Russian regions in recent days.",
       "lien": "https://www.themoscowtimes.com/2026/12/21/deep-freeze-sparks-heating-and-water-failures-across-russian-regions-a812585",
       "pubDate": "2026-12-21T12:04:46.000Z"
-    },
-    {
-      "id": "declarations-coinbase ceo says crypto s specu-3",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "Google News · Dirigeants",
-      "perspective": "Interviews & propos",
-      "kind": "aggregator",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Coinbase CEO says crypto’s speculative token era is over. Industry leaders largely agree. - CoinDesk",
-      "resume": "Coinbase CEO says crypto’s speculative token era is over. Industry leaders largely agree. &nbsp;&nbsp; CoinDesk",
-      "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOWTBPZmZSTy1oSzhpVVcwbzVMdUhVM1Znc09yanpoeTZrNkdMQ21lTWZLMXIzUHpCTUFzOWhhY25zNXdrTmc5ZzRxZHBEa0h3Y09yRWNOLUc5cG0xV0dyQ1pxd1JmN0xsQzk1UXlPZ1oyR20wb2YtY2tPQ3JmY3ZzejB2ZjBQWEdhZ0haUF9IM2JrcmdjdDQ5UFp5WFNaWFpiTHNCaFdrbUVaZkpCRm9MUC1fdEhxYWFHVzhrVmJYQW1BSjBJRVVMc2FDUQ?oc=5",
-      "pubDate": "2026-12-21T12:02:08.000Z"
-    },
-    {
-      "id": "declarations-singapore widens megaspeed probe-1",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "Google News · Dirigeants",
-      "perspective": "Interviews & propos",
-      "kind": "aggregator",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Singapore widens Megaspeed probe to three more companies - Reuters",
-      "resume": "Singapore widens Megaspeed probe to three more companies &nbsp;&nbsp; Reuters",
-      "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQXRmYllCNkxUMVZBZjBuSTQ5cGMzWU5sNHZpV3hmSzZ6RURDRmIyc1ctNFpkMFpkMXRYRVlLRjVxdWVQVExEbnZEY3NDY3l5UkxYLXE3TUF4ek5VTmFzRF9EQTB0ckNvNzFzNkI4LVljTHdzZGJoNWo4MmY3bDhoQWhtY240czVnTjhSLURLR0p3bzFJVkpXREE5QmdJbHRlTlBCLVBCLVpsME9KSTh5QVVzVDRNZ3dr?oc=5",
-      "pubDate": "2026-12-21T12:01:14.000Z"
-    },
-    {
-      "id": "tech-the answer is no what comes next-4",
-      "topicKey": "tech",
-      "topicLabel": "Tech & sciences",
-      "source": "Ars Technica",
-      "perspective": "US / Tech",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "“The answer is no”: What comes next after Americans voted against data centers?",
-      "resume": "Big AI questions loom for 2027 after Americans beat back data centers.",
-      "lien": "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/",
-      "pubDate": "2026-12-21T12:00:51.000Z"
-    },
-    {
-      "id": "environnement-he was a climate change warrior -1",
-      "topicKey": "environnement",
-      "topicLabel": "Environnement",
-      "source": "The Guardian Env.",
-      "perspective": "UK / Monde",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "He was a climate change warrior in the Senate. Then he championed Trump’s permitting law",
-      "resume": "Sheldon Whitehouse was a trusted voice on climate issues, until he championed a bill advocates see as a betrayal Last month Sheldon Whitehouse, a patrician Rhode Island Democrat who has long been heralded as a climate change champion,…",
-      "lien": "https://www.theguardian.com/environment/2026/dec/21/sheldon-whitehouse-senate-baaja-climate",
-      "pubDate": "2026-12-21T12:00:35.000Z"
     }
   ]
 }
