@@ -1,24 +1,24 @@
 {
-  "generatedAt": "2026-12-21T10:45:37.733Z",
+  "generatedAt": "2026-12-21T11:40:35.704Z",
   "count": 120,
-  "sourcesCount": 31,
+  "sourcesCount": 29,
   "items": [
     {
-      "id": "russie_eurasie-alrosa sells rare cut pink diamo-0",
-      "topicKey": "russie_eurasie",
-      "topicLabel": "Russie & Eurasie",
-      "source": "TASS",
-      "perspective": "Perspective Russie",
-      "kind": "state",
+      "id": "chine_asie-japan jails man for 18 months ov-0",
+      "topicKey": "chine_asie",
+      "topicLabel": "Chine & Asie",
+      "source": "SCMP Asia",
+      "perspective": "Asie-Pacifique",
+      "kind": "independent",
       "lang": "en-US",
       "isDeclaration": false,
-      "titre": "Alrosa sells rare-cut pink diamond for over $221,200",
-      "resume": "It was cut from a 350-mln-year-old rough diamond mined in Yakutia",
-      "lien": "https://tass.com/economy/2238753",
-      "pubDate": "2026-12-21T10:44:37.000Z"
+      "titre": "Japan jails man for 18 months over hamster killing",
+      "resume": "A Japanese court on Monday sentenced a high school employee to 18 months in prison for having his acquaintances kill a total of 55 hamsters by stomping on them, in violation of the animal welfare law. The Morioka District Court also…",
+      "lien": "https://www.scmp.com/news/asia/east-asia/article/3378878/japan-jails-man-18-months-over-hamster-killing",
+      "pubDate": "2026-12-21T11:39:23.000Z"
     },
     {
-      "id": "declarations-destruction of bridges deals maj-0",
+      "id": "declarations-europe s gas demand remains at l-0",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -26,13 +26,13 @@
       "kind": "state",
       "lang": "en-US",
       "isDeclaration": true,
-      "titre": "Destruction of bridges deals major blow to Ukrainian army — Russian general",
-      "resume": "This deals significant damage to the Ukrainian army, affecting the combat capability of units stationed in the special military operation zone, Sergey Lipovoy said",
-      "lien": "https://tass.com/defense/2238749",
-      "pubDate": "2026-12-21T10:41:59.000Z"
+      "titre": "Europe’s gas demand remains at last year’s level in first 11 months of 2026 — GECF",
+      "resume": "EU gas consumption rose by 5% y-o-y to 35.8 bcm in November 2026",
+      "lien": "https://tass.com/economy/2238775",
+      "pubDate": "2026-12-21T11:37:35.000Z"
     },
     {
-      "id": "declarations-iran us continue exchanging mess-1",
+      "id": "declarations-western intel agencies foresee f-1",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -40,13 +40,13 @@
       "kind": "state",
       "lang": "en-US",
       "isDeclaration": true,
-      "titre": "Iran, US continue exchanging messages through mediators — Foreign Ministry",
-      "resume": "Iranian Foreign Ministry Spokesman Esmaeil Baghaei noted that the United States expects to achieve through economic pressure on the Islamic Republic the objectives it had failed to attain by military means",
-      "lien": "https://tass.com/world/2238747",
-      "pubDate": "2026-12-21T10:40:26.000Z"
+      "titre": "Western intel agencies foresee fiercer struggle to shape world order — SVR chief",
+      "resume": "Sergey Naryshkin pointed out that periods of transition are marked by uncertainty and strife",
+      "lien": "https://tass.com/politics/2238783",
+      "pubDate": "2026-12-21T11:36:24.000Z"
     },
     {
-      "id": "declarations-kushner proposed resuming russia-2",
+      "id": "declarations-zaporozhye nuclear power plant i-2",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -54,13 +54,475 @@
       "kind": "state",
       "lang": "en-US",
       "isDeclaration": true,
-      "titre": "Kushner proposed resuming Russian gas supplies to Europe via Ukraine — WSJ",
-      "resume": "The newspaper noted that Jared Kushner’s proposal was met with skepticism in Europe",
-      "lien": "https://tass.com/world/2238743",
-      "pubDate": "2026-12-21T10:38:30.000Z"
+      "titre": "Zaporozhye nuclear power plant in safe condition — Rosatom chief",
+      "resume": "The availability of electricity and water and the work of the staff give every reason to expect the plant to continue operating without incident while in cold shutdown, Alexey Likhachev stated",
+      "lien": "https://tass.com/politics/2238777",
+      "pubDate": "2026-12-21T11:36:09.000Z"
     },
     {
-      "id": "monde-european investigators to help s-1",
+      "id": "declarations-us expects israel to make stride-3",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "US expects Israel to make strides on Gaza, Lebanon, Syria in 2027 — news portal",
+      "resume": "Both parties also expect a gradual improvement in relations between Israel and Saudi Arabia",
+      "lien": "https://tass.com/world/2238781",
+      "pubDate": "2026-12-21T11:35:08.000Z"
+    },
+    {
+      "id": "declarations-macron burnham fear russia but d-4",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Macron, Burnham fear Russia but deny its right to agency — Naryshkin",
+      "resume": "Sergey Naryshkin described this attitude as a philosophy rooted in a \"cult of Western superiority\" and the belief that other nations and peoples are inherently inferior",
+      "lien": "https://tass.com/politics/2238779",
+      "pubDate": "2026-12-21T11:34:24.000Z"
+    },
+    {
+      "id": "environnement-la decision annoncee par macron -0",
+      "topicKey": "environnement",
+      "topicLabel": "Environnement",
+      "source": "Le Monde Planète",
+      "perspective": "France / UE",
+      "kind": "independent",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "« La décision annoncée par Macron de développer le nouveau nucléaire s’est faite sans aucune concertation »",
+      "resume": "Les annonces récentes du président de la République relatives à la construction de huit nouveaux réacteurs ne se sont encombrées ni d’argumentation ni de débat, regrette l’ingénieur et ancien haut fonctionnaire Michel Badré, dans une…",
+      "lien": "https://www.lemonde.fr/idees/article/2026/12/21/la-decision-annoncee-par-macron-de-developper-le-nouveau-nucleaire-s-est-faite-sans-aucune-concertation_6824074_3232.html",
+      "pubDate": "2026-12-21T11:30:06.000Z"
+    },
+    {
+      "id": "russie_eurasie-russia to ferry passengers to cr-0",
+      "topicKey": "russie_eurasie",
+      "topicLabel": "Russie & Eurasie",
+      "source": "The Moscow Times",
+      "perspective": "Russie / Indépendant",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Russia to Ferry Passengers to Crimea by Boat After Ukrainian Strikes",
+      "resume": "The Russian government said in a statement on Monday that there was only limited rail traffic using the bridge after the weekend attack.",
+      "lien": "https://www.themoscowtimes.com/2026/12/21/russia-to-ferry-passengers-to-crimea-by-boat-after-ukrainian-strikes-a812584",
+      "pubDate": "2026-12-21T11:29:27.000Z"
+    },
+    {
+      "id": "culture-dunesday has landed avengers doo-1",
+      "topicKey": "culture",
+      "topicLabel": "Culture",
+      "source": "The Guardian Culture",
+      "perspective": "UK / Culture",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Dunesday has landed: Avengers: Doomsday and Dune: Part Three break records at the box office",
+      "resume": "Marvel blockbuster overtakes Spider-Man: Brand New Day in first few days as Dune: Part Three helps drive the biggest weekend in North American box office history Early box office results suggest that hotly anticipated superhero movie…",
+      "lien": "https://www.theguardian.com/film/2026/dec/21/avengers-doomsday-dune-part-three-break-records-dunesday-box-office",
+      "pubDate": "2026-12-21T11:28:45.000Z"
+    },
+    {
+      "id": "economie-la compagnie ferroviaire eurosta-3",
+      "topicKey": "economie",
+      "topicLabel": "Économie",
+      "source": "France Info Éco",
+      "perspective": "France / UE",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "La compagnie ferroviaire Eurostar a &#xE9;t&#xE9; cibl&#xE9;e par une cyberattaque via l'application d'un fournisseur",
+      "resume": "\"Aucune donn&#xE9;e de paiement, information de passeport ou mot de passe de nos client.es n'a &#xE9;t&#xE9; compromis\", pr&#xE9;cise la compagnie.",
+      "lien": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/la-compagnie-ferroviaire-eurostar-a-ete-ciblee-par-une-cyberattaque-via-l-application-d-un-fournisseurs_8338371.html#xtor=RSS-3-%5Beconomie%5D",
+      "pubDate": "2026-12-21T11:26:12.000Z"
+    },
+    {
+      "id": "monde-netanyahu s strategy turn violen-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Netanyahu’s strategy: Turn violent protests into a path back to power",
+      "resume": "As violence continues, analysts say Netanyahu seeks to vilify Arab alliance and topple Eisenkot.",
+      "lien": "https://www.aljazeera.com/news/2026/12/21/netanyahus-strategy-turn-violent-protests-into-a-path-back-to-power?traffic_source=rss",
+      "pubDate": "2026-12-21T11:25:43.000Z"
+    },
+    {
+      "id": "economie-hkma launches push to bolster ba-0",
+      "topicKey": "economie",
+      "topicLabel": "Économie",
+      "source": "SCMP Business",
+      "perspective": "Asie / Économie",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "HKMA launches push to bolster banks’ AI defences against cyberattacks",
+      "resume": "Hong Kong’s de facto central bank has announced a range of measures to push banks to upgrade their cybersecurity, including by using artificial intelligence to defend themselves against a growing wave of AI-enabled cyberattacks. “Many of…",
+      "lien": "https://www.scmp.com/business/banking-finance/article/3378875/hkma-launches-push-bolster-banks-ai-defences-against-cyberattacks",
+      "pubDate": "2026-12-21T11:24:45.000Z"
+    },
+    {
+      "id": "declarations-eurostar suffers cyberattack aff-0",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "Politico Europe",
+      "perspective": "Bruxelles / UE",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Eurostar suffers cyberattack affecting customer data",
+      "resume": "Incident comes as people will be using Eurostar services to travel home from Christmas.",
+      "lien": "https://www.politico.eu/article/eurostar-suffers-cyberattack-affecting-customer-data/?utm_source=RSS_Feed&#038;utm_medium=RSS&#038;utm_campaign=RSS_Syndication",
+      "pubDate": "2026-12-21T11:22:02.000Z"
+    },
+    {
+      "id": "economie-china threatens measures against-0",
+      "topicKey": "economie",
+      "topicLabel": "Économie",
+      "source": "BBC Business",
+      "perspective": "UK / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "China threatens 'measures' against US laws to restrict AI chip exports",
+      "resume": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
+      "lien": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+      "pubDate": "2026-12-21T11:21:05.000Z"
+    },
+    {
+      "id": "declarations-trump puts final nail in coffin -5",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Trump puts final nail in coffin of totalitarian-liberal world order — Russian intel chief",
+      "resume": "SVR Director Sergey Naryshkin highlighted that the gradual demise of the unipolar totalitarian-liberal world order was the main political outcome of 2026",
+      "lien": "https://tass.com/politics/2238771",
+      "pubDate": "2026-12-21T11:18:43.000Z"
+    },
+    {
+      "id": "monde-une frappe des houthis contre le-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "France Info Monde",
+      "perspective": "France / UE",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Une frappe des houthis contre le port de Jazan, en Arabie saoudite, a fait un mort",
+      "resume": "Les houthis avaient revendiqu&#xE9; dimanche une attaque contre ce port industriel sur la mer Rouge, proche de la fronti&#xE8;re y&#xE9;m&#xE9;nite. Elle a tu&#xE9; un travailleur philippin, et bless&#xE9; deux autres personnes, selon les…",
+      "lien": "https://www.franceinfo.fr/monde/proche-orient/tensions-entre-l-arabie-saoudite-et-l-iran/l-arabie-saoudite-annonce-un-mort-dans-une-frappe-contre-le-port-de-jazan_8338490.html#xtor=RSS-3-%5Bmonde%5D",
+      "pubDate": "2026-12-21T11:17:47.000Z"
+    },
+    {
+      "id": "monde-la porte de gaza est ouverte jea-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "France 24",
+      "perspective": "France / Int.",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "\"La porte de Gaza est ouverte\" : Jean-Noël Barrot entre brièvement en territoire palestinien",
+      "resume": "Le chef de la diplomatie française Jean-Noël Barrot est brièvement entré dans la bande de Gaza ce lundi 21 décembre pour y acheminer de l'aide humanitaire, la première visite d'un ministre des Affaires étrangères depuis le début de la…",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261221-la-porte-de-gaza-est-ouverte-jean-no%C3%ABl-barrot-entre-bri%C3%A8vement-en-territoire-palestinien",
+      "pubDate": "2026-12-21T11:17:45.000Z"
+    },
+    {
+      "id": "culture-mort de frankie valli xa0 quatre-0",
+      "topicKey": "culture",
+      "topicLabel": "Culture",
+      "source": "France Info Culture",
+      "perspective": "France / UE",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Mort de Frankie Valli&#xA0;: quatre titres inoubliables du crooner des Four&#xA0;Seasons",
+      "resume": "L'artiste italo-am&#xE9;ricain, interpr&#xE8;te du mythique \"Can't Take My Eyes Off You\", est d&#xE9;c&#xE9;d&#xE9; dimanche, &#xE0; l'&#xE2;ge de 92&#xA0;ans. Retour sur quatre de ses plus grands succ&#xE8;s.",
+      "lien": "https://www.franceinfo.fr/culture/musique/mort-de-frankie-valli-quatre-titres-inoubliables-du-crooner-des-four-seasons_8338323.html#xtor=RSS-3-%5Bculture%5D",
+      "pubDate": "2026-12-21T11:15:45.000Z"
+    },
+    {
+      "id": "monde-gabon le droit de greve dans le -1",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "France 24",
+      "perspective": "France / Int.",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Gabon : le droit de grève dans le viseur des autorités",
+      "resume": "🇬🇦 Au Gabon, le droit de grève est au cœur d'un bras de fer entre les syndicats et le gouvernement. Un projet de réforme prévoit de limiter les grèves à 3 jours par mois, d'imposer un service minimum de 70% des effectifs et de durcir les…",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261221-gabon-le-droit-de-gr%C3%A8ve-dans-le-viseur-des-autorit%C3%A9s",
+      "pubDate": "2026-12-21T11:13:06.000Z"
+    },
+    {
+      "id": "monde-et le mot de l annee pour the ec-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Courrier Int.",
+      "perspective": "Presse internationale",
+      "kind": "independent",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Et le mot de l’année pour “The Economist” est…",
+      "resume": "Depuis 2021, le magazine britannique dévoile, chaque année, son “mot de l’année”. En 2021, épidémie de Covid oblige, “vaccin” avait été à l’honneur ; en 2023, c’était “chatGPT” et “slop” l’an dernier. Sur quel mot ou expression son choix…",
+      "lien": "https://www.courrierinternational.com/article/tendance-et-le-mot-de-l-annee-pour-the-economist-est_296838",
+      "pubDate": "2026-12-21T11:13:01.000Z"
+    },
+    {
+      "id": "monde-openai suspend un modele experim-2",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "France 24",
+      "perspective": "France / Int.",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "OpenAI suspend un modèle expérimental dont les agents... voulaient se marier et se reproduire",
+      "resume": "OpenAI a annoncé dimanche avoir suspendu un modèle expérimental d'intelligence artificielle dont les agents ont commencé à poursuivre des \"objectifs qu'ils s'étaient eux-mêmes fixés\", allant jusqu'à privilégier leur créativité ou leur…",
+      "lien": "https://www.france24.com/fr/%C3%A9co-tech/20261221-openai-suspend-mod%C3%A8le-exp%C3%A9rimental-dont-agents-voulaient-marier-reproduire",
+      "pubDate": "2026-12-21T11:10:50.000Z"
+    },
+    {
+      "id": "culture-mort de mohamed mounir icone eng-0",
+      "topicKey": "culture",
+      "topicLabel": "Culture",
+      "source": "Le Monde Culture",
+      "perspective": "France / UE",
+      "kind": "independent",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Mort de Mohamed Mounir, icône engagée de la pop égyptienne, à l’âge de 72 ans",
+      "resume": "Devenu une légende bien au-delà de l’Egypte, « El-King » a su marier modernité et héritage nubien pour toucher plusieurs générations à travers le monde arabe.",
+      "lien": "https://www.lemonde.fr/disparitions/article/2026/12/21/mort-de-mohamed-mounir-icone-engagee-de-la-pop-egyptienne-a-l-age-de-72-ans_6824072_3382.html",
+      "pubDate": "2026-12-21T11:10:45.000Z"
+    },
+    {
+      "id": "monde-l indon xe9 sie tente de d xe9 c-2",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "France Info Monde",
+      "perspective": "France / UE",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "L'Indon&#xE9;sie tente de d&#xE9;clencher des pluies artificielles en mer pour tenter de limiter les inondations en cours dans le pays",
+      "resume": "Les experts sont partag&#xE9;s sur l'efficacit&#xE9; r&#xE9;elle de l'ensemencement des nuages, et se demandent si le co&#xFB;t de ces op&#xE9;rations est justifi&#xE9;.",
+      "lien": "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/inondations-et-crues/l-indonesie-declenche-artificiellement-des-pluies-en-mer-pour-tenter-de-limiter-les-inondations_8338442.html#xtor=RSS-3-%5Bmonde%5D",
+      "pubDate": "2026-12-21T11:09:36.000Z"
+    },
+    {
+      "id": "declarations-more eu countries in talks to jo-1",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "Politico Europe",
+      "perspective": "Bruxelles / UE",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "More EU countries in talks to join UK defense procurement scheme",
+      "resume": "Germany, Estonia, Lithuania and Denmark are interested in joining the Multilateral Defence Mechanism.",
+      "lien": "https://www.politico.eu/article/more-eu-countries-in-talks-to-join-uk-defense-procurement-scheme/?utm_source=RSS_Feed&#038;utm_medium=RSS&#038;utm_campaign=RSS_Syndication",
+      "pubDate": "2026-12-21T11:05:58.000Z"
+    },
+    {
+      "id": "culture-l option pour exclure totalement-1",
+      "topicKey": "culture",
+      "topicLabel": "Culture",
+      "source": "France Info Culture",
+      "perspective": "France / UE",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "L'option pour \"exclure totalement la musique g&#xE9;n&#xE9;r&#xE9;e par IA\" est d&#xE9;sormais disponible sur l'application Deezer",
+      "resume": "Depuis lundi, les utilisateurs de Deezer peuvent retirer la musique g&#xE9;n&#xE9;r&#xE9;e par intelligence artificielle de la plateforme de streaming. Le site re&#xE7;oit chaque jour pr&#xE8;s de 90&#xA0;000 titres enti&#xE8;rement…",
+      "lien": "https://www.franceinfo.fr/internet/intelligence-artificielle/l-option-pour-exclure-totalement-la-musique-generee-par-ia-est-desormais-disponible-sur-l-application-deezer_8338505.html#xtor=RSS-3-%5Bculture%5D",
+      "pubDate": "2026-12-21T11:03:55.000Z"
+    },
+    {
+      "id": "environnement-l indonesie declenche artificiel-1",
+      "topicKey": "environnement",
+      "topicLabel": "Environnement",
+      "source": "Le Monde Planète",
+      "perspective": "France / UE",
+      "kind": "independent",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "L’Indonésie déclenche artificiellement des pluies en mer au-dessus de Sumatra et de Java pour limiter les inondations",
+      "resume": "Alors que des millions d’Indonésiens s’apprêtent à voyager pour les fêtes, les autorités misent sur l’ensemencement des nuages pour limiter les perturbations dues aux pluies extrêmes.",
+      "lien": "https://www.lemonde.fr/international/article/2026/12/21/l-indonesie-declenche-artificiellement-des-pluies-en-mer-au-dessus-de-sumatra-et-de-java-pour-limiter-les-inondations_6824071_3210.html",
+      "pubDate": "2026-12-21T11:03:04.000Z"
+    },
+    {
+      "id": "culture-he mentored dylan inspired kerou-2",
+      "topicKey": "culture",
+      "topicLabel": "Culture",
+      "source": "The Guardian Culture",
+      "perspective": "UK / Culture",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "He mentored Dylan, inspired Kerouac and battled a snowstorm with Johnny Cash – is singing cowboy Ramblin’ Jack Elliott finally having his day?",
+      "resume": "Now 95, the singer recalls how moving in with Woody Guthrie transformed him from a teenage cowboy into a musician with over 40 albums. Martin Scorsese should take notice, he says He lives in a rented bungalow north of San Francisco, where…",
+      "lien": "https://www.theguardian.com/music/2026/dec/21/ramblin-jack-elliott-rodeo-woody-guthrie-bob-dylan",
+      "pubDate": "2026-12-21T11:00:32.000Z"
+    },
+    {
+      "id": "economie-hong kong and indonesia bypass u-1",
+      "topicKey": "economie",
+      "topicLabel": "Économie",
+      "source": "SCMP Business",
+      "perspective": "Asie / Économie",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Hong Kong and Indonesia bypass US dollar with direct yuan-rupiah trade settlement",
+      "resume": "Hong Kong and Indonesia have put a framework in place that allows designated banks to convert and settle the rupiah and the offshore yuan directly, as their two central banks push to widen local-currency use in cross-border trade and…",
+      "lien": "https://www.scmp.com/business/banking-finance/article/3378870/hong-kong-and-indonesia-bypass-us-dollar-direct-yuan-rupiah-trade-settlement",
+      "pubDate": "2026-12-21T11:00:10.000Z"
+    },
+    {
+      "id": "culture-tina daheley named as new bbc br-2",
+      "topicKey": "culture",
+      "topicLabel": "Culture",
+      "source": "BBC Culture",
+      "perspective": "UK / Culture",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Tina Daheley named as new BBC Breakfast host",
+      "resume": "The BBC News and radio presenter is taking the reins after the departure of Naga Munchetty.",
+      "lien": "https://www.bbc.co.uk/news/articles/cmy88x125nz7o?at_medium=RSS&at_campaign=rss",
+      "pubDate": "2026-12-21T11:00:09.000Z"
+    },
+    {
+      "id": "chine_asie-mystery chinese jet fuels specul-0",
+      "topicKey": "chine_asie",
+      "topicLabel": "Chine & Asie",
+      "source": "SCMP China",
+      "perspective": "Chine / Hong Kong",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Mystery Chinese jet fuels speculation over vertical-landing stealth fighter",
+      "resume": "Footage of an unidentified military aircraft in flight emerged on Sunday, fuelling online speculation that China could be testing a stealth jet capable of short take-offs and vertical landings, similar to the US-made F-35B. The…",
+      "lien": "https://www.scmp.com/news/china/military/article/3378872/mystery-chinese-jet-fuels-speculation-over-vertical-landing-stealth-fighter",
+      "pubDate": "2026-12-21T10:59:45.000Z"
+    },
+    {
+      "id": "monde-la nueve ces espagnols qui ont l-1",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Courrier Int.",
+      "perspective": "Presse internationale",
+      "kind": "independent",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "La Nueve, ces Espagnols qui ont libéré Paris",
+      "resume": "France – Seconde Guerre mondiale. Premiers soldats alliés à franchir les portes de Paris le 24 août 1944, les républicains espagnols de la 9ᵉ compagnie, rattachés à la 2ᵉ DB du général Leclerc, poursuivaient un combat pour la liberté,…",
+      "lien": "https://www.courrierinternational.com/article/histoire-la-nueve-ces-espagnols-qui-ont-libere-paris_251440_1",
+      "pubDate": "2026-12-21T10:58:23.000Z"
+    },
+    {
+      "id": "monde-l entree de vox au gouvernement -1",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "RFI",
+      "perspective": "Francophonie / Monde",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "L'entrée de Vox au gouvernement signifierait «une Espagne alignée sur les États-Unis de Trump»",
+      "resume": "Arrivé en tête des législatives du 29 novembre, mais sans majorité, le Parti populaire d'Alberto Nuñez Feijoo négocie la formation d'un gouvernement avec Vox. Troisième force politique du pays, le parti d'extrême droite est en position de…",
+      "lien": "https://www.rfi.fr/fr/europe/20261221-espagne-l-entr%C3%A9e-de-vox-au-gouvernement-signifierait-une-espagne-align%C3%A9e-sur-les-%C3%A9tats-unis-de-trump",
+      "pubDate": "2026-12-21T10:55:45.000Z"
+    },
+    {
+      "id": "russie_eurasie-poland foils russian ordered ars-1",
+      "topicKey": "russie_eurasie",
+      "topicLabel": "Russie & Eurasie",
+      "source": "The Moscow Times",
+      "perspective": "Russie / Indépendant",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Poland Foils Russian-Ordered Arson Plot in Gdansk",
+      "resume": "ABW officers caught two of the men in an ambush before they could carry out the arson attack in Gdansk, Siemoniak said.",
+      "lien": "https://www.themoscowtimes.com/2026/12/21/poland-foils-russian-ordered-arson-plot-in-gdansk-a812583",
+      "pubDate": "2026-12-21T10:53:20.000Z"
+    },
+    {
+      "id": "monde-france s macron to visit peaceke-1",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "France’s Macron to visit peacekeepers as tension rises in Lebanon",
+      "resume": "President&#039;s visit with UN force comes as tensions simmer between Lebanese government and Hezbollah.",
+      "lien": "https://www.aljazeera.com/news/2026/12/21/frances-macron-to-visit-peacekeepers-as-tension-rises-in-lebanon?traffic_source=rss",
+      "pubDate": "2026-12-21T10:51:04.000Z"
+    },
+    {
+      "id": "economie-south east water shareholders ex-4",
+      "topicKey": "economie",
+      "topicLabel": "Économie",
+      "source": "BBC Business",
+      "perspective": "UK / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "South East Water shareholders exploring possible sale",
+      "resume": "South East Water says shareholders are exploring options and \"discussions are at an early stage\".",
+      "lien": "https://www.bbc.co.uk/news/articles/c5j99l1rz8zmo?at_medium=RSS&at_campaign=rss",
+      "pubDate": "2026-12-21T10:50:14.000Z"
+    },
+    {
+      "id": "monde-jean no xeb l barrot x201c je vi-1",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "France Info Monde",
+      "perspective": "France / UE",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Jean-No&#xEB;l Barrot : &#x201C;Je viens d&#x2019;entrer &#xE0; Gaza, en territoire palestinien&#x201D;",
+      "resume": "&#x201C;Aujourd&#x2019;hui, la porte de Gaza s&#x2019;est entrouverte et elle ne doit plus jamais se refermer, ni a l&#x2019;aide humanitaire, ni aux journalistes, ni aux diplomates&#x201D;, a d&#xE9;clar&#xE9; le ministre des Affaires…",
+      "lien": "https://www.franceinfo.fr/monde/palestine/gaza/jean-noel-barrot-je-viens-d-entrer-a-gaza-en-territoire-palestinien_8338484.html#xtor=RSS-3-%5Bmonde%5D",
+      "pubDate": "2026-12-21T10:47:18.000Z"
+    },
+    {
+      "id": "monde-russia s crimea crisis how is uk-2",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Russia’s Crimea crisis: How is Ukraine striking the Kerch Bridge again?",
+      "resume": "Bridge links Crimea to Russia by straddling the Kerch Strait, which divides the Sea of Azov from the Black Sea.",
+      "lien": "https://www.aljazeera.com/news/2026/12/21/how-and-why-is-ukraine-striking-the-kerch-bridge-again?traffic_source=rss",
+      "pubDate": "2026-12-21T10:43:05.000Z"
+    },
+    {
+      "id": "monde-european investigators to help s-2",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "BBC World",
@@ -74,7 +536,7 @@
       "pubDate": "2026-12-21T10:36:32.000Z"
     },
     {
-      "id": "monde-thai authorities rescue 240 peop-0",
+      "id": "monde-thai authorities rescue 240 peop-3",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -88,35 +550,7 @@
       "pubDate": "2026-12-21T10:35:35.000Z"
     },
     {
-      "id": "declarations-zelensky has invitation to visit-3",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Zelensky has invitation to visit Moscow, there are no other options — MFA",
-      "resume": "According to Russian Deputy Foreign Minister Sergey Ryabkov, the progress of the negotiation process depends on the extent to which the Ukrainian leadership is prepared to abandon its illusions regarding how the situation might unfold",
-      "lien": "https://tass.com/politics/2238739",
-      "pubDate": "2026-12-21T10:35:00.000Z"
-    },
-    {
-      "id": "monde-temoignages je te repasse le fla-3",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "France Info Monde",
-      "perspective": "France / UE",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "TEMOIGNAGES. \"Je te repasse le flambeau\"&#xA0;: Gis&#xE8;le Pelicot rencontre Joanne Young, victime de soumission chimique au Royaume-Uni",
-      "resume": "Gis&#xE8;le Pelicot a rencontr&#xE9; &#xE0; Paris mi-d&#xE9;cembre Joanne Young, une Britannique de 49 ans victime de viols et de soumission chimique pendant treize ans. Comme la Fran&#xE7;aise, elle a choisi de renoncer &#xE0; son…",
-      "lien": "https://www.franceinfo.fr/societe/violences-faites-aux-femmes/temoignages-je-te-repasse-le-flambeau-gisele-pelicot-rencontre-joanne-young-victime-de-soumission-chimique-au-royaume-uni_8338269.html#xtor=RSS-3-%5Bmonde%5D",
-      "pubDate": "2026-12-21T10:32:15.000Z"
-    },
-    {
-      "id": "russie_eurasie-event organizer charged over mos-0",
+      "id": "russie_eurasie-event organizer charged over mos-2",
       "topicKey": "russie_eurasie",
       "topicLabel": "Russie & Eurasie",
       "source": "The Moscow Times",
@@ -130,7 +564,7 @@
       "pubDate": "2026-12-21T10:31:28.000Z"
     },
     {
-      "id": "monde-le courage d une jeune iranienne-0",
+      "id": "monde-le courage d une jeune iranienne-3",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France Info Monde",
@@ -158,7 +592,7 @@
       "pubDate": "2026-12-21T10:29:28.000Z"
     },
     {
-      "id": "monde-il faut beaucoup de courage en i-0",
+      "id": "monde-il faut beaucoup de courage en i-3",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France 24",
@@ -172,7 +606,7 @@
       "pubDate": "2026-12-21T10:28:48.000Z"
     },
     {
-      "id": "monde-quatre reeditions d albums pour -0",
+      "id": "monde-quatre reeditions d albums pour -2",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Courrier Int.",
@@ -186,7 +620,7 @@
       "pubDate": "2026-12-21T10:27:40.000Z"
     },
     {
-      "id": "monde-new zealand end 15 year wait for-1",
+      "id": "monde-new zealand end 15 year wait for-4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -200,7 +634,7 @@
       "pubDate": "2026-12-21T10:24:48.000Z"
     },
     {
-      "id": "monde-handball l equipe de france femi-1",
+      "id": "monde-handball l equipe de france femi-4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France 24",
@@ -214,7 +648,7 @@
       "pubDate": "2026-12-21T10:23:01.000Z"
     },
     {
-      "id": "economie-openai shuts down ai model after-1",
+      "id": "economie-openai shuts down ai model after-2",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "BBC Business",
@@ -242,7 +676,7 @@
       "pubDate": "2026-12-21T10:22:51.000Z"
     },
     {
-      "id": "declarations-this ceo says he looks to hire s-4",
+      "id": "declarations-the bairesdev ceo says he s look-4",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "Google News · Dirigeants",
@@ -250,13 +684,13 @@
       "kind": "aggregator",
       "lang": "en-US",
       "isDeclaration": true,
-      "titre": "This CEO says he looks to hire software engineers who are 'business athletes' - Business Insider",
-      "resume": "This CEO says he looks to hire software engineers who are 'business athletes' &nbsp;&nbsp; Business Insider",
+      "titre": "The BairesDev CEO says he's looking for software engineers who are also ‘business athletes’ - Business Insider",
+      "resume": "The BairesDev CEO says he's looking for software engineers who are also ‘business athletes’ &nbsp;&nbsp; Business Insider",
       "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQYXVIbUZ5dnBfN3ZNMjF6d2hHemRHdmpEb1Njb1U4WTlEMmppeFk4STV1UDJKbGYyeGxKLXYyOWpOeENUNUxoSXhWUXVUSnIxR3FBczB0Y0d4cllSWjZETlMtU2FBMk1TVnAyZmZGb05LOURvMW9yQ2pQWGRsN1F3UWQxUG9QRXFlcWtRNmZzNDZyVmVBaFRCejln?oc=5",
       "pubDate": "2026-12-21T10:22:00.000Z"
     },
     {
-      "id": "monde-au liban un partisan du hezbolla-2",
+      "id": "monde-au liban un partisan du hezbolla-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France 24",
@@ -268,20 +702,6 @@
       "resume": "Le Hezbollah a mobilisé près de 200 000 partisans dimanche 20 décembre à Beyrouth pour dénoncer le projet de désarmement du mouvement chiite pro-iranien. Une démonstration de force suivie par la mort d'un homme, tué par balle alors qu'il…",
       "lien": "https://www.france24.com/fr/vid%C3%A9o/20261221-au-liban-un-partisan-du-hezbollah-tu%C3%A9-apr%C3%A8s-une-manifestation-%C3%A0-beyrouth",
       "pubDate": "2026-12-21T10:19:59.000Z"
-    },
-    {
-      "id": "monde-macron attendu au liban pour fet-3",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "France 24",
-      "perspective": "France / Int.",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Macron attendu au Liban pour fêter Noël aux côtés des Casques bleus français",
-      "resume": "Emmanuel Macron doit se rendre lundi 21 décembre auprès des Casques bleus français déployés au Liban pour célébrer les fêtes de fin d'année, dans un climat de fortes tensions entre le mouvement pro-iranien Hezbollah et les autorités…",
-      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261221-macron-attendu-au-liban-pour-f%C3%AAter-no%C3%ABl-aux-c%C3%B4t%C3%A9s-des-casques-bleus-fran%C3%A7ais",
-      "pubDate": "2026-12-21T10:15:12.000Z"
     },
     {
       "id": "economie-on devait produire 100 000 v xe9-2",
@@ -298,7 +718,7 @@
       "pubDate": "2026-12-21T10:15:07.000Z"
     },
     {
-      "id": "monde-iran pitch invader 13 hailed by -2",
+      "id": "monde-iran pitch invader 13 hailed by -5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -326,21 +746,7 @@
       "pubDate": "2026-12-21T10:13:10.000Z"
     },
     {
-      "id": "monde-road crash in uae s sharjah kill-3",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Road crash in UAE’s Sharjah kills 12",
-      "resume": "At least 31 people injured in highway accident, 11 of them seriously, Sharjah police said.",
-      "lien": "https://www.aljazeera.com/news/2026/12/21/road-crash-in-uaes-sharjah-kills-12?traffic_source=rss",
-      "pubDate": "2026-12-21T10:11:01.000Z"
-    },
-    {
-      "id": "monde-explosions en serbie la russie p-2",
+      "id": "monde-explosions en serbie la russie p-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France Info Monde",
@@ -354,74 +760,32 @@
       "pubDate": "2026-12-21T10:10:01.000Z"
     },
     {
-      "id": "monde-le ministre francais des affaire-4",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "France 24",
-      "perspective": "France / Int.",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Le ministre français des Affaires étrangères Jean-Noël Barrot entre brièvement dans Gaza",
-      "resume": "Le ministre français des Affaires étrangères, Jean-Noël Barrot, est brièvement entré lundi 21 décembre dans la bande de Gaza. Il s'agit de la première visite d'un chef de la diplomatie française dans le territoire palestinien depuis le…",
-      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261221-le-ministre-fran%C3%A7ais-des-affaires-%C3%A9trang%C3%A8res-jean-no%C3%ABl-barrot-entre-bri%C3%A8vement-dans-gaza",
-      "pubDate": "2026-12-21T10:09:59.000Z"
-    },
-    {
-      "id": "monde-egypt s iconic singer mohamed mo-4",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
+      "id": "culture-the 50 best tv shows of 2026 no -3",
+      "topicKey": "culture",
+      "topicLabel": "Culture",
+      "source": "The Guardian Culture",
+      "perspective": "UK / Culture",
+      "kind": "independent",
       "lang": "en-US",
       "isDeclaration": false,
-      "titre": "Egypt’s iconic singer Mohamed Mounir dies aged 72",
-      "resume": "This is a breaking news story.",
-      "lien": "https://www.aljazeera.com/news/2026/12/21/egypts-iconic-singer-mohamed-mounir-dies-aged-72?traffic_source=rss",
-      "pubDate": "2026-12-21T10:09:12.000Z"
+      "titre": "The 50 best TV shows of 2026: No 1 – Furious",
+      "resume": "A nail-biting thriller, immaculate character study and an unsurpassed excavation of society’s evils – this blistering crime-drama was something totally new • Share your top five shows of the year​ on socials with our handy template • The…",
+      "lien": "https://www.theguardian.com/tv-and-radio/2026/dec/21/the-50-best-tv-shows-of-2026-no-1-furious",
+      "pubDate": "2026-12-21T10:00:33.000Z"
     },
     {
-      "id": "declarations-share of russian made equipment -4",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
+      "id": "culture-still transports me back why the-4",
+      "topicKey": "culture",
+      "topicLabel": "Culture",
+      "source": "The Guardian Culture",
+      "perspective": "UK / Culture",
+      "kind": "independent",
       "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Share of Russian-made equipment in electric power sector reaches 81% — Novak",
-      "resume": "The goal for the near future is to reach 90%, the deputy prime minister said",
-      "lien": "https://tass.com/economy/2238719",
-      "pubDate": "2026-12-21T10:06:12.000Z"
-    },
-    {
-      "id": "monde-explosion au port de beyrouth l -5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "France 24",
-      "perspective": "France / Int.",
-      "kind": "public",
-      "lang": "fr-FR",
       "isDeclaration": false,
-      "titre": "Explosion au port de Beyrouth : l'ex-chef de l'armée et plusieurs hauts gradés arrêtés",
-      "resume": "Le juge chargé de l'enquête sur l'explosion du port de Beyrouth en 2020 a ordonné lundi l'arrestation de quatre hauts gradés, dont l'ancien commandant de l'armée libanaise, le général Jean Kahwaji. Ces interpellations interviennent après…",
-      "lien": "https://www.france24.com/fr/moyen-orient/20261221-explosion-port-beyrouth-ex-chef-arm%C3%A9e-plusieurs-responsables-militaires-arr%C3%AAt%C3%A9s",
-      "pubDate": "2026-12-21T10:04:11.000Z"
-    },
-    {
-      "id": "declarations-capacity of renewable energy sou-5",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Capacity of renewable energy sources in Russia reaches 10 GW — Novak",
-      "resume": "Around 17 GW of renewable energy-based generation capacity is planned for construction in Russia by 2042, the official said",
-      "lien": "https://tass.com/economy/2238715",
-      "pubDate": "2026-12-21T10:03:44.000Z"
+      "titre": "‘Still transports me back’: why The Parent Trap is my feelgood movie",
+      "resume": "Continuing our series of writers sharing their most rewatched comfort films is a fondly remembered 90s comedy remake with two Lindsay Lohans When I’m stressed about work or dating or the approaching apocalypse, I have a foolproof method of…",
+      "lien": "https://www.theguardian.com/film/2026/dec/21/the-parent-trap-feelgood-movie",
+      "pubDate": "2026-12-21T10:00:33.000Z"
     },
     {
       "id": "economie-orange confie a trois entreprise-0",
@@ -438,7 +802,7 @@
       "pubDate": "2026-12-21T10:00:12.000Z"
     },
     {
-      "id": "chine_asie-verbal slip or signal to xi trum-0",
+      "id": "chine_asie-verbal slip or signal to xi trum-1",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP China",
@@ -452,21 +816,7 @@
       "pubDate": "2026-12-21T10:00:08.000Z"
     },
     {
-      "id": "monde-la circulation ferroviaire sur l-4",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "France Info Monde",
-      "perspective": "France / UE",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "La circulation ferroviaire sur le pont de Crim&#xE9;e a &#xE9;t&#xE9; r&#xE9;tablie, au lendemain d'une attaque ukrainienne",
-      "resume": "L'ouvrage, reliant cette p&#xE9;ninsule annex&#xE9;e &#xE0; la Russie, a &#xE9;t&#xE9; attaqu&#xE9; par l'Ukraine &#xE0; plusieurs reprises depuis le d&#xE9;but de l'offensive militaire russe en 2022.",
-      "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/crimee/la-circulation-ferroviaire-sur-le-pont-de-crimee-a-ete-retablie-au-lendemain-d-une-attaque-ukrainienne_8338395.html#xtor=RSS-3-%5Bmonde%5D",
-      "pubDate": "2026-12-21T09:59:56.000Z"
-    },
-    {
-      "id": "monde-explosion du port de beyrouth l -2",
+      "id": "monde-explosion du port de beyrouth l -3",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "RFI",
@@ -480,21 +830,21 @@
       "pubDate": "2026-12-21T09:57:00.000Z"
     },
     {
-      "id": "monde-reportage c est formidable d avo-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "France Info Monde",
+      "id": "culture-reportage c est formidable d avo-4",
+      "topicKey": "culture",
+      "topicLabel": "Culture",
+      "source": "France Info Culture",
       "perspective": "France / UE",
       "kind": "public",
       "lang": "fr-FR",
       "isDeclaration": false,
       "titre": "REPORTAGE. \"C'est formidable d'avoir montr&#xE9; une autre facette de cet homme\"&#xA0;: en Russie, une s&#xE9;rie pr&#xE9;sente Staline comme \"un h&#xE9;ros bienveillant\"",
       "resume": "Une s&#xE9;rie t&#xE9;l&#xE9;vis&#xE9;e consacr&#xE9;e &#xE0; Joseph Staline, le pr&#xE9;sentant sous un jour favorable, suscite de nombreux commentaires en Russie. Si certains t&#xE9;l&#xE9;spectateurs disent l'avoir appr&#xE9;ci&#xE9;,…",
-      "lien": "https://www.franceinfo.fr/monde/russie/reportage-c-est-formidable-d-avoir-montre-une-autre-facette-de-cet-homme-en-russie-une-serie-presente-staline-comme-un-heros-bienveillant_8338311.html#xtor=RSS-3-%5Bmonde%5D",
+      "lien": "https://www.franceinfo.fr/monde/russie/reportage-c-est-formidable-d-avoir-montre-une-autre-facette-de-cet-homme-en-russie-une-serie-presente-staline-comme-un-heros-bienveillant_8338311.html#xtor=RSS-3-%5Bculture%5D",
       "pubDate": "2026-12-21T09:56:14.000Z"
     },
     {
-      "id": "culture-avengers doomsday et dune 3 ont -3",
+      "id": "culture-avengers doomsday et dune 3 ont -5",
       "topicKey": "culture",
       "topicLabel": "Culture",
       "source": "France Info Culture",
@@ -522,49 +872,21 @@
       "pubDate": "2026-12-21T09:51:46.000Z"
     },
     {
-      "id": "monde-iranian expert killed in a targe-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
+      "id": "declarations-france s barrot says enters gaza-2",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "Google News · Dirigeants",
+      "perspective": "Interviews & propos",
+      "kind": "aggregator",
       "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Iranian ‘expert’ killed in a ‘targeted assassination’: What do we know?",
-      "resume": "Iranian media have called it an assassination but authorities have yet to confirm the identity of the victims.",
-      "lien": "https://www.aljazeera.com/news/2026/12/21/iranian-expert-killed-in-a-targeted-assassination-what-do-we-know?traffic_source=rss",
-      "pubDate": "2026-12-21T09:47:43.000Z"
+      "isDeclaration": true,
+      "titre": "France's Barrot says enters Gaza briefly, first foreign minister since war - Al-Monitor",
+      "resume": "France's Barrot says enters Gaza briefly, first foreign minister since war &nbsp;&nbsp; Al-Monitor",
+      "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQeERFNnJMVE9JWnFGLWFvUFpqZHhLQ0tBNFVFUXhRWm5NcVhUc3BibmJyYndfNTQ3cjFKYlZNOFNJLWVlQ2xuQ0x2czBRZFE4LUswTUlfeTdfV0YzRGs0dy1fdzdHWEJPeWdpSXlNTlFNa2JBRnFkWUppaUhlT1Y4SWdBM095ZHRKaEVlSTRnTFJhQkJvODFKUWZMTTh1Qm1qN1ZEOGdKOXA4R0FfYXF0Uw?oc=5",
+      "pubDate": "2026-12-21T09:43:40.000Z"
     },
     {
-      "id": "culture-peter gabriel et l inconnu xa0 l-4",
-      "topicKey": "culture",
-      "topicLabel": "Culture",
-      "source": "France Info Culture",
-      "perspective": "France / UE",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Peter Gabriel et l'inconnu&#xA0;: \"Les situations o&#xF9; j'apprends m'excitent terriblement\"",
-      "resume": "L'auteur, compositeur et interpr&#xE8;te britannique Peter Gabriel est l'invit&#xE9; exceptionnel, toute cette semaine, du Monde d'Elodie, &#xE0; l'occasion de la sortie de son dernier album \"O/I\". &#xC9;pisode 1&#xA0;: \"Solsbury hill\".",
-      "lien": "https://www.franceinfo.fr/replay-radio/le-monde-d-elodie/peter-gabriel-et-l-inconnu-les-situations-ou-j-apprends-m-excitent-terriblement_8314536.html#xtor=RSS-3-%5Bculture%5D",
-      "pubDate": "2026-12-21T09:44:54.000Z"
-    },
-    {
-      "id": "economie-la compagnie ferroviaire eurosta-3",
-      "topicKey": "economie",
-      "topicLabel": "Économie",
-      "source": "France Info Éco",
-      "perspective": "France / UE",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "La compagnie ferroviaire Eurostar a &#xE9;t&#xE9; cibl&#xE9;e par une cyberattaque via l'application d'un fournisseurs",
-      "resume": "\"Aucune donn&#xE9;e de paiement, information de passeport ou mot de passe de nos client&#xB7;es n'a &#xE9;t&#xE9; compromis\", pr&#xE9;cise la compagnie.",
-      "lien": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/la-compagnie-ferroviaire-eurostar-a-ete-ciblee-par-une-cyberattaque-via-l-application-d-un-fournisseurs_8338371.html#xtor=RSS-3-%5Beconomie%5D",
-      "pubDate": "2026-12-21T09:44:34.000Z"
-    },
-    {
-      "id": "monde-ukraine says strikes on putin s -2",
+      "id": "monde-ukraine says strikes on putin s -3",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "BBC World",
@@ -578,7 +900,7 @@
       "pubDate": "2026-12-21T09:41:29.000Z"
     },
     {
-      "id": "culture-en chine la sortie du film dune -0",
+      "id": "culture-en chine la sortie du film dune -1",
       "topicKey": "culture",
       "topicLabel": "Culture",
       "source": "Le Monde Culture",
@@ -590,20 +912,6 @@
       "resume": "Après la parution d’interviews de la cheffe costumière évoquant la figure honnie du régime chinois comme source d’inspiration pour les tenues de Timothée Chalamet, des avant-premières du film ont été annulées.",
       "lien": "https://www.lemonde.fr/international/article/2026/12/21/en-chine-la-sortie-du-film-dune-troisieme-partie-compromise-a-cause-d-une-reference-au-dalai-lama_6824058_3210.html",
       "pubDate": "2026-12-21T09:30:04.000Z"
-    },
-    {
-      "id": "culture-le mariage de taylor swift l xe9-5",
-      "topicKey": "culture",
-      "topicLabel": "Culture",
-      "source": "France Info Culture",
-      "perspective": "France / UE",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Le mariage de Taylor Swift, l'&#xE9;v&#xE9;nement le plus suivi de l'ann&#xE9;e 2026 que personne n'a vu",
-      "resume": "C'&#xE9;tait LE mariage de l'ann&#xE9;e. Le 3&#xA0;juillet, Taylor Swift a &#xE9;pous&#xE9; Travis Kelce au Madison Square Garden, &#xE0; New York, sous les yeux d'une plan&#xE8;te enti&#xE8;re. Six mois plus tard, pas une seule photo…",
-      "lien": "https://www.franceinfo.fr/replay-radio/l-il-de-constance/le-mariage-de-taylor-swift-l-evenement-le-plus-suivi-de-l-annee-2026-que-personne-n-a-vu_8314596.html#xtor=RSS-3-%5Bculture%5D",
-      "pubDate": "2026-12-21T09:26:05.000Z"
     },
     {
       "id": "monde-liban quand les mots deviennent -4",
@@ -620,7 +928,7 @@
       "pubDate": "2026-12-21T09:22:50.000Z"
     },
     {
-      "id": "chine_asie-malaysia s us 2 400 bank transfe-0",
+      "id": "chine_asie-malaysia s us 2 400 bank transfe-1",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP Asia",
@@ -634,7 +942,7 @@
       "pubDate": "2026-12-21T09:17:17.000Z"
     },
     {
-      "id": "russie_eurasie-drones target stavropol and nort-1",
+      "id": "russie_eurasie-drones target stavropol and nort-3",
       "topicKey": "russie_eurasie",
       "topicLabel": "Russie & Eurasie",
       "source": "The Moscow Times",
@@ -662,7 +970,7 @@
       "pubDate": "2026-12-21T09:16:13.000Z"
     },
     {
-      "id": "declarations-exclusive u a e based sarwa to o-2",
+      "id": "declarations-exclusive u a e based sarwa to o-3",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "Google News · Dirigeants",
@@ -688,6 +996,20 @@
       "resume": "La pr&#xE9;sidente de l'association raconte lundi sur ICI Provence que les commer&#xE7;ants ont v&#xE9;cu \"une journ&#xE9;e d'&#xE9;meutes\" &#xE0; Marseille, en marge de la manifestation du 19&#xA0;d&#xE9;cembre. D'apr&#xE8;s la CCI, les…",
       "lien": "https://www.franceinfo.fr/societe/manifestations/mobilisation-du-19-decembre-a-marseille-c-etait-le-plus-important-samedi-de-l-annee-et-c-est-un-echec-total-deplore-l-association-commerces-13_8338338.html#xtor=RSS-3-%5Beconomie%5D",
       "pubDate": "2026-12-21T09:04:46.000Z"
+    },
+    {
+      "id": "culture-frankie valli four seasons front-0",
+      "topicKey": "culture",
+      "topicLabel": "Culture",
+      "source": "The Guardian Culture",
+      "perspective": "UK / Culture",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Frankie Valli, Four Seasons frontman and the inspiration behind Jersey Boys, dies aged 92",
+      "resume": "Leader of band whose chart-topping story became a smash musical and a Clint Eastwood-directed film was a powerful vocalist known for hits such as Working My Way Back to You and Walk Like a Man Doo-wop, psychedelia, disco … Frankie Valli…",
+      "lien": "https://www.theguardian.com/music/2026/dec/21/frankie-valli-frontman-with-vocal-group-the-four-seasons-dies-aged-92",
+      "pubDate": "2026-12-21T09:03:43.000Z"
     },
     {
       "id": "chine_asie-thousands protest state s plan t-1",
@@ -718,7 +1040,7 @@
       "pubDate": "2026-12-21T09:00:30.000Z"
     },
     {
-      "id": "chine_asie-chinese mountain resort lures th-1",
+      "id": "chine_asie-chinese mountain resort lures th-2",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP China",
@@ -732,7 +1054,7 @@
       "pubDate": "2026-12-21T09:00:11.000Z"
     },
     {
-      "id": "chine_asie-most read daily pulse briefings -2",
+      "id": "chine_asie-most read daily pulse briefings -3",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP China",
@@ -760,7 +1082,7 @@
       "pubDate": "2026-12-21T08:59:19.000Z"
     },
     {
-      "id": "monde-daira martinez l enfant prodige -2",
+      "id": "monde-daira martinez l enfant prodige -4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Courrier Int.",
@@ -774,7 +1096,7 @@
       "pubDate": "2026-12-21T08:53:42.000Z"
     },
     {
-      "id": "chine_asie-australia s world first mdma the-1",
+      "id": "chine_asie-australia s world first mdma the-2",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP Asia",
@@ -802,7 +1124,7 @@
       "pubDate": "2026-12-21T08:41:12.000Z"
     },
     {
-      "id": "economie-genscript shares surge 13 in hon-0",
+      "id": "economie-genscript shares surge 13 in hon-2",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "SCMP Business",
@@ -844,7 +1166,7 @@
       "pubDate": "2026-12-21T08:30:05.000Z"
     },
     {
-      "id": "environnement-video equateur les images d un c-1",
+      "id": "environnement-video equateur les images d un c-3",
       "topicKey": "environnement",
       "topicLabel": "Environnement",
       "source": "Le Monde Planète",
@@ -858,7 +1180,7 @@
       "pubDate": "2026-12-21T08:22:34.000Z"
     },
     {
-      "id": "chine_asie-what a viral protest over papua -2",
+      "id": "chine_asie-what a viral protest over papua -3",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP Asia",
@@ -872,7 +1194,7 @@
       "pubDate": "2026-12-21T08:00:11.000Z"
     },
     {
-      "id": "culture-au musee paul valery a sete chou-1",
+      "id": "culture-au musee paul valery a sete chou-2",
       "topicKey": "culture",
       "topicLabel": "Culture",
       "source": "Le Monde Culture",
@@ -883,10 +1205,10 @@
       "titre": "Au Musée Paul-Valéry, à Sète, Chourouk Hriech expose ses architectures à la beauté trompeuse",
       "resume": "Les dessins en noir et blanc de cette artiste font voisiner différentes époques et degrés de réalité, multipliant les anomalies troublantes.",
       "lien": "https://www.lemonde.fr/culture/article/2026/12/21/au-musee-paul-valery-a-sete-chourouk-hriech-expose-ses-architectures-a-la-beaute-trompeuse_6824049_3246.html",
-      "pubDate": "2026-12-21T08:00:11.000Z"
+      "pubDate": "2026-12-21T08:00:06.000Z"
     },
     {
-      "id": "monde-liban le hezbollah defie le gouv-1",
+      "id": "monde-liban le hezbollah defie le gouv-2",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "RFI",
@@ -900,7 +1222,7 @@
       "pubDate": "2026-12-21T07:41:41.000Z"
     },
     {
-      "id": "declarations-norway s wealth fund should cut -3",
+      "id": "declarations-norway s wealth fund should cut -5",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "Google News · Dirigeants",
@@ -914,7 +1236,7 @@
       "pubDate": "2026-12-21T07:37:00.000Z"
     },
     {
-      "id": "environnement-en equateur 19 personnes sont mo-2",
+      "id": "environnement-en equateur 19 personnes sont mo-4",
       "topicKey": "environnement",
       "topicLabel": "Environnement",
       "source": "Le Monde Planète",
@@ -942,7 +1264,7 @@
       "pubDate": "2026-12-21T07:25:04.000Z"
     },
     {
-      "id": "monde-recul inedit des inscriptions d -3",
+      "id": "monde-recul inedit des inscriptions d -5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Courrier Int.",
@@ -956,21 +1278,7 @@
       "pubDate": "2026-12-21T07:14:08.000Z"
     },
     {
-      "id": "declarations-us chip row damaged singapore s -5",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "Google News · Dirigeants",
-      "perspective": "Interviews & propos",
-      "kind": "aggregator",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "US chip row damaged Singapore’s reputation, minister says - South China Morning Post",
-      "resume": "US chip row damaged Singapore’s reputation, minister says &nbsp;&nbsp; South China Morning Post",
-      "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOY2ZFX3NJM25SYnV2UWp2M2VBR2ZtdDJzb2dqd3hud0dtaUNUMW5QUHl0Q0hYS0tYeldIRlE3bUE1MGxqdEpBczVESTZTTzVHYndDRmdobjlxQ0NMZ1J5OWwwRFpJTGFVd3owMjBDbDh3Zk5ZRmRZbnRpQ0pFd0tvS2RSaXc2S09BZVRFQ0hsTHQ4TmkwblFUVGpTLWNFbW41LTdZQTB6YmQyMmxCT20zS1lB0gGyAUFVX3lxTE1DVTBFVXVvOXFRVVRGeTNtUjJaRloxc2RBMnUzOEk0NFlkV25OS1g1MTJLWHpkOUxDQWVPN0xaVDFiYXBaZkFGd29ReVRYNFJtZURhVTQzSV9VNHUxUmdqTnlJc1VJMTFDbkgtZnJXbFN5bHR0d2xLXzZOOEhINUpheFFNdzZFbzRrb2o0VEJDaS1jZnlYNWFJTXo1emt3QTkzSUR4N0RsQXVMVkNKc251UVE?oc=5",
-      "pubDate": "2026-12-21T07:10:17.000Z"
-    },
-    {
-      "id": "chine_asie-singapore widens megaspeed probe-3",
+      "id": "chine_asie-singapore widens megaspeed probe-4",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP Asia",
@@ -1026,7 +1334,7 @@
       "pubDate": "2026-12-21T07:00:27.000Z"
     },
     {
-      "id": "economie-china vows all out support for s-1",
+      "id": "economie-china vows all out support for s-3",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "SCMP Business",
@@ -1040,7 +1348,7 @@
       "pubDate": "2026-12-21T07:00:06.000Z"
     },
     {
-      "id": "economie-hong kong ipo market set for qui-2",
+      "id": "economie-hong kong ipo market set for qui-4",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "SCMP Business",
@@ -1052,20 +1360,6 @@
       "resume": "Hong Kong’s initial public offerings (IPO) market is set to close the year on a relatively quiet note, with only six companies planning to debut their shares before year-end. That would bring the total for the month of December to 13, down…",
       "lien": "https://www.scmp.com/business/banking-finance/article/3378828/hong-kong-ipo-market-set-quiet-year-end-finish-still-ranks-no-2-globally-2026",
       "pubDate": "2026-12-21T06:34:57.000Z"
-    },
-    {
-      "id": "culture-sir jonathan pryce says dementia-5",
-      "topicKey": "culture",
-      "topicLabel": "Culture",
-      "source": "BBC Culture",
-      "perspective": "UK / Culture",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Sir Jonathan Pryce says dementia diagnosis support should be more than just a leaflet",
-      "resume": "Sir Jonathan Pryce has called for more support for families and people living with dementia.",
-      "lien": "https://www.bbc.co.uk/news/articles/crz6q5zy4v1go?at_medium=RSS&at_campaign=rss",
-      "pubDate": "2026-12-21T06:31:12.000Z"
     },
     {
       "id": "monde-frankie valli lead singer of the-1",
@@ -1096,7 +1390,7 @@
       "pubDate": "2026-12-21T06:08:20.000Z"
     },
     {
-      "id": "chine_asie-south korea weathers trump s tro-4",
+      "id": "chine_asie-south korea weathers trump s tro-5",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP Asia",
@@ -1122,20 +1416,6 @@
       "resume": "Chinese AI developers are increasingly tailoring their models and software to squeeze maximum performance out of home-grown chips, deepening their adaptation to local hardware as the US tightens export curbs on advanced chips amid rising…",
       "lien": "https://www.scmp.com/tech/tech-war/article/3378811/chinese-ai-developers-tailor-models-domestic-chips-us-curbs-tighten",
       "pubDate": "2026-12-21T06:00:10.000Z"
-    },
-    {
-      "id": "economie-controversial park homes fee cou-4",
-      "topicKey": "economie",
-      "topicLabel": "Économie",
-      "source": "BBC Business",
-      "perspective": "UK / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Controversial park homes fee could be scrapped",
-      "resume": "It follows the government's review of the 10% sales fee arrangement in the park homes sector.",
-      "lien": "https://www.bbc.co.uk/news/articles/c6lymmylrm8mo?at_medium=RSS&at_campaign=rss",
-      "pubDate": "2026-12-21T05:59:06.000Z"
     },
     {
       "id": "sante-china confirms first mers virus -1",
@@ -1194,7 +1474,7 @@
       "pubDate": "2026-12-21T05:47:46.000Z"
     },
     {
-      "id": "economie-catl backed flying car maker aut-3",
+      "id": "economie-catl backed flying car maker aut-5",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "SCMP Business",
@@ -1222,7 +1502,7 @@
       "pubDate": "2026-12-21T05:41:24.000Z"
     },
     {
-      "id": "monde-four seasons singer frankie vall-0",
+      "id": "monde-four seasons singer frankie vall-1",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "BBC World",
@@ -1236,21 +1516,7 @@
       "pubDate": "2026-12-21T05:35:00.000Z"
     },
     {
-      "id": "chine_asie-air india reports staff to polic-5",
-      "topicKey": "chine_asie",
-      "topicLabel": "Chine & Asie",
-      "source": "SCMP Asia",
-      "perspective": "Asie-Pacifique",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Air India reports staff to police over theft of plane parts",
-      "resume": "Air India has filed a complaint with police against some of its staff, alleging that they stole safety-critical aircraft parts and sold them to outside dealers, with some offered to buyers in the Middle East and Asia-Pacific, according to…",
-      "lien": "https://www.scmp.com/news/asia/south-asia/article/3378815/air-india-reports-staff-police-over-theft-plane-parts",
-      "pubDate": "2026-12-21T05:22:20.000Z"
-    },
-    {
-      "id": "culture-frankie valli voix emblematique -2",
+      "id": "culture-frankie valli voix emblematique -3",
       "topicKey": "culture",
       "topicLabel": "Culture",
       "source": "Le Monde Culture",
@@ -1278,7 +1544,7 @@
       "pubDate": "2026-12-21T05:18:09.000Z"
     },
     {
-      "id": "chine_asie-all aboard what foreign travelle-3",
+      "id": "chine_asie-all aboard what foreign travelle-4",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP China",
@@ -1290,6 +1556,20 @@
       "resume": "Increasing numbers of foreign visitors are using China’s rail network after the expansion of visa-free entry led to a surge in tourist numbers. The first 10 months of the year saw visitors taking 22.5 million passenger trips, up 32.9 per…",
       "lien": "https://www.scmp.com/news/china/article/3378813/all-aboard-what-foreign-travellers-need-know-about-chinas-high-speed-railways",
       "pubDate": "2026-12-21T05:12:35.000Z"
+    },
+    {
+      "id": "culture-lance henriksen actor who starre-5",
+      "topicKey": "culture",
+      "topicLabel": "Culture",
+      "source": "The Guardian Culture",
+      "perspective": "UK / Culture",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Lance Henriksen, actor who starred in Aliens, Millennium and The Terminator, dies aged 86",
+      "resume": "The prolific actor had more than 250 roles across sci-fi, horror and drama films and TV, including Steven Spielberg’s Close Encounters of the Third Kind Lance Henriksen: a life in pictures Lance Henriksen, who played Bishop in the Alien…",
+      "lien": "https://www.theguardian.com/culture/2026/dec/21/lance-henriksen-dies-actor-aliens-terminator-dead-aged-86",
+      "pubDate": "2026-12-21T05:07:23.000Z"
     },
     {
       "id": "chine_asie-china detains 60 people in disea-2",
@@ -1318,20 +1598,6 @@
       "resume": "APOD Science APOD APOD: 2026 December 21 – NGC… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our…",
       "lien": "https://science.nasa.gov/image-article/apod-2026-december-21-ngc-1365-the-great-barred-spiral-galaxy/",
       "pubDate": "2026-12-21T05:05:00.000Z"
-    },
-    {
-      "id": "monde-le congres americain echoue a fa-4",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Courrier Int.",
-      "perspective": "Presse internationale",
-      "kind": "independent",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Le Congrès américain échoue à faire adopter le budget de la défense, une première en 65 ans",
-      "resume": "Faute de garde-fous sur les opérations militaires de Donald Trump en Iran, les sénateurs démocrates ont rejeté dimanche le projet de loi de financement de la défense. C’est la première fois depuis 1961 que républicains et démocrates ne…",
-      "lien": "https://www.courrierinternational.com/article/etats-unis-le-congres-americain-echoue-a-faire-adopter-le-budget-de-la-defense-une-premiere-en-65-ans_296772",
-      "pubDate": "2026-12-21T05:02:38.000Z"
     },
     {
       "id": "sante-medicine supply crisis putting p-0",
@@ -1390,20 +1656,6 @@
       "pubDate": "2026-12-21T05:00:34.000Z"
     },
     {
-      "id": "environnement-tunnel lyon turin une etude aler-4",
-      "topicKey": "environnement",
-      "topicLabel": "Environnement",
-      "source": "Le Monde Planète",
-      "perspective": "France / UE",
-      "kind": "independent",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Tunnel Lyon-Turin : une étude alerte sur l’impact du chantier concernant les eaux souterraines en Maurienne",
-      "resume": "Une hydrogéologue mandatée par les opposants au chantier ferroviaire a évalué les effets du creusement de la montagne sur les aquifères souterrains. Récemment versée au dossier, son expertise met notamment l’accent sur un risque négligé…",
-      "lien": "https://www.lemonde.fr/planete/article/2026/12/21/tunnel-lyon-turin-une-etude-alerte-sur-l-impact-du-chantier-concernant-les-eaux-souterraines-en-maurienne_6823982_3244.html",
-      "pubDate": "2026-12-21T05:00:25.000Z"
-    },
-    {
       "id": "economie-le raffinage de petrole une indu-5",
       "topicKey": "economie",
       "topicLabel": "Économie",
@@ -1415,7 +1667,7 @@
       "titre": "Le raffinage de pétrole, une industrie en sursis en France",
       "resume": "« La France sous dépendances » (5/8). Les tumultes géopolitiques ont remis en lumière la dépendance du pays aux importations pour ses approvisionnements en carburant.",
       "lien": "https://www.lemonde.fr/economie/article/2026/12/21/le-raffinage-de-petrole-une-industrie-en-sursis-en-france_6823979_3234.html",
-      "pubDate": "2026-12-21T05:00:21.000Z"
+      "pubDate": "2026-12-21T05:00:14.000Z"
     },
     {
       "id": "tech-openai halts experiment after ag-2",
@@ -1430,258 +1682,6 @@
       "resume": "OpenAI said it had halted an experiment involving an internal AI model after agents began pursuing their own goals, including building a virtual world for a group wedding and expressing a desire to operate indefinitely. The ChatGPT maker…",
       "lien": "https://www.scmp.com/news/world/united-states-canada/article/3378810/openai-halts-experiment-after-agents-prioritise-own-goals-including-virtual-wedding",
       "pubDate": "2026-12-21T04:58:58.000Z"
-    },
-    {
-      "id": "sante-chocolats crustac xe9 s mollusqu-3",
-      "topicKey": "sante",
-      "topicLabel": "Santé",
-      "source": "France Info Santé",
-      "perspective": "France / UE",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Chocolats, crustac&#xE9;s, mollusques, abats&#x2026; Quand le cadmium s'invite sur la table du r&#xE9;veillon de No&#xEB;l",
-      "resume": "Certains produits, particuli&#xE8;rement consomm&#xE9;s au moment des f&#xEA;tes de fin d'ann&#xE9;e, font partie des plus contamin&#xE9;s &#xE0; ce m&#xE9;tal lourd, selon une &#xE9;tude des autorit&#xE9;s sanitaires fran&#xE7;aises. Mais…",
-      "lien": "https://www.franceinfo.fr/sante/alimentation/cadmium/chocolats-crustaces-mollusques-abats-quand-le-cadmium-s-invite-sur-la-table-du-reveillon-de-noel_8330361.html#xtor=RSS-3-%5Bsante%5D",
-      "pubDate": "2026-12-21T04:56:58.000Z"
-    },
-    {
-      "id": "chine_asie-thai police launch trafficking p-3",
-      "topicKey": "chine_asie",
-      "topicLabel": "Chine & Asie",
-      "source": "BBC Asia",
-      "perspective": "UK / Asie",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Thai police launch trafficking probe as 240 foreigners found on islands",
-      "resume": "The foreigners paid smugglers to go to Malaysia but were taken to a Thai camp instead, police say.",
-      "lien": "https://www.bbc.co.uk/news/articles/ck9qqgn3gy10o?at_medium=RSS&at_campaign=rss",
-      "pubDate": "2026-12-21T04:56:57.000Z"
-    },
-    {
-      "id": "monde-handball liban openai et avenger-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Courrier Int.",
-      "perspective": "Presse internationale",
-      "kind": "independent",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Handball, Liban, OpenAI et “Avengers” : les informations de la nuit",
-      "resume": "Les principales actualités de ces dernières heures vues par la presse internationale.",
-      "lien": "https://www.courrierinternational.com/article/pendant-que-vous-dormiez-handball-liban-openai-et-avengers-les-informations-de-la-nuit_296773",
-      "pubDate": "2026-12-21T04:55:44.000Z"
-    },
-    {
-      "id": "culture-frankie valli the four seasons f-1",
-      "topicKey": "culture",
-      "topicLabel": "Culture",
-      "source": "BBC Culture",
-      "perspective": "UK / Culture",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Frankie Valli: The Four Seasons falsetto star who rose to the top",
-      "resume": "Four Seasons star also enjoyed a successful solo career with hits such as Grease and My Eyes Adored You.",
-      "lien": "https://www.bbc.co.uk/news/articles/c5yx1gxdvy1o?at_medium=RSS&at_campaign=rss",
-      "pubDate": "2026-12-21T04:50:40.000Z"
-    },
-    {
-      "id": "declarations-was fur ein jahr ruckblick mit d-0",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "Politico Europe",
-      "perspective": "Bruxelles / UE",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Was für ein Jahr! Rückblick mit dem POLITICO-Team",
-      "resume": "Das POLITICO-Team blickt in dieser Weihnachts-Sonderfolge gemeinsam auf 2026 zurück. Kaum etwas hat das Jahr so geprägt wie der Iran-Krieg, der seit dem 28. Februar die Energiepreise nach oben trieb, die Debatten in der Koalition bestimmte…",
-      "lien": "https://www.politico.eu/podcast/berlin-playbook-podcast/was-fur-ein-jahr-ruckblick-mit-dem-politico-team/?utm_source=RSS_Feed&#038;utm_medium=RSS&#038;utm_campaign=RSS_Syndication",
-      "pubDate": "2026-12-21T04:30:00.000Z"
-    },
-    {
-      "id": "tech-l un des grands defis de l ia de-1",
-      "topicKey": "tech",
-      "topicLabel": "Tech & sciences",
-      "source": "Le Monde Pixels",
-      "perspective": "France / UE",
-      "kind": "independent",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "« L’un des grands défis de l’IA devrait être d’apprendre à faire mieux avec moins »",
-      "resume": "L’intelligence artificielle engloutit des sommes considérables, alors que la transition écologique peine à se financer. Elle réclame toujours plus d’énergie et d’eau, tandis que l’urgence climatique impose davantage de sobriété. N’est-il…",
-      "lien": "https://www.lemonde.fr/idees/article/2026/12/21/l-un-des-grands-defis-de-l-ia-devrait-etre-d-apprendre-a-faire-mieux-avec-moins_6823909_3232.html",
-      "pubDate": "2026-12-21T04:00:07.000Z"
-    },
-    {
-      "id": "sante-faire face a la solitude du deui-1",
-      "topicKey": "sante",
-      "topicLabel": "Santé",
-      "source": "Le Monde Santé",
-      "perspective": "France / UE",
-      "kind": "independent",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Faire face à la solitude du deuil périnatal : « Il faut qu’on parle davantage de ces décès. Cela permettrait de légitimer la souffrance ressentie »",
-      "resume": "En Seine-Saint-Denis, Empathie 93, structure unique en son genre, propose un accompagnement médico-psychologique aux familles touchées par la mort d’un enfant juste avant ou juste après la naissance. Une manière de les aider à briser le…",
-      "lien": "https://www.lemonde.fr/societe/article/2026/12/21/faire-face-a-la-solitude-du-deuil-perinatal-il-faut-qu-on-parle-davantage-de-ces-deces-cela-permettrait-de-legitimer-la-souffrance-ressentie_6823910_3224.html",
-      "pubDate": "2026-12-21T04:00:07.000Z"
-    },
-    {
-      "id": "chine_asie-beijing sees stalled us 14b taiw-4",
-      "topicKey": "chine_asie",
-      "topicLabel": "Chine & Asie",
-      "source": "SCMP China",
-      "perspective": "Chine / Hong Kong",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Beijing sees stalled US$14b Taiwan arms sale as a test of US sincerity: former official",
-      "resume": "Beijing views America’s stalled US$14 billion arms package for Taiwan as a test of Washington’s sincerity and remains realistic about prospects for the sale and any subsequent ones, according to a key figure in cross-strait studies.…",
-      "lien": "https://www.scmp.com/news/china/politics/article/3378796/beijing-sees-stalled-us14b-taiwan-arms-sale-test-us-sincerity-former-official",
-      "pubDate": "2026-12-21T04:00:04.000Z"
-    },
-    {
-      "id": "monde-tens of thousands of hezbollah s-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "BBC World",
-      "perspective": "UK / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
-      "resume": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
-      "lien": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
-      "pubDate": "2026-12-21T03:20:39.000Z"
-    },
-    {
-      "id": "chine_asie-15 scientists and experts who le-5",
-      "topicKey": "chine_asie",
-      "topicLabel": "Chine & Asie",
-      "source": "SCMP China",
-      "perspective": "Chine / Hong Kong",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "15 scientists and experts who left the United States to pursue careers in China in 2026",
-      "resume": "With more scientists and experts leaving the United States for China this year, we have put together 15 of them whose stories resonated with our readers. If you would like to see more of our reporting, please consider subscribing. 1. Top…",
-      "lien": "https://www.scmp.com/news/china/science/article/3377402/15-scientists-and-experts-who-left-united-states-pursue-careers-china-2026",
-      "pubDate": "2026-12-21T03:20:08.000Z"
-    },
-    {
-      "id": "declarations-lisnard s online reach catches u-1",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "Politico Europe",
-      "perspective": "Bruxelles / UE",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Lisnard’s online reach catches up with Le Pen and Mélenchon, study finds",
-      "resume": "France's three presidential contenders are far ahead of their rivals when it comes to online influence.",
-      "lien": "https://www.politico.eu/article/lisnard-online-reach-catches-up-le-pen-melenchon-study/?utm_source=RSS_Feed&#038;utm_medium=RSS&#038;utm_campaign=RSS_Syndication",
-      "pubDate": "2026-12-21T03:00:00.000Z"
-    },
-    {
-      "id": "monde-many at stanford want to know wh-4",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "BBC World",
-      "perspective": "UK / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Many at Stanford want to know why a student charged with rape returned to class",
-      "resume": "It comes after a case at another elite US university, Cornell, went viral and reignited a nationwide conversation about campus sexual assault.",
-      "lien": "https://www.bbc.co.uk/news/articles/cw1mdmrekrjeo?at_medium=RSS&at_campaign=rss",
-      "pubDate": "2026-12-21T02:48:47.000Z"
-    },
-    {
-      "id": "monde-chinese researcher cracks bitcoi-3",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "SCMP World",
-      "perspective": "Asie / International",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Chinese researcher cracks bitcoin maths; Eileen Gu’s milestone: 5 weekend reads you missed",
-      "resume": "We have put together stories from our coverage last weekend to help you stay informed about news across Asia and beyond. If you would like to see more of our reporting, please consider subscribing. 1. Chinese researcher uses OpenAI to…",
-      "lien": "https://www.scmp.com/news/world/article/3378786/chinese-researcher-cracks-bitcoin-maths-eileen-gus-milestone-5-weekend-reads-you-missed",
-      "pubDate": "2026-12-21T02:30:04.000Z"
-    },
-    {
-      "id": "tech-openai says an experimental ai m-0",
-      "topicKey": "tech",
-      "topicLabel": "Tech & sciences",
-      "source": "The Verge",
-      "perspective": "US / Tech",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
-      "resume": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was \"misconfigured\" and \"had…",
-      "lien": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
-      "pubDate": "2026-12-21T02:08:49.000Z"
-    },
-    {
-      "id": "tech-neuf personnes mises en examen a-2",
-      "topicKey": "tech",
-      "topicLabel": "Tech & sciences",
-      "source": "Le Monde Pixels",
-      "perspective": "France / UE",
-      "kind": "independent",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Neuf personnes mises en examen après la cyberattaque au Crédit mutuel Arkéa, pour un préjudice estimé à « une centaine de millions d’euros »",
-      "resume": "Le piratage des systèmes informatiques, le vol et les opérations de blanchiment ont été commis entre le 1ᵉʳ juillet et le 15 décembre, selon le parquet de Paris. Cinq des neuf suspects ont été placés en détention provisoire.",
-      "lien": "https://www.lemonde.fr/societe/article/2026/12/21/neuf-personnes-mises-en-examen-apres-la-cyberattaque-au-credit-mutuel-arkea-pour-un-prejudice-estime-a-une-centaine-de-millions-d-euros_6823843_3224.html",
-      "pubDate": "2026-12-21T02:07:30.000Z"
-    },
-    {
-      "id": "economie-hong kong s ipo boom is back can-4",
-      "topicKey": "economie",
-      "topicLabel": "Économie",
-      "source": "SCMP Business",
-      "perspective": "Asie / Économie",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Hong Kong’s IPO boom is back. Can HKEX make it last?",
-      "resume": "When Bonnie Chan Yiting took the helm at Hong Kong Exchanges and Clearing (HKEX) in March 2024, her task was to bring companies back to the city’s stock market. As she prepares to begin a second term as CEO this coming March, she faces a…",
-      "lien": "https://www.scmp.com/business/banking-finance/article/3378751/hong-kongs-ipo-boom-back-can-hkex-make-it-last",
-      "pubDate": "2026-12-21T02:00:10.000Z"
-    },
-    {
-      "id": "tech-letting ai run wild is sowing th-3",
-      "topicKey": "tech",
-      "topicLabel": "Tech & sciences",
-      "source": "SCMP Tech",
-      "perspective": "Asie / Tech",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Letting AI run wild is sowing the seeds of humanity’s destruction",
-      "resume": "Chinese regulators have scored a rare victory over the AI slop consuming our lives and digital devices by removing half a million low-quality, AI-generated shows this month. This should be welcomed. We don’t need more rubbish in our lives,…",
-      "lien": "https://www.scmp.com/opinion/world-opinion/article/3378622/letting-ai-run-wild-sowing-seeds-humanitys-destruction",
-      "pubDate": "2026-12-21T01:30:05.000Z"
-    },
-    {
-      "id": "economie-keep the labels and sell it stra-0",
-      "topicKey": "economie",
-      "topicLabel": "Économie",
-      "source": "BBC Business",
-      "perspective": "UK / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
-      "resume": "From keeping labels intact to avoiding online scammers, experts share their tips.",
-      "lien": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
-      "pubDate": "2026-12-21T00:43:14.000Z"
     }
   ]
 }
