@@ -1,10 +1,220 @@
 {
-  "generatedAt": "2026-12-22T02:45:44.287Z",
+  "generatedAt": "2026-12-22T03:43:02.615Z",
   "count": 120,
-  "sourcesCount": 28,
+  "sourcesCount": 30,
   "items": [
     {
-      "id": "monde-eisenkot leaves for first meetin-0",
+      "id": "culture-les series de la semaine phony m-0",
+      "topicKey": "culture",
+      "topicLabel": "Culture",
+      "source": "Le Monde Culture",
+      "perspective": "France / UE",
+      "kind": "independent",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Les séries de la semaine : « Phony », « Masters of Sex » et « Chronique arctique »",
+      "resume": "Chaque mardi, La Matinale du Monde propose une sélection de séries à (re)découvrir sur petit écran. Aujourd’hui, notamment, retour aux sources de la sexologie moderne.",
+      "lien": "https://www.lemonde.fr/culture/article/2026/12/22/les-series-de-la-semaine-phony-masters-of-sex-et-chronique-arctique_6824272_3246.html",
+      "pubDate": "2026-12-22T03:30:10.000Z"
+    },
+    {
+      "id": "monde-anthropic updates claude constit-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Anthropic updates Claude ‘constitution’ to curb AI misuse",
+      "resume": "Revised document sets out rules for Claude when working with other AI systems.",
+      "lien": "https://www.aljazeera.com/economy/2026/12/22/anthropic-updates-claude-constitution-to-curb-ai-misuse?traffic_source=rss",
+      "pubDate": "2026-12-22T03:24:09.000Z"
+    },
+    {
+      "id": "tech-tracing chinese civilisation ai -0",
+      "topicKey": "tech",
+      "topicLabel": "Tech & sciences",
+      "source": "SCMP Tech",
+      "perspective": "Asie / Tech",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Tracing Chinese civilisation, AI’s toll on entry-level jobs: 7 SCMP deep dives from 2026",
+      "resume": "Catch up on SCMP’s in-depth analyses on this year’s most talked-about issues. If you would like to see more of our reporting, please consider subscribing. 1. How old is Chinese civilisation? A scholar says it really dates back 8,000 years…",
+      "lien": "https://www.scmp.com/news/china/science/article/3377254/tracing-chinese-civilisation-ais-toll-entry-level-jobs-7-scmp-deep-dives-2026",
+      "pubDate": "2026-12-22T03:20:06.000Z"
+    },
+    {
+      "id": "declarations-unfounded reports about causes o-0",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Unfounded reports about causes of explosion near Belgrade look like planned action",
+      "resume": "Russian Minister of Economic Development Maxim Reshetnikov said that demands to draw hasty conclusions regarding the tragedy at the plant appear to be an attempt to drive a wedge between Russia and Serbia",
+      "lien": "https://tass.com/politics/2239103",
+      "pubDate": "2026-12-22T03:19:51.000Z"
+    },
+    {
+      "id": "monde-en direct emmanuel macron attend-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "France 24",
+      "perspective": "France / Int.",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "En direct : Emmanuel Macron attendu à Beyrouth pour soutenir le président libanais",
+      "resume": "Après un déplacement hautement symbolique auprès des Casques bleus français au Liban, Emmanuel Macron est attendu mardi à Beyrouth pour préparer l’après-Finul et apporter son soutien au président Joseph Aoun, mis sous pression par le…",
+      "lien": "https://www.france24.com/fr/moyen-orient/20261222-en-direct-moyen-orient-liban-emmanuel-macron-beyrouth-joseph-aoun-israel-eisenkot-trump",
+      "pubDate": "2026-12-22T03:15:42.000Z"
+    },
+    {
+      "id": "monde-kuwait responds to missile and d-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "SCMP World",
+      "perspective": "Asie / International",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Kuwait responds to missile and drone attack as Iran targets US Patriot system",
+      "resume": "Kuwait said on Tuesday it was targeted by a missile and drone attack as Iran’s Revolutionary Guards claimed a strike on a US Patriot missile defence system at a base in the Gulf nation. “Kuwaiti Air Defences are currently responding to…",
+      "lien": "https://www.scmp.com/news/world/middle-east/article/3378929/kuwait-responds-missile-and-drone-attack-iran-targets-us-patriot-system",
+      "pubDate": "2026-12-22T03:13:26.000Z"
+    },
+    {
+      "id": "monde-un security council recommends c-1",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "UN Security Council recommends Catherine Pollard as interim chief",
+      "resume": "Deep divisions stall UNSC search for successor to outgoing Secretary-General Antonio Guterres.",
+      "lien": "https://www.aljazeera.com/news/2026/12/22/un-security-council-recommends-catherine-pollard-as-interim-chief?traffic_source=rss",
+      "pubDate": "2026-12-22T03:03:14.000Z"
+    },
+    {
+      "id": "chine_asie-in rural china young officials g-1",
+      "topicKey": "chine_asie",
+      "topicLabel": "Chine & Asie",
+      "source": "SCMP China",
+      "perspective": "Chine / Hong Kong",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "In rural China, young officials get creative to revive hollowed-out villages",
+      "resume": "In 2024, when Huang Hong first began work in Daling in China’s southeastern Fujian province, there were only about 100 elderly people left in the village and hardly any young folks, not even children. People often went out to pursue work…",
+      "lien": "https://www.scmp.com/news/china/politics/article/3378922/rural-china-young-officials-get-creative-revive-hollowed-out-villages",
+      "pubDate": "2026-12-22T03:00:14.000Z"
+    },
+    {
+      "id": "chine_asie-malaysian zoo takes giant panda -0",
+      "topicKey": "chine_asie",
+      "topicLabel": "Chine & Asie",
+      "source": "SCMP Asia",
+      "perspective": "Asie-Pacifique",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Malaysian zoo takes giant panda off exhibit over health concerns",
+      "resume": "Giant panda Chen Xing has been temporarily removed from public viewing at Zoo Negara Malaysia after showing health-related symptoms. In a statement issued on Monday, Zoo Negara said the male panda would remain off exhibit while receiving…",
+      "lien": "https://www.scmp.com/news/asia/southeast-asia/article/3378919/malaysian-zoo-takes-giant-panda-exhibit-over-health-concerns",
+      "pubDate": "2026-12-22T03:00:10.000Z"
+    },
+    {
+      "id": "declarations-my not so fun not entirely pract-0",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "Politico Europe",
+      "perspective": "Bruxelles / UE",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "My not-so-fun, not entirely practical guide for surviving wartime Ukraine",
+      "resume": "Power cuts, missile alerts and 14 flights of stairs: Welcome to my daily routine.",
+      "lien": "https://www.politico.eu/article/ukraine-war-survival-guide-kyiv-journalist/?utm_source=RSS_Feed&#038;utm_medium=RSS&#038;utm_campaign=RSS_Syndication",
+      "pubDate": "2026-12-22T03:00:00.000Z"
+    },
+    {
+      "id": "chine_asie-man sentenced to jail in japan a-0",
+      "topicKey": "chine_asie",
+      "topicLabel": "Chine & Asie",
+      "source": "BBC Asia",
+      "perspective": "UK / Asie",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Man sentenced to jail in Japan after killing hamsters for 'crush videos'",
+      "resume": "The 36-year-old school employee was convicted of conspiring with two women to kill 55 hamsters in hotel rooms.",
+      "lien": "https://www.bbc.co.uk/news/articles/c6kggmmjzrkdo?at_medium=RSS&at_campaign=rss",
+      "pubDate": "2026-12-22T02:57:03.000Z"
+    },
+    {
+      "id": "economie-us passes bill to ban prediction-1",
+      "topicKey": "economie",
+      "topicLabel": "Économie",
+      "source": "BBC Business",
+      "perspective": "UK / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "US passes bill to ban prediction market bets on death and war",
+      "resume": "Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets.",
+      "lien": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
+      "pubDate": "2026-12-22T02:55:57.000Z"
+    },
+    {
+      "id": "monde-greenland had prepared for us to-1",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "SCMP World",
+      "perspective": "Asie / International",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Greenland had prepared for US to seize prime minister like Maduro",
+      "resume": "Greenland’s prime minister has said he feared the United States would capture him earlier this year in a way similar to Venezuela’s Nicolas Maduro. Prime Minister Jens-Frederik Nielsen’s comments to Danish broadcaster DR published Monday…",
+      "lien": "https://www.scmp.com/news/world/europe/article/3378928/greenland-had-prepared-us-seize-prime-minister-maduro",
+      "pubDate": "2026-12-22T02:54:18.000Z"
+    },
+    {
+      "id": "declarations-battlegroup south downed 152 ukr-1",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Battlegroup South downed 152 Ukrainian drones over day",
+      "resume": "The adversary also lost 60 drone communication antennae",
+      "lien": "https://tass.com/defense/2239101",
+      "pubDate": "2026-12-22T02:48:46.000Z"
+    },
+    {
+      "id": "monde-spacex catches starship booster -2",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "SpaceX catches Starship booster, part one of double catch",
+      "resume": "SpaceX has successfully caught its Super Heavy booster during Starship’s 16th test flight.",
+      "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/22/spacex-catches-starship-booster-part-one-of-double-catch?traffic_source=rss",
+      "pubDate": "2026-12-22T02:33:04.000Z"
+    },
+    {
+      "id": "monde-eisenkot leaves for first meetin-3",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -18,7 +228,35 @@
       "pubDate": "2026-12-22T02:26:20.000Z"
     },
     {
-      "id": "monde-kabila led rebels reportedly sei-1",
+      "id": "declarations-heartland president says tax app-5",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "Google News · Dirigeants",
+      "perspective": "Interviews & propos",
+      "kind": "aggregator",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Heartland president says tax appeals, state cuts impact revenue picture - WGLT",
+      "resume": "Heartland president says tax appeals, state cuts impact revenue picture &nbsp;&nbsp; WGLT",
+      "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNd0tXbm5VbjAwMnQ1dS1OaUd4Q2lNQjJqaEV6em5CbXRyc1lWTTNEd3ZrYU9jeHNwejVTZmhQRzRJTXkyOW9JVjdsOXRCVG10VFBVYTFiLXRoWXZBdXpmTDVMdFVNV1VaVTh5b3lkTUdLN1d2dElja3NHSjQ4VzB4OWZ6aXZkM2NldFVxQVRlTU0zRThQb0dweUxLZmJ0VGxKZzRhTzRSSllDSkIwUG8weS1tMA?oc=5",
+      "pubDate": "2026-12-22T02:23:34.000Z"
+    },
+    {
+      "id": "monde-senegal le conseil d administrat-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "RFI",
+      "perspective": "Francophonie / Monde",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Sénégal: le conseil d'administration du FMI valide une aide de 2 milliards de dollars",
+      "resume": "Le Fonds monétaire international (FMI) a annoncé lundi 22 décembre 2026 l'approbation finale, par son conseil d'administration, d'une aide de 2 milliards de dollars pour le Sénégal, une étape attendue depuis longtemps pour soutenir le pays…",
+      "lien": "https://www.rfi.fr/fr/en-bref/20261222-s%C3%A9n%C3%A9gal-le-conseil-d-administration-du-fmi-valide-une-aide-de-2-milliards-de-dollars",
+      "pubDate": "2026-12-22T02:20:04.000Z"
+    },
+    {
+      "id": "monde-kabila led rebels reportedly sei-4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -32,7 +270,7 @@
       "pubDate": "2026-12-22T02:17:27.000Z"
     },
     {
-      "id": "declarations-kiev s strikes against crimean b-0",
+      "id": "declarations-kiev s strikes against crimean b-2",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -46,7 +284,7 @@
       "pubDate": "2026-12-22T02:08:07.000Z"
     },
     {
-      "id": "chine_asie-malaysian man jailed for repeate-0",
+      "id": "chine_asie-malaysian man jailed for repeate-1",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP Asia",
@@ -74,7 +312,7 @@
       "pubDate": "2026-12-22T02:00:16.000Z"
     },
     {
-      "id": "monde-jailed azerbaijani journalist di-2",
+      "id": "monde-jailed azerbaijani journalist di-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -88,7 +326,7 @@
       "pubDate": "2026-12-22T02:00:14.000Z"
     },
     {
-      "id": "chine_asie-china appears to test giant nava-0",
+      "id": "chine_asie-china appears to test giant nava-2",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP China",
@@ -102,7 +340,7 @@
       "pubDate": "2026-12-22T02:00:12.000Z"
     },
     {
-      "id": "chine_asie-japan has a term for losing your-1",
+      "id": "chine_asie-japan has a term for losing your-2",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP Asia",
@@ -116,21 +354,7 @@
       "pubDate": "2026-12-22T02:00:10.000Z"
     },
     {
-      "id": "economie-us passes bill to ban prediction-1",
-      "topicKey": "economie",
-      "topicLabel": "Économie",
-      "source": "BBC Business",
-      "perspective": "UK / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "US passes bill to ban prediction market bets on death and war",
-      "resume": "Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets.",
-      "lien": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
-      "pubDate": "2026-12-22T01:59:48.000Z"
-    },
-    {
-      "id": "declarations-code to hack old iphones found o-1",
+      "id": "declarations-code to hack old iphones found o-3",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -144,7 +368,7 @@
       "pubDate": "2026-12-22T01:49:18.000Z"
     },
     {
-      "id": "declarations-russia has grounds for countercl-2",
+      "id": "declarations-russia has grounds for countercl-4",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -172,7 +396,7 @@
       "pubDate": "2026-12-22T01:35:15.000Z"
     },
     {
-      "id": "declarations-european commission insists on c-3",
+      "id": "declarations-european commission insists on c-5",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -184,34 +408,6 @@
       "resume": "Spokesperson Arianna Podesta told the news outlet that the authority plans to discuss the issue together with \"NATO allies\" and in close cooperation with the US",
       "lien": "https://tass.com/world/2239093",
       "pubDate": "2026-12-22T01:32:03.000Z"
-    },
-    {
-      "id": "monde-six storey building collapses in-3",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Six-storey building collapses in Konya, Turkiye",
-      "resume": "One person has been killed and six rescued alive after a six-storey apartment building collapsed in the central Turkye.",
-      "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/22/six-storey-building-collapses-in-konya-turkiye?traffic_source=rss",
-      "pubDate": "2026-12-22T01:31:01.000Z"
-    },
-    {
-      "id": "monde-poland detains four suspected of-4",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Poland detains four suspected of Russia-linked arson plots",
-      "resume": "Poland thwarts arson plot on a warehouse for Ukraine aid, catching suspects in a &#039;prepared ambush&#039;.",
-      "lien": "https://www.aljazeera.com/news/2026/12/22/poland-detains-four-suspected-of-russia-linked-arson-plots?traffic_source=rss",
-      "pubDate": "2026-12-22T01:12:23.000Z"
     },
     {
       "id": "environnement-au perou les recherches s acheve-0",
@@ -228,7 +424,7 @@
       "pubDate": "2026-12-22T01:00:16.000Z"
     },
     {
-      "id": "chine_asie-pro independence parties should -1",
+      "id": "chine_asie-pro independence parties should -3",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP China",
@@ -242,7 +438,7 @@
       "pubDate": "2026-12-22T01:00:09.000Z"
     },
     {
-      "id": "chine_asie-australia blames capable cybercr-2",
+      "id": "chine_asie-australia blames capable cybercr-3",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP Asia",
@@ -256,21 +452,7 @@
       "pubDate": "2026-12-22T00:46:28.000Z"
     },
     {
-      "id": "declarations-quadrantids meteor shower to be -4",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Quadrantids meteor shower to be strong — Planetarium",
-      "resume": "Up to 120 meteors per hour are expected on the peak night, from January 3 to 4, a spokesperson for the Moscow Planetarium said",
-      "lien": "https://tass.com/science/2239091",
-      "pubDate": "2026-12-22T00:46:19.000Z"
-    },
-    {
-      "id": "monde-kim jong un promet de renforcer -0",
+      "id": "monde-kim jong un promet de renforcer -1",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France 24",
@@ -282,34 +464,6 @@
       "resume": "Lors de la réunion plénière annuelle du parti au pouvoir, clôturée lundi à Pyongyang, le dirigeant nord-coréen Kim Jong-un a réaffirmé que le statut nucléaire du pays était irréversible et non négociable, évoquant des \"mesures décisives…",
       "lien": "https://www.france24.com/fr/asie-pacifique/20261222-kim-jong-un-promet-de-renforcer-les-forces-nucl%C3%A9aires-de-la-cor%C3%A9e-du-nord",
       "pubDate": "2026-12-22T00:39:46.000Z"
-    },
-    {
-      "id": "monde-sirens sound as kuwait comes und-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Sirens sound as Kuwait comes under Iranian attack",
-      "resume": "Sirens sounded across Kuwait City as the military responded to missile and drone threats.",
-      "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/22/sirens-sound-as-kuwait-comes-under-iranian-attack?traffic_source=rss",
-      "pubDate": "2026-12-22T00:20:07.000Z"
-    },
-    {
-      "id": "declarations-rolex reported customer personal-5",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Rolex reported customer personal data theft due to cyberattack",
-      "resume": "The stolen data includes the names and email addresses of the Swiss watchmaker&#039;s customers, a spokesperson noted",
-      "lien": "https://tass.com/society/2239089",
-      "pubDate": "2026-12-22T00:17:47.000Z"
     },
     {
       "id": "sante-routine baby checks carried out -0",
@@ -354,7 +508,7 @@
       "pubDate": "2026-12-22T00:01:13.000Z"
     },
     {
-      "id": "monde-israel gadi eisenkot va rencontr-1",
+      "id": "monde-israel gadi eisenkot va rencontr-2",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France 24",
@@ -368,7 +522,7 @@
       "pubDate": "2026-12-22T00:00:38.000Z"
     },
     {
-      "id": "chine_asie-what next for philippines pax si-3",
+      "id": "chine_asie-what next for philippines pax si-4",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP Asia",
@@ -396,7 +550,7 @@
       "pubDate": "2026-12-22T00:00:06.000Z"
     },
     {
-      "id": "chine_asie-why no us readout of the trump x-2",
+      "id": "chine_asie-why no us readout of the trump x-4",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP China",
@@ -410,7 +564,7 @@
       "pubDate": "2026-12-21T23:48:05.000Z"
     },
     {
-      "id": "monde-guilty verdict in 2022 hate crim-0",
+      "id": "monde-guilty verdict in 2022 hate crim-2",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "SCMP World",
@@ -466,20 +620,6 @@
       "pubDate": "2026-12-21T23:05:26.000Z"
     },
     {
-      "id": "monde-dans le sud du liban la finul s -5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "RFI",
-      "perspective": "Francophonie / Monde",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Dans le sud du Liban, la Finul s'apprête à se retirer malgré la poursuite des bombardements israéliens",
-      "resume": "La Finul, la Force intérimaire des Nations unies au Liban, est chargée du maintien de la paix dans la région sud du pays, frappée par la guerre entre Israël et le Hezbollah. Son mandat s’achève le 31 décembre prochain, mais les missions…",
-      "lien": "https://www.rfi.fr/fr/podcasts/reportage-international/20261221-dans-le-sud-du-liban-la-finul-s-appr%C3%AAte-%C3%A0-se-retirer-malgr%C3%A9-la-poursuite-des-bombardements-isra%C3%A9liens",
-      "pubDate": "2026-12-21T23:00:39.000Z"
-    },
-    {
       "id": "economie-byd prepares to roll out ti7 suv-2",
       "topicKey": "economie",
       "topicLabel": "Économie",
@@ -494,7 +634,7 @@
       "pubDate": "2026-12-21T23:00:06.000Z"
     },
     {
-      "id": "monde-board of peace says gaza demilit-1",
+      "id": "monde-board of peace says gaza demilit-3",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "SCMP World",
@@ -550,7 +690,7 @@
       "pubDate": "2026-12-21T22:44:35.000Z"
     },
     {
-      "id": "chine_asie-chinese state think tank accuses-3",
+      "id": "chine_asie-chinese state think tank accuses-5",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP China",
@@ -578,21 +718,7 @@
       "pubDate": "2026-12-21T22:41:50.000Z"
     },
     {
-      "id": "chine_asie-us congress passes sweeping chip-4",
-      "topicKey": "chine_asie",
-      "topicLabel": "Chine & Asie",
-      "source": "SCMP China",
-      "perspective": "Chine / Hong Kong",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "US Congress passes sweeping chip export controls targeting China, pending Trump’s signature",
-      "resume": "The US Congress stepped up efforts to tighten Beijing’s access to advanced semiconductors by passing a sweeping export-control bill on Monday and sending it to President Donald Trump for his signature, amid heightened tensions over Nvidia…",
-      "lien": "https://www.scmp.com/news/china/diplomacy/article/3378908/us-congress-passes-sweeping-chip-export-controls-targeting-china-pending-trumps-signature",
-      "pubDate": "2026-12-21T22:41:37.000Z"
-    },
-    {
-      "id": "monde-l australie met en garde contre -2",
+      "id": "monde-criminels opportunistes l austra-3",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France 24",
@@ -600,8 +726,8 @@
       "kind": "public",
       "lang": "fr-FR",
       "isDeclaration": false,
-      "titre": "L'Australie met en garde contre une deuxième vague de cyberattaques",
-      "resume": "Le ministre australien de l'Intérieur, Tony Burke, a averti mardi qu'une nouvelle série de cyberattaques pourrait frapper le pays, les données volées lors de la vague actuelle pouvant servir à tromper les victimes avec des voix générées…",
+      "titre": "Criminels \"opportunistes\" : l'Australie met en garde contre une deuxième vague de cyberattaques",
+      "resume": "L'Australie impute à des réseaux criminels et non pas à des acteurs étatiques la série de cyberattaques qui a frappé le pays au mois de décembre. Le gouvernement prévient qu'il faut s'attendre à une nouvelle vague.",
       "lien": "https://www.france24.com/fr/asie-pacifique/20261221-l-australie-met-en-garde-contre-une-deuxi%C3%A8me-vague-de-cyberattaques",
       "pubDate": "2026-12-21T22:31:46.000Z"
     },
@@ -620,7 +746,7 @@
       "pubDate": "2026-12-21T22:25:19.000Z"
     },
     {
-      "id": "declarations-the power interview newcleo ceo -3",
+      "id": "declarations-the power interview newcleo ceo -4",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "Google News · Dirigeants",
@@ -676,7 +802,7 @@
       "pubDate": "2026-12-21T22:09:40.000Z"
     },
     {
-      "id": "monde-musk and spacex begin distributi-2",
+      "id": "monde-musk and spacex begin distributi-4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "SCMP World",
@@ -704,7 +830,7 @@
       "pubDate": "2026-12-21T22:06:50.000Z"
     },
     {
-      "id": "monde-le fils du marechal haftar prend-3",
+      "id": "monde-le fils du marechal haftar prend-4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France 24",
@@ -730,20 +856,6 @@
       "resume": "Le mandat de l'actuel secr&#xE9;taire g&#xE9;n&#xE9;ral des Nations unies, le Portugais Antonio Guterres, s'arr&#xEA;te le 31 d&#xE9;cembre.",
       "lien": "https://www.franceinfo.fr/monde/onu/la-diplomate-du-guyana-catherine-pollard-recommandee-par-le-conseil-de-securite-pour-diriger-l-onu-par-interim_8339192.html#xtor=RSS-3-%5Bmonde%5D",
       "pubDate": "2026-12-21T22:03:13.000Z"
-    },
-    {
-      "id": "chine_asie-where will trump s tripp route i-5",
-      "topicKey": "chine_asie",
-      "topicLabel": "Chine & Asie",
-      "source": "SCMP China",
-      "perspective": "Chine / Hong Kong",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Where will Trump’s Tripp route in Central Asia’s South Caucasus take China?",
-      "resume": "Central Asia is half a world away from the US state of Florida but the two came together last week to mark the expansion of an infrastructure pact. On the sidelines of the Group of 20 summit in Miami, the leaders of Turkey, Kazakhstan and…",
-      "lien": "https://www.scmp.com/news/china/diplomacy/article/3378885/where-will-trumps-tripp-route-central-asias-south-caucasus-take-china",
-      "pubDate": "2026-12-21T22:00:08.000Z"
     },
     {
       "id": "monde-une temp xea te de neige frappe -3",
@@ -774,7 +886,7 @@
       "pubDate": "2026-12-21T21:58:20.000Z"
     },
     {
-      "id": "monde-nigeria 27 morts dans une fusill-4",
+      "id": "monde-nigeria 27 morts dans une fusill-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "RFI",
@@ -844,7 +956,7 @@
       "pubDate": "2026-12-21T21:42:20.000Z"
     },
     {
-      "id": "monde-la fusee starship de spacex deco-4",
+      "id": "monde-la fusee starship de spacex deco-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France 24",
@@ -858,7 +970,7 @@
       "pubDate": "2026-12-21T21:37:46.000Z"
     },
     {
-      "id": "monde-booster caught spacecraft next s-3",
+      "id": "monde-booster caught spacecraft next s-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "SCMP World",
@@ -900,7 +1012,7 @@
       "pubDate": "2026-12-21T21:31:05.000Z"
     },
     {
-      "id": "culture-lance henriksen figure du cinema-0",
+      "id": "culture-lance henriksen figure du cinema-1",
       "topicKey": "culture",
       "topicLabel": "Culture",
       "source": "Le Monde Culture",
@@ -970,7 +1082,7 @@
       "pubDate": "2026-12-21T21:16:04.000Z"
     },
     {
-      "id": "monde-irak un chef des kataeb hezbolla-0",
+      "id": "monde-irak un chef des kataeb hezbolla-2",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "RFI",
@@ -1054,7 +1166,7 @@
       "pubDate": "2026-12-21T21:02:45.000Z"
     },
     {
-      "id": "declarations-us tells europe make a security -0",
+      "id": "declarations-us tells europe make a security -1",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "Politico Europe",
@@ -1066,20 +1178,6 @@
       "resume": "Jared Kushner names the price for considering an American security guarantee to Kyiv as European officials push back.",
       "lien": "https://www.politico.eu/article/europe-eu-donald-trump-russia-vladimir-putin-rewrite-security-order/?utm_source=RSS_Feed&#038;utm_medium=RSS&#038;utm_campaign=RSS_Syndication",
       "pubDate": "2026-12-21T21:00:37.000Z"
-    },
-    {
-      "id": "monde-eu hits china with wto challenge-4",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "SCMP World",
-      "perspective": "Asie / International",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "EU hits China with WTO challenge over ‘retaliatory’ duties on European dairy products",
-      "resume": "The EU on Monday launched a challenge against China at the World Trade Organization (WTO) over the imposition of what it described as “unfounded” and “retaliatory” tariffs on some European dairy products. The European Commission said the…",
-      "lien": "https://www.scmp.com/news/world/europe/article/3378904/eu-hits-china-wto-challenge-over-retaliatory-duties-european-dairy-products",
-      "pubDate": "2026-12-21T20:48:24.000Z"
     },
     {
       "id": "economie-microsoft boss calls out ever in-3",
@@ -1166,20 +1264,6 @@
       "pubDate": "2026-12-21T20:05:16.000Z"
     },
     {
-      "id": "monde-us strips chinese community lead-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "SCMP World",
-      "perspective": "Asie / International",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "US strips Chinese community leaders in Panama and Jamaica of visas over alleged party ties",
-      "resume": "Washington accused Chinese community leaders from Panama and Jamaica of working for the Communist Party on Monday and revoked their US visas along with those of former officials across the region, including the man who ran Panama’s…",
-      "lien": "https://www.scmp.com/news/world/united-states-canada/article/3378902/us-revokes-visas-9-latin-americans-accused-aiding-beijings-interests",
-      "pubDate": "2026-12-21T19:56:23.000Z"
-    },
-    {
       "id": "sante-ne me le donnez pas dans six moi-2",
       "topicKey": "sante",
       "topicLabel": "Santé",
@@ -1250,7 +1334,7 @@
       "pubDate": "2026-12-21T19:11:18.000Z"
     },
     {
-      "id": "culture-colerique impulsif dictatorial a-2",
+      "id": "culture-colerique impulsif dictatorial a-3",
       "topicKey": "culture",
       "topicLabel": "Culture",
       "source": "Le Monde Culture",
@@ -1334,7 +1418,7 @@
       "pubDate": "2026-12-21T18:45:10.000Z"
     },
     {
-      "id": "monde-au liban emmanuel macron appelle-2",
+      "id": "monde-au liban emmanuel macron appelle-3",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "RFI",
@@ -1404,7 +1488,7 @@
       "pubDate": "2026-12-21T18:31:33.000Z"
     },
     {
-      "id": "declarations-german carolers won t sing for n-2",
+      "id": "declarations-german carolers won t sing for n-3",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "Politico Europe",
@@ -1544,6 +1628,20 @@
       "pubDate": "2026-12-21T17:42:23.000Z"
     },
     {
+      "id": "declarations-this tiny country is pushing for-4",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "Politico Europe",
+      "perspective": "Bruxelles / UE",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "This tiny country is pushing for global nicotine control",
+      "resume": "Palau has triggered a review of the World Health Organization's classification of nicotine after an \"explosion\" in the number of teens vaping in the country.",
+      "lien": "https://www.politico.eu/article/palau-global-nicotine-control/?utm_source=RSS_Feed&#038;utm_medium=RSS&#038;utm_campaign=RSS_Syndication",
+      "pubDate": "2026-12-21T17:22:26.000Z"
+    },
+    {
       "id": "monde-australie a melbourne une foule -2",
       "topicKey": "monde",
       "topicLabel": "Monde",
@@ -1584,104 +1682,6 @@
       "resume": "En moyenne, les intelligences artificielles tendent à pencher vers le centre gauche dans leurs réponses, révèle une étude du médialab rendue publique lundi. Les chercheurs relèvent toutefois des évolutions dans le temps ainsi que des…",
       "lien": "https://www.lemonde.fr/pixels/article/2026/12/21/ia-et-politique-une-etude-de-sciences-po-leve-le-voile-sur-les-affinites-politiques-des-principaux-chatbots_6824112_4408996.html",
       "pubDate": "2026-12-21T17:00:16.000Z"
-    },
-    {
-      "id": "monde-les etats unis accuses d avoir i-3",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Courrier Int.",
-      "perspective": "Presse internationale",
-      "kind": "independent",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Les États-Unis accusés d’avoir illégalement caché leurs militaires du Golfe parmi des civils",
-      "resume": "Un rapport d’Amnesty International, repris par plusieurs médias, dénonce une nouvelle doctrine du Pentagone consistant à disperser ses forces “parmi la masse”. Inaugurée contre l’Iran, qui menaçait les bases militaires du Golfe, elle…",
-      "lien": "https://www.courrierinternational.com/article/guerre-en-iran-les-etats-unis-accuses-d-avoir-illegalement-cache-leurs-militaires-du-golfe-parmi-des-civils_297135",
-      "pubDate": "2026-12-21T17:00:11.000Z"
-    },
-    {
-      "id": "culture-le musee imaginaire d oli plonge-3",
-      "topicKey": "culture",
-      "topicLabel": "Culture",
-      "source": "Le Monde Culture",
-      "perspective": "France / UE",
-      "kind": "independent",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Le « Musée imaginaire d’Oli », plongée dans le cerveau d’un rappeur amateur d’art contemporain",
-      "resume": "Jusqu’au 21 février 2027, le Grand Palais invite le rappeur toulousain à présenter les œuvres d’art contemporaines qu’il a piochées dans les fonds régionaux.",
-      "lien": "https://www.lemonde.fr/culture/article/2026/12/21/le-musee-imaginaire-d-oli-plongee-dans-le-cerveau-d-un-rappeur-amateur-d-art-contemporain_6824110_3246.html",
-      "pubDate": "2026-12-21T17:00:04.000Z"
-    },
-    {
-      "id": "economie-budget assainir nos finances pub-4",
-      "topicKey": "economie",
-      "topicLabel": "Économie",
-      "source": "Le Monde Éco",
-      "perspective": "France / UE",
-      "kind": "independent",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Budget : « Assainir nos finances publiques ne passera pas par la tronçonneuse »",
-      "resume": "Dans une tribune au « Monde », trois économistes du Public Finance Lab, Anne-Laure Delatte, Alexis Guillaume et Romane Paris, ont simulé la prolongation de la stratégie budgétaire de l’actuel gouvernement jusqu’en 2032 et ont analysé les…",
-      "lien": "https://www.lemonde.fr/idees/article/2026/12/21/budget-assainir-nos-finances-publiques-ne-passera-pas-par-la-tronconneuse_6824109_3232.html",
-      "pubDate": "2026-12-21T17:00:02.000Z"
-    },
-    {
-      "id": "culture-dune troisi xe8 me partie pourra-3",
-      "topicKey": "culture",
-      "topicLabel": "Culture",
-      "source": "France Info Culture",
-      "perspective": "France / UE",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "\"Dune, troisi&#xE8;me partie\" pourrait ne pas sortir en Chine",
-      "resume": "Les Chinois vont-ils &#xEA;tre priv&#xE9;s de &#x201C;Dune : troisi&#xE8;me partie&#x201D; ? Plusieurs avant-premi&#xE8;res du film am&#xE9;ricain ont &#xE9;t&#xE9; annul&#xE9;es en Chine ce week-end. La costumi&#xE8;re du blockbuster…",
-      "lien": "https://www.franceinfo.fr/culture/cinema/dune-troisieme-partie-pourrait-ne-pas-sortir-en-chine_8338895.html#xtor=RSS-3-%5Bculture%5D",
-      "pubDate": "2026-12-21T17:00:02.000Z"
-    },
-    {
-      "id": "declarations-belgium puts us fighter jet purc-3",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "Politico Europe",
-      "perspective": "Bruxelles / UE",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Belgium puts US fighter jet purchase on ice after government collapse",
-      "resume": "Washington's envoy to Belgium warned that a delay would lead to cost increases and risk the country's NATO commitments.",
-      "lien": "https://www.politico.eu/article/belgium-puts-us-fighter-jet-purchase-on-ice-after-government-collapse/?utm_source=RSS_Feed&#038;utm_medium=RSS&#038;utm_campaign=RSS_Syndication",
-      "pubDate": "2026-12-21T16:46:36.000Z"
-    },
-    {
-      "id": "monde-en pleine penurie d eau aux iles-4",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Courrier Int.",
-      "perspective": "Presse internationale",
-      "kind": "independent",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "En pleine pénurie d’eau aux îles Fidji, Fiji Water maintient ses exportations",
-      "resume": "Alors qu’une sécheresse sans précédent prive d’eau des milliers de Fidjiens, l’entreprise Fiji Water continue d’exporter des millions de litres de “la meilleure des eaux sur Terre” vers des pays plus riches.",
-      "lien": "https://www.courrierinternational.com/video/video-en-pleine-penurie-d-eau-aux-iles-fidji-fiji-water-maintient-ses-exportations_297036",
-      "pubDate": "2026-12-21T16:44:59.000Z"
-    },
-    {
-      "id": "monde-le nouveau drame migratoire de l-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Courrier Int.",
-      "perspective": "Presse internationale",
-      "kind": "independent",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Le nouveau drame migratoire de Lampedusa, une vengeance de la Libye ?",
-      "resume": "Jeudi 17 décembre, 19 personnes sont mortes sur l’île de Lampedusa en tentant de rallier l’Europe depuis la Libye. L’Italie connaît ces derniers jours une soudaine augmentation du nombre d’exilés arrivant dans le pays après plusieurs…",
-      "lien": "https://www.courrierinternational.com/article/italie-le-nouveau-drame-migratoire-de-lampedusa-une-vengeance-de-la-libye_296905",
-      "pubDate": "2026-12-21T16:41:27.000Z"
     }
   ]
 }
