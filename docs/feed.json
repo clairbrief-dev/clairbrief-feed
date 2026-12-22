@@ -1,10 +1,416 @@
 {
-  "generatedAt": "2026-12-22T17:37:32.042Z",
+  "generatedAt": "2026-12-22T18:39:51.218Z",
   "count": 120,
-  "sourcesCount": 33,
+  "sourcesCount": 34,
   "items": [
     {
-      "id": "tech-google admits ai search is makin-4",
+      "id": "declarations-putin holds talks with tokayev-0",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Putin holds talks with Tokayev",
+      "resume": "Kassym-Jomart Tokayev noted that Russian-Kazakh relations were developing successfully in almost all areas",
+      "lien": "https://tass.com/politics/2239633",
+      "pubDate": "2026-12-22T18:35:00.000Z"
+    },
+    {
+      "id": "declarations-ukraine puts efforts to tap froz-1",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Ukraine puts efforts to tap frozen Russian assets on hold — deputy PM",
+      "resume": "Vsevolod Chentsov explained that the decision had been made in order to avoid jeopardizing talks with the European Union over fresh funding",
+      "lien": "https://tass.com/world/2239631",
+      "pubDate": "2026-12-22T18:30:57.000Z"
+    },
+    {
+      "id": "monde-les etats unis annoncent mener d-1",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "France Info Monde",
+      "perspective": "France / UE",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Les Etats-Unis annoncent mener des exercices militaires pr&#xE8;s de Cuba",
+      "resume": "Ces op&#xE9;rations ont lieu mardi dans les Cara&#xEF;bes, &#xE0; proximit&#xE9; de la base navale am&#xE9;ricaine de Guantanamo &#xE0; Cuba, selon le commandement am&#xE9;ricain de la r&#xE9;gion.",
+      "lien": "https://www.franceinfo.fr/monde/cuba/les-etats-unis-annoncent-mener-des-exercices-militaires-pres-de-cuba_8340509.html#xtor=RSS-3-%5Bmonde%5D",
+      "pubDate": "2026-12-22T18:30:18.000Z"
+    },
+    {
+      "id": "sante-la pr xe9 fecture de l h xe9 rau-0",
+      "topicKey": "sante",
+      "topicLabel": "Santé",
+      "source": "France Info Santé",
+      "perspective": "France / UE",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "La pr&#xE9;fecture de l'H&#xE9;rault reconduit l'interdiction de la vente des coquillages de l'&#xE9;tang de Thau",
+      "resume": "Selon la pr&#xE9;fecture, les \"derniers r&#xE9;sultats d'analyses [...] ne permettent pas d'envisager une lev&#xE9;e totale ou partielle des mesures d'interdiction en vigueur\" depuis le 16 novembre.",
+      "lien": "https://www.franceinfo.fr/sante/alimentation/la-prefecture-de-l-herault-prolonge-l-interdiction-de-la-vente-des-coquillages-de-l-etang-de-thau_8340587.html#xtor=RSS-3-%5Bsante%5D",
+      "pubDate": "2026-12-22T18:29:09.000Z"
+    },
+    {
+      "id": "sante-source of mers virus cases in ch-0",
+      "topicKey": "sante",
+      "topicLabel": "Santé",
+      "source": "BBC Health",
+      "perspective": "UK / Santé",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Source of Mers virus cases in China remains unexplained",
+      "resume": "No link between the people infected has been identified, leading scientists to say the outbreak needs to be managed carefully.",
+      "lien": "https://www.bbc.co.uk/news/articles/cjn55ze74y5vo?at_medium=RSS&at_campaign=rss",
+      "pubDate": "2026-12-22T18:28:47.000Z"
+    },
+    {
+      "id": "declarations-russia is kazakhstan s leading i-2",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Russia is Kazakhstan’s leading investor, second-largest trading partner — Tokayev",
+      "resume": "According to the Kazakhstan&#039;s president, the nature of relations between the two countries deserves the highest praise",
+      "lien": "https://tass.com/economy/2239627",
+      "pubDate": "2026-12-22T18:28:28.000Z"
+    },
+    {
+      "id": "declarations-world badminton clears russian a-3",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "World Badminton clears Russian athletes for int’l participation under neutral flag",
+      "resume": "According to the earlier reports, the BWF considered the option of lifting all restrictions on Russian athletes in line with a recent decision by the International Olympic Committee",
+      "lien": "https://tass.com/sports/2239625",
+      "pubDate": "2026-12-22T18:26:49.000Z"
+    },
+    {
+      "id": "monde-russie le detournement satirique-2",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "RFI",
+      "perspective": "Francophonie / Monde",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Russie: le détournement satirique d'un site administratif, pour demander... à se faire fusiller",
+      "resume": "En Russie, une version parodique du site gouvernemental dédié aux démarches administratives propose aux internautes de réserver un créneau pour se faire fusiller. Une blague pleine d'humour noir, derrière laquelle se cache aussi une…",
+      "lien": "https://www.rfi.fr/fr/europe/20261222-russie-le-d%C3%A9tournement-satirique-d-un-site-administratif-pour-demander-%C3%A0-se-faire-fusiller",
+      "pubDate": "2026-12-22T18:26:13.000Z"
+    },
+    {
+      "id": "monde-face a la menace americaine cuba-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "RFI",
+      "perspective": "Francophonie / Monde",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Face à la menace américaine, «Cuba est très isolée sur le plan militaire»",
+      "resume": "La crainte d’une intervention américaine grandit à Cuba. Les États-Unis poursuivent des exercices militaires initiés le lundi 21 décembre près de Guantánamo, la base américaine à Cuba. Selon le média américain CNN, l'administration Trump…",
+      "lien": "https://www.rfi.fr/fr/am%C3%A9riques/20261222-face-%C3%A0-la-menace-am%C3%A9ricaine-cuba-est-tr%C3%A8s-isol%C3%A9e-sur-le-plan-militaire",
+      "pubDate": "2026-12-22T18:19:40.000Z"
+    },
+    {
+      "id": "tech-ftc sues roblox for allegedly mi-2",
+      "topicKey": "tech",
+      "topicLabel": "Tech & sciences",
+      "source": "The Verge",
+      "perspective": "US / Tech",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "FTC sues Roblox for allegedly misleading parents about child safety",
+      "resume": "The FTC filed a lawsuit with Pennsylvania and Utah on Monday against Roblox and its CEO, David Baszucki, for allegedly engaging in deceptive trade practices, deceiving parents about its safety features, and failing to protect kids' and…",
+      "lien": "https://www.theverge.com/policy/1060985/roblox-ftc-child-safety-lawsuit",
+      "pubDate": "2026-12-22T18:17:34.000Z"
+    },
+    {
+      "id": "monde-macron au micro de france 24 il -0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "France 24",
+      "perspective": "France / Int.",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Macron au micro de France 24 : \"Il ne peut pas y avoir de vide sécuritaire au Sud-Liban",
+      "resume": "Emmanuel Macron s’est exprimé au micro de France 24 sur le tarmac de l’aéroport de Beyrouth à l’issue d’une visite de deux jours au Liban auprès des Casques bleus français et lors de laquelle il s’est entretenu avec son homologue Joseph…",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261222-macron-au-micro-de-france-24-il-ne-peut-pas-y-avoir-de-vide-s%C3%A9curitaire-au-sud-liban",
+      "pubDate": "2026-12-22T18:16:36.000Z"
+    },
+    {
+      "id": "declarations-premier ministre la mise en uvre-2",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "Google News · France/UE",
+      "perspective": "Déclarations FR/UE",
+      "kind": "aggregator",
+      "lang": "fr-FR",
+      "isDeclaration": true,
+      "titre": "Premier ministre։ la mise en œuvre de la Déclaration de Miami ouvrira de nouvelles perspectives pour le renforcement des relations économiques et commerciales - Armenpress",
+      "resume": "Premier ministre։ la mise en œuvre de la Déclaration de Miami ouvrira de nouvelles perspectives pour le renforcement des relations économiques et commerciales &nbsp;&nbsp; Armenpress",
+      "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1qTVFDNl9yMXpqUWtpS3l0ZVZfWjE4ZlRYRmU4Yy1IM1RWU09WOEh5V3pCSjQ1TzZqeUFLUm9fcEdCSEhla0dGMVczdm5hZjd2MkHSAVdBVV95cUxPRTBET3lwd0h3MHgxc2xnN0ZoMEZCZmpjZ0E3TkNXMnl3cnlPTnBkbHhiNUVYNEJhR2p0dHc5NGx4M0NrRlRkeDFsUFZ6Y0hYQmR0M25KY2M?oc=5",
+      "pubDate": "2026-12-22T18:14:00.000Z"
+    },
+    {
+      "id": "tech-cyberattaques dans les medias fr-0",
+      "topicKey": "tech",
+      "topicLabel": "Tech & sciences",
+      "source": "Le Monde Pixels",
+      "perspective": "France / UE",
+      "kind": "independent",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Cyberattaques dans les médias français : « Le JDD », « Charlie Hebdo » et « L’Humanité » parmi les nombreux titres touchés",
+      "resume": "Depuis vendredi, de nombreux sites de presse connaissent des perturbations à la suite d’actions malveillantes. La plupart sont liées à une attaque menée contre un même prestataire mais d’autres intrusions, concernant notamment le « Journal…",
+      "lien": "https://www.lemonde.fr/pixels/article/2026/12/22/cyberattaques-dans-les-medias-francais-le-jdd-charlie-hebdo-et-l-humanite-parmi-les-nombreux-titres-touches_6824555_4408996.html",
+      "pubDate": "2026-12-22T18:12:46.000Z"
+    },
+    {
+      "id": "monde-la namibie menacee par une nouve-1",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "France 24",
+      "perspective": "France / Int.",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "La Namibie menacée par une nouvelle crise de l'eau",
+      "resume": "🇳🇦 À Windhoek, une nouvelle crise de l’eau menace. Les trois principaux barrages ne seraient remplis qu’à 40%. Malgré les solutions développées par la Namibie,le phénomène El Niño pourrait aggraver la situation.",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261222-la-namibie-menac%C3%A9e-par-une-nouvelle-crise-de-l-eau",
+      "pubDate": "2026-12-22T18:07:30.000Z"
+    },
+    {
+      "id": "declarations-zelensky reports discussing supp-4",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Zelensky reports discussing supply of air defense missiles with Trump",
+      "resume": "Zelensky said that Kiev is expecting the delivery of interceptor missiles for air defense systems soon",
+      "lien": "https://tass.com/world/2239621",
+      "pubDate": "2026-12-22T18:03:34.000Z"
+    },
+    {
+      "id": "culture-roma elastica le crepuscule d un-0",
+      "topicKey": "culture",
+      "topicLabel": "Culture",
+      "source": "Le Monde Culture",
+      "perspective": "France / UE",
+      "kind": "independent",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "« Roma Elastica » : le crépuscule d’une actrice dans une Rome rétro-futuriste",
+      "resume": "Marion Cotillard et Noémie Merlant forment un duo percutant dans ce film sophistiqué et sauvage de Bertrand Mandico.",
+      "lien": "https://www.lemonde.fr/culture/article/2026/12/22/roma-elastica-le-crepuscule-d-une-actrice-dans-une-rome-retro-futuriste_6824553_3246.html",
+      "pubDate": "2026-12-22T18:00:12.000Z"
+    },
+    {
+      "id": "economie-tough new rules for water firms -0",
+      "topicKey": "economie",
+      "topicLabel": "Économie",
+      "source": "The Guardian Business",
+      "perspective": "UK / Monde",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Tough new rules for water firms could blow £4bn hole in public finances, No 10 told",
+      "resume": "Exclusive: Treasury warns liabilities for England and Wales’s water sector will be added to government balance sheet Greater state control of water companies and tough new rules are likely to blow a £4bn hole in the public finances, the…",
+      "lien": "https://www.theguardian.com/business/2026/dec/22/tough-new-rules-for-water-firms-could-blow-4bn-hole-in-public-finances-no-10-told",
+      "pubDate": "2026-12-22T18:00:09.000Z"
+    },
+    {
+      "id": "monde-le laptop twee un nouveau genre -0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Courrier Int.",
+      "perspective": "Presse internationale",
+      "kind": "independent",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Le laptop twee, un nouveau genre entre nostalgie des années 2000 et fatigue numérique",
+      "resume": "Cette année 2026 a vu des sous-genres musicaux naître et mourir. Le laptop twee fait partie des nouveau-nés, et pourrait bien devenir un grand courant musical dans les années à venir, estime la presse britannique. Explications.",
+      "lien": "https://www.courrierinternational.com/article/musique-le-laptop-twee-un-nouveau-genre-entre-nostalgie-des-annees-2000-et-fatigue-numerique_297280",
+      "pubDate": "2026-12-22T18:00:08.000Z"
+    },
+    {
+      "id": "monde-six members of maradona s medica-1",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "BBC World",
+      "perspective": "UK / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Six members of Maradona's medical team guilty of contributing to his death",
+      "resume": "Maradona died while recovering at home from brain surgery to remove a blood clot.",
+      "lien": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
+      "pubDate": "2026-12-22T17:58:06.000Z"
+    },
+    {
+      "id": "economie-des salari xe9 s pleurent dans l-0",
+      "topicKey": "economie",
+      "topicLabel": "Économie",
+      "source": "France Info Éco",
+      "perspective": "France / UE",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "\"Des salari&#xE9;s pleurent dans les couloirs\"&#xA0;: les personnels de la RTS d&#xE9;noncent \"une destruction brutale\" du m&#xE9;dia de service public suisse apr&#xE8;s l'annonce d'une refonte des programmes de la radio",
+      "resume": "Dans le cadre de cette r&#xE9;forme, 16 &#xE9;missions vont dispara&#xEE;tre dont certaines &#xE0; l'antenne depuis plusieurs d&#xE9;cennies.",
+      "lien": "https://www.franceinfo.fr/economie/medias/des-salaries-pleurent-dans-les-couloirs-les-personnels-de-la-rts-denoncent-une-destruction-brutale-du-media-de-service-public-suisse-apres-l-annonce-d-une-refonte-des-programmes-de-la-radio_8340539.html#xtor=RSS-3-%5Beconomie%5D",
+      "pubDate": "2026-12-22T17:52:17.000Z"
+    },
+    {
+      "id": "monde-i m a nazi israeli students call-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "‘I’m a Nazi’: Israeli students call Palestinian prisoners ‘animals’",
+      "resume": "Students shout down a teacher who argued Palestinian detainees have basic rights and should be protected from abuse.",
+      "lien": "https://www.aljazeera.com/news/2026/12/22/im-a-nazi-israeli-students-call-palestinian-prisoners-animals?traffic_source=rss",
+      "pubDate": "2026-12-22T17:50:37.000Z"
+    },
+    {
+      "id": "tech-steam s winter sale is a great c-0",
+      "topicKey": "tech",
+      "topicLabel": "Tech & sciences",
+      "source": "The Verge",
+      "perspective": "US / Tech",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Steam’s Winter Sale is a great chance to grab some of our favorite games of 2026",
+      "resume": "Like clockwork, Steam’s annual Winter Sale has returned. The ongoing promotion — which kicked off last week and runs through 10AM PT on January 4th — is a great opportunity for PC gamers to save on a variety of great titles both new and…",
+      "lien": "https://www.theverge.com/gadgets/1060604/steam-winter-sale-2026-pc-game-deals-shark-chillpill-fan-sale",
+      "pubDate": "2026-12-22T17:49:44.000Z"
+    },
+    {
+      "id": "sante-rural healthcare provision must -0",
+      "topicKey": "sante",
+      "topicLabel": "Santé",
+      "source": "The Guardian Health",
+      "perspective": "UK / Santé",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Rural healthcare provision must improve | Letters",
+      "resume": "One reader shares her experience of living in the Yorkshire Dales and making long journeys with her terminally ill husband. Plus a letter from Peter West on public services Regarding your editorial ( The Guardian view on healthcare in…",
+      "lien": "https://www.theguardian.com/society/2026/dec/22/rural-healthcare-provision-must-improve",
+      "pubDate": "2026-12-22T17:48:59.000Z"
+    },
+    {
+      "id": "declarations-russian stock market closes with-5",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Russian stock market closes with gains in key indices",
+      "resume": "The yuan exchange rate fell by 11.25 kopecks to 12.22 rubles",
+      "lien": "https://tass.com/economy/2239619",
+      "pubDate": "2026-12-22T17:48:55.000Z"
+    },
+    {
+      "id": "russie_eurasie-alleged serbian war criminal to -2",
+      "topicKey": "russie_eurasie",
+      "topicLabel": "Russie & Eurasie",
+      "source": "BBC Europe",
+      "perspective": "UK / Europe",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Alleged Serbian war criminal to be extradited from UK",
+      "resume": "Boro Marusic is to face trial in Croatia over alleged war crimes committed in 1991.",
+      "lien": "https://www.bbc.co.uk/news/articles/cx300l79q1zdo?at_medium=RSS&at_campaign=rss",
+      "pubDate": "2026-12-22T17:48:49.000Z"
+    },
+    {
+      "id": "monde-qu est ce que le farm bill cette-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "France Info Monde",
+      "perspective": "France / UE",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Qu'est-ce que le \"Farm Bill\", cette loi am&#xE9;ricaine qui menace les appellations d'origine italiennes ?",
+      "resume": "Parmesan, pecorino, mortadelle ou encore Nero d'Avola : plusieurs sp&#xE9;cialit&#xE9;s italiennes pourraient perdre une partie de leur protection commerciale &#xE0; l'international. Adopt&#xE9; par le S&#xE9;nat am&#xE9;ricain, le texte…",
+      "lien": "https://www.franceinfo.fr/sante/alimentation/qu-est-ce-que-le-farm-bill-cette-loi-americaine-qui-menace-les-appellations-d-origine-italiennes_8340473.html#xtor=RSS-3-%5Bmonde%5D",
+      "pubDate": "2026-12-22T17:48:02.000Z"
+    },
+    {
+      "id": "monde-trump says red cross building to-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "SCMP World",
+      "perspective": "Asie / International",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Trump says Red Cross building to become part of White House complex",
+      "resume": "US President Donald Trump announced on Tuesday that his administration had agreed to sell the historic Washington headquarters of the American Red Cross for US$25 million to the non-profit foundation ‌he has set up to build a…",
+      "lien": "https://www.scmp.com/news/world/united-states-canada/article/3379042/trump-says-red-cross-building-become-part-white-house-complex",
+      "pubDate": "2026-12-22T17:42:26.000Z"
+    },
+    {
+      "id": "economie-les etats unis durcissent le con-0",
+      "topicKey": "economie",
+      "topicLabel": "Économie",
+      "source": "Le Monde Éco",
+      "perspective": "France / UE",
+      "kind": "independent",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Les Etats-Unis durcissent le contrôle des exportations des puces électroniques pour freiner la Chine dans la course à l’intelligence artificielle",
+      "resume": "Le Congrès américain a adopté, lundi 21 décembre, un texte visant à renforcer les restrictions d’exportations des puces d’entreprises américaines mais aussi des équipements nécessaires à leur fabrication. Pékin menace de lancer des…",
+      "lien": "https://www.lemonde.fr/economie/article/2026/12/22/les-etats-unis-durcissent-le-controle-des-exportations-des-puces-electroniques-pour-freiner-la-chine-dans-la-course-a-l-intelligence-artificielle_6824549_3234.html",
+      "pubDate": "2026-12-22T17:38:50.000Z"
+    },
+    {
+      "id": "environnement-ce que l on sait des trois cas d-0",
+      "topicKey": "environnement",
+      "topicLabel": "Environnement",
+      "source": "Le Monde Planète",
+      "perspective": "France / UE",
+      "kind": "independent",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Ce que l’on sait des trois cas de coronavirus MERS découverts en Chine",
+      "resume": "Ce virus originaire du Moyen-Orient, apparu en 2012, est plus létal mais moins contagieux que le virus responsable du syndrome respiratoire aigu sévère (SRAS).",
+      "lien": "https://www.lemonde.fr/sante/article/2026/12/22/ce-que-l-on-sait-des-trois-cas-de-coronavirus-mers-decouverts-en-chine_6824548_1651302.html",
+      "pubDate": "2026-12-22T17:37:00.000Z"
+    },
+    {
+      "id": "tech-google admits ai search is makin-5",
       "topicKey": "tech",
       "topicLabel": "Tech & sciences",
       "source": "The Verge",
@@ -18,7 +424,7 @@
       "pubDate": "2026-12-22T17:33:24.000Z"
     },
     {
-      "id": "monde-volodymyr zelensky et donald tru-2",
+      "id": "monde-volodymyr zelensky et donald tru-4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "RFI",
@@ -32,7 +438,21 @@
       "pubDate": "2026-12-22T17:31:45.000Z"
     },
     {
-      "id": "environnement-le liberty corridor symbole des -0",
+      "id": "monde-india beat sri lanka by 5 wicket-1",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "India beat Sri Lanka by 5 wickets as Axar, Abhishek and Sooryavanshi shine",
+      "resume": "India&#039;s Abhishek Sharma top-scores with 48 after opening stand of 57 with Vaibhav Sooryavanshi, Axar Patel takes 4-26.",
+      "lien": "https://www.aljazeera.com/sports/2026/12/22/india-beat-sri-lanka-by-5-wickets-as-axar-abhishek-and-sooryavanshi-shine?traffic_source=rss",
+      "pubDate": "2026-12-22T17:30:41.000Z"
+    },
+    {
+      "id": "environnement-le liberty corridor symbole des -1",
       "topicKey": "environnement",
       "topicLabel": "Environnement",
       "source": "Le Monde Planète",
@@ -43,21 +463,21 @@
       "titre": "Le « Liberty Corridor », symbole des ambitions minières contrariées de Washington en Afrique",
       "resume": "Malgré l’autorisation de Monrovia, le groupe américain Ivanhoe Atlantic n’est pas encore parvenu à raccorder la ligne ferroviaire libérienne à sa mine de fer de Kon Kweni, en Guinée. Une sévère déconvenue pour le groupe minier et un revers…",
       "lien": "https://www.lemonde.fr/afrique/article/2026/12/22/le-liberty-corridor-symbole-des-ambitions-minieres-contrariees-de-washington-en-afrique_6824547_3212.html",
-      "pubDate": "2026-12-22T17:30:07.000Z"
+      "pubDate": "2026-12-22T17:30:02.000Z"
     },
     {
-      "id": "declarations-combating gray imports developin-0",
+      "id": "declarations-cybersecurite les autorites aler-0",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
+      "source": "Politico Europe",
+      "perspective": "Bruxelles / UE",
+      "kind": "independent",
       "lang": "en-US",
       "isDeclaration": true,
-      "titre": "Combating gray imports, developing EAEU common gas market — Putin’s statements",
-      "resume": "The Russian leader highlighted that the volume of trade within the EAEU is growing steadily and is expected to surpass the $100 bln mark by the end of the year",
-      "lien": "https://tass.com/politics/2239615",
-      "pubDate": "2026-12-22T17:25:38.000Z"
+      "titre": "Cybersécurité : les autorités alertent sur un Noël à risque",
+      "resume": "Les attaques informatiques se multiplient en raison des progrès de l’intelligence artificielle. Certains organismes publics n’hésitent plus à couper préventivement des applications pour ménager leurs équipes pendant la trêve.",
+      "lien": "https://www.politico.eu/article/cybersecurite-les-autorites-alertent-sur-un-noel-a-risque/?utm_source=RSS_Feed&#038;utm_medium=RSS&#038;utm_campaign=RSS_Syndication",
+      "pubDate": "2026-12-22T17:27:04.000Z"
     },
     {
       "id": "culture-fabrice luchini xa0 je viens d u-0",
@@ -88,7 +508,7 @@
       "pubDate": "2026-12-22T17:21:29.000Z"
     },
     {
-      "id": "monde-au japon rakuten en pleine crise-0",
+      "id": "monde-au japon rakuten en pleine crise-1",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Courrier Int.",
@@ -130,7 +550,7 @@
       "pubDate": "2026-12-22T17:18:30.000Z"
     },
     {
-      "id": "monde-israeli attacks kill five palest-0",
+      "id": "monde-israeli attacks kill five palest-2",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -144,7 +564,7 @@
       "pubDate": "2026-12-22T17:15:14.000Z"
     },
     {
-      "id": "monde-projet d attentat dejoue en fran-0",
+      "id": "monde-projet d attentat dejoue en fran-2",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France 24",
@@ -158,7 +578,7 @@
       "pubDate": "2026-12-22T17:13:58.000Z"
     },
     {
-      "id": "monde-l afd au pouvoir en saxe anhalt -1",
+      "id": "monde-l afd au pouvoir en saxe anhalt -3",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France 24",
@@ -172,7 +592,7 @@
       "pubDate": "2026-12-22T17:07:59.000Z"
     },
     {
-      "id": "sante-l office antistupefiants alerte -0",
+      "id": "sante-l office anti stupefiants alerte-1",
       "topicKey": "sante",
       "topicLabel": "Santé",
       "source": "Le Monde Santé",
@@ -180,13 +600,13 @@
       "kind": "independent",
       "lang": "fr-FR",
       "isDeclaration": false,
-      "titre": "L’Office antistupéfiants alerte sur un possible « doublement » du marché du narcotrafic en France « d’ici à 2030 »",
+      "titre": "L’Office anti-stupéfiants alerte sur un possible « doublement » du marché du narcotrafic en France « d’ici à 2030 »",
       "resume": "Dans un rapport à diffusion restreinte consulté mardi, l’Ofast s’inquiète de l’explosion du trafic de stupéfiants et de l’« embolie de la chaîne pénale », qui « obère les capacités de riposte » et alimente « la perte de confiance des…",
       "lien": "https://www.lemonde.fr/societe/article/2026/12/22/l-office-antistupefiants-alerte-sur-un-possible-doublement-du-marche-du-narcotrafic-en-france-d-ici-a-2030_6824546_3224.html",
-      "pubDate": "2026-12-22T17:05:40.000Z"
+      "pubDate": "2026-12-22T17:05:39.000Z"
     },
     {
-      "id": "culture-une famille de singapour une sag-0",
+      "id": "culture-une famille de singapour une sag-1",
       "topicKey": "culture",
       "topicLabel": "Culture",
       "source": "Le Monde Culture",
@@ -200,7 +620,7 @@
       "pubDate": "2026-12-22T17:00:09.000Z"
     },
     {
-      "id": "sante-cancer du pancr xe9 as la col xe-0",
+      "id": "sante-cancer du pancr xe9 as la col xe-2",
       "topicKey": "sante",
       "topicLabel": "Santé",
       "source": "France Info Santé",
@@ -214,7 +634,7 @@
       "pubDate": "2026-12-22T17:00:02.000Z"
     },
     {
-      "id": "monde-le fmi valide un pret de 2 milli-2",
+      "id": "monde-le fmi valide un pret de 2 milli-4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France 24",
@@ -228,7 +648,7 @@
       "pubDate": "2026-12-22T16:59:47.000Z"
     },
     {
-      "id": "economie-dette la france devrait emprunte-0",
+      "id": "economie-dette la france devrait emprunte-1",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "Le Monde Éco",
@@ -239,24 +659,10 @@
       "titre": "Dette : la France devrait emprunter un montant record de 340 milliards d’euros en 2027, selon l’Agence France Trésor",
       "resume": "Le service chargé de la gestion de la dette a confirmé, mardi, sa précédente estimation établie dès septembre. En 2026, le montant de dette émise établi à 310 milliards d’euros était déjà inédit.",
       "lien": "https://www.lemonde.fr/politique/article/2026/12/22/dette-la-france-devrait-emprunter-un-montant-record-de-340-milliards-d-euros-en-2027-selon-l-agence-france-tresor_6824542_823448.html",
-      "pubDate": "2026-12-22T16:59:25.000Z"
+      "pubDate": "2026-12-22T16:59:24.000Z"
     },
     {
-      "id": "declarations-saudi led coalition airstrikes k-1",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Saudi-led coalition airstrikes kill at least 17 in Yemen’s Sanaa — TV",
-      "resume": "The strikes hit tent camps in the Bani al-Harith district housing members of the Ahfad Bilal community",
-      "lien": "https://tass.com/world/2239611",
-      "pubDate": "2026-12-22T16:58:11.000Z"
-    },
-    {
-      "id": "environnement-dominique belpomme cancerologue -1",
+      "id": "environnement-dominique belpomme cancerologue -2",
       "topicKey": "environnement",
       "topicLabel": "Environnement",
       "source": "Le Monde Planète",
@@ -270,7 +676,7 @@
       "pubDate": "2026-12-22T16:57:52.000Z"
     },
     {
-      "id": "monde-des frappes isra xe9 liennes fon-0",
+      "id": "monde-des frappes isra xe9 liennes fon-2",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France Info Monde",
@@ -284,7 +690,7 @@
       "pubDate": "2026-12-22T16:57:36.000Z"
     },
     {
-      "id": "monde-intelligence artificielle puces -1",
+      "id": "monde-intelligence artificielle puces -3",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France Info Monde",
@@ -298,7 +704,7 @@
       "pubDate": "2026-12-22T16:55:57.000Z"
     },
     {
-      "id": "economie-danger pour le cin xe9 ma xa0 la-0",
+      "id": "economie-danger pour le cin xe9 ma xa0 la-1",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "France Info Éco",
@@ -312,7 +718,7 @@
       "pubDate": "2026-12-22T16:55:54.000Z"
     },
     {
-      "id": "declarations-europe brushes off kushner s ukr-0",
+      "id": "declarations-europe brushes off kushner s ukr-1",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "Politico Europe",
@@ -326,7 +732,7 @@
       "pubDate": "2026-12-22T16:55:01.000Z"
     },
     {
-      "id": "monde-non israel ne s apprete pas a in-3",
+      "id": "monde-non israel ne s apprete pas a in-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France 24",
@@ -340,21 +746,7 @@
       "pubDate": "2026-12-22T16:50:46.000Z"
     },
     {
-      "id": "monde-six members of maradona s medica-1",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "BBC World",
-      "perspective": "UK / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Six members of Maradona's medical team guilty of contributing to his death",
-      "resume": "Maradona died while recovering at home from brain surgery to remove a blood clot.",
-      "lien": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
-      "pubDate": "2026-12-22T16:48:48.000Z"
-    },
-    {
-      "id": "monde-a seoul la colere des livreurs i-1",
+      "id": "monde-a seoul la colere des livreurs i-2",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Courrier Int.",
@@ -368,7 +760,7 @@
       "pubDate": "2026-12-22T16:45:11.000Z"
     },
     {
-      "id": "declarations-zelenskyy picks new ambassadors -1",
+      "id": "declarations-zelenskyy picks new ambassadors -2",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "Politico Europe",
@@ -382,21 +774,7 @@
       "pubDate": "2026-12-22T16:44:54.000Z"
     },
     {
-      "id": "monde-restrictions sur l exportation d-4",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "France 24",
-      "perspective": "France / Int.",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Restrictions sur l'exportation des puces américaines : Pékin menace de prendre des \"contre-mesures\"",
-      "resume": "La Chine a accusé mardi les États-Unis de porter atteinte aux règles internationales et a menacé de prendre des \"contre-mesures\" après l'adoption par le Congrès américain d'une loi visant à renforcer les contrôles à l'exportation des puces…",
-      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261222-restrictions-sur-l-exportation-des-puces-am%C3%A9ricaines-p%C3%A9kin-menace-de-prendre-des-contre-mesures",
-      "pubDate": "2026-12-22T16:44:30.000Z"
-    },
-    {
-      "id": "sante-us plan to tackle deadly measles-0",
+      "id": "sante-us plan to tackle deadly measles-1",
       "topicKey": "sante",
       "topicLabel": "Santé",
       "source": "The Guardian Health",
@@ -410,35 +788,7 @@
       "pubDate": "2026-12-22T16:44:05.000Z"
     },
     {
-      "id": "monde-liban emmanuel macron s adresse -5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "France 24",
-      "perspective": "France / Int.",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Liban : Emmanuel Macron s'adresse aux soldats de la Finul et aux Libanais",
-      "resume": "Après un déplacement hautement symbolique auprès des Casques bleus français dans le sud du Liban, Emmanuel Macron s'est adressé aux soldats français et aux Libanais depuis le tarmac de l'aéroport de Beyrouth.",
-      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261222-liban-emmanuel-macron-s-adresse-aux-soldats-de-la-finul-et-aux-libanais",
-      "pubDate": "2026-12-22T16:43:45.000Z"
-    },
-    {
-      "id": "declarations-spacewalk under consideration fo-2",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Spacewalk under consideration following malfunction of one of ISS’s systems — Roscosmos",
-      "resume": "A spare unit for the thermal control system is available on board",
-      "lien": "https://tass.com/science/2239609",
-      "pubDate": "2026-12-22T16:42:32.000Z"
-    },
-    {
-      "id": "economie-christmas squishy gift warning a-1",
+      "id": "economie-christmas squishy gift warning a-2",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "The Guardian Business",
@@ -466,7 +816,7 @@
       "pubDate": "2026-12-22T16:41:08.000Z"
     },
     {
-      "id": "monde-maradona doctors given prison te-1",
+      "id": "monde-maradona doctors given prison te-3",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -480,7 +830,7 @@
       "pubDate": "2026-12-22T16:40:36.000Z"
     },
     {
-      "id": "sante-cancer du pancreas une patiente -2",
+      "id": "sante-cancer du pancreas une patiente -3",
       "topicKey": "sante",
       "topicLabel": "Santé",
       "source": "Le Monde Santé",
@@ -494,7 +844,21 @@
       "pubDate": "2026-12-22T16:40:30.000Z"
     },
     {
-      "id": "monde-mystery drone attack kills one i-2",
+      "id": "declarations-facing ai fears trump task force-4",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "Google News · Dirigeants",
+      "perspective": "Interviews & propos",
+      "kind": "aggregator",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Facing AI fears, Trump task force says in new memo it will enforce laws to protect Americans - PBS",
+      "resume": "Facing AI fears, Trump task force says in new memo it will enforce laws to protect Americans &nbsp;&nbsp; PBS",
+      "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNeWFHUkhKX3A1eDZaWTgwb3FwcjJpTHR5bFdjcmlsVHM3eG5mMGdaa0lkLXA3TW84MUU1dzFwV3BiWFJVTnpBdTFFb2gyckJIYk9IYmtVMW45NnBNektzaU1LU083QXJxZ0VCZ2paQlNxaEZwa0NaUVpETU41ZkVBZnYweXUyTXV1b0poSHktRnJrVi03V3pyQ1ZyazVJeW1DTVI0Yk8tYjZpcmhoZUZKM0Y1SXhhV3QtVGViZGdqQW1oQl9peGtobQ?oc=5",
+      "pubDate": "2026-12-22T16:38:06.000Z"
+    },
+    {
+      "id": "monde-mystery drone attack kills one i-4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -522,21 +886,7 @@
       "pubDate": "2026-12-22T16:34:51.000Z"
     },
     {
-      "id": "declarations-myanmar nicaragua granted eaeu o-3",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Myanmar, Nicaragua granted EAEU observer status",
-      "resume": "Observer state status allows representatives of the country to attend meetings of the union’s bodies upon invitation and receive non-confidential documents adopted by those bodies",
-      "lien": "https://tass.com/politics/2239601",
-      "pubDate": "2026-12-22T16:34:33.000Z"
-    },
-    {
-      "id": "declarations-consumers are making deliberate -4",
+      "id": "declarations-consumers are making deliberate -5",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "Google News · Dirigeants",
@@ -550,7 +900,7 @@
       "pubDate": "2026-12-22T16:34:14.000Z"
     },
     {
-      "id": "economie-chez stellantis l usine citroen -1",
+      "id": "economie-chez stellantis l usine citroen -2",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "Le Monde Éco",
@@ -562,20 +912,6 @@
       "resume": "Le site breton enchaîne les périodes de chômage depuis le mois d’octobre alors que les commandes reculent. Le constructeur automobile négocie en parallèle avec le chinois Dongfeng, qui produira ses voitures à Rennes dès 2028.",
       "lien": "https://www.lemonde.fr/economie/article/2026/12/22/a-stellantis-l-usine-citroen-de-rennes-sera-encore-arretee-pendant-un-mois-en-fevrier-2027_6824538_3234.html",
       "pubDate": "2026-12-22T16:34:09.000Z"
-    },
-    {
-      "id": "declarations-bank of russia lowers dollar exc-4",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Bank of Russia lowers dollar exchange rate to 82.76 rubles for December 23",
-      "resume": "The official yuan exchange rate was reduced by 6.55 kopecks to 12.3063 rubles",
-      "lien": "https://tass.com/economy/2239607",
-      "pubDate": "2026-12-22T16:32:24.000Z"
     },
     {
       "id": "culture-pump up the volume ou la premi x-3",
@@ -592,21 +928,7 @@
       "pubDate": "2026-12-22T16:31:58.000Z"
     },
     {
-      "id": "declarations-eaeu countries aim to surpass la-5",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "EAEU countries aim to surpass landmark $100 bln trade threshold this year — Tokayev",
-      "resume": "According to Kassym-Jomart Tokayev, Kazakhstan’s foreign trade turnover with the union’s member states is showing robust growth",
-      "lien": "https://tass.com/economy/2239603",
-      "pubDate": "2026-12-22T16:30:26.000Z"
-    },
-    {
-      "id": "monde-maradona doctors given prison te-0",
+      "id": "monde-maradona doctors given prison te-1",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "SCMP World",
@@ -620,7 +942,7 @@
       "pubDate": "2026-12-22T16:30:17.000Z"
     },
     {
-      "id": "culture-disclosure day steven spielberg -1",
+      "id": "culture-disclosure day steven spielberg -2",
       "topicKey": "culture",
       "topicLabel": "Culture",
       "source": "Le Monde Culture",
@@ -634,7 +956,7 @@
       "pubDate": "2026-12-22T16:30:09.000Z"
     },
     {
-      "id": "monde-la gauche italienne scelle enfin-2",
+      "id": "monde-la gauche italienne scelle enfin-3",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Courrier Int.",
@@ -648,7 +970,7 @@
       "pubDate": "2026-12-22T16:29:39.000Z"
     },
     {
-      "id": "sante-en suisse plus de 70 xa0 personn-1",
+      "id": "sante-en suisse plus de 70 xa0 personn-3",
       "topicKey": "sante",
       "topicLabel": "Santé",
       "source": "France Info Santé",
@@ -676,7 +998,7 @@
       "pubDate": "2026-12-22T16:23:59.000Z"
     },
     {
-      "id": "economie-cr xe9 mant prosecco champagne x-3",
+      "id": "economie-cr xe9 mant prosecco champagne x-4",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "France Info Éco",
@@ -690,7 +1012,7 @@
       "pubDate": "2026-12-22T16:16:47.000Z"
     },
     {
-      "id": "monde-macron en visite au liban une de-3",
+      "id": "monde-macron en visite au liban une de-4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Courrier Int.",
@@ -718,7 +1040,7 @@
       "pubDate": "2026-12-22T16:14:57.000Z"
     },
     {
-      "id": "economie-aux xc9 tats unis des influenceu-1",
+      "id": "economie-aux xc9 tats unis des influenceu-2",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "France Info Éco",
@@ -732,7 +1054,7 @@
       "pubDate": "2026-12-22T16:13:08.000Z"
     },
     {
-      "id": "sante-une enqu xea te ouverte apr xe8 -3",
+      "id": "sante-une enqu xea te ouverte apr xe8 -5",
       "topicKey": "sante",
       "topicLabel": "Santé",
       "source": "France Info Santé",
@@ -746,7 +1068,7 @@
       "pubDate": "2026-12-22T16:08:26.000Z"
     },
     {
-      "id": "monde-diego maradona the people s anti-3",
+      "id": "monde-diego maradona the people s anti-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -760,7 +1082,7 @@
       "pubDate": "2026-12-22T16:03:58.000Z"
     },
     {
-      "id": "monde-zelensky claims first successful-1",
+      "id": "monde-zelensky claims first successful-2",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "SCMP World",
@@ -788,7 +1110,7 @@
       "pubDate": "2026-12-22T16:03:32.000Z"
     },
     {
-      "id": "monde-cyberattaques massives les insti-4",
+      "id": "monde-cyberattaques massives les insti-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "RFI",
@@ -802,7 +1124,7 @@
       "pubDate": "2026-12-22T16:02:05.000Z"
     },
     {
-      "id": "culture-i play rocky un hommage sans ris-2",
+      "id": "culture-i play rocky un hommage sans ris-3",
       "topicKey": "culture",
       "topicLabel": "Culture",
       "source": "Le Monde Culture",
@@ -816,7 +1138,7 @@
       "pubDate": "2026-12-22T16:00:11.000Z"
     },
     {
-      "id": "economie-la prolongation des soldes d hiv-2",
+      "id": "economie-la prolongation des soldes d hiv-3",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "France Info Éco",
@@ -844,7 +1166,7 @@
       "pubDate": "2026-12-22T15:57:10.000Z"
     },
     {
-      "id": "monde-ils placent un tracker gps sur u-3",
+      "id": "monde-ils placent un tracker gps sur u-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France Info Monde",
@@ -856,20 +1178,6 @@
       "resume": "Trahison ou mise en garde ? Deux Youtubeurs australiens auraient plac&#xE9; un tracker GPS &#xE0; bord d&#x2019;un porte-avions britannique pour en revendre la position &#xE0; la Chine. Leur objectif ? &#x201C;Sensibiliser le…",
       "lien": "https://www.franceinfo.fr/monde/ils-placent-un-tracker-gps-sur-un-porte-avions-britannique-pour-revendre-sa-position-a-la-chine_8340371.html#xtor=RSS-3-%5Bmonde%5D",
       "pubDate": "2026-12-22T15:57:06.000Z"
-    },
-    {
-      "id": "monde-india s coal mine disaster famil-4",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "India’s coal mine disaster: Families clash with government over delays",
-      "resume": "Explosion renews calls to end private-sector involvement as government confirms 58 missing, 36 bodies recovered.",
-      "lien": "https://www.aljazeera.com/news/2026/12/22/indias-deadly-coal-mine-disaster-families-clash-with-police-over-delays?traffic_source=rss",
-      "pubDate": "2026-12-22T15:55:13.000Z"
     },
     {
       "id": "russie_eurasie-armenia faces point of no return-1",
@@ -886,7 +1194,7 @@
       "pubDate": "2026-12-22T15:52:42.000Z"
     },
     {
-      "id": "monde-proces de la mort du footballeur-0",
+      "id": "monde-proces de la mort du footballeur-1",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "RFI",
@@ -898,48 +1206,6 @@
       "resume": "Le neurochirurgien Leopoldo Luque, 45 ans, à l'époque médecin de confiance de Maradona, a été condamné à dix ans de prison et 10 ans d'interdiction d'exercer. La psychiatre Agustina Cosachov, 41 ans, à neuf ans de prison et neuf ans…",
       "lien": "https://www.rfi.fr/fr/am%C3%A9riques/20261222-proc%C3%A8s-de-la-mort-du-footballeur-diego-maradona-dix-neuf-et-huit-ans-de-prison-pour-les-trois-professionnels-de-sant%C3%A9",
       "pubDate": "2026-12-22T15:51:59.000Z"
-    },
-    {
-      "id": "monde-deux ressortissants lettons arr -4",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "France Info Monde",
-      "perspective": "France / UE",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Deux ressortissants lettons arr&#xEA;t&#xE9;s en Allemagne pour un projet d'attentat contre un fabricant de drones",
-      "resume": "Les enqu&#xEA;teurs n'excluent pas que les services secrets russes soient derri&#xE8;re cette op&#xE9;ration, selon le journal local \"Schw&#xE4;bische Zeitung\".",
-      "lien": "https://www.franceinfo.fr/monde/europe/allemagne/deux-ressortissants-lettons-arretes-en-allemagne-pour-un-projet-d-attentat-contre-un-fabricant-de-drones_8340329.html#xtor=RSS-3-%5Bmonde%5D",
-      "pubDate": "2026-12-22T15:50:45.000Z"
-    },
-    {
-      "id": "monde-fifth baby dies from cold as isr-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Fifth baby dies from cold as Israel restricts aid to Gaza",
-      "resume": "Five babies have died from hypothermia in Gaza in just six weeks, as Israel continues restrictions on aid.",
-      "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/22/fifth-baby-dies-from-cold-as-israel-restricts-aid-to-gaza?traffic_source=rss",
-      "pubDate": "2026-12-22T15:50:33.000Z"
-    },
-    {
-      "id": "monde-cyberattaques en france des mill-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "RFI",
-      "perspective": "Francophonie / Monde",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Cyberattaques en France: des milliers de journalistes exposés après un piratage du site de la CCIJP",
-      "resume": "Parmi les victimes de la nouvelle vague de cyberattaques en France, il y a la Commission de la carte de presse et des journalistes professionnels (CCIJP) l'organe qui encadre les journalistes professionnels. Le parquet a ouvert une…",
-      "lien": "https://www.rfi.fr/fr/france/20261222-cyberattaques-en-france-des-milliers-de-journalistes-expos%C3%A9s-apr%C3%A8s-un-piratage-du-site-de-la-ccijp",
-      "pubDate": "2026-12-22T15:50:25.000Z"
     },
     {
       "id": "culture-james cameron ben stiller and mo-0",
@@ -956,7 +1222,7 @@
       "pubDate": "2026-12-22T15:49:56.000Z"
     },
     {
-      "id": "economie-la prolongation des soldes d hiv-2",
+      "id": "economie-la prolongation des soldes d hiv-3",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "Le Monde Éco",
@@ -970,7 +1236,7 @@
       "pubDate": "2026-12-22T15:42:27.000Z"
     },
     {
-      "id": "declarations-statement from umwa internationa-2",
+      "id": "declarations-statement from umwa internationa-3",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "Google News · Dirigeants",
@@ -984,7 +1250,7 @@
       "pubDate": "2026-12-22T15:42:15.000Z"
     },
     {
-      "id": "tech-hyrule comes to life in the firs-3",
+      "id": "tech-hyrule comes to life in the firs-4",
       "topicKey": "tech",
       "topicLabel": "Tech & sciences",
       "source": "The Verge",
@@ -998,7 +1264,7 @@
       "pubDate": "2026-12-22T15:38:54.000Z"
     },
     {
-      "id": "culture-the baltimorons noel a baltimore-3",
+      "id": "culture-the baltimorons noel a baltimore-4",
       "topicKey": "culture",
       "topicLabel": "Culture",
       "source": "Le Monde Culture",
@@ -1012,7 +1278,7 @@
       "pubDate": "2026-12-22T15:36:15.000Z"
     },
     {
-      "id": "environnement-chaleur renouvelable les depots -2",
+      "id": "environnement-chaleur renouvelable les depots -3",
       "topicKey": "environnement",
       "topicLabel": "Environnement",
       "source": "Le Monde Planète",
@@ -1024,20 +1290,6 @@
       "resume": "Le 3 novembre, le gouvernement avait annoncé une suspension du dispositif, en raison du « nombre important de projets déposés en 2026 ». Le nouveau budget de l’Etat prévoit une baisse de l’enveloppe, passant de 800 millions d’euros cette…",
       "lien": "https://www.lemonde.fr/planete/article/2026/12/22/chaleur-renouvelable-les-depots-de-nouvelles-demandes-pour-le-fonds-chaleur-reprendront-d-ici-fin-janvier_6824528_3244.html",
       "pubDate": "2026-12-22T15:32:18.000Z"
-    },
-    {
-      "id": "monde-le bilan de l explosion meurtri -5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "France Info Monde",
-      "perspective": "France / UE",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Le bilan de l'explosion meurtri&#xE8;re dans une usine d'armement en Serbie passe &#xE0; 20 morts",
-      "resume": "La s&#xE9;rie d'explosions a fait plus de 1&#xA0;800 bless&#xE9;s et d&#xE9;vast&#xE9; la localit&#xE9; de Baric, qui compte 6&#xA0;600 habitants.",
-      "lien": "https://www.franceinfo.fr/monde/europe/explosion-meurtriere-dans-une-usine-en-serbie/le-bilan-de-l-explosion-meurtriere-dans-une-usine-en-serbie-a-20-morts_8340323.html#xtor=RSS-3-%5Bmonde%5D",
-      "pubDate": "2026-12-22T15:30:49.000Z"
     },
     {
       "id": "declarations-le premier ministre britannique -0",
@@ -1054,7 +1306,7 @@
       "pubDate": "2026-12-22T15:30:22.000Z"
     },
     {
-      "id": "culture-the education of jane cumming da-4",
+      "id": "culture-the education of jane cumming da-5",
       "topicKey": "culture",
       "topicLabel": "Culture",
       "source": "Le Monde Culture",
@@ -1068,7 +1320,7 @@
       "pubDate": "2026-12-22T15:30:05.000Z"
     },
     {
-      "id": "environnement-la guinee forte de ses gisements-3",
+      "id": "environnement-la guinee forte de ses gisements-4",
       "topicKey": "environnement",
       "topicLabel": "Environnement",
       "source": "Le Monde Planète",
@@ -1082,7 +1334,7 @@
       "pubDate": "2026-12-22T15:30:04.000Z"
     },
     {
-      "id": "economie-dans les data centers d ovhcloud-3",
+      "id": "economie-dans les data centers d ovhcloud-4",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "Le Monde Éco",
@@ -1110,20 +1362,6 @@
       "pubDate": "2026-12-22T15:22:25.000Z"
     },
     {
-      "id": "tech-ftc sues roblox for allegedly mi-1",
-      "topicKey": "tech",
-      "topicLabel": "Tech & sciences",
-      "source": "The Verge",
-      "perspective": "US / Tech",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "FTC sues Roblox for allegedly misleading parents about child safety",
-      "resume": "The FTC filed a lawsuit with Pennsylvania and Utah on Monday against Roblox and its CEO, David Baszucki, for allegedly engaging in deceptive trade practices, deceiving parents about its safety features, and failing to protect kids' and…",
-      "lien": "https://www.theverge.com/policy/1060985/roblox-ftc-child-safety-lawsuit",
-      "pubDate": "2026-12-22T15:19:40.000Z"
-    },
-    {
       "id": "monde-russia and ukraine step up attac-0",
       "topicKey": "monde",
       "topicLabel": "Monde",
@@ -1138,7 +1376,7 @@
       "pubDate": "2026-12-22T15:18:27.000Z"
     },
     {
-      "id": "declarations-commerce ia ukraine 8230 les dep-2",
+      "id": "declarations-commerce ia ukraine 8230 les dep-3",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "Politico Europe",
@@ -1152,7 +1390,7 @@
       "pubDate": "2026-12-22T15:16:16.000Z"
     },
     {
-      "id": "monde-explosion dans le port de beyrou-4",
+      "id": "monde-explosion dans le port de beyrou-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Courrier Int.",
@@ -1194,7 +1432,7 @@
       "pubDate": "2026-12-22T15:02:11.000Z"
     },
     {
-      "id": "economie-xc0 toulouse un permis de louer -4",
+      "id": "economie-xc0 toulouse un permis de louer -5",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "France Info Éco",
@@ -1208,35 +1446,7 @@
       "pubDate": "2026-12-22T14:56:08.000Z"
     },
     {
-      "id": "economie-une mesure de bon sens xa0 on vo-5",
-      "topicKey": "economie",
-      "topicLabel": "Économie",
-      "source": "France Info Éco",
-      "perspective": "France / UE",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "\"Une mesure de bon sens\"&#xA0;: on vous explique pourquoi il est recommand&#xE9; de garder (un peu) d'argent liquide chez soi, pas seulement face aux cyberattaques",
-      "resume": "La Banque centrale europ&#xE9;enne a r&#xE9;cemment conseill&#xE9; de garder une petite r&#xE9;serve d'argent &#xE0; son domicile afin de faire face &#xE0; d'&#xE9;ventuelles perturbations du secteur bancaire en cas de cyberattaque. Un…",
-      "lien": "https://www.franceinfo.fr/economie/votre-argent/une-mesure-de-bon-sens-on-vous-explique-pourquoi-il-est-recommande-de-garder-un-peu-d-argent-liquide-chez-soi-pas-seulement-face-aux-cyberattaques_8340020.html#xtor=RSS-3-%5Beconomie%5D",
-      "pubDate": "2026-12-22T14:55:12.000Z"
-    },
-    {
-      "id": "tech-xbox is down stopping users from-5",
-      "topicKey": "tech",
-      "topicLabel": "Tech & sciences",
-      "source": "The Verge",
-      "perspective": "US / Tech",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Xbox is down, stopping users from signing in and playing games",
-      "resume": "Xbox Live is currently experiencing a \"major\" outage that's leaving players unable to sign into their accounts and play games. The issue was first reported at around 5:30AM ET according to the Xbox support page, with reports on…",
-      "lien": "https://www.theverge.com/games/1060896/xbox-live-down-outage-sign-in-issues",
-      "pubDate": "2026-12-22T14:53:57.000Z"
-    },
-    {
-      "id": "tech-amazon is now knocking more than-0",
+      "id": "tech-amazon is now knocking more than-1",
       "topicKey": "tech",
       "topicLabel": "Tech & sciences",
       "source": "The Verge",
@@ -1264,20 +1474,6 @@
       "pubDate": "2026-12-22T14:51:18.000Z"
     },
     {
-      "id": "monde-spacex parvient a recuperer le p-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Courrier Int.",
-      "perspective": "Presse internationale",
-      "kind": "independent",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "SpaceX parvient à récupérer le propulseur de sa fusée Starship après son décollage",
-      "resume": "Lundi 21 décembre, l’entreprise américaine SpaceX a lancé avec succès son vaisseau Starship, en récupérant son propulseur sans encombre. Si la seconde partie est récupérée ce mardi 22 décembre dans la soirée, elle deviendra alors la…",
-      "lien": "https://www.courrierinternational.com/video/video-spacex-parvient-a-recuperer-le-propulseur-de-sa-fusee-starship-apres-son-decollage_297285",
-      "pubDate": "2026-12-22T14:49:55.000Z"
-    },
-    {
       "id": "culture-presenter nick ferrari thanks tv-1",
       "topicKey": "culture",
       "topicLabel": "Culture",
@@ -1292,7 +1488,7 @@
       "pubDate": "2026-12-22T14:47:42.000Z"
     },
     {
-      "id": "tech-cheap stuff that doesn t suck ta-2",
+      "id": "tech-cheap stuff that doesn t suck ta-3",
       "topicKey": "tech",
       "topicLabel": "Tech & sciences",
       "source": "The Verge",
@@ -1334,7 +1530,7 @@
       "pubDate": "2026-12-22T14:26:00.000Z"
     },
     {
-      "id": "sante-reportage le bulot c est vraimen-2",
+      "id": "sante-reportage le bulot c est vraimen-4",
       "topicKey": "sante",
       "topicLabel": "Santé",
       "source": "France Info Santé",
@@ -1376,20 +1572,6 @@
       "pubDate": "2026-12-22T14:12:21.000Z"
     },
     {
-      "id": "culture-les egyptiens rendent un dernier-5",
-      "topicKey": "culture",
-      "topicLabel": "Culture",
-      "source": "Le Monde Culture",
-      "perspective": "France / UE",
-      "kind": "independent",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Les Égyptiens rendent un dernier hommage au roi de la pop égyptienne",
-      "resume": "Le chanteur Mohamed Mounir s’est éteint à l’âge de 72 ans le lundi 21 décembre 2026.",
-      "lien": "https://www.lemonde.fr/videos/video/2026/12/22/les-egyptiens-rendent-un-dernier-hommage-au-roi-de-la-pop-egyptienne_6824515_1669088.html",
-      "pubDate": "2026-12-22T14:09:59.000Z"
-    },
-    {
       "id": "monde-new israeli pm eisenkot to meet -4",
       "topicKey": "monde",
       "topicLabel": "Monde",
@@ -1418,7 +1600,7 @@
       "pubDate": "2026-12-22T14:00:12.000Z"
     },
     {
-      "id": "economie-les velos anglais brompton cible-4",
+      "id": "economie-les velos anglais brompton cible-5",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "Le Monde Éco",
@@ -1432,10 +1614,10 @@
       "pubDate": "2026-12-22T14:00:09.000Z"
     },
     {
-      "id": "economie-ia comment l europe tente d exis-5",
-      "topicKey": "economie",
-      "topicLabel": "Économie",
-      "source": "Le Monde Éco",
+      "id": "tech-ia comment l europe tente d exis-3",
+      "topicKey": "tech",
+      "topicLabel": "Tech & sciences",
+      "source": "Le Monde Pixels",
       "perspective": "France / UE",
       "kind": "independent",
       "lang": "fr-FR",
@@ -1488,7 +1670,7 @@
       "pubDate": "2026-12-22T14:00:05.000Z"
     },
     {
-      "id": "declarations-at mar a lago event robinhood ce-3",
+      "id": "declarations-at mar a lago event robinhood ce-2",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "Google News · Dirigeants",
@@ -1500,188 +1682,6 @@
       "resume": "At Mar-a-Lago event, Robinhood CEO says the new American Dream is a Trump Account you get at birth &nbsp;&nbsp; Fortune",
       "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQanp2UWd4R3JXN3hOaVU3UVR6bGhLbjZzNkNnc05qbktjbkxCcFJaMmdvZXh3dDBNRmRkaGNEekZ4cFY5NlFrQVJPX0tDc0VBMnNjeWRVd3pGbmxPM1RTVEZMZHZ3d24zLTVTeGhWdkMyUWxmWXZjRHlEaGk2RERhWnl1WDZWbUMzWjc5X0FmMDB6TnZM?oc=5",
       "pubDate": "2026-12-22T14:00:00.000Z"
-    },
-    {
-      "id": "declarations-ai will revolutionize the hotel -5",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "Google News · Dirigeants",
-      "perspective": "Interviews & propos",
-      "kind": "aggregator",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "AI will ‘revolutionize’ the hotel industry, Hilton CEO Chris Nassetta says - NBC News",
-      "resume": "AI will ‘revolutionize’ the hotel industry, Hilton CEO Chris Nassetta says &nbsp;&nbsp; NBC News",
-      "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWk82aVltZWkxUEhhVk45MFBPcThnd2xYdkVrOVd1Q2xrZlkyWWZ6dDhuZlFoYUlQZFlOOXJSQWp2dXhQVl9UUlNLcXpDTm56OHpidVl2czdTNjhrM0hlQnFqT2I0LVVuY0RJaHRZcTJpNGZSaEgteGU3SWtNWmRwY1RNaGxxLWFYRFhPZTRlbkNvYXhNd2RpTFMya0xqQkctcUc1NQ?oc=5",
-      "pubDate": "2026-12-22T13:56:22.000Z"
-    },
-    {
-      "id": "tech-how the easing of us space expor-0",
-      "topicKey": "tech",
-      "topicLabel": "Tech & sciences",
-      "source": "SCMP Tech",
-      "perspective": "Asie / Tech",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "How the easing of US space export rules could complicate China’s commercial space ambitions",
-      "resume": "The US earlier this week eased export controls on a range of space components while retaining licensing requirements for transactions involving China, signalling fresh challenges for Beijing in competing for overseas satellite missions. In…",
-      "lien": "https://www.scmp.com/tech/policy/article/3379012/how-easing-us-space-export-rules-could-complicate-chinas-commercial-space-ambitions",
-      "pubDate": "2026-12-22T13:30:09.000Z"
-    },
-    {
-      "id": "tech-les informations personnelles de-2",
-      "topicKey": "tech",
-      "topicLabel": "Tech & sciences",
-      "source": "Le Monde Pixels",
-      "perspective": "France / UE",
-      "kind": "independent",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Les informations personnelles de milliers de journalistes divulguées après une cyberattaque contre la Commission de la carte de presse",
-      "resume": "Un hackeur a revendiqué lundi le piratage de l’organisme qui délivre chaque année plus de 35 000 cartes de presse. Nom, prénom, numéro de téléphone, mais aussi photographie, adresse postale et pseudonyme utilisé sont concernés. Le parquet…",
-      "lien": "https://www.lemonde.fr/pixels/article/2026/12/22/les-informations-personnelles-de-milliers-de-journalistes-divulguees-apres-une-cyberattaque-contre-la-commission-de-la-carte-de-presse_6824125_4408997.html",
-      "pubDate": "2026-12-22T13:21:58.000Z"
-    },
-    {
-      "id": "economie-waterstones owner said to be wei-2",
-      "topicKey": "economie",
-      "topicLabel": "Économie",
-      "source": "The Guardian Business",
-      "perspective": "UK / Monde",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Waterstones owner said to be weighing up £1.5bn bid for Vue cinema chain",
-      "resume": "US investor Elliott Advisors is reported to have sought financial advisers to explore potential sale or stock market flotation Elliott Advisors, the investor behind Waterstones, is believed to be weighing a £1.5bn bid for the cinema chain…",
-      "lien": "https://www.theguardian.com/business/2026/dec/22/elliott-advisors-hedge-fund-investment-vue-cinema",
-      "pubDate": "2026-12-22T13:08:12.000Z"
-    },
-    {
-      "id": "sante-son fils meurt malgr xe9 un appe-4",
-      "topicKey": "sante",
-      "topicLabel": "Santé",
-      "source": "France Info Santé",
-      "perspective": "France / UE",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Son fils meurt malgr&#xE9; un appel aux urgences : elle r&#xE9;clame des r&#xE9;ponses",
-      "resume": "En avril 2025 &#xE0; Metz, le jeune Guy Vanhersecke est d&#xE9;c&#xE9;d&#xE9; apr&#xE8;s un appel de 25 minutes au Samu sans prise en charge. Sa m&#xE8;re, Rachel Lafargue a port&#xE9; plainte.",
-      "lien": "https://www.franceinfo.fr/sante/hopital/urgences-et-samu/son-fils-meurt-malgre-un-appel-aux-urgences-elle-reclame-des-reponses_8340050.html#xtor=RSS-3-%5Bsante%5D",
-      "pubDate": "2026-12-22T13:05:02.000Z"
-    },
-    {
-      "id": "declarations-brussels completes 45b payout to-3",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "Politico Europe",
-      "perspective": "Bruxelles / UE",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Brussels completes €45B payout to cash-strapped Ukraine",
-      "resume": "EU leaders are preparing another multibillion-euro loan to help Kyiv finance its war effort in 2027.",
-      "lien": "https://www.politico.eu/article/brussels-completes-e45b-payout-to-cash-strapped-ukraine/?utm_source=RSS_Feed&#038;utm_medium=RSS&#038;utm_campaign=RSS_Syndication",
-      "pubDate": "2026-12-22T13:03:41.000Z"
-    },
-    {
-      "id": "tech-china needs legal framework for -1",
-      "topicKey": "tech",
-      "topicLabel": "Tech & sciences",
-      "source": "SCMP Tech",
-      "perspective": "Asie / Tech",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "China needs legal framework for robots, embodied AI, party journal says",
-      "resume": "Robotics and embodied artificial intelligence systems present unique risks that require stricter safety standards and liability rules, according to a commentary published last week in the journal of the Communist Party’s Central Party…",
-      "lien": "https://www.scmp.com/tech/tech-trends/article/3379002/china-needs-legal-framework-robots-embodied-ai-party-journal-says",
-      "pubDate": "2026-12-22T13:00:13.000Z"
-    },
-    {
-      "id": "chine_asie-china and central asian nations -1",
-      "topicKey": "chine_asie",
-      "topicLabel": "Chine & Asie",
-      "source": "SCMP China",
-      "perspective": "Chine / Hong Kong",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "China and Central Asian nations vow to boost mineral supply chain links",
-      "resume": "Foreign ministers from China and five Central Asian nations met in the Chinese coastal city of Quanzhou on Monday, pledging mutual support and deeper cooperation across the entire mineral supply chain. The Quanzhou talks laid the…",
-      "lien": "https://www.scmp.com/news/china/diplomacy/article/3378979/china-and-central-asian-nations-vow-boost-mineral-supply-chain-links",
-      "pubDate": "2026-12-22T13:00:10.000Z"
-    },
-    {
-      "id": "environnement-us bans chinese cars for 15 year-1",
-      "topicKey": "environnement",
-      "topicLabel": "Environnement",
-      "source": "The Guardian Env.",
-      "perspective": "UK / Monde",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "US bans Chinese cars for 15 years despite global shift to electric vehicles",
-      "resume": "While intended to protect US automakers from competition, critics say it leaves Americans paying more for cars while undermining efforts to tackle the climate crisis The US is to bar Chinese cars from the country for the next 15 years, to…",
-      "lien": "https://www.theguardian.com/business/2026/dec/22/us-bans-chinese-electric-cars-impacts",
-      "pubDate": "2026-12-22T13:00:04.000Z"
-    },
-    {
-      "id": "monde-serbia blast death toll rises to-2",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "BBC World",
-      "perspective": "UK / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
-      "resume": "Serbian authorities have not ruled out sabotage, and the Kremlin says accusations of Russian involvement are \"baseless\".",
-      "lien": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss",
-      "pubDate": "2026-12-22T12:57:35.000Z"
-    },
-    {
-      "id": "declarations-poland s president invokes orwel-4",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "Politico Europe",
-      "perspective": "Bruxelles / UE",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Poland’s president invokes Orwell’s 1984 to block bill targeting Russian disinformation",
-      "resume": "In his latest clash with Donald Tusk’s government, Karol Nawrocki said the law was \"dangerous for citizens.\"",
-      "lien": "https://www.politico.eu/article/poland-president-invokes-orwell-1984-block-bill-targeting-russia-disinformation/?utm_source=RSS_Feed&#038;utm_medium=RSS&#038;utm_campaign=RSS_Syndication",
-      "pubDate": "2026-12-22T12:56:56.000Z"
-    },
-    {
-      "id": "declarations-ukraine hit first russian target-5",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "Politico Europe",
-      "perspective": "Bruxelles / UE",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Ukraine hit first Russian target with homegrown ballistic missile, Zelenskyy says",
-      "resume": "The use of the FP-7 is a positive sign for Europe's Freyja missile shield program, which relies on the Ukrainian-made interceptor.",
-      "lien": "https://www.politico.eu/article/ukraine-hit-first-russian-target-with-homegrown-ballistic-missile-zelenskyy-says/?utm_source=RSS_Feed&#038;utm_medium=RSS&#038;utm_campaign=RSS_Syndication",
-      "pubDate": "2026-12-22T12:52:38.000Z"
-    },
-    {
-      "id": "culture-avengers doomsday post credits s-0",
-      "topicKey": "culture",
-      "topicLabel": "Culture",
-      "source": "BBC Culture",
-      "perspective": "UK / Culture",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Avengers: Doomsday post-credits scene added to all screenings after outcry",
-      "resume": "Many viewers were angered that the scene was only shown on screens branded as Disney's premium format.",
-      "lien": "https://www.bbc.co.uk/news/articles/cwy7780gjj2do?at_medium=RSS&at_campaign=rss",
-      "pubDate": "2026-12-22T12:51:13.000Z"
     }
   ]
 }
