@@ -1,10 +1,38 @@
 {
-  "generatedAt": "2026-12-22T18:39:51.218Z",
+  "generatedAt": "2026-12-22T19:43:56.013Z",
   "count": 120,
-  "sourcesCount": 34,
+  "sourcesCount": 33,
   "items": [
     {
-      "id": "declarations-putin holds talks with tokayev-0",
+      "id": "tech-victime d une cyberattaque la co-0",
+      "topicKey": "tech",
+      "topicLabel": "Tech & sciences",
+      "source": "Le Monde Pixels",
+      "perspective": "France / UE",
+      "kind": "independent",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Victime d’une cyberattaque, la Commission de la carte de presse reconnaît une fuite de données et appelle les journalistes à la vigilance",
+      "resume": "La Commission de la carte d’identité des journalistes professionnels a confirmé, mardi 22 décembre, avoir subi une intrusion. Le parquet de Paris a ouvert une enquête pour « atteintes à un système de traitement automatisé de données ».",
+      "lien": "https://www.lemonde.fr/pixels/article/2026/12/22/victime-d-une-cyberattaque-la-commission-de-la-carte-de-presse-reconnait-une-fuite-de-donnees-et-appelle-les-journalistes-a-la-vigilance_6824562_4408996.html",
+      "pubDate": "2026-12-22T19:39:26.000Z"
+    },
+    {
+      "id": "declarations-cdc outlines its plan to fix ame-0",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "Politico Europe",
+      "perspective": "Bruxelles / UE",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "CDC outlines its plan to fix America’s measles problem",
+      "resume": "The plan to win back the nation's measles-eliminations status includes improving immunization coverage.",
+      "lien": "https://www.politico.com/news/2026/12/22/cdc-outlines-its-plan-to-fix-americas-measles-problem-01224274?utm_source=RSS_Feed&#038;utm_medium=RSS&#038;utm_campaign=RSS_Syndication",
+      "pubDate": "2026-12-22T19:36:15.000Z"
+    },
+    {
+      "id": "declarations-trump says buys red cross buildi-0",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -12,13 +40,83 @@
       "kind": "state",
       "lang": "en-US",
       "isDeclaration": true,
-      "titre": "Putin holds talks with Tokayev",
-      "resume": "Kassym-Jomart Tokayev noted that Russian-Kazakh relations were developing successfully in almost all areas",
-      "lien": "https://tass.com/politics/2239633",
-      "pubDate": "2026-12-22T18:35:00.000Z"
+      "titre": "Trump says buys Red Cross building to expand White House",
+      "resume": "The building needs a large amount of work, said US President",
+      "lien": "https://tass.com/world/2239653",
+      "pubDate": "2026-12-22T19:34:48.000Z"
     },
     {
-      "id": "declarations-ukraine puts efforts to tap froz-1",
+      "id": "tech-xbox service is back to normal a-0",
+      "topicKey": "tech",
+      "topicLabel": "Tech & sciences",
+      "source": "The Verge",
+      "perspective": "US / Tech",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Xbox service is ‘back to normal’ after this morning’s outage",
+      "resume": "Xbox Live experienced a \"major\" outage that left players unable to sign into their accounts and play games. The issue was first reported at around 5:30AM ET according to the Xbox support page, with reports on Downdetector suggesting the…",
+      "lien": "https://www.theverge.com/games/1060896/xbox-live-down-outage-sign-in-issues",
+      "pubDate": "2026-12-22T19:33:58.000Z"
+    },
+    {
+      "id": "tech-live action legend of zelda gets-0",
+      "topicKey": "tech",
+      "topicLabel": "Tech & sciences",
+      "source": "Ars Technica",
+      "perspective": "US / Tech",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Live-action Legend of Zelda gets first trailer",
+      "resume": "\"The world as we know it is changing. A great evil rises from the deep. Soon all that we know will be lost.\"",
+      "lien": "https://arstechnica.com/culture/2026/12/live-action-legend-of-zelda-gets-first-trailer/",
+      "pubDate": "2026-12-22T19:30:18.000Z"
+    },
+    {
+      "id": "monde-donald trump annonce qu un b xe2-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "France Info Monde",
+      "perspective": "France / UE",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Donald Trump annonce qu'un b&#xE2;timent h&#xE9;bergeant la Croix-Rouge va &#xEA;tre int&#xE9;gr&#xE9; &#xE0; la Maison Blanche pour en faire son mus&#xE9;e",
+      "resume": "Le pr&#xE9;sident am&#xE9;ricain a d&#xE9;clar&#xE9; mardi qu'un contrat avait &#xE9;t&#xE9; sign&#xE9; pour acheterun &#xE9;difice dans lequel se trouve notamment le si&#xE8;ge de l'organisation humanitaire.",
+      "lien": "https://www.franceinfo.fr/monde/usa/presidentielle/donald-trump/donald-trump-annonce-qu-un-batiment-hebergeant-la-croix-rouge-va-etre-integre-a-la-maison-blanche-pour-en-faire-son-musee_8340572.html#xtor=RSS-3-%5Bmonde%5D",
+      "pubDate": "2026-12-22T19:26:19.000Z"
+    },
+    {
+      "id": "economie-tout ce que j ai pu prendre c es-0",
+      "topicKey": "economie",
+      "topicLabel": "Économie",
+      "source": "France Info Éco",
+      "perspective": "France / UE",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "\"Tout ce que j'ai pu prendre, c'est une photo et une valise\"&#xA0;: en Gr&#xE8;ce, l'expulsion d'une femme de 91 ans suscite une vague d'&#xE9;motion",
+      "resume": "En Gr&#xE8;ce, les images de l'expulsion d'une femme de 91 ans de son logement &#xE9;meuvent le pays. Escort&#xE9;e par les forces de l'ordre, la nonag&#xE9;naire a &#xE9;t&#xE9; contrainte de laisser toute sa vie derri&#xE8;re elle, sans…",
+      "lien": "https://www.franceinfo.fr/monde/grece/tout-ce-que-j-ai-pu-prendre-c-est-une-photo-et-une-valise-en-grece-l-expulsion-d-une-femme-de-91-ans-suscite-une-vague-d-emotion_8340617.html#xtor=RSS-3-%5Beconomie%5D",
+      "pubDate": "2026-12-22T19:25:35.000Z"
+    },
+    {
+      "id": "monde-us fcc appeals a court ruling in-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "US FCC appeals a court ruling in Disney licence renewal dispute",
+      "resume": "The appeal marks the latest jab in a broader battle over press freedom in the US.",
+      "lien": "https://www.aljazeera.com/economy/2026/12/22/us-fcc-appeals-a-court-ruling-in-disney-licence-renewal-dispute?traffic_source=rss",
+      "pubDate": "2026-12-22T19:25:15.000Z"
+    },
+    {
+      "id": "declarations-duma speaker calls macron burnha-1",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -26,13 +124,223 @@
       "kind": "state",
       "lang": "en-US",
       "isDeclaration": true,
-      "titre": "Ukraine puts efforts to tap frozen Russian assets on hold — deputy PM",
-      "resume": "Vsevolod Chentsov explained that the decision had been made in order to avoid jeopardizing talks with the European Union over fresh funding",
-      "lien": "https://tass.com/world/2239631",
-      "pubDate": "2026-12-22T18:30:57.000Z"
+      "titre": "Duma speaker calls Macron, Burnham ‘scoundrels’ for what they said in leaked transcript",
+      "resume": "Vyacheslav Volodin told that State Duma lawmakers had personally discussed the transcript with their Western counterparts, including representatives of 20 European countries",
+      "lien": "https://tass.com/politics/2239651",
+      "pubDate": "2026-12-22T19:21:49.000Z"
     },
     {
-      "id": "monde-les etats unis annoncent mener d-1",
+      "id": "declarations-easing tensions around iran to h-2",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Easing tensions around Iran to help open Russia-Pakistan rail link",
+      "resume": "During the Pakistani prime minister’s recent visit to the Russian Federation, we devoted considerable attention to finally establishing rail links between our countries - through the territory of the Islamic Republic of Iran, through…",
+      "lien": "https://tass.com/politics/2239649",
+      "pubDate": "2026-12-22T19:19:27.000Z"
+    },
+    {
+      "id": "monde-pourquoi le scandale nvidia fait-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "France 24",
+      "perspective": "France / Int.",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Pourquoi le scandale Nvidia fait-il trembler les États-Unis dans la course à l'IA ?",
+      "resume": "En novembre, la révélation de la relation extraconjugale entre Jensen Huang, PDG de Nvidia, et Alice Huang prend une tournure géopolitique. La cheffe d'entreprise est, en effet, soupçonnée de travailler pour les renseignements chinois.…",
+      "lien": "https://www.france24.com/fr/%C3%A9co-tech/20261222-pourquoi-scandale-nvidia-trump-huang-fait-trembler-%C3%A9tats-unis-course-ia",
+      "pubDate": "2026-12-22T19:17:13.000Z"
+    },
+    {
+      "id": "monde-top icc official says states mus-1",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Top ICC official says states must act ‘now’ to protect against US sanctions",
+      "resume": "The ICC pushes to shift financial systems away from the US dollar to protect the court&#039;s work.",
+      "lien": "https://www.aljazeera.com/news/2026/12/22/top-icc-official-says-states-must-act-now-to-protect-against-us-sanctions?traffic_source=rss",
+      "pubDate": "2026-12-22T19:15:10.000Z"
+    },
+    {
+      "id": "declarations-in brief kremlin on kiev s lack -3",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "IN BRIEF: Kremlin on Kiev’s lack of negotiating flexibility and work on POW exchange",
+      "resume": "Russian Presidential Spokesman Dmitry Peskov said that Moscow and Kiev are working on another prisoner exchange",
+      "lien": "https://tass.com/politics/2239647",
+      "pubDate": "2026-12-22T19:13:54.000Z"
+    },
+    {
+      "id": "monde-laurent nu xf1 ez demande aux pr-2",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "France Info Monde",
+      "perspective": "France / UE",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Laurent Nu&#xF1;ez demande aux pr&#xE9;fets un \"renforcement des mesures de vigilance\" pour les f&#xEA;tes de fin d'ann&#xE9;e",
+      "resume": "Le ministre de l'Int&#xE9;rieur signale le \"niveau particuli&#xE8;rement &#xE9;lev&#xE9; de la menace terroriste\" dans un t&#xE9;l&#xE9;gramme adress&#xE9; mardi aux pr&#xE9;fets.",
+      "lien": "https://www.franceinfo.fr/faits-divers/police/laurent-nunez-demande-aux-prefets-un-renforcement-des-mesures-de-vigilance-pour-les-fetes-de-fin-d-annee_8340596.html#xtor=RSS-3-%5Bmonde%5D",
+      "pubDate": "2026-12-22T19:11:53.000Z"
+    },
+    {
+      "id": "monde-l enquete pour corruption visant-2",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "RFI",
+      "perspective": "Francophonie / Monde",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "L'enquête pour corruption visant Thales pour un «marché d'armement avec l'Indonésie» classée sans suite",
+      "resume": "Une enquête pour corruption présumée ouverte en 2024 visant Thales, pour un contrat d'armement avec l'Indonésie en 2014, a été classée sans suite, a indiqué mardi Pascal Prache, à la tête du parquet national financier (PNF).",
+      "lien": "https://www.rfi.fr/fr/europe/20261222-l-enqu%C3%AAte-pour-corruption-visant-thales-pour-un-march%C3%A9-d-armement-avec-l-indon%C3%A9sie-class%C3%A9e-sans-suite",
+      "pubDate": "2026-12-22T19:09:31.000Z"
+    },
+    {
+      "id": "monde-au grand bornand dans le c ur ba-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Courrier Int.",
+      "perspective": "Presse internationale",
+      "kind": "independent",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Au Grand-Bornand, dans “le cœur battant du phénomène biathlon”",
+      "resume": "La petite station de Haute-Savoie accueillait jusqu’au 13 décembre la troisième étape de la Coupe du monde de biathlon. C’est ici que naissent et se forment les plus grands champions de la discipline, raconte la “Frankfurter Allgemeine…",
+      "lien": "https://www.courrierinternational.com/article/reportage-au-grand-bornand-dans-le-c-ur-battant-du-phenomene-biathlon_296185",
+      "pubDate": "2026-12-22T19:03:12.000Z"
+    },
+    {
+      "id": "declarations-gazprom expects record ebitda of-4",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Gazprom expects record EBITDA of $48.39 bln in 2026",
+      "resume": "According to Viktor Zubkov, this was facilitated by increased gas supplies to Russian consumers, higher export volumes as well as global energy market conditions",
+      "lien": "https://tass.com/economy/2239645",
+      "pubDate": "2026-12-22T19:00:17.000Z"
+    },
+    {
+      "id": "sante-donald trump veut integrer a la -0",
+      "topicKey": "sante",
+      "topicLabel": "Santé",
+      "source": "Le Monde Santé",
+      "perspective": "France / UE",
+      "kind": "independent",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Donald Trump veut intégrer à la Maison Blanche un bâtiment hébergeant le siège de la Croix-Rouge américaine",
+      "resume": "Cette vente, annoncée par le « Washington Post » lundi et dénoncée par la Croix-Rouge et des parlementaires démocrates, donnerait au milliardaire une implantation durable au cœur de la capitale, à quelques centaines de mètres de la Maison…",
+      "lien": "https://www.lemonde.fr/international/article/2026/12/22/donald-trump-veut-integrer-a-la-maison-blanche-un-batiment-hebergeant-le-siege-de-la-croix-rouge-americaine_6824559_3210.html",
+      "pubDate": "2026-12-22T18:59:59.000Z"
+    },
+    {
+      "id": "declarations-pentagon chief summoned by speci-5",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Pentagon chief summoned by special Senate committee to testify about Iran — NYT",
+      "resume": "In particular, Pete Hegseth will need to address the number of US military casualties",
+      "lien": "https://tass.com/world/2239643",
+      "pubDate": "2026-12-22T18:58:57.000Z"
+    },
+    {
+      "id": "monde-slovenie l adoption d une loi ex-5",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "RFI",
+      "perspective": "Francophonie / Monde",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Slovénie: l'adoption d'une loi excluant des associations de la vie politique fait craindre une dérive autoritaire",
+      "resume": "Le parlement a adopté, mardi 22 décembre, une proposition de loi controversée qui prévoit d'exclure des campagnes électorales les organisations bénéficiant de fonds venant de l'étranger, suscitant ainsi les inquiétudes des ONG qui…",
+      "lien": "https://www.rfi.fr/fr/europe/20261222-slov%C3%A9nie-l-adoption-d-une-loi-excluant-des-associations-de-la-vie-politique-fait-craindre-une-d%C3%A9rive-autoritaire",
+      "pubDate": "2026-12-22T18:58:22.000Z"
+    },
+    {
+      "id": "monde-sixth man jailed for sexual abus-2",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Sixth man jailed for sexual abuse of British woman in Pelicot-like case",
+      "resume": "Prime Minister Andy Burnham says he will work with the victim, Joanne Young, to strengthen the UK&#039;s consent laws.",
+      "lien": "https://www.aljazeera.com/news/2026/12/22/sixth-man-jailed-for-sexual-abuse-of-british-woman-in-pelicot-like-case?traffic_source=rss",
+      "pubDate": "2026-12-22T18:47:59.000Z"
+    },
+    {
+      "id": "monde-serbian ex pm arrested for alleg-3",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Serbian ex-PM arrested for alleged corruption: Could Vucic be next?",
+      "resume": "The former president has suggested he could be arrested too after several of his allies were detained.",
+      "lien": "https://www.aljazeera.com/news/2026/12/22/serbian-ex-pm-arrested-for-alleged-corruption-could-vucic-be-next?traffic_source=rss",
+      "pubDate": "2026-12-22T18:38:08.000Z"
+    },
+    {
+      "id": "monde-kenya nairobi accueille son tout-1",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "France 24",
+      "perspective": "France / Int.",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Kenya : Nairobi accueille son tout premier marché de Noël",
+      "resume": "🇰🇪 Nairobi accueille son premier marché de Noël. Chalets, illuminations et spectacles attirent les visiteurs à quelques jours des fêtes. Une occasion pour les entreprises kenyanes, mais le concept ne fait pas encore l’unanimité.",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261222-kenya-nairobi-accueille-son-tout-premier-march%C3%A9-de-no%C3%ABl",
+      "pubDate": "2026-12-22T18:34:29.000Z"
+    },
+    {
+      "id": "monde-us red cross decries 25m sale of-4",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "US Red Cross decries $25m sale of historic headquarters to Trump family org",
+      "resume": "Top Democrat says no-bid deal to sell historic DC property to Donald J Trump Presidential Library Foundation &#039;corrupt&#039;.",
+      "lien": "https://www.aljazeera.com/news/2026/12/22/us-red-cross-decries-25m-sale-of-historic-headquarters-to-trump-family-org?traffic_source=rss",
+      "pubDate": "2026-12-22T18:34:17.000Z"
+    },
+    {
+      "id": "monde-les etats unis annoncent mener d-4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France Info Monde",
@@ -44,6 +352,20 @@
       "resume": "Ces op&#xE9;rations ont lieu mardi dans les Cara&#xEF;bes, &#xE0; proximit&#xE9; de la base navale am&#xE9;ricaine de Guantanamo &#xE0; Cuba, selon le commandement am&#xE9;ricain de la r&#xE9;gion.",
       "lien": "https://www.franceinfo.fr/monde/cuba/les-etats-unis-annoncent-mener-des-exercices-militaires-pres-de-cuba_8340509.html#xtor=RSS-3-%5Bmonde%5D",
       "pubDate": "2026-12-22T18:30:18.000Z"
+    },
+    {
+      "id": "monde-france s macron proposes new mul-5",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "France’s Macron proposes new multinational force in Lebanon",
+      "resume": "Macron calls for Israeli withdrawal from southern Lebanon, pledges support for Beirut as end of UN peacekeeping mission lo",
+      "lien": "https://www.aljazeera.com/news/2026/12/22/frances-macron-proposes-new-multinational-force-in-lebanon?traffic_source=rss",
+      "pubDate": "2026-12-22T18:29:48.000Z"
     },
     {
       "id": "sante-la pr xe9 fecture de l h xe9 rau-0",
@@ -74,35 +396,7 @@
       "pubDate": "2026-12-22T18:28:47.000Z"
     },
     {
-      "id": "declarations-russia is kazakhstan s leading i-2",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Russia is Kazakhstan’s leading investor, second-largest trading partner — Tokayev",
-      "resume": "According to the Kazakhstan&#039;s president, the nature of relations between the two countries deserves the highest praise",
-      "lien": "https://tass.com/economy/2239627",
-      "pubDate": "2026-12-22T18:28:28.000Z"
-    },
-    {
-      "id": "declarations-world badminton clears russian a-3",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "World Badminton clears Russian athletes for int’l participation under neutral flag",
-      "resume": "According to the earlier reports, the BWF considered the option of lifting all restrictions on Russian athletes in line with a recent decision by the International Olympic Committee",
-      "lien": "https://tass.com/sports/2239625",
-      "pubDate": "2026-12-22T18:26:49.000Z"
-    },
-    {
-      "id": "monde-russie le detournement satirique-2",
+      "id": "monde-russie le detournement satirique-4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "RFI",
@@ -130,7 +424,7 @@
       "pubDate": "2026-12-22T18:19:40.000Z"
     },
     {
-      "id": "tech-ftc sues roblox for allegedly mi-2",
+      "id": "tech-ftc sues roblox for allegedly mi-3",
       "topicKey": "tech",
       "topicLabel": "Tech & sciences",
       "source": "The Verge",
@@ -144,7 +438,7 @@
       "pubDate": "2026-12-22T18:17:34.000Z"
     },
     {
-      "id": "monde-macron au micro de france 24 il -0",
+      "id": "monde-macron au micro de france 24 il -2",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France 24",
@@ -172,7 +466,7 @@
       "pubDate": "2026-12-22T18:14:00.000Z"
     },
     {
-      "id": "tech-cyberattaques dans les medias fr-0",
+      "id": "tech-cyberattaques dans les medias fr-1",
       "topicKey": "tech",
       "topicLabel": "Tech & sciences",
       "source": "Le Monde Pixels",
@@ -186,7 +480,7 @@
       "pubDate": "2026-12-22T18:12:46.000Z"
     },
     {
-      "id": "monde-la namibie menacee par une nouve-1",
+      "id": "monde-la namibie menacee par une nouve-3",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France 24",
@@ -198,20 +492,6 @@
       "resume": "🇳🇦 À Windhoek, une nouvelle crise de l’eau menace. Les trois principaux barrages ne seraient remplis qu’à 40%. Malgré les solutions développées par la Namibie,le phénomène El Niño pourrait aggraver la situation.",
       "lien": "https://www.france24.com/fr/vid%C3%A9o/20261222-la-namibie-menac%C3%A9e-par-une-nouvelle-crise-de-l-eau",
       "pubDate": "2026-12-22T18:07:30.000Z"
-    },
-    {
-      "id": "declarations-zelensky reports discussing supp-4",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Zelensky reports discussing supply of air defense missiles with Trump",
-      "resume": "Zelensky said that Kiev is expecting the delivery of interceptor missiles for air defense systems soon",
-      "lien": "https://tass.com/world/2239621",
-      "pubDate": "2026-12-22T18:03:34.000Z"
     },
     {
       "id": "culture-roma elastica le crepuscule d un-0",
@@ -242,7 +522,7 @@
       "pubDate": "2026-12-22T18:00:09.000Z"
     },
     {
-      "id": "monde-le laptop twee un nouveau genre -0",
+      "id": "monde-le laptop twee un nouveau genre -1",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Courrier Int.",
@@ -270,7 +550,7 @@
       "pubDate": "2026-12-22T17:58:06.000Z"
     },
     {
-      "id": "economie-des salari xe9 s pleurent dans l-0",
+      "id": "economie-des salari xe9 s pleurent dans l-1",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "France Info Éco",
@@ -284,21 +564,7 @@
       "pubDate": "2026-12-22T17:52:17.000Z"
     },
     {
-      "id": "monde-i m a nazi israeli students call-0",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "‘I’m a Nazi’: Israeli students call Palestinian prisoners ‘animals’",
-      "resume": "Students shout down a teacher who argued Palestinian detainees have basic rights and should be protected from abuse.",
-      "lien": "https://www.aljazeera.com/news/2026/12/22/im-a-nazi-israeli-students-call-palestinian-prisoners-animals?traffic_source=rss",
-      "pubDate": "2026-12-22T17:50:37.000Z"
-    },
-    {
-      "id": "tech-steam s winter sale is a great c-0",
+      "id": "tech-steam s winter sale is a great c-1",
       "topicKey": "tech",
       "topicLabel": "Tech & sciences",
       "source": "The Verge",
@@ -326,20 +592,6 @@
       "pubDate": "2026-12-22T17:48:59.000Z"
     },
     {
-      "id": "declarations-russian stock market closes with-5",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Russian stock market closes with gains in key indices",
-      "resume": "The yuan exchange rate fell by 11.25 kopecks to 12.22 rubles",
-      "lien": "https://tass.com/economy/2239619",
-      "pubDate": "2026-12-22T17:48:55.000Z"
-    },
-    {
       "id": "russie_eurasie-alleged serbian war criminal to -2",
       "topicKey": "russie_eurasie",
       "topicLabel": "Russie & Eurasie",
@@ -354,7 +606,7 @@
       "pubDate": "2026-12-22T17:48:49.000Z"
     },
     {
-      "id": "monde-qu est ce que le farm bill cette-0",
+      "id": "monde-qu est ce que le farm bill cette-3",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France Info Monde",
@@ -390,8 +642,8 @@
       "kind": "independent",
       "lang": "fr-FR",
       "isDeclaration": false,
-      "titre": "Les Etats-Unis durcissent le contrôle des exportations des puces électroniques pour freiner la Chine dans la course à l’intelligence artificielle",
-      "resume": "Le Congrès américain a adopté, lundi 21 décembre, un texte visant à renforcer les restrictions d’exportations des puces d’entreprises américaines mais aussi des équipements nécessaires à leur fabrication. Pékin menace de lancer des…",
+      "titre": "Les Etats-Unis durcissent le contrôle des exportations des puces électroniques pour freiner la Chine dans la course à l’IA",
+      "resume": "Le Congrès américain a adopté, lundi, un texte visant à renforcer les restrictions d’exportations des puces d’entreprises américaines mais aussi des équipements nécessaires à leur fabrication. Pékin menace de lancer des représailles.",
       "lien": "https://www.lemonde.fr/economie/article/2026/12/22/les-etats-unis-durcissent-le-controle-des-exportations-des-puces-electroniques-pour-freiner-la-chine-dans-la-course-a-l-intelligence-artificielle_6824549_3234.html",
       "pubDate": "2026-12-22T17:38:50.000Z"
     },
@@ -410,21 +662,7 @@
       "pubDate": "2026-12-22T17:37:00.000Z"
     },
     {
-      "id": "tech-google admits ai search is makin-5",
-      "topicKey": "tech",
-      "topicLabel": "Tech & sciences",
-      "source": "The Verge",
-      "perspective": "US / Tech",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Google admits AI search is making ‘far fewer people’ visit websites",
-      "resume": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-deleted Google Cloud blog post, published on December 15th and spotted by Search…",
-      "lien": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
-      "pubDate": "2026-12-22T17:33:24.000Z"
-    },
-    {
-      "id": "monde-volodymyr zelensky et donald tru-4",
+      "id": "monde-volodymyr zelensky et donald tru-3",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "RFI",
@@ -436,20 +674,6 @@
       "resume": "Le président Volodymyr Zelensky a indiqué mardi 22 décembre avoir discuté au téléphone avec son homologue américain Donald Trump, à la veille du premier des trois cessez-le-feu qui doivent entrer en vigueur en Ukraine, à l'occasion des…",
       "lien": "https://www.rfi.fr/fr/europe/20261222-volodymyr-zelensky-et-donald-trump-se-sont-entretenus-avant-les-tr%C3%AAves-de-fin-d-ann%C3%A9e-en-ukraine",
       "pubDate": "2026-12-22T17:31:45.000Z"
-    },
-    {
-      "id": "monde-india beat sri lanka by 5 wicket-1",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "India beat Sri Lanka by 5 wickets as Axar, Abhishek and Sooryavanshi shine",
-      "resume": "India&#039;s Abhishek Sharma top-scores with 48 after opening stand of 57 with Vaibhav Sooryavanshi, Axar Patel takes 4-26.",
-      "lien": "https://www.aljazeera.com/sports/2026/12/22/india-beat-sri-lanka-by-5-wickets-as-axar-abhishek-and-sooryavanshi-shine?traffic_source=rss",
-      "pubDate": "2026-12-22T17:30:41.000Z"
     },
     {
       "id": "environnement-le liberty corridor symbole des -1",
@@ -466,7 +690,7 @@
       "pubDate": "2026-12-22T17:30:02.000Z"
     },
     {
-      "id": "declarations-cybersecurite les autorites aler-0",
+      "id": "declarations-cybersecurite les autorites aler-1",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "Politico Europe",
@@ -508,7 +732,7 @@
       "pubDate": "2026-12-22T17:21:29.000Z"
     },
     {
-      "id": "monde-au japon rakuten en pleine crise-1",
+      "id": "monde-au japon rakuten en pleine crise-2",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Courrier Int.",
@@ -522,7 +746,7 @@
       "pubDate": "2026-12-22T17:21:02.000Z"
     },
     {
-      "id": "tech-congress just made it a lot hard-0",
+      "id": "tech-congress just made it a lot hard-1",
       "topicKey": "tech",
       "topicLabel": "Tech & sciences",
       "source": "Ars Technica",
@@ -550,21 +774,7 @@
       "pubDate": "2026-12-22T17:18:30.000Z"
     },
     {
-      "id": "monde-israeli attacks kill five palest-2",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Israeli attacks kill five Palestinians across Gaza",
-      "resume": "Israeli fire and air strikes have killed five Palestinians, including two women, and wounded 18 others in Gaza.",
-      "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/22/israeli-attacks-kill-five-palestinians-across-gaza?traffic_source=rss",
-      "pubDate": "2026-12-22T17:15:14.000Z"
-    },
-    {
-      "id": "monde-projet d attentat dejoue en fran-2",
+      "id": "monde-projet d attentat dejoue en fran-4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France 24",
@@ -578,7 +788,7 @@
       "pubDate": "2026-12-22T17:13:58.000Z"
     },
     {
-      "id": "monde-l afd au pouvoir en saxe anhalt -3",
+      "id": "monde-l afd au pouvoir en saxe anhalt -5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France 24",
@@ -592,7 +802,7 @@
       "pubDate": "2026-12-22T17:07:59.000Z"
     },
     {
-      "id": "sante-l office anti stupefiants alerte-1",
+      "id": "sante-l office anti stupefiants alerte-2",
       "topicKey": "sante",
       "topicLabel": "Santé",
       "source": "Le Monde Santé",
@@ -634,20 +844,6 @@
       "pubDate": "2026-12-22T17:00:02.000Z"
     },
     {
-      "id": "monde-le fmi valide un pret de 2 milli-4",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "France 24",
-      "perspective": "France / Int.",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Le FMI valide un prêt de 2 milliards de dollars pour le Sénégal",
-      "resume": "🇸🇳 Le FMI valide un aide de 2 milliards de dollars pour le Sénégal. Le prêt sera versé en plusieurs tranches. Un premier versement d’environ 366 millions de dollars est promis \"immédiatement\".",
-      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261222-le-fm-valide-un-pr%C3%AAt-de-2-milliards-de-dollars-pour-le-s%C3%A9n%C3%A9gal",
-      "pubDate": "2026-12-22T16:59:47.000Z"
-    },
-    {
       "id": "economie-dette la france devrait emprunte-1",
       "topicKey": "economie",
       "topicLabel": "Économie",
@@ -676,7 +872,7 @@
       "pubDate": "2026-12-22T16:57:52.000Z"
     },
     {
-      "id": "monde-des frappes isra xe9 liennes fon-2",
+      "id": "monde-des frappes isra xe9 liennes fon-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France Info Monde",
@@ -690,21 +886,7 @@
       "pubDate": "2026-12-22T16:57:36.000Z"
     },
     {
-      "id": "monde-intelligence artificielle puces -3",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "France Info Monde",
-      "perspective": "France / UE",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Intelligence artificielle, puces &#xE9;lectroniques&#x2026; Comment la guerre entre Washington et P&#xE9;kin menace les int&#xE9;r&#xEA;ts europ&#xE9;ens",
-      "resume": "Au c&#x153;ur de la rivalit&#xE9; technologique entre les Etats-Unis et la Chine, les semi-conducteurs sont devenus un enjeu strat&#xE9;gique majeur. En exigeant de ses alli&#xE9;s qu'ils suivent ses restrictions contre P&#xE9;kin,…",
-      "lien": "https://www.franceinfo.fr/internet/intelligence-artificielle/intelligence-artificielle-puces-electroniques-comment-la-guerre-entre-washington-et-pekin-menace-les-interets-europeens_8340320.html#xtor=RSS-3-%5Bmonde%5D",
-      "pubDate": "2026-12-22T16:55:57.000Z"
-    },
-    {
-      "id": "economie-danger pour le cin xe9 ma xa0 la-1",
+      "id": "economie-danger pour le cin xe9 ma xa0 la-2",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "France Info Éco",
@@ -718,7 +900,7 @@
       "pubDate": "2026-12-22T16:55:54.000Z"
     },
     {
-      "id": "declarations-europe brushes off kushner s ukr-1",
+      "id": "declarations-europe brushes off kushner s ukr-2",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "Politico Europe",
@@ -732,21 +914,7 @@
       "pubDate": "2026-12-22T16:55:01.000Z"
     },
     {
-      "id": "monde-non israel ne s apprete pas a in-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "France 24",
-      "perspective": "France / Int.",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Non, Israël ne s'apprête pas à interdire le christianisme",
-      "resume": "Début décembre 2026, des publications, vues plus d'un million de fois sur X et Facebook, affirmaient qu'Israël s'apprêtait à punir de prison la promotion du christianisme. Elles s'appuyait sur un reportage de la chaîne américaine Newsmax.…",
-      "lien": "https://www.france24.com/fr/moyen-orient/20261222-non-isra%C3%ABl-ne-s-appr%C3%AAte-pas-%C3%A0-interdire-le-christianisme",
-      "pubDate": "2026-12-22T16:50:46.000Z"
-    },
-    {
-      "id": "monde-a seoul la colere des livreurs i-2",
+      "id": "monde-a seoul la colere des livreurs i-3",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Courrier Int.",
@@ -760,7 +928,7 @@
       "pubDate": "2026-12-22T16:45:11.000Z"
     },
     {
-      "id": "declarations-zelenskyy picks new ambassadors -2",
+      "id": "declarations-zelenskyy picks new ambassadors -3",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "Politico Europe",
@@ -816,21 +984,7 @@
       "pubDate": "2026-12-22T16:41:08.000Z"
     },
     {
-      "id": "monde-maradona doctors given prison te-3",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Maradona doctors given prison terms of up to 10 years over his death",
-      "resume": "Six members of the Argentinean football legend&#039;s medical team were convicted on charges related to his death in 2020.",
-      "lien": "https://www.aljazeera.com/sports/2026/12/22/maradona-doctors-given-prison-terms-of-up-to-10-years-over-his-death?traffic_source=rss",
-      "pubDate": "2026-12-22T16:40:36.000Z"
-    },
-    {
-      "id": "sante-cancer du pancreas une patiente -3",
+      "id": "sante-cancer du pancreas une patiente -4",
       "topicKey": "sante",
       "topicLabel": "Santé",
       "source": "Le Monde Santé",
@@ -842,34 +996,6 @@
       "resume": "La Commission européenne avait approuvé, en novembre, la mise sur le marché du traitement daraxonrasib, faisant passer la médiane de survie des patients de six à treize mois. Le prix du médicament fait l’objet de discussions entre le…",
       "lien": "https://www.lemonde.fr/sante/article/2026/12/22/cancer-du-pancreas-une-patiente-francaise-annonce-saisir-la-cour-de-justice-de-la-republique-pour-accelerer-l-acces-a-un-traitement-innovant-deja-autorise-par-l-ue_6824539_1651302.html",
       "pubDate": "2026-12-22T16:40:30.000Z"
-    },
-    {
-      "id": "declarations-facing ai fears trump task force-4",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "Google News · Dirigeants",
-      "perspective": "Interviews & propos",
-      "kind": "aggregator",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Facing AI fears, Trump task force says in new memo it will enforce laws to protect Americans - PBS",
-      "resume": "Facing AI fears, Trump task force says in new memo it will enforce laws to protect Americans &nbsp;&nbsp; PBS",
-      "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNeWFHUkhKX3A1eDZaWTgwb3FwcjJpTHR5bFdjcmlsVHM3eG5mMGdaa0lkLXA3TW84MUU1dzFwV3BiWFJVTnpBdTFFb2gyckJIYk9IYmtVMW45NnBNektzaU1LU083QXJxZ0VCZ2paQlNxaEZwa0NaUVpETU41ZkVBZnYweXUyTXV1b0poSHktRnJrVi03V3pyQ1ZyazVJeW1DTVI0Yk8tYjZpcmhoZUZKM0Y1SXhhV3QtVGViZGdqQW1oQl9peGtobQ?oc=5",
-      "pubDate": "2026-12-22T16:38:06.000Z"
-    },
-    {
-      "id": "monde-mystery drone attack kills one i-4",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Mystery drone attack kills one Iraqi and three Iranians: What do we know?",
-      "resume": "Iraq has been caught between the competing ambitions of Tehran and Washington as it aims to strengthen its sovereignty.",
-      "lien": "https://www.aljazeera.com/news/2026/12/22/mystery-drone-attack-kills-one-iraqi-and-three-iranians-what-do-we-know?traffic_source=rss",
-      "pubDate": "2026-12-22T16:35:18.000Z"
     },
     {
       "id": "culture-quand j xe9 tais enfant je mimai-2",
@@ -956,7 +1082,7 @@
       "pubDate": "2026-12-22T16:30:09.000Z"
     },
     {
-      "id": "monde-la gauche italienne scelle enfin-3",
+      "id": "monde-la gauche italienne scelle enfin-4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Courrier Int.",
@@ -998,7 +1124,7 @@
       "pubDate": "2026-12-22T16:23:59.000Z"
     },
     {
-      "id": "economie-cr xe9 mant prosecco champagne x-4",
+      "id": "economie-cr xe9 mant prosecco champagne x-5",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "France Info Éco",
@@ -1012,7 +1138,7 @@
       "pubDate": "2026-12-22T16:16:47.000Z"
     },
     {
-      "id": "monde-macron en visite au liban une de-4",
+      "id": "monde-macron en visite au liban une de-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Courrier Int.",
@@ -1040,7 +1166,7 @@
       "pubDate": "2026-12-22T16:14:57.000Z"
     },
     {
-      "id": "economie-aux xc9 tats unis des influenceu-2",
+      "id": "economie-aux xc9 tats unis des influenceu-3",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "France Info Éco",
@@ -1066,20 +1192,6 @@
       "resume": "En avril&#xA0;2025, un homme de 23 ans est mort d'une r&#xE9;action allergique apr&#xE8;s avoir t&#xE9;l&#xE9;phon&#xE9; au Samu de Metz, en Moselle. Sa m&#xE8;re veut comprendre pourquoi il n'a pas &#xE9;t&#xE9; pris en charge.",
       "lien": "https://www.franceinfo.fr/sante/hopital/urgences-et-samu/une-enquete-ouverte-apres-la-mort-d-un-jeune-homme-decede-deux-heures-apres-un-appel-au-samu_8340104.html#xtor=RSS-3-%5Bsante%5D",
       "pubDate": "2026-12-22T16:08:26.000Z"
-    },
-    {
-      "id": "monde-diego maradona the people s anti-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Diego Maradona: The people’s anti-colonial footballer",
-      "resume": "Al Jazeera’s Ahmed Ghoneim explores how Maradona’s anti-colonial politics helped shape his larger-than-life legend.",
-      "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/22/diego-maradona-the-peoples-anti-colonial-footballer?traffic_source=rss",
-      "pubDate": "2026-12-22T16:03:58.000Z"
     },
     {
       "id": "monde-zelensky claims first successful-2",
@@ -1110,20 +1222,6 @@
       "pubDate": "2026-12-22T16:03:32.000Z"
     },
     {
-      "id": "monde-cyberattaques massives les insti-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "RFI",
-      "perspective": "Francophonie / Monde",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Cyberattaques massives: les institutions bancaires tirent la sonnette d’alarme",
-      "resume": "Le nombre d’attaques informatiques ayant ciblé des banques a doublé en Europe en 2026, d’après la Banque centrale européenne (BCE). Un phénomène mondial alimenté par les progrès inquiétants de l’intelligence artificielle. La BCE va même…",
-      "lien": "https://www.rfi.fr/fr/france/20261222-cyberattaques-massives-les-institutions-bancaires-tirent-la-sonnette-d-alarme",
-      "pubDate": "2026-12-22T16:02:05.000Z"
-    },
-    {
       "id": "culture-i play rocky un hommage sans ris-3",
       "topicKey": "culture",
       "topicLabel": "Culture",
@@ -1138,7 +1236,7 @@
       "pubDate": "2026-12-22T16:00:11.000Z"
     },
     {
-      "id": "economie-la prolongation des soldes d hiv-3",
+      "id": "economie-la prolongation des soldes d hiv-4",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "France Info Éco",
@@ -1164,20 +1262,6 @@
       "resume": "The Large Magellanic Cloud (LMC) sparkles with stars in this image captured by NASA’s Nancy Grace Roman Space Telescope and released December 2026. The LMC, a satellite galaxy of our Milky Way, is so large and near that it spans a sky area…",
       "lien": "https://www.nasa.gov/image-article/space-out-in-the-large-magellanic-cloud/",
       "pubDate": "2026-12-22T15:57:10.000Z"
-    },
-    {
-      "id": "monde-ils placent un tracker gps sur u-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "France Info Monde",
-      "perspective": "France / UE",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Ils placent un tracker GPS sur un porte-avions britannique pour revendre sa position &#xE0; la Chine.",
-      "resume": "Trahison ou mise en garde ? Deux Youtubeurs australiens auraient plac&#xE9; un tracker GPS &#xE0; bord d&#x2019;un porte-avions britannique pour en revendre la position &#xE0; la Chine. Leur objectif ? &#x201C;Sensibiliser le…",
-      "lien": "https://www.franceinfo.fr/monde/ils-placent-un-tracker-gps-sur-un-porte-avions-britannique-pour-revendre-sa-position-a-la-chine_8340371.html#xtor=RSS-3-%5Bmonde%5D",
-      "pubDate": "2026-12-22T15:57:06.000Z"
     },
     {
       "id": "russie_eurasie-armenia faces point of no return-1",
@@ -1236,7 +1320,7 @@
       "pubDate": "2026-12-22T15:42:27.000Z"
     },
     {
-      "id": "declarations-statement from umwa internationa-3",
+      "id": "declarations-statement from umwa internationa-4",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "Google News · Dirigeants",
@@ -1250,7 +1334,7 @@
       "pubDate": "2026-12-22T15:42:15.000Z"
     },
     {
-      "id": "tech-hyrule comes to life in the firs-4",
+      "id": "tech-hyrule comes to life in the firs-5",
       "topicKey": "tech",
       "topicLabel": "Tech & sciences",
       "source": "The Verge",
@@ -1348,7 +1432,7 @@
       "pubDate": "2026-12-22T15:25:15.000Z"
     },
     {
-      "id": "tech-uh oh congress is no longer reaf-1",
+      "id": "tech-uh oh congress is no longer reaf-2",
       "topicKey": "tech",
       "topicLabel": "Tech & sciences",
       "source": "Ars Technica",
@@ -1376,7 +1460,7 @@
       "pubDate": "2026-12-22T15:18:27.000Z"
     },
     {
-      "id": "declarations-commerce ia ukraine 8230 les dep-3",
+      "id": "declarations-commerce ia ukraine 8230 les dep-4",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "Politico Europe",
@@ -1388,20 +1472,6 @@
       "resume": "Des parlementaires européens vont se rendre à Washington en début d’année prochaine pour échanger avec les démocrates, désormais majoritaires au Congrès. Mais ils ne savent pas quel accueil leur sera réservé.",
       "lien": "https://www.politico.eu/article/commerce-ia-ukraine-les-deputes-europeens-veulent-amadouer-leurs-homologues-americains/?utm_source=RSS_Feed&#038;utm_medium=RSS&#038;utm_campaign=RSS_Syndication",
       "pubDate": "2026-12-22T15:16:16.000Z"
-    },
-    {
-      "id": "monde-explosion dans le port de beyrou-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Courrier Int.",
-      "perspective": "Presse internationale",
-      "kind": "independent",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Explosion dans le port de Beyrouth : un acte d’accusation qui fait “trembler la république”",
-      "resume": "Plus de six ans après l’explosion massive au port de Beyrouth, qui a fait plus de 200 morts et 6 500 blessés, et une série d’embûches et de menaces, le juge d’instruction dans cette affaire hautement sensible a enfin émis lundi 21 décembre…",
-      "lien": "https://www.courrierinternational.com/article/liban-explosion-dans-le-port-de-beyrouth-un-acte-d-accusation-qui-fait-trembler-la-republique_297281",
-      "pubDate": "2026-12-22T15:02:35.000Z"
     },
     {
       "id": "culture-first trailer for the legend of -1",
@@ -1432,21 +1502,7 @@
       "pubDate": "2026-12-22T15:02:11.000Z"
     },
     {
-      "id": "economie-xc0 toulouse un permis de louer -5",
-      "topicKey": "economie",
-      "topicLabel": "Économie",
-      "source": "France Info Éco",
-      "perspective": "France / UE",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "&#xC0; Toulouse, un \"permis de louer\", une autorisation d&#xE9;livr&#xE9;e par la ville pour am&#xE9;liorer le logement",
-      "resume": "De plus en plus de communes imposent un \"permis de louer\" aux propri&#xE9;taires pour en finir avec les logements indignes. Pour ceux qui ne respectent pas les crit&#xE8;res, c'est la douche froide.",
-      "lien": "https://www.franceinfo.fr/economie/immobilier/immobilier-indigne/a-toulouse-un-permis-de-louer-une-autorisation-delivree-par-la-ville-pour-ameliorer-le-logement_8340164.html#xtor=RSS-3-%5Beconomie%5D",
-      "pubDate": "2026-12-22T14:56:08.000Z"
-    },
-    {
-      "id": "tech-amazon is now knocking more than-1",
+      "id": "tech-amazon is now knocking more than-2",
       "topicKey": "tech",
       "topicLabel": "Tech & sciences",
       "source": "The Verge",
@@ -1488,7 +1544,7 @@
       "pubDate": "2026-12-22T14:47:42.000Z"
     },
     {
-      "id": "tech-cheap stuff that doesn t suck ta-3",
+      "id": "tech-cheap stuff that doesn t suck ta-4",
       "topicKey": "tech",
       "topicLabel": "Tech & sciences",
       "source": "The Verge",
@@ -1558,7 +1614,7 @@
       "pubDate": "2026-12-22T14:14:38.000Z"
     },
     {
-      "id": "tech-pervert glasses are just the sta-2",
+      "id": "tech-pervert glasses are just the sta-3",
       "topicKey": "tech",
       "topicLabel": "Tech & sciences",
       "source": "Ars Technica",
@@ -1614,7 +1670,7 @@
       "pubDate": "2026-12-22T14:00:09.000Z"
     },
     {
-      "id": "tech-ia comment l europe tente d exis-3",
+      "id": "tech-ia comment l europe tente d exis-4",
       "topicKey": "tech",
       "topicLabel": "Tech & sciences",
       "source": "Le Monde Pixels",
@@ -1626,62 +1682,6 @@
       "resume": "« La France sous dépendances » (6/8). La bataille des assistants IA grand public semble déjà gagnée par les Américains et, depuis 2025, le Vieux Continent subit aussi la concurrence des entreprises chinoises. Mais l’Europe espère encore…",
       "lien": "https://www.lemonde.fr/economie/article/2026/12/22/ia-comment-l-europe-tente-d-exister-malgre-la-domination-americaine-et-chinoise_6824513_3234.html",
       "pubDate": "2026-12-22T14:00:08.000Z"
-    },
-    {
-      "id": "environnement-california faces more destructiv-0",
-      "topicKey": "environnement",
-      "topicLabel": "Environnement",
-      "source": "The Guardian Env.",
-      "perspective": "UK / Monde",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "California faces more destructive king tides, peaking over holiday weekend",
-      "resume": "Advisory warns of waves up to 35ft while rain forecast in San Francisco Bay Area could exacerbate flooding California is facing another round of potentially destructive king tides , which are expected to peak on 23 December through…",
-      "lien": "https://www.theguardian.com/us-news/2026/dec/22/california-king-tides-high-surf-flooding",
-      "pubDate": "2026-12-22T14:00:08.000Z"
-    },
-    {
-      "id": "culture-jumanji open world review final -2",
-      "topicKey": "culture",
-      "topicLabel": "Culture",
-      "source": "The Guardian Culture",
-      "perspective": "UK / Culture",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Jumanji: Open World review – final time around the block for Dwayne Johnson’s rumble in the jungle",
-      "resume": "Thirty years on from the first shake of the dice, this last round of body-hopping hijinks offers low-key comedy riposte to massive mythic franchises For the fifth and reportedly last time, the players, avatars, demo avatars, mystic…",
-      "lien": "https://www.theguardian.com/film/2026/dec/22/jumanji-open-world-review-dwayne-johnson-rumble-in-the-jungle",
-      "pubDate": "2026-12-22T14:00:06.000Z"
-    },
-    {
-      "id": "culture-the 10 best jazz albums of 2026-3",
-      "topicKey": "culture",
-      "topicLabel": "Culture",
-      "source": "The Guardian Culture",
-      "perspective": "UK / Culture",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "The 10 best jazz albums of 2026",
-      "resume": "Enrico Rava fuses improv and lyricism, Maria Schneider considers our noisy digital world and Julie Campiche’s jazz harp vaults genres • More on the best music of 2026 • More on the best culture of 2026 The UK-born bass virtuoso and 1960s…",
-      "lien": "https://www.theguardian.com/music/2026/dec/22/the-10-best-jazz-albums-of-2026",
-      "pubDate": "2026-12-22T14:00:05.000Z"
-    },
-    {
-      "id": "declarations-at mar a lago event robinhood ce-2",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "Google News · Dirigeants",
-      "perspective": "Interviews & propos",
-      "kind": "aggregator",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "At Mar-a-Lago event, Robinhood CEO says the new American Dream is a Trump Account you get at birth - Fortune",
-      "resume": "At Mar-a-Lago event, Robinhood CEO says the new American Dream is a Trump Account you get at birth &nbsp;&nbsp; Fortune",
-      "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQanp2UWd4R3JXN3hOaVU3UVR6bGhLbjZzNkNnc05qbktjbkxCcFJaMmdvZXh3dDBNRmRkaGNEekZ4cFY5NlFrQVJPX0tDc0VBMnNjeWRVd3pGbmxPM1RTVEZMZHZ3d24zLTVTeGhWdkMyUWxmWXZjRHlEaGk2RERhWnl1WDZWbUMzWjc5X0FmMDB6TnZM?oc=5",
-      "pubDate": "2026-12-22T14:00:00.000Z"
     }
   ]
 }
