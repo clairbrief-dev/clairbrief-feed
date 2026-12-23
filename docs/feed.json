@@ -1,8 +1,120 @@
 {
-  "generatedAt": "2026-12-23T22:33:09.308Z",
+  "generatedAt": "2026-12-23T23:30:05.234Z",
   "count": 120,
   "sourcesCount": 35,
   "items": [
+    {
+      "id": "tech-in memoriam clint eastwood-0",
+      "topicKey": "tech",
+      "topicLabel": "Tech & sciences",
+      "source": "Ars Technica",
+      "perspective": "US / Tech",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "In Memoriam: Clint Eastwood",
+      "resume": "Ars pays tribute to the late, great actor/director with a dozen of our favorite Eastwood movies.",
+      "lien": "https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood/",
+      "pubDate": "2026-12-23T23:10:59.000Z"
+    },
+    {
+      "id": "chine_asie-fried chicken strawberry cake an-1",
+      "topicKey": "chine_asie",
+      "topicLabel": "Chine & Asie",
+      "source": "BBC Asia",
+      "perspective": "UK / Asie",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Fried chicken, strawberry cake and a date: Christmas, Japanese style",
+      "resume": "Japan has its version of Christmas - with lights, cake and, often, a date",
+      "lien": "https://www.bbc.co.uk/news/articles/c5zjrr4vj3gno?at_medium=RSS&at_campaign=rss",
+      "pubDate": "2026-12-23T23:00:52.000Z"
+    },
+    {
+      "id": "chine_asie-why sheikh hasina s vow to retur-0",
+      "topicKey": "chine_asie",
+      "topicLabel": "Chine & Asie",
+      "source": "BBC Asia",
+      "perspective": "UK / Asie",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Why Sheikh Hasina's vow to return is dividing Bangladesh",
+      "resume": "What to know about Sheikh Hasina's promised return to Bangladesh, where she faces the death sentence.",
+      "lien": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o?at_medium=RSS&at_campaign=rss",
+      "pubDate": "2026-12-23T23:00:48.000Z"
+    },
+    {
+      "id": "economie-buyers more cautious as higher i-0",
+      "topicKey": "economie",
+      "topicLabel": "Économie",
+      "source": "SCMP Business",
+      "perspective": "Asie / Économie",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Buyers more cautious as higher interest rates hit Hong Kong’s residential property market",
+      "resume": "Buyer caution has intensified across Hong Kong’s residential property market after the one-month Hong Kong interbank offered rate (Hibor) held above the 4 per cent threshold, at a near 20-month high, for a third consecutive day on…",
+      "lien": "https://www.scmp.com/business/article/3379146/buyers-more-cautious-higher-interest-rates-hit-hong-kongs-residential-property-market",
+      "pubDate": "2026-12-23T23:00:05.000Z"
+    },
+    {
+      "id": "sante-the doctor taking on india s hea-0",
+      "topicKey": "sante",
+      "topicLabel": "Santé",
+      "source": "BBC Health",
+      "perspective": "UK / Santé",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "The doctor taking on India's healthcare giants to save children",
+      "resume": "An Indian paediatrician has become a public figure by taking on powerful pharmaceutical companies.",
+      "lien": "https://www.bbc.co.uk/news/articles/crq8lngkyzndo?at_medium=RSS&at_campaign=rss",
+      "pubDate": "2026-12-23T22:54:43.000Z"
+    },
+    {
+      "id": "monde-floods trap bolivian miners and -5",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "The Guardian World",
+      "perspective": "UK / Monde",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Floods trap Bolivian miners and Paraguay declares disaster as El Niño bites",
+      "resume": "Dozens of workers trapped in mine north of La Paz while tens of thousands of Paraguayan families displaced Dozens of miners are trapped at a Bolivian goldmine after deadly flash floods, and Paraguay has declared a climate disaster as Latin…",
+      "lien": "https://www.theguardian.com/world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods",
+      "pubDate": "2026-12-23T22:46:32.000Z"
+    },
+    {
+      "id": "monde-ukraine apres une journee de fra-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "France 24",
+      "perspective": "France / Int.",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Ukraine : après une journée de frappes russes massives, la trêve de Noël a commencé",
+      "resume": "La Russie et l'Ukraine ont entamé mercredi soir le premier de trois cessez-le-feu de 48 heures prévus pendant les fêtes de fin d'année, après des frappes russes qui ont fait au moins douze morts et privé 330 000 foyers d'électricité à…",
+      "lien": "https://www.france24.com/fr/europe/20261223-ukraine-russie-debut-treve-noel-frappes-russes-massives-poutine-zelensky",
+      "pubDate": "2026-12-23T22:42:56.000Z"
+    },
+    {
+      "id": "monde-chile shuts down major copper mi-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Chile shuts down major copper mine amid environmental contamination crisis",
+      "resume": "Anglo American executives face legal scrutiny over the country&#039;s &#039;greatest environmental tragedy&#039;.",
+      "lien": "https://www.aljazeera.com/economy/2026/12/23/chile-shuts-down-major-copper-mine-amid-environmental-contamination-crisis?traffic_source=rss",
+      "pubDate": "2026-12-23T22:32:54.000Z"
+    },
     {
       "id": "economie-les etats unis et la chine prolo-0",
       "topicKey": "economie",
@@ -15,7 +127,21 @@
       "titre": "Les Etats-Unis et la Chine prolongent la trêve sur les droits de douane jusqu’en juillet",
       "resume": "Cette décision vise à « éviter des interruptions évitables à l’économie, alors que nous cherchons à rebâtir nos industries critiques », a affirmé le secrétaire au Trésor américain, Scott Bessent.",
       "lien": "https://www.lemonde.fr/international/article/2026/12/23/les-etats-unis-et-la-chine-prolongent-la-treve-sur-les-droits-de-douane-jusqu-en-juillet_6824925_3210.html",
-      "pubDate": "2026-12-23T22:30:01.000Z"
+      "pubDate": "2026-12-23T22:29:57.000Z"
+    },
+    {
+      "id": "monde-la tr xea ve de no xeb l entre l-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "France Info Monde",
+      "perspective": "France / UE",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "La tr&#xEA;ve de No&#xEB;l entre la Russie et l'Ukraine a d&#xE9;but&#xE9; apr&#xE8;s une ultime journ&#xE9;e de bombardement",
+      "resume": "Les observateurs internationaux europ&#xE9;ens restent prudents sur la capacit&#xE9; de la Russie &#xE0; respecter le cessez-le-feu qui doit durer deux jours.",
+      "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/la-treve-de-noel-entre-la-russie-et-l-ukraine-a-debute-apres-une-ultime-journee-de-bombardement_8342099.html#xtor=RSS-3-%5Bmonde%5D",
+      "pubDate": "2026-12-23T22:29:15.000Z"
     },
     {
       "id": "monde-severe weather sweeps across us -1",
@@ -46,7 +172,7 @@
       "pubDate": "2026-12-23T22:11:57.000Z"
     },
     {
-      "id": "monde-droits de douane la chine et les-0",
+      "id": "monde-droits de douane la chine et les-1",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France 24",
@@ -58,20 +184,6 @@
       "resume": "Afin d'\"éviter des interruptions évitables\" à l'économie, les États-Unis et la Chine vont prolonger jusqu'au 10 juillet la trêve sur les droits de douane qu'ils s'appliquent réciproquement, a annoncé mercredi le secrétaire américain au…",
       "lien": "https://www.france24.com/fr/%C3%A9co-tech/20261223-droits-de-douane-la-chine-et-les-%C3%A9tats-unis-prolongent-leur-tr%C3%AAve-commerciale-jusqu-au-10-juillet",
       "pubDate": "2026-12-23T22:07:51.000Z"
-    },
-    {
-      "id": "declarations-farmers thank congress and the p-3",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "Google News · Dirigeants",
-      "perspective": "Interviews & propos",
-      "kind": "aggregator",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Farmers Thank Congress and the President for New Farm Bill - American Farm Bureau Federation",
-      "resume": "Farmers Thank Congress and the President for New Farm Bill &nbsp;&nbsp; American Farm Bureau Federation",
-      "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPcVFZSlpkWlZlQkVyT1FlLTFxZkxWZmVpMmRkQ1dOMm1YcjlFckt4WkNQUVJWSzJjdE9GMllhMWFKaC1ucEtuZ0xYYzN5c1RfZFhEUHpoQ0tzMl85MHNGajU0bnVDTFZNdVpvVWRreXlzMmxGajJqTXYyaldlaTlfVHl6QmR5emVlMjRoY3ltbHFhMWRm?oc=5",
-      "pubDate": "2026-12-23T22:04:00.000Z"
     },
     {
       "id": "chine_asie-chinese ultra thin heat shield b-0",
@@ -88,7 +200,7 @@
       "pubDate": "2026-12-23T22:00:13.000Z"
     },
     {
-      "id": "monde-why are democrats calling out tr-0",
+      "id": "monde-why are democrats calling out tr-1",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -158,7 +270,7 @@
       "pubDate": "2026-12-23T21:46:48.000Z"
     },
     {
-      "id": "monde-le kenya declare la fin de la pr-1",
+      "id": "monde-le kenya declare la fin de la pr-2",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France 24",
@@ -172,7 +284,7 @@
       "pubDate": "2026-12-23T21:44:19.000Z"
     },
     {
-      "id": "monde-south korean students protest ou-1",
+      "id": "monde-south korean students protest ou-2",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -186,7 +298,7 @@
       "pubDate": "2026-12-23T21:43:40.000Z"
     },
     {
-      "id": "monde-international force to deploy to-2",
+      "id": "monde-international force to deploy to-3",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -228,21 +340,7 @@
       "pubDate": "2026-12-23T21:40:44.000Z"
     },
     {
-      "id": "declarations-newsom says family and kamala ha-1",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "Google News · Dirigeants",
-      "perspective": "Interviews & propos",
-      "kind": "aggregator",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Newsom says family and Kamala Harris stand between him and 2028 run for president - ABC7 Bay Area",
-      "resume": "Newsom says family and Kamala Harris stand between him and 2028 run for president &nbsp;&nbsp; ABC7 Bay Area",
-      "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbXc4S2xsZFVWWUJFNm45MGswNTRIQVFqTXNfamdnZzNZNmpoVlp4Mk1IdHEta3I0TnE0WFFfWGVmZnpXR0ZOdkxqN05ZbF9fRHhtOGJvVU1YdHFMcDM0Yk05UzFzVE44dXZPd21DOWVuR1RCcnJZWG0xMlhsRHZyTXJ4U0NWN3NNOHFXQjhOcFdyVUt4WnVuaE55WW1QYWdSTk0ya1JmOEd5LWFO?oc=5",
-      "pubDate": "2026-12-23T21:36:55.000Z"
-    },
-    {
-      "id": "monde-borrowing to eat how yemeni fami-3",
+      "id": "monde-borrowing to eat how yemeni fami-4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -256,7 +354,7 @@
       "pubDate": "2026-12-23T21:34:45.000Z"
     },
     {
-      "id": "monde-beirut port blast are victims fa-4",
+      "id": "monde-beirut port blast are victims fa-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -268,20 +366,6 @@
       "resume": "A Lebanese judge has indicted more than 50 people, but the families could still wait years for a verdict.",
       "lien": "https://www.aljazeera.com/news/2026/12/23/beirut-port-blast-are-victims-families-closer-to-justice?traffic_source=rss",
       "pubDate": "2026-12-23T21:33:30.000Z"
-    },
-    {
-      "id": "monde-is trump planning to invade cuba-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Is Trump planning to invade Cuba? What we know",
-      "resume": "US military drills near Guantanamo Bay raise tensions as Cuba&#039;s top envoy in Washington says Havana is &#039;not a threat&#039;.",
-      "lien": "https://www.aljazeera.com/news/2026/12/23/is-trump-planning-to-invade-cuba-what-we-know?traffic_source=rss",
-      "pubDate": "2026-12-23T21:33:27.000Z"
     },
     {
       "id": "chine_asie-the quiet economic win of electr-0",
@@ -326,20 +410,6 @@
       "pubDate": "2026-12-23T21:25:15.000Z"
     },
     {
-      "id": "declarations-exclusive china weighs broader r-2",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "Google News · Dirigeants",
-      "perspective": "Interviews & propos",
-      "kind": "aggregator",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "EXCLUSIVE: China weighs broader rare earth export curbs in showdown over US chip bill, sources say - Reuters",
-      "resume": "EXCLUSIVE: China weighs broader rare earth export curbs in showdown over US chip bill, sources say &nbsp;&nbsp; Reuters",
-      "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOQ3BseWtsOFN5NzhOcW1UMzVnMXE4RmlUWHluSlhweWtDMGNpOUQxaGRnYkJNUHpid2JmSldSeUV1SDBkWFVDZ1JfNnBWOGFCMzJwS1k4UHJjY2YwR3BaN3EweU9FbnVhSXl5SW9YMGNoamdhV3BvNE9JWjF0WVdXaDhLR1cwbEJrcjNEVVFZWDFIeGMzYlFJTDhEUzhwak9odEtBYno4akY0TGtmQTA1NWZRUl9MUWlCbjZCalFraTJGd19hMnc?oc=5",
-      "pubDate": "2026-12-23T21:19:49.000Z"
-    },
-    {
       "id": "tech-tesla delivers first steering wh-1",
       "topicKey": "tech",
       "topicLabel": "Tech & sciences",
@@ -354,7 +424,7 @@
       "pubDate": "2026-12-23T21:15:48.000Z"
     },
     {
-      "id": "monde-droits de douane les etats unis -3",
+      "id": "monde-droits de douane les etats unis -2",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "RFI",
@@ -382,7 +452,7 @@
       "pubDate": "2026-12-23T21:10:00.000Z"
     },
     {
-      "id": "monde-catherine pollard officiellement-2",
+      "id": "monde-catherine pollard officiellement-3",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France 24",
@@ -396,7 +466,7 @@
       "pubDate": "2026-12-23T21:09:35.000Z"
     },
     {
-      "id": "tech-facing congressional inquiries s-0",
+      "id": "tech-facing congressional inquiries s-1",
       "topicKey": "tech",
       "topicLabel": "Tech & sciences",
       "source": "Ars Technica",
@@ -410,7 +480,7 @@
       "pubDate": "2026-12-23T21:00:50.000Z"
     },
     {
-      "id": "monde-la russie frappe kiev xe0 quelqu-1",
+      "id": "monde-la russie frappe kiev xe0 quelqu-2",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France Info Monde",
@@ -438,7 +508,7 @@
       "pubDate": "2026-12-23T20:55:41.000Z"
     },
     {
-      "id": "monde-en ukraine les frappes russes se-2",
+      "id": "monde-en ukraine les frappes russes se-3",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France Info Monde",
@@ -452,7 +522,7 @@
       "pubDate": "2026-12-23T20:51:50.000Z"
     },
     {
-      "id": "monde-la diplomate guyanienne catherin-3",
+      "id": "monde-la diplomate guyanienne catherin-4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France Info Monde",
@@ -466,7 +536,7 @@
       "pubDate": "2026-12-23T20:50:53.000Z"
     },
     {
-      "id": "monde-la diplomate guyanienne catherin-2",
+      "id": "monde-la diplomate guyanienne catherin-1",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "RFI",
@@ -634,20 +704,6 @@
       "pubDate": "2026-12-23T19:27:10.000Z"
     },
     {
-      "id": "declarations-exclusive zelensky says he warne-5",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "Google News · Dirigeants",
-      "perspective": "Interviews & propos",
-      "kind": "aggregator",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Exclusive: Zelensky says he warned Trump hours before massive Russian attack - Axios",
-      "resume": "Exclusive: Zelensky says he warned Trump hours before massive Russian attack &nbsp;&nbsp; Axios",
-      "lien": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNRUZFRjZOMHY0VU5PT0xxTnFlT0lCcHM5TmY1cnhqczNZVDZoRTNicVJnRDBEWjFmTHBMNHdUaXp3dV9kWS1pcnRzcnlrWktwY3dSRHJJN1lXc1BRbGNyYml6QlRqblRyRGZtZW5hcDBTaVdvdU9nZEdPNXFPdHFMa096LUxhUQ?oc=5",
-      "pubDate": "2026-12-23T19:24:22.000Z"
-    },
-    {
       "id": "chine_asie-chinese princeton phd student ev-2",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
@@ -662,7 +718,7 @@
       "pubDate": "2026-12-23T19:06:26.000Z"
     },
     {
-      "id": "monde-tchad la protection des enfants -3",
+      "id": "monde-tchad la protection des enfants -4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France 24",
@@ -690,7 +746,7 @@
       "pubDate": "2026-12-23T19:01:08.000Z"
     },
     {
-      "id": "tech-one of the most intricate planet-1",
+      "id": "tech-one of the most intricate planet-2",
       "topicKey": "tech",
       "topicLabel": "Tech & sciences",
       "source": "Ars Technica",
@@ -718,7 +774,7 @@
       "pubDate": "2026-12-23T19:00:07.000Z"
     },
     {
-      "id": "monde-le stade espace de lutte f xe9 m-4",
+      "id": "monde-le stade espace de lutte f xe9 m-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France Info Monde",
@@ -816,20 +872,6 @@
       "pubDate": "2026-12-23T18:44:55.000Z"
     },
     {
-      "id": "monde-cela nous fait rire xa0 des russ-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "France Info Monde",
-      "perspective": "France / UE",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "\"Cela nous fait rire\"&#xA0;: des Russes hissent le drapeau sovi&#xE9;tique &#xE0; la fronti&#xE8;re lituanienne avec Kaliningrad",
-      "resume": "Le drapeau de l'URSS est visible depuis la plupart des quartiers de Vistytis, ville frontali&#xE8;re avec l'exclave russe. Les habitants lituaniens y r&#xE9;pondent avec des drapeaux ukrainiens et de leur pays, explique le m&#xE9;dia…",
-      "lien": "https://www.franceinfo.fr/monde/russie/cela-nous-fait-rire-des-russes-hissent-le-drapeau-sovietique-a-la-frontiere-lituanienne-avec-kaliningrad_8341592.html#xtor=RSS-3-%5Bmonde%5D",
-      "pubDate": "2026-12-23T18:44:01.000Z"
-    },
-    {
       "id": "monde-russian strikes kill at least 14-0",
       "topicKey": "monde",
       "topicLabel": "Monde",
@@ -842,34 +884,6 @@
       "resume": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
       "lien": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
       "pubDate": "2026-12-23T18:43:15.000Z"
-    },
-    {
-      "id": "declarations-watch cnbc s full interview with-4",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "Google News · Dirigeants",
-      "perspective": "Interviews & propos",
-      "kind": "aggregator",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Watch CNBC's full interview with Altimeter Capital CEO Brad Gerstner - CNBC",
-      "resume": "Watch CNBC's full interview with Altimeter Capital CEO Brad Gerstner &nbsp;&nbsp; CNBC",
-      "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSWVacFluZ2tfenRPNkZfclNra1NlSVRoQjNPUVZtWHk5SVo1U1lvTXNDMG1BM1kzb1pUTnVFVGNraFNOX05TLUxxa0F6MHBUZ1lGRmQxaW4xRkkwdEZUcVdHb0YzV0RuRFpDaFkwNW9KWnBSTGI1Z2M2OVJkbTRVRTA4aGNldHEyR1FpRjFrUk9kWGVDVE42YXRjMUhnNlFNUEVmMVRjcFhkSExSbGtJ?oc=5",
-      "pubDate": "2026-12-23T18:42:27.000Z"
-    },
-    {
-      "id": "monde-six people arrested in panama ov-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "The Guardian World",
-      "perspective": "UK / Monde",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Six people arrested in Panama over deaths of two American women",
-      "resume": "Lyn Bishop and Desiree Wells were found shot dead on 14 November in suspected ‘femicide’ on Bishop’s cacao farm Six people were arrested in Panama in connection to the deaths of two American women who were found fatally shot in one of the…",
-      "lien": "https://www.theguardian.com/world/2026/dec/23/six-arrests-american-deaths-panama",
-      "pubDate": "2026-12-23T18:40:47.000Z"
     },
     {
       "id": "sante-avec la nouvelle hausse du forfa-1",
@@ -886,7 +900,7 @@
       "pubDate": "2026-12-23T18:40:32.000Z"
     },
     {
-      "id": "tech-avoid americanisms drowning in a-2",
+      "id": "tech-avoid americanisms drowning in a-3",
       "topicKey": "tech",
       "topicLabel": "Tech & sciences",
       "source": "Ars Technica",
@@ -928,7 +942,7 @@
       "pubDate": "2026-12-23T18:27:54.000Z"
     },
     {
-      "id": "monde-malawi les mines artisanales nou-4",
+      "id": "monde-malawi les mines artisanales nou-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France 24",
@@ -1026,7 +1040,7 @@
       "pubDate": "2026-12-23T17:53:00.000Z"
     },
     {
-      "id": "tech-hundreds of papers include rando-3",
+      "id": "tech-hundreds of papers include rando-4",
       "topicKey": "tech",
       "topicLabel": "Tech & sciences",
       "source": "Ars Technica",
@@ -1052,20 +1066,6 @@
       "resume": "Si Clint Eastwood a été beaucoup de choses, il a surtout été prolifique. Or, parmi les 70 films (à peu près) dans lesquels il a tour à tour incarné l’antihéros vengeur, le revenant et l’entraîneur de boxe, et la quarantaine de…",
       "lien": "https://www.courrierinternational.com/stories/cinema-les-cinq-meilleurs-films-avec-clint-eastwood-a-revoir-au-coin-du-feu_297703",
       "pubDate": "2026-12-23T17:40:13.000Z"
-    },
-    {
-      "id": "monde-rd congo des centaines de person-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "France 24",
-      "perspective": "France / Int.",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "RD Congo : des centaines de personnes exposées à la radioactivité des mines",
-      "resume": "🇨🇩 En RDC, des centaines de riverains de certaines mines seraient exposés à la radioactivité de l’uranium à leur insu. C'est ce que révèle une enquête internationale menée notamment par nos confrères de RFI.",
-      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261223-rd-congo-des-centaines-de-personnes-expos%C3%A9es-%C3%A0-la-radioactivit%C3%A9-des-mines",
-      "pubDate": "2026-12-23T17:39:55.000Z"
     },
     {
       "id": "sante-reportage tout va bien xa0 xa0 l-2",
@@ -1096,7 +1096,7 @@
       "pubDate": "2026-12-23T17:29:59.000Z"
     },
     {
-      "id": "tech-chip crunch expected to worsen i-4",
+      "id": "tech-chip crunch expected to worsen i-5",
       "topicKey": "tech",
       "topicLabel": "Tech & sciences",
       "source": "Ars Technica",
@@ -1108,20 +1108,6 @@
       "resume": "Feared China crackdown on rare earths could slow chip production globally.",
       "lien": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
       "pubDate": "2026-12-23T17:22:03.000Z"
-    },
-    {
-      "id": "tech-roku 039 s home screen is recomm-5",
-      "topicKey": "tech",
-      "topicLabel": "Tech & sciences",
-      "source": "Ars Technica",
-      "perspective": "US / Tech",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Roku&#039;s home screen is recommending Fox apps following acquisition",
-      "resume": "Users can opt out of recommendations.",
-      "lien": "https://arstechnica.com/gadgets/2026/12/rokus-home-screen-is-recommending-fox-apps-following-acquisition/",
-      "pubDate": "2026-12-23T17:20:38.000Z"
     },
     {
       "id": "culture-en images mort de clint eastwood-5",
@@ -1164,20 +1150,6 @@
       "resume": "Ce mercredi 23 décembre, l’État sud-coréen a confirmé le transfert d’environ la moitié de ses institutions publiques de la région de Séoul, dont 8 % dans la ville de Sejong. Concernée, la Banque centrale s’oppose à cette relocalisation qui…",
       "lien": "https://www.courrierinternational.com/article/politique-la-coree-du-sud-poursuit-sa-decentralisation-a-marche-forcee_297708",
       "pubDate": "2026-12-23T17:13:09.000Z"
-    },
-    {
-      "id": "environnement-nasa s moonfall lunar drones tak-0",
-      "topicKey": "environnement",
-      "topicLabel": "Environnement",
-      "source": "NASA Breaking",
-      "perspective": "Espace / Climat",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
-      "resume": "Inspired by the pioneering flights made across the Red Planet’s skies by NASA’s Ingenuity Mars Helicopter, a mission to send a group of flying drones to the Moon’s South Pole region is moving forward at the agency’s Jet Propulsion…",
-      "lien": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/",
-      "pubDate": "2026-12-23T17:00:09.000Z"
     },
     {
       "id": "monde-hezbollah supporters disrupt bei-3",
@@ -1404,20 +1376,6 @@
       "pubDate": "2026-12-23T16:17:57.000Z"
     },
     {
-      "id": "environnement-nasa 8217 s curiosity mars rover-1",
-      "topicKey": "environnement",
-      "topicLabel": "Environnement",
-      "source": "NASA Breaking",
-      "perspective": "Espace / Climat",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "NASA&#8217;s Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
-      "resume": "On Wednesday, NASA’s Curiosity rover broke the record for the longest-operating mission on the Martian surface, and it took a selfie in anticipation of the milestone. Since landing in Gale Crater in 2012, the rover has operated for 5,112…",
-      "lien": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
-      "pubDate": "2026-12-23T16:02:41.000Z"
-    },
-    {
       "id": "monde-hollywood remembers extraordinar-2",
       "topicKey": "monde",
       "topicLabel": "Monde",
@@ -1432,7 +1390,7 @@
       "pubDate": "2026-12-23T16:02:19.000Z"
     },
     {
-      "id": "economie-hashkey and hkust unveil 2027 di-0",
+      "id": "economie-hashkey and hkust unveil 2027 di-1",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "SCMP Business",
@@ -1458,20 +1416,6 @@
       "resume": "La Finlande a annoncé mercredi 23 décembre 2026 avoir abattu un engin volant « sans pilote », qui avait pénétré dans son espace aérien en provenance de Russie. L'incident n'a pas fait de victimes.",
       "lien": "https://www.rfi.fr/fr/europe/20261223-finlande-l-arm%C3%A9e-de-l-air-annonce-avoir-abattu-un-objet-volant-en-provenance-de-russie",
       "pubDate": "2026-12-23T16:00:04.000Z"
-    },
-    {
-      "id": "environnement-christmas in low earth orbit-2",
-      "topicKey": "environnement",
-      "topicLabel": "Environnement",
-      "source": "NASA Breaking",
-      "perspective": "Espace / Climat",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Christmas in Low Earth Orbit",
-      "resume": "NASA astronaut Anil Menon posted this image to X on Dec. 17, 2026, with the caption &#8221; It&#8217;s beginning to look a lot like Christmas in low Earth orbit&#8230;.&#8221; International Space Station crews have marked Thanksgiving,…",
-      "lien": "https://www.nasa.gov/image-article/christmas-in-low-earth-orbit/",
-      "pubDate": "2026-12-23T15:53:02.000Z"
     },
     {
       "id": "chine_asie-bus in singapore stopped after p-2",
@@ -1558,7 +1502,7 @@
       "pubDate": "2026-12-23T15:14:00.000Z"
     },
     {
-      "id": "monde-france les deux tours de l elect-1",
+      "id": "monde-france les deux tours de l elect-0",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "RFI",
@@ -1637,9 +1581,9 @@
       "lang": "fr-FR",
       "isDeclaration": false,
       "titre": "Ouigo Train classique, l’arme ultra-low cost de la SNCF pour arracher des clients à la voiture et aux voyages en bus",
-      "resume": "Lancée en 2022, neuf ans après les TGV Ouigo, l’offre ferroviaire à très bas prix assurés par des vieux trains Corail permet de commercialiser des billets entre 10 et 59 euros l’aller simple et d’attirer de nouveaux voyageurs.",
+      "resume": "Lancée en 2022, neuf ans après les TGV Ouigo, l’offre ferroviaire à très bas prix assurée par des vieux trains Corail permet de commercialiser des billets entre 10 et 59 euros l’aller simple et d’attirer de nouveaux voyageurs.",
       "lien": "https://www.lemonde.fr/economie/article/2026/12/23/ouigo-train-classique-l-arme-ultra-low-cost-de-la-sncf-pour-arracher-des-clients-a-la-voiture-et-aux-voyages-en-bus_6824884_3234.html",
-      "pubDate": "2026-12-23T15:00:04.000Z"
+      "pubDate": "2026-12-23T15:00:02.000Z"
     },
     {
       "id": "tech-le vrai sapin de no xeb l est il-0",
@@ -1682,6 +1626,62 @@
       "resume": "A Finnish fighter jet on Wednesday shot down a suspected drone over central Finland, the air force said as officials launched an investigation into the origin of the unmanned aircraft. Finland has a 1,340km (830 miles) border with Russia…",
       "lien": "https://www.scmp.com/news/world/europe/article/3379170/finlands-air-force-shoots-down-suspected-drone-latest-security-incident",
       "pubDate": "2026-12-23T14:47:34.000Z"
+    },
+    {
+      "id": "sante-coroner raises concerns over nhs-4",
+      "topicKey": "sante",
+      "topicLabel": "Santé",
+      "source": "The Guardian Health",
+      "perspective": "UK / Santé",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Coroner raises concerns over NHS trust after death of diabetic man left without help",
+      "resume": "Communication failings after vulnerable man’s discharge from Oldham hospital meant he was not given insulin A coroner has raised concerns about an NHS trust after a vulnerable 70-year-old diabetic man died at home without the help he…",
+      "lien": "https://www.theguardian.com/society/2026/dec/23/concerns-raised-nhs-trust-royal-oldham-hospital-diabetic-man-death",
+      "pubDate": "2026-12-23T14:42:48.000Z"
+    },
+    {
+      "id": "economie-cancelled nvidia orders spark gl-2",
+      "topicKey": "economie",
+      "topicLabel": "Économie",
+      "source": "The Guardian Business",
+      "perspective": "UK / Monde",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Cancelled Nvidia orders spark glut in secondhand AI chip market",
+      "resume": "‘Supply shock’ follows US export crackdown after Nvidia boss Jensen Huang admitted to affair with alleged Chinese spy Cancelled orders for computer chips made by Nvidia have led to a glut of secondhand GPUs, or artificial intelligence…",
+      "lien": "https://www.theguardian.com/technology/2026/dec/23/cancelled-nvidia-orders-spark-glut-in-secondhand-ai-chip-market",
+      "pubDate": "2026-12-23T14:38:20.000Z"
+    },
+    {
+      "id": "culture-mort de clint eastwood la select-5",
+      "topicKey": "culture",
+      "topicLabel": "Culture",
+      "source": "Le Monde Culture",
+      "perspective": "France / UE",
+      "kind": "independent",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Mort de Clint Eastwood : la sélection des meilleurs films du cinéaste à voir ou à revoir",
+      "resume": "De « Sully » à « Un frisson dans la nuit » en passant par « Impitoyable » ou « Million Dollar Baby », plongée dans la filmographie du réalisateur américain.",
+      "lien": "https://www.lemonde.fr/culture/article/2026/12/23/mort-de-clint-eastwood-la-selection-des-meilleurs-films-du-cineaste-a-voir-ou-a-revoir_6824882_3246.html",
+      "pubDate": "2026-12-23T14:33:37.000Z"
+    },
+    {
+      "id": "economie-oil price falls after trump says-5",
+      "topicKey": "economie",
+      "topicLabel": "Économie",
+      "source": "The Guardian Business",
+      "perspective": "UK / Monde",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Oil price falls after Trump says no immediate plans for strikes on Iran",
+      "resume": "Brent crude slips about 3% to $91.01 a barrel, bringing five-day run of rising prices to end The price of oil has fallen after Donald Trump said there were no “immediate” plans for US military action against Iran, and there are forecasts…",
+      "lien": "https://www.theguardian.com/business/2026/dec/23/oil-price-falls-trump-no-plans-strikes-on-iran",
+      "pubDate": "2026-12-23T14:22:17.000Z"
     }
   ]
 }
