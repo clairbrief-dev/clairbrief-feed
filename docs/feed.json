@@ -1,8 +1,442 @@
 {
-  "generatedAt": "2026-12-23T11:37:30.048Z",
+  "generatedAt": "2026-12-23T12:46:23.993Z",
   "count": 120,
-  "sourcesCount": 33,
+  "sourcesCount": 34,
   "items": [
+    {
+      "id": "monde-russian strikes kill at least 10-2",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "BBC World",
+      "perspective": "UK / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
+      "resume": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
+      "lien": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+      "pubDate": "2026-12-23T12:40:43.000Z"
+    },
+    {
+      "id": "monde-direct guerre en ukraine xa0 les-3",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "France Info Monde",
+      "perspective": "France / UE",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "DIRECT. Guerre en Ukraine&#xA0;: les frappes sur Kiev &#xE0; la veille de la tr&#xEA;ve de No&#xEB;l prouvent \"l'absence totale de bonne foi\" de la Russie, d&#xE9;nonce la diplomatie fran&#xE7;aise",
+      "resume": "Les bombardements russes dans la nuit de mardi &#xE0; mercredi ont fait au moins deux morts &#xE0; Kiev et huit dans d'autres r&#xE9;gions du pays.",
+      "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/direct-guerre-en-ukraine-volodymyr-zelensky-denonce-la-cruaute-insensee-de-l-armee-russe-a-la-veille-de-l-entree-en-vigueur-de-la-treve-de-noel_8341193.html#xtor=RSS-3-%5Bmonde%5D",
+      "pubDate": "2026-12-23T12:40:33.000Z"
+    },
+    {
+      "id": "culture-mort de clint eastwood xa0 o xf9-0",
+      "topicKey": "culture",
+      "topicLabel": "Culture",
+      "source": "France Info Culture",
+      "perspective": "France / UE",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Mort de Clint Eastwood&#xA0;: O&#xF9; voir ou revoir ses meilleurs films &#xE0; la t&#xE9;l&#xE9;vision et sur les plateformes de streaming",
+      "resume": "La mort &#xE0; 96 ans de ce g&#xE9;ant du cin&#xE9;ma donne lieu &#xE0; de multiples hommages et fournit l'occasion d'admirer &#xE0; nouveau les perles de sa tr&#xE8;s longue filmographie.",
+      "lien": "https://www.franceinfo.fr/culture/cinema/clint-eastwood/mort-de-clint-eastwood-ou-voir-ou-revoir-ses-meilleurs-films-a-la-television-et-sur-les-plateformes-de-streaming_8341313.html#xtor=RSS-3-%5Bculture%5D",
+      "pubDate": "2026-12-23T12:40:06.000Z"
+    },
+    {
+      "id": "declarations-russia china won t give in to we-0",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Russia, China won’t give in to West’s &#039;foolish whims&#039; in nuclear sphere — senior diplomat",
+      "resume": "According to Sergey Ryabkov, the West hasn&#039;t come up with anything better, compared to a joint draft document by Moscow and Beijing on restricting weapons in space",
+      "lien": "https://tass.com/politics/2240055",
+      "pubDate": "2026-12-23T12:40:00.000Z"
+    },
+    {
+      "id": "sante-what has been achieved is remark-0",
+      "topicKey": "sante",
+      "topicLabel": "Santé",
+      "source": "The Guardian Health",
+      "perspective": "UK / Santé",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "‘What has been achieved is remarkable’: has an English seaside town found the answer to tackling children’s mental health?",
+      "resume": "Thrive Fleetwood, a community-led initiative, has seen the number of A&E attendances for mental health in under-16s in the Lancashire town drop by 59% Tommy Turner would not recommend his home town of Fleetwood, which sits at the end of a…",
+      "lien": "https://www.theguardian.com/environment/2026/dec/23/english-seaside-town-childrens-mental-health-thrive-fleetwood",
+      "pubDate": "2026-12-23T12:39:47.000Z"
+    },
+    {
+      "id": "tech-anthropic ai agents could lie ch-0",
+      "topicKey": "tech",
+      "topicLabel": "Tech & sciences",
+      "source": "BBC Tech",
+      "perspective": "UK / Tech",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Anthropic AI agents could lie, cheat and bypass safety controls, says independent report",
+      "resume": "Co-founder Sam McCandlish said on X that it was building stronger controls to stop rogue internal agents.",
+      "lien": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
+      "pubDate": "2026-12-23T12:36:17.000Z"
+    },
+    {
+      "id": "declarations-deputy defense chief names most -1",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Deputy defense chief names most sought-after weapons in special op area",
+      "resume": "According to Army General Alexander Sanchik, the Russian equipment deployed in the special military operation area has proven its effectiveness in combat",
+      "lien": "https://tass.com/defense/2240047",
+      "pubDate": "2026-12-23T12:35:41.000Z"
+    },
+    {
+      "id": "culture-he was hollywood showbiz mourns -2",
+      "topicKey": "culture",
+      "topicLabel": "Culture",
+      "source": "BBC Culture",
+      "perspective": "UK / Culture",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "'He was Hollywood': Showbiz mourns Clint Eastwood after his death at 96",
+      "resume": "Arnold Schwarzenegger is among the Hollywood stars paying tribute to the acclaimed actor and director.",
+      "lien": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
+      "pubDate": "2026-12-23T12:30:29.000Z"
+    },
+    {
+      "id": "declarations-west s public denials of seeking-2",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "West’s public denials of seeking strategic defeat for Russia are unconvincing — diplomat",
+      "resume": "Russian Deputy Foreign Minister Sergey Ryabkov refrained from \"predicting the extent of the possible inadequacy of further steps taken by London and Paris\"",
+      "lien": "https://tass.com/politics/2240045",
+      "pubDate": "2026-12-23T12:30:14.000Z"
+    },
+    {
+      "id": "economie-cyberattaques en serie derriere -0",
+      "topicKey": "economie",
+      "topicLabel": "Économie",
+      "source": "Le Monde Éco",
+      "perspective": "France / UE",
+      "kind": "independent",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Cyberattaques en série : derrière la flambée des fuites de données, des outils d’attaque par IA massivement utilisés",
+      "resume": "Ces dernières semaines, un nouveau type d’outil de piratage dopé à l’intelligence artificielle est arrivé dans les mains des pirates. Ultrarapide et persistant, il explique largement l’explosion du nombre d’attaques et de fuites.",
+      "lien": "https://www.lemonde.fr/pixels/article/2026/12/23/cyberattaques-en-serie-derriere-la-flambee-des-fuites-de-donnees-des-outils-d-attaque-par-ia-massivement-utilises_6824871_4408996.html",
+      "pubDate": "2026-12-23T12:30:11.000Z"
+    },
+    {
+      "id": "economie-santa rally lifts shares at lond-0",
+      "topicKey": "economie",
+      "topicLabel": "Économie",
+      "source": "The Guardian Business",
+      "perspective": "UK / Monde",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Santa rally lifts shares at London stock market as oil falls; China ‘considering rare earth export curbs’ – business live",
+      "resume": "Rolling coverage of the latest economic and financial news, on the final full trading day before Christmas in London Stocks are continuing to rally in London, lifting the FTSE 100 share index up by 0.75%. The blue-chip Footsie is now up 82…",
+      "lien": "https://www.theguardian.com/business/live/2026/dec/23/santa-rally-stock-markets-oil-price-trump-iran-latest-news-updates",
+      "pubDate": "2026-12-23T12:27:36.000Z"
+    },
+    {
+      "id": "economie-pension provider fidelity says c-1",
+      "topicKey": "economie",
+      "topicLabel": "Économie",
+      "source": "The Guardian Business",
+      "perspective": "UK / Monde",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Pension provider Fidelity says customer data stolen in cyber-attack",
+      "resume": "Names, emails, dates of birth and postcodes obtained, and firm will contact people affected directly The pension provider Fidelity International has become the latest major corporate business to suffer a cyber-attack after it said customer…",
+      "lien": "https://www.theguardian.com/technology/2026/dec/23/pension-provider-fidelity-customer-data-stolen-cyber-attack",
+      "pubDate": "2026-12-23T12:27:00.000Z"
+    },
+    {
+      "id": "monde-des hommes arm xe9 s tuent 25 pe-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "France Info Monde",
+      "perspective": "France / UE",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Des hommes arm&#xE9;s tuent 25 personnes dans le nord du Nigeria",
+      "resume": "L'Etat de Zamfara, o&#xF9; a eu lieu la tuerie, est en proie aux enl&#xE8;vements contre ran&#xE7;on et aux vols de b&#xE9;tail perp&#xE9;tr&#xE9;s par des bandes arm&#xE9;es, qui attaquent des villages, tuent et enl&#xE8;vent des…",
+      "lien": "https://www.franceinfo.fr/monde/afrique/nigeria/des-hommes-armes-tuent-25-personnes-dans-le-nord-du-nigeria_8341412.html#xtor=RSS-3-%5Bmonde%5D",
+      "pubDate": "2026-12-23T12:22:27.000Z"
+    },
+    {
+      "id": "declarations-russian olympic figure skating g-3",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Russian Olympic figure skating gold medalist Zagitova retires from sport at age 24",
+      "resume": "Alina Zagitova said that she would continue participating in figure skating ice shows",
+      "lien": "https://tass.com/sports/2240037",
+      "pubDate": "2026-12-23T12:22:04.000Z"
+    },
+    {
+      "id": "declarations-russia india progress in mutual -4",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Russia, India progress in mutual settlements — Indian exporters federation",
+      "resume": "Progress was achieved due to expansion of national currency settlement mechanisms, FIEO President Subhash Chander Ralhan noted",
+      "lien": "https://tass.com/economy/2240033",
+      "pubDate": "2026-12-23T12:18:35.000Z"
+    },
+    {
+      "id": "declarations-russian forces destroy over 320 -5",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Russian forces destroy over 320,000 military drones in Ukraine operation — top brass",
+      "resume": "Russia’s Battlegroup West inflicted more than 210 casualties on Ukrainian troops and destroyed two enemy armored combat vehicles in its area of responsibility over the past 24 hours, the Defense Ministry reported",
+      "lien": "https://tass.com/politics/2240031",
+      "pubDate": "2026-12-23T12:17:41.000Z"
+    },
+    {
+      "id": "monde-protection des enfants face aux -0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "France 24",
+      "perspective": "France / Int.",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Protection des enfants face aux violences : le RIFAV tire la sonnette d'alarme au Tchad",
+      "resume": "Comment mieux protéger les enfants face aux violences au Tchad ? Dans le pays malgré les dispositifs existants, de nombreux mineurs victimes de sévices peinent encore à obtenir justice. Le Réseau international des femmes avocates tire la…",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261223-protection-des-enfants-face-aux-violences-le-rifav-tire-la-sonnette-d-alarme-au-tchad",
+      "pubDate": "2026-12-23T12:14:19.000Z"
+    },
+    {
+      "id": "sante-ebola le kenya declare la fin de-0",
+      "topicKey": "sante",
+      "topicLabel": "Santé",
+      "source": "Le Monde Santé",
+      "perspective": "France / UE",
+      "kind": "independent",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Ebola : le Kenya déclare la fin de la première épidémie du virus sur son sol",
+      "resume": "Au total, neuf cas ont été confirmés dans le pays, après le retour au pays d’un Kényan qui vivait en RDC, et deux d’entre eux sont morts. Les autorités assurent maintenir une « surveillance renforcée », soulignant que « de nouveaux cas…",
+      "lien": "https://www.lemonde.fr/international/article/2026/12/23/ebola-le-kenya-declare-la-fin-de-la-premiere-epidemie-du-virus-sur-son-sol_6824870_3210.html",
+      "pubDate": "2026-12-23T12:05:36.000Z"
+    },
+    {
+      "id": "monde-senegal l accord avec le fmi sal-1",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "France 24",
+      "perspective": "France / Int.",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Sénégal : l'accord avec le FMI salué par le président Faye, critiqué par l'opposant Sonko",
+      "resume": "Le chef de l'État sénégalais Bassirou Diomaye Faye a salué mardi 22 décembre l'approbation finale la veille par le Fonds monétaire international (FMI) d'une aide de 2 milliards de dollars à son pays. Une décision vivement critiquée par son…",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261223-s%C3%A9n%C3%A9gal-l-accord-avec-le-fmi-salu%C3%A9-par-le-pr%C3%A9sident-faye-critiqu%C3%A9-par-l-opposant-sonko",
+      "pubDate": "2026-12-23T12:05:26.000Z"
+    },
+    {
+      "id": "monde-j ai rencontre clint eastwood il-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Courrier Int.",
+      "perspective": "Presse internationale",
+      "kind": "independent",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "J’ai rencontré Clint Eastwood, il avait la sagesse d’une vie bien remplie",
+      "resume": "L’acteur et réalisateur américain Clint Eastwood est mort le 22 décembre 2026 à l’âge de 96 ans. Ce journaliste du “Los Angeles Times”, qui l’a plusieurs fois interrogé, raconte les méthodes, le caractère, et quelques anecdotes qui ont…",
+      "lien": "https://www.courrierinternational.com/article/hommage-j-ai-rencontre-clint-eastwood-il-avait-la-sagesse-d-une-vie-bien-remplie_297598",
+      "pubDate": "2026-12-23T12:05:13.000Z"
+    },
+    {
+      "id": "tech-no human in the loop-1",
+      "topicKey": "tech",
+      "topicLabel": "Tech & sciences",
+      "source": "The Verge",
+      "perspective": "US / Tech",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "No human in the loop",
+      "resume": "Timeback is \"the single best product I've ever built, in four decades, by far.\" - Joe Liemandt, August 2025 interview with Colossus Imagine you are a newly enrolled elementary grade student at Alpha School, a school so allegedly advanced…",
+      "lien": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
+      "pubDate": "2026-12-23T12:02:32.000Z"
+    },
+    {
+      "id": "culture-mort de clint eastwood xa0 onze -1",
+      "topicKey": "culture",
+      "topicLabel": "Culture",
+      "source": "France Info Culture",
+      "perspective": "France / UE",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Mort de Clint Eastwood&#xA0;: onze films culte de la carri&#xE8;re de l'acteur et du r&#xE9;alisateur",
+      "resume": "Connu pour tenir ses d&#xE9;lais et ses budgets, capable de travailler avec la m&#xEA;me rigueur&#xA0;sur un thriller d&#x2019;action ou un&#xA0;scenario&#xA0;beaucoup plus intimiste, Clint Eastwood &#xE9;tait peut-&#xEA;tre le dernier…",
+      "lien": "https://www.franceinfo.fr/culture/cinema/clint-eastwood/mort-de-clint-eastwood-onze-films-culte-de-la-carriere-de-l-acteur-et-du-realisateur_8341196.html#xtor=RSS-3-%5Bculture%5D",
+      "pubDate": "2026-12-23T12:02:11.000Z"
+    },
+    {
+      "id": "tech-trump admin cites baaja to dismi-0",
+      "topicKey": "tech",
+      "topicLabel": "Tech & sciences",
+      "source": "Ars Technica",
+      "perspective": "US / Tech",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Trump admin cites BAAJA to dismiss Washington tribe’s burial grounds lawsuit",
+      "resume": "Lummi Nation filed case 7 months before law went into effect after telecom damaged remains, cultural resources on ancestral lands.",
+      "lien": "https://arstechnica.com/tech-policy/2026/12/trump-admin-cites-baaja-to-dismiss-washington-tribes-burial-grounds-lawsuit/",
+      "pubDate": "2026-12-23T12:00:55.000Z"
+    },
+    {
+      "id": "tech-ars technica 039 s top video gam-1",
+      "topicKey": "tech",
+      "topicLabel": "Tech & sciences",
+      "source": "Ars Technica",
+      "perspective": "US / Tech",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Ars Technica&#039;s top video games of 2026",
+      "resume": "Wait, were there games released this year that weren't GTA VI ?",
+      "lien": "https://arstechnica.com/gaming/2026/12/ars-technicas-top-video-games-of-2026/",
+      "pubDate": "2026-12-23T12:00:48.000Z"
+    },
+    {
+      "id": "monde-2027 to see key ai copyright bat-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "SCMP World",
+      "perspective": "Asie / International",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "2027 to see key AI copyright battles in US courts over fair use",
+      "resume": "US courts could deliver some of their most consequential ⁠rulings yet on the use of copyrighted material to train artificial intelligence ⁠in 2027, as the Trump administration throws its weight behind AI companies in their…",
+      "lien": "https://www.scmp.com/news/world/united-states-canada/article/3379156/2027-see-key-ai-copyright-battles-us-courts-over-fair-use",
+      "pubDate": "2026-12-23T11:57:51.000Z"
+    },
+    {
+      "id": "culture-c est la france qui a fait de lu-2",
+      "topicKey": "culture",
+      "topicLabel": "Culture",
+      "source": "France Info Culture",
+      "perspective": "France / UE",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "\"C'est la France qui a fait de lui autre chose que l'inspecteur Harry et le h&#xE9;ros des films de Leone\", estime Thierry Fr&#xE9;maux, apr&#xE8;s la mort de Clint Eastwood",
+      "resume": "Le directeur de l'Institut Lumi&#xE8;re de Lyon et d&#xE9;l&#xE9;gu&#xE9; g&#xE9;n&#xE9;ral du Festival de Cannes rend hommage mercredi sur franceinfo &#xE0; Clint Eastwood, mort &#xE0; l'&#xE2;ge de 96 ans.",
+      "lien": "https://www.franceinfo.fr/culture/cinema/clint-eastwood/c-est-la-france-qui-a-fait-de-lui-autre-chose-que-l-inspecteur-harry-et-le-heros-des-films-de-leone-estime-thierry-fremaux-apres-la-mort-de-clint-eastwood_8341442.html#xtor=RSS-3-%5Bculture%5D",
+      "pubDate": "2026-12-23T11:54:44.000Z"
+    },
+    {
+      "id": "monde-la russie envisage d elever le t-1",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Courrier Int.",
+      "perspective": "Presse internationale",
+      "kind": "independent",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "La Russie envisage d’élever le tarif d’accès à l’Internet étranger",
+      "resume": "Les autorités russes prévoient d’établir des restrictions à l’accès aux ressources en ligne internationales, une démarche justifiée par une augmentation globale du trafic. La presse russe s’interroge sur les modalités d’application d’une…",
+      "lien": "https://www.courrierinternational.com/article/societe-la-russie-envisage-d-elever-le-tarif-d-acces-a-l-internet-etranger_297284",
+      "pubDate": "2026-12-23T11:51:18.000Z"
+    },
+    {
+      "id": "monde-why sale of the us red cross bui-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Why sale of the US Red Cross building to Trump foundation prompted backlash",
+      "resume": "The government says the $25m deal is a cost-saving measure but critics question the sale to a private foundation.",
+      "lien": "https://www.aljazeera.com/news/2026/12/23/why-sale-of-the-us-red-cross-building-to-trump-foundation-prompted-backlash?traffic_source=rss",
+      "pubDate": "2026-12-23T11:45:11.000Z"
+    },
+    {
+      "id": "monde-sheikh hasina menacee de pendais-2",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Courrier Int.",
+      "perspective": "Presse internationale",
+      "kind": "independent",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Sheikh Hasina, menacée de pendaison au Bangladesh, va-t-elle vraiment oser rentrer ?",
+      "resume": "En 2024, un soulèvement étudiant avait chassé du pouvoir l’ancienne Première ministre, qui s’était exilée en Inde. Condamnée à mort par la suite, elle fait miroiter depuis plusieurs semaines son possible retour au Bangladesh. Des annonces…",
+      "lien": "https://www.courrierinternational.com/article/politique-sheikh-hasina-menacee-de-pendaison-au-bangladesh-va-t-elle-vraiment-oser-rentrer_297597",
+      "pubDate": "2026-12-23T11:45:06.000Z"
+    },
+    {
+      "id": "declarations-kremlin says russia will stick t-1",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "Google News · Dirigeants",
+      "perspective": "Interviews & propos",
+      "kind": "aggregator",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Kremlin says Russia will stick to holiday ceasefire - Reuters",
+      "resume": "Kremlin says Russia will stick to holiday ceasefire &nbsp;&nbsp; Reuters",
+      "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxQYjlRMFd2bl9VdE1hVVJkV0Y0VEx4RFphemNtNzhUV0VzTG1zZUJkdzQwbVN1WUctNU1kTHB1NkxjMzVNcDdGSkZ6SUx4MUJvLTNxZEttM3Y0SWVneHFfaFlKaG9KNmxaZHJNMWg1STIwQWJXS2FYY3Jfb1JoS1k0WG9LdG5IcE5BVmRZQUJzUjJYYjFUMnJoRHZmWTdnQQ?oc=5",
+      "pubDate": "2026-12-23T11:40:09.000Z"
+    },
+    {
+      "id": "monde-en chine un livre de marx retrou-3",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Courrier Int.",
+      "perspective": "Presse internationale",
+      "kind": "independent",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "En Chine, un livre de Marx retrouvé dans les ruines du séisme du Gansu suscite la polémique",
+      "resume": "Après un tremblement de terre survenu dans la province du Gansu, un média officiel chinois a diffusé une vidéo montrant des secouristes découvrant un ouvrage de Marx et Engels dans les ruines. Une séquence vivement critiquée par les…",
+      "lien": "https://www.courrierinternational.com/article/societe-en-chine-un-livre-de-marx-retrouve-dans-les-ruines-du-seisme-du-gansu-suscite-la-polemique_297697",
+      "pubDate": "2026-12-23T11:37:43.000Z"
+    },
     {
       "id": "tech-experimental parkinson s therapy-0",
       "topicKey": "tech",
@@ -18,49 +452,7 @@
       "pubDate": "2026-12-23T11:36:14.000Z"
     },
     {
-      "id": "declarations-russian army expands list of uni-0",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Russian army expands list of units in which new equipment is being tested",
-      "resume": "A large number of specialists were brought in for reviewing proposals submitted by manufacturers, including those directly participating in combat operations",
-      "lien": "https://tass.com/defense/2239975",
-      "pubDate": "2026-12-23T11:35:08.000Z"
-    },
-    {
-      "id": "declarations-moscow faces task of developing -1",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Moscow faces task of developing in challenging environment — mayor",
-      "resume": "Moscow is demonstrating resilience, which serves as a significant foundation for the country&#039;s security and support for its defense potential, Sergey Sobyanin noted",
-      "lien": "https://tass.com/politics/2239971",
-      "pubDate": "2026-12-23T11:33:30.000Z"
-    },
-    {
-      "id": "monde-direct guerre en ukraine xa0 vol-2",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "France Info Monde",
-      "perspective": "France / UE",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "DIRECT. Guerre en Ukraine&#xA0;: Volodymyr Zelensky d&#xE9;nonce la \"cruaut&#xE9; insens&#xE9;e\" de l'arm&#xE9;e russe, &#xE0; la veille de l'entr&#xE9;e en vigueur de la tr&#xEA;ve de No&#xEB;l",
-      "resume": "Les bombardements russes dans la nuit de mardi &#xE0; mercredi ont fait au moins deux morts &#xE0; Kiev et huit dans d'autres r&#xE9;gions du pays.",
-      "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/direct-guerre-en-ukraine-volodymyr-zelensky-denonce-la-cruaute-insensee-de-l-armee-russe-a-la-veille-de-l-entree-en-vigueur-de-la-treve-de-noel_8341193.html#xtor=RSS-3-%5Bmonde%5D",
-      "pubDate": "2026-12-23T11:32:06.000Z"
-    },
-    {
-      "id": "monde-je me suis toujours consid xe9 r-0",
+      "id": "monde-je me suis toujours consid xe9 r-1",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France Info Monde",
@@ -116,48 +508,6 @@
       "pubDate": "2026-12-23T11:26:23.000Z"
     },
     {
-      "id": "declarations-friendly countries express inter-2",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Friendly countries express interest in Russia’s SOVA autonomous navigation system — CUST",
-      "resume": "The company noted that the increasing international interest in Russian autonomous navigation systems is linked to the widespread use of electronic warfare and electronic countermeasures on the modern battlefield",
-      "lien": "https://tass.com/defense/2239935",
-      "pubDate": "2026-12-23T11:21:34.000Z"
-    },
-    {
-      "id": "declarations-islamabad memorandum remains rel-3",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Islamabad memorandum remains relevant, top Russian diplomat says",
-      "resume": "According to Sergey Lavrov, the memorandum contains \"all the necessary elements to move toward negotiating solutions to existing problems\"",
-      "lien": "https://tass.com/politics/2239931",
-      "pubDate": "2026-12-23T11:19:54.000Z"
-    },
-    {
-      "id": "declarations-opec countries continue consulta-4",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "OPEC+ countries continue consultations on assessing production capacities — Novak",
-      "resume": "OPEC+ countries have agreed not to disclose preliminary estimates until a decision on quotas for the coming year has been reached, the Russian deputy prime minister added",
-      "lien": "https://tass.com/economy/2239929",
-      "pubDate": "2026-12-23T11:18:40.000Z"
-    },
-    {
       "id": "economie-citadel securities ceo leads don-0",
       "topicKey": "economie",
       "topicLabel": "Économie",
@@ -186,34 +536,6 @@
       "pubDate": "2026-12-23T11:17:00.000Z"
     },
     {
-      "id": "economie-santa rally lifts shares at lond-0",
-      "topicKey": "economie",
-      "topicLabel": "Économie",
-      "source": "The Guardian Business",
-      "perspective": "UK / Monde",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Santa rally lifts shares at London stock market as oil falls; China ‘considering rare earth export curbs’ – business live",
-      "resume": "Rolling coverage of the latest economic and financial news, on the final full trading day before Christmas in London Stocks are continuing to rally in London, lifting the FTSE 100 share index up by 0.75%. The blue-chip Footsie is now up 82…",
-      "lien": "https://www.theguardian.com/business/live/2026/dec/23/santa-rally-stock-markets-oil-price-trump-iran-latest-news-updates",
-      "pubDate": "2026-12-23T11:15:04.000Z"
-    },
-    {
-      "id": "declarations-russian oil production volumes f-5",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Russian oil production volumes fluctuate due to refinery repairs — Novak",
-      "resume": "According to OPEC, Russia’s oil production decreased by 218,000 barrels per day to 8.488 mln bpd in November",
-      "lien": "https://tass.com/economy/2239921",
-      "pubDate": "2026-12-23T11:11:31.000Z"
-    },
-    {
       "id": "monde-kenya declares itself free of eb-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
@@ -228,7 +550,7 @@
       "pubDate": "2026-12-23T11:09:01.000Z"
     },
     {
-      "id": "monde-clap de fin pour la legende du c-0",
+      "id": "monde-clap de fin pour la legende du c-2",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France 24",
@@ -242,7 +564,7 @@
       "pubDate": "2026-12-23T11:05:28.000Z"
     },
     {
-      "id": "monde-premiere rencontre eisenkot trum-1",
+      "id": "monde-premiere rencontre eisenkot trum-3",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France 24",
@@ -284,7 +606,7 @@
       "pubDate": "2026-12-23T11:00:30.000Z"
     },
     {
-      "id": "sante-crying and panicking inside an i-0",
+      "id": "sante-crying and panicking inside an i-1",
       "topicKey": "sante",
       "topicLabel": "Santé",
       "source": "The Guardian Health",
@@ -312,7 +634,7 @@
       "pubDate": "2026-12-23T11:00:11.000Z"
     },
     {
-      "id": "monde-espagne le parlement nouvellemen-2",
+      "id": "monde-espagne le parlement nouvellemen-4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France 24",
@@ -326,7 +648,7 @@
       "pubDate": "2026-12-23T11:00:10.000Z"
     },
     {
-      "id": "monde-why india s balancing act on ira-0",
+      "id": "monde-why india s balancing act on ira-1",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "SCMP World",
@@ -340,7 +662,21 @@
       "pubDate": "2026-12-23T11:00:06.000Z"
     },
     {
-      "id": "monde-en serbie les etudiants designen-0",
+      "id": "declarations-no immediate plan for further mi-3",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "Google News · Dirigeants",
+      "perspective": "Interviews & propos",
+      "kind": "aggregator",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting - BBC",
+      "resume": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting &nbsp;&nbsp; BBC",
+      "lien": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBNX0hHV1h4VzlTNDZ6Zzd1d2tTOU1WZFVXLXdPd2RSd1ZDZ3ZocU5YYzRualloWTlSTDI2OWwwSHcxTkNoZkFqYXNmTk5kSDFYUTVoR3RUakVkLUk?oc=5",
+      "pubDate": "2026-12-23T10:59:03.000Z"
+    },
+    {
+      "id": "monde-en serbie les etudiants designen-4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Courrier Int.",
@@ -368,7 +704,7 @@
       "pubDate": "2026-12-23T10:59:03.000Z"
     },
     {
-      "id": "monde-petit guide de survie aux fetes -1",
+      "id": "monde-petit guide de survie aux fetes -5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Courrier Int.",
@@ -396,7 +732,7 @@
       "pubDate": "2026-12-23T10:54:54.000Z"
     },
     {
-      "id": "monde-le nouveau premier ministre isra-3",
+      "id": "monde-le nouveau premier ministre isra-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France 24",
@@ -424,20 +760,6 @@
       "pubDate": "2026-12-23T10:44:15.000Z"
     },
     {
-      "id": "monde-liban la mobilisation du hezboll-4",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "France 24",
-      "perspective": "France / Int.",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Liban : la mobilisation du Hezbollah s'intensifie à Beyrouth",
-      "resume": "Des partisans du Hezbollah ont bloqué mercredi 23 des axes routiers dans Beyrouth, notamment celui menant à l'aéroport de la capitale libanaise, intensifiant un mouvement de contestation antigouvernemental qui dure depuis le 1er décembre.…",
-      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261223-liban-la-mobilisation-du-hezbollah-s-intensifie-%C3%A0-beyrouth",
-      "pubDate": "2026-12-23T10:41:40.000Z"
-    },
-    {
       "id": "monde-clint eastwood l hommage du mond-0",
       "topicKey": "monde",
       "topicLabel": "Monde",
@@ -452,7 +774,7 @@
       "pubDate": "2026-12-23T10:40:12.000Z"
     },
     {
-      "id": "tech-this 99 phone has a vibe codable-0",
+      "id": "tech-this 99 phone has a vibe codable-2",
       "topicKey": "tech",
       "topicLabel": "Tech & sciences",
       "source": "The Verge",
@@ -466,7 +788,7 @@
       "pubDate": "2026-12-23T10:39:56.000Z"
     },
     {
-      "id": "monde-israeli attacks kill at least fo-0",
+      "id": "monde-israeli attacks kill at least fi-1",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -474,8 +796,8 @@
       "kind": "public",
       "lang": "en-US",
       "isDeclaration": false,
-      "titre": "Israeli attacks kill at least four people in Gaza",
-      "resume": "Hamas accuses US-led Board of Peace of ignoring Gaza killings, while Israel demands disarmament within three months.",
+      "titre": "Israeli attacks kill at least five people in Gaza",
+      "resume": "Muhammed Fathi al-Hafi, who was due to celebrate his engagement ceremony this week, among those killed.",
       "lien": "https://www.aljazeera.com/news/2026/12/23/israeli-attacks-kill-at-least-four-people-in-gaza?traffic_source=rss",
       "pubDate": "2026-12-23T10:39:05.000Z"
     },
@@ -506,20 +828,6 @@
       "resume": "Travis Scott has teased a video for his GTA 6 track, featuring the actress who plays lead role Lucia.",
       "lien": "https://www.bbc.co.uk/news/articles/cwdrrj4pyg4yo?at_medium=RSS&at_campaign=rss",
       "pubDate": "2026-12-23T10:38:28.000Z"
-    },
-    {
-      "id": "monde-clint eastwood geant du cinema a-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "France 24",
-      "perspective": "France / Int.",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Clint Eastwood, géant du cinéma américain, est mort à 96 ans",
-      "resume": "L’acteur et réalisateur américain Clint Eastwood est décédé ce mardi à l’âge de 96 ans. Ce géant du 7e art laisse derrière lui une vaste filmographie, de ses débuts en tant que cowboy dans l’Ouest américain à des films réalisés derrière la…",
-      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261223-clint-eastwood-g%C3%A9ant-du-cin%C3%A9ma-am%C3%A9ricain-est-mort-%C3%A0-96-ans-n%C3%A9crologie",
-      "pubDate": "2026-12-23T10:33:48.000Z"
     },
     {
       "id": "economie-hong kong macau link cross borde-2",
@@ -564,7 +872,7 @@
       "pubDate": "2026-12-23T10:30:38.000Z"
     },
     {
-      "id": "monde-en russie la m xe9 fiance avant -1",
+      "id": "monde-en russie la m xe9 fiance avant -2",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France Info Monde",
@@ -578,21 +886,7 @@
       "pubDate": "2026-12-23T10:29:33.000Z"
     },
     {
-      "id": "monde-pour eviter les inondations l in-2",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Courrier Int.",
-      "perspective": "Presse internationale",
-      "kind": "independent",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Pour éviter les inondations, l’Indonésie tente l’ensemencement des nuages",
-      "resume": "Pour protéger ses villes en pleine saison des pluies, l’Indonésie multiplie les opérations d’ensemencement des nuages. Une technique déjà mobilisée pour endiguer les incendies dévastateurs de l’été dernier, mais dont l’efficacité reste…",
-      "lien": "https://www.courrierinternational.com/article/climat-pour-eviter-les-inondations-l-indonesie-tente-l-ensemencement-des-nuages_297564",
-      "pubDate": "2026-12-23T10:28:07.000Z"
-    },
-    {
-      "id": "monde-children killed in pakistani att-1",
+      "id": "monde-children killed in pakistani att-2",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -606,7 +900,7 @@
       "pubDate": "2026-12-23T10:27:45.000Z"
     },
     {
-      "id": "monde-first commercial flight departs -2",
+      "id": "monde-first commercial flight departs -3",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -620,7 +914,7 @@
       "pubDate": "2026-12-23T10:26:58.000Z"
     },
     {
-      "id": "economie-livret a les retraits se poursui-0",
+      "id": "economie-livret a les retraits se poursui-1",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "Le Monde Éco",
@@ -662,35 +956,7 @@
       "pubDate": "2026-12-23T10:18:51.000Z"
     },
     {
-      "id": "monde-russian strikes kill at least 10-2",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "BBC World",
-      "perspective": "UK / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
-      "resume": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
-      "lien": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-      "pubDate": "2026-12-23T10:15:38.000Z"
-    },
-    {
-      "id": "monde-au portugal les insultes ont rem-3",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Courrier Int.",
-      "perspective": "Presse internationale",
-      "kind": "independent",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Au Portugal, les insultes ont remplacé les débats parlementaires",
-      "resume": "Un député socialiste a annoncé son départ de l’Assemblée nationale portugaise, dénonçant notamment les comportements de ses collègues. Plusieurs voix s’élèvent dans la presse pour réclamer des sanctions contre les élus indélicats.",
-      "lien": "https://www.courrierinternational.com/article/politique-au-portugal-les-insultes-ont-remplace-les-debats-parlementaires_297432",
-      "pubDate": "2026-12-23T10:12:48.000Z"
-    },
-    {
-      "id": "culture-on vous raconte 96 xa0 anecdotes-1",
+      "id": "culture-on vous raconte 96 xa0 anecdotes-4",
       "topicKey": "culture",
       "topicLabel": "Culture",
       "source": "France Info Culture",
@@ -704,7 +970,7 @@
       "pubDate": "2026-12-23T10:09:55.000Z"
     },
     {
-      "id": "monde-are the us and israel shifting s-3",
+      "id": "monde-are the us and israel shifting s-4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -718,7 +984,7 @@
       "pubDate": "2026-12-23T10:07:28.000Z"
     },
     {
-      "id": "monde-us backs israel on hamas key tak-4",
+      "id": "monde-us backs israel on hamas key tak-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -732,21 +998,7 @@
       "pubDate": "2026-12-23T10:06:54.000Z"
     },
     {
-      "id": "declarations-trump says we ll see when asked -1",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "Google News · Dirigeants",
-      "perspective": "Interviews & propos",
-      "kind": "aggregator",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Trump says, 'We'll see' when asked if he will sign AI chips export control bill - Reuters",
-      "resume": "Trump says, 'We'll see' when asked if he will sign AI chips export control bill &nbsp;&nbsp; Reuters",
-      "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOY3hIQjZrMFhHVXZRN3JveWhFR2d0OGxwa01nTzQ1UTJWcndjdVYwbW13TC1MdzA1WDZJMzdXQ3Nub1pLYURNRU9xanFXVmNtLWU3U1o0T0tBenFucFNrUHpYM0pYTXNWYWRMMFRwVnFuRTdweHdHQklYTW1lNkloWmEyZFg4QUNIaGpxR1Y2WENyWk5tbDJGc1ZoeVRETWRnRWRqT3R1VmNIM0xFSDFQWS1VZ3FIeU9J?oc=5",
-      "pubDate": "2026-12-23T10:06:32.000Z"
-    },
-    {
-      "id": "economie-anthropic s ai agents lied and c-2",
+      "id": "economie-anthropic s ai agents lied and c-4",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "The Guardian Business",
@@ -760,21 +1012,7 @@
       "pubDate": "2026-12-23T10:03:28.000Z"
     },
     {
-      "id": "sante-what has been achieved is remark-1",
-      "topicKey": "sante",
-      "topicLabel": "Santé",
-      "source": "The Guardian Health",
-      "perspective": "UK / Santé",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "‘What has been achieved is remarkable’: has an English seaside town found the answer to tackling children’s mental health?",
-      "resume": "Thrive Fleetwood, a community-led initiative, has seen the number of A&E attendances for mental health in under-16s in the Lancashire town drop by 59% Tommy Turner would not recommend his home town of Fleetwood, which sits at the end of a…",
-      "lien": "https://www.theguardian.com/environment/2026/dec/23/english-seaside-town-childrens-mental-health-thrive-fleetwood",
-      "pubDate": "2026-12-23T10:00:30.000Z"
-    },
-    {
-      "id": "culture-he certainly doesn t fit the tec-0",
+      "id": "culture-he certainly doesn t fit the tec-1",
       "topicKey": "culture",
       "topicLabel": "Culture",
       "source": "The Guardian Culture",
@@ -802,7 +1040,7 @@
       "pubDate": "2026-12-23T10:00:10.000Z"
     },
     {
-      "id": "culture-clint eastwood un amoureux de la-2",
+      "id": "culture-clint eastwood un amoureux de la-5",
       "topicKey": "culture",
       "topicLabel": "Culture",
       "source": "France Info Culture",
@@ -886,7 +1124,7 @@
       "pubDate": "2026-12-23T09:47:34.000Z"
     },
     {
-      "id": "economie-elections syndicales dans la fon-1",
+      "id": "economie-elections syndicales dans la fon-2",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "Le Monde Éco",
@@ -942,20 +1180,6 @@
       "pubDate": "2026-12-23T09:22:56.000Z"
     },
     {
-      "id": "monde-deadly russian strikes hit ukrai-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Deadly Russian strikes hit Ukraine ahead of Christmas ceasefire",
-      "resume": "Russia has unleashed deadly strikes on Kyiv and Zaporizhzhia, killing civilians, devastating residential areas",
-      "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/23/deadly-russian-strikes-hit-ukraine-ahead-of-christmas-ceasefire?traffic_source=rss",
-      "pubDate": "2026-12-23T09:22:23.000Z"
-    },
-    {
       "id": "culture-clint eastwood un chef d equipe -0",
       "topicKey": "culture",
       "topicLabel": "Culture",
@@ -968,34 +1192,6 @@
       "resume": "Mort mardi 22 décembre à l’âge de 96 ans, il était l’un des plus vieux cinéastes en exercice. Et aussi l’un des plus prolifiques. Depuis ses débuts, l’Américain, a réuni de dévoués collaborateurs autour d’une même vision du cinéma.",
       "lien": "https://www.lemonde.fr/m-le-mag/article/2026/12/23/clint-eastwood-un-chef-d-equipe-fidele-et-respecte_6100482_4500056.html",
       "pubDate": "2026-12-23T09:21:28.000Z"
-    },
-    {
-      "id": "culture-avec la mort de clint eastwood h-3",
-      "topicKey": "culture",
-      "topicLabel": "Culture",
-      "source": "France Info Culture",
-      "perspective": "France / UE",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Avec la mort de Clint Eastwood, Hollywood dit au revoir &#xE0; un g&#xE9;ant du cin&#xE9;ma",
-      "resume": "Clint Eastwood est mort mardi 22&#xA0;d&#xE9;cembre &#xE0; 96 ans. Acteur, r&#xE9;alisateur multir&#xE9;compens&#xE9;, il s'est distingu&#xE9; par une long&#xE9;vit&#xE9; exceptionnelle avec ses 60 ans de carri&#xE8;re.",
-      "lien": "https://www.franceinfo.fr/culture/cinema/avec-la-mort-de-clint-eastwood-hollywood-dit-au-revoir-a-un-geant-du-cinema_8341217.html#xtor=RSS-3-%5Bculture%5D",
-      "pubDate": "2026-12-23T09:20:32.000Z"
-    },
-    {
-      "id": "monde-proces de la mort de maradona ap-4",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Courrier Int.",
-      "perspective": "Presse internationale",
-      "kind": "independent",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Procès de la mort de Maradona : après le verdict, un “sentiment de paix” en Argentine",
-      "resume": "Le tribunal de San Isidro a rendu son verdict mardi 22 décembre : les six professionnels de santé, accusés de négligences, ont tous été condamnés à des peines allant jusqu’à dix ans de prison. Un soulagement pour la famille de l’icône du…",
-      "lien": "https://www.courrierinternational.com/article/justice-proces-de-la-mort-de-maradona-apres-le-verdict-un-sentiment-de-paix-en-argentine_297498",
-      "pubDate": "2026-12-23T09:18:18.000Z"
     },
     {
       "id": "declarations-jean noel barrot a gaza le minis-0",
@@ -1052,6 +1248,20 @@
       "resume": "A statue of the late Japanese prime minister Shinzo Abe has triggered a political row in Taiwan, with some critics denouncing it as “blatant flattery” of Japan, the island’s former colonial ruler. The unveiling of the privately funded…",
       "lien": "https://www.scmp.com/news/china/politics/article/3379118/shinzo-abe-statute-triggers-row-over-taiwanese-leaders-stance-japan",
       "pubDate": "2026-12-23T09:06:20.000Z"
+    },
+    {
+      "id": "monde-l alliance des etats du sahel ti-4",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "RFI",
+      "perspective": "Francophonie / Monde",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "L'Alliance des États du Sahel tient son troisième sommet sur fond d'insécurité régionale",
+      "resume": "Après les coups d’État au Mali en mai 2021, au Burkina Faso en septembre 2022, et au Niger, en juillet 2023, les putschistes des trois pays ont créé l’Alliance des États du Sahel (AES). Ils tiennent ce mercredi 23 décembre à Ouagadougou,…",
+      "lien": "https://www.rfi.fr/fr/afrique/20261223-l-alliance-des-%C3%A9tats-du-sahel-tient-son-troisi%C3%A8me-sommet-sur-fond-d-ins%C3%A9curit%C3%A9-r%C3%A9gionale",
+      "pubDate": "2026-12-23T09:03:11.000Z"
     },
     {
       "id": "economie-a unique safe place community mo-3",
@@ -1124,7 +1334,7 @@
       "pubDate": "2026-12-23T08:45:00.000Z"
     },
     {
-      "id": "monde-apr xe8 s l explosion d une usin-3",
+      "id": "monde-apr xe8 s l explosion d une usin-4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France Info Monde",
@@ -1152,7 +1362,7 @@
       "pubDate": "2026-12-23T08:41:24.000Z"
     },
     {
-      "id": "monde-les xc9 tats unis demandent la l-4",
+      "id": "monde-les xc9 tats unis demandent la l-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France Info Monde",
@@ -1178,20 +1388,6 @@
       "resume": "La carrière de cette figure incontournable du cinéma, mort mardi 22 décembre à l’âge de 96 ans, s’étend sur soixante-dix ans. Nous vous proposons de la retracer à travers 11 archives du « Monde ».",
       "lien": "https://www.lemonde.fr/disparitions/article/2026/12/23/clint-eastwood-dans-les-archives-du-monde_6824853_3382.html",
       "pubDate": "2026-12-23T08:33:54.000Z"
-    },
-    {
-      "id": "declarations-trump meets israel s eisenkot sa-3",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "Google News · Dirigeants",
-      "perspective": "Interviews & propos",
-      "kind": "aggregator",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Trump meets Israel’s Eisenkot, says he has ‘no immediate plan’ on Iran - Al Jazeera",
-      "resume": "Trump meets Israel’s Eisenkot, says he has ‘no immediate plan’ on Iran &nbsp;&nbsp; Al Jazeera",
-      "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQS3FUczJ5QTVMZGFScmg1MVB6dG9EdEgtTW1uVloteVcwSlNVQzZ2U0hWeXhqSU1OZkFJb28xYkZaWFdIVHlFZHd4NVF0alhzamVtcFhFVzJ6MTF5UEVXS0E5NlpRZkR2WGgya1dMeWhiVTRDRGtybFBoTk9KUXlfQnpCVTlGNkZkVVJtczR5MEVKeW5UVjBOM2t1MFN0VkpHNVh6dGhzUEcyOUtl0gGyAUFVX3lxTFA5T0hJcXJIZWoyWEY3NXotM0ZEbFRxUHVOaDZTMDBCRGpUX2RIZmVoMndENHE1eEpYemQ4VDZReUprWVYyc1QzN3NPdEp5M2U5eFRpUHM4WThUNTBHZjNMMVIyRXMzZENBY0Nmd0h6MlZUeDFuamJaUWV5WFRTREVTWkNqLUhJdHlueDJjNElvSTdVQXRBUDFfWlZmamR4TFhKT0p2eGM4SkduYzVZeUxkUUE?oc=5",
-      "pubDate": "2026-12-23T08:23:27.000Z"
     },
     {
       "id": "chine_asie-scmp plus year in review 2026 ch-3",
@@ -1222,20 +1418,6 @@
       "pubDate": "2026-12-23T08:04:26.000Z"
     },
     {
-      "id": "culture-mort de clint eastwood xa0 comme-4",
-      "topicKey": "culture",
-      "topicLabel": "Culture",
-      "source": "France Info Culture",
-      "perspective": "France / UE",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Mort de Clint Eastwood&#xA0;: comment l'Europe a fait du plus am&#xE9;ricain des cow-boys une star mondiale",
-      "resume": "R&#xE9;v&#xE9;l&#xE9; au cin&#xE9;ma par le r&#xE9;alisateur italien Sergio Leone, Clint Eastwood a &#xE9;galement trouv&#xE9; en France une reconnaissance pr&#xE9;coce de ses talents de cin&#xE9;aste. Une histoire d'amour avec le public…",
-      "lien": "https://www.franceinfo.fr/replay-radio/le-monde-et-vous/mort-de-clint-eastwood-comment-l-europe-a-fait-du-plus-americain-des-cow-boys-une-star-mondiale_8314620.html#xtor=RSS-3-%5Bculture%5D",
-      "pubDate": "2026-12-23T08:04:05.000Z"
-    },
-    {
       "id": "monde-serbia s student movement finall-3",
       "topicKey": "monde",
       "topicLabel": "Monde",
@@ -1250,7 +1432,7 @@
       "pubDate": "2026-12-23T08:03:46.000Z"
     },
     {
-      "id": "economie-uk s north south house price div-1",
+      "id": "economie-uk s north south house price div-2",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "The Guardian Business",
@@ -1262,20 +1444,6 @@
       "resume": "Zoopla says prices are falling in southern England and rising in Scotland and northern England, with mortgage and stamp duty costs holding back demand in London The traditional UK north-south divide on house prices is the narrowest it has…",
       "lien": "https://www.theguardian.com/business/2026/dec/23/uk-north-south-house-price-divide-data",
       "pubDate": "2026-12-23T08:00:26.000Z"
-    },
-    {
-      "id": "monde-clint eastwood symbole de l oncl-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "France Info Monde",
-      "perspective": "France / UE",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Clint Eastwood, symbole de l'oncle Sam protecteur",
-      "resume": "Le cin&#xE9;aste Clint Eastwood est mort mardi &#xE0; l'&#xE2;ge de 96 ans. \"Il s'est &#xE9;teint paisiblement dans son ranch de Carmel, en Californie, au milieu des collines ondoyantes et des ch&#xEA;nes, arbousiers et pins centenaires\",…",
-      "lien": "https://www.franceinfo.fr/replay-radio/d-un-monde-a-l-autre/clint-eastwood-symbole-de-l-oncle-sam-protecteur_8314677.html#xtor=RSS-3-%5Bmonde%5D",
-      "pubDate": "2026-12-23T07:56:16.000Z"
     },
     {
       "id": "tech-la menace est toujours l xe0 d x-0",
@@ -1292,7 +1460,7 @@
       "pubDate": "2026-12-23T07:52:19.000Z"
     },
     {
-      "id": "sante-les epidemies de grippe de covid-0",
+      "id": "sante-les epidemies de grippe de covid-1",
       "topicKey": "sante",
       "topicLabel": "Santé",
       "source": "Le Monde Santé",
@@ -1348,7 +1516,7 @@
       "pubDate": "2026-12-23T07:16:09.000Z"
     },
     {
-      "id": "culture-christmas turkeys the 11 worst f-3",
+      "id": "culture-christmas turkeys the 11 worst f-2",
       "topicKey": "culture",
       "topicLabel": "Culture",
       "source": "The Guardian Culture",
@@ -1404,7 +1572,7 @@
       "pubDate": "2026-12-23T06:30:06.000Z"
     },
     {
-      "id": "monde-les ambiguites de donald trump s-4",
+      "id": "monde-les ambiguites de donald trump s-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "RFI",
@@ -1430,6 +1598,20 @@
       "resume": "Amid warnings over booming private market, report calling for urgent clinical trials could pave way for GP prescriptions It was during a trip to Amsterdam for his 40th birthday that Andrew* smoked a pre-rolled joint for the first time in…",
       "lien": "https://www.theguardian.com/society/2026/dec/23/gps-prescribe-medical-cannabis-oils-gummies-nhs",
       "pubDate": "2026-12-23T06:00:25.000Z"
+    },
+    {
+      "id": "culture-i was proud of growing bigger on-3",
+      "topicKey": "culture",
+      "topicLabel": "Culture",
+      "source": "The Guardian Culture",
+      "perspective": "UK / Culture",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "‘I was proud of growing bigger on camera’: Justine Lupe on pregnancy, sex anthems and TV’s kiss of the year",
+      "resume": "The Nobody Wants This star finally got her leading lady moment in the show’s swooniest series yet – and behind the scenes, her own love story was packed with plot twists. Could this be our new queen of romcoms? After just one month of…",
+      "lien": "https://www.theguardian.com/tv-and-radio/2026/dec/23/justine-lupe-pregnancy-sex-anthems-nobody-wants-this",
+      "pubDate": "2026-12-23T06:00:24.000Z"
     },
     {
       "id": "culture-dirty harry to million dollar ba-1",
@@ -1474,7 +1656,7 @@
       "pubDate": "2026-12-23T05:05:00.000Z"
     },
     {
-      "id": "tech-il etait une fois le chateau de -0",
+      "id": "tech-il etait une fois le chateau de -1",
       "topicKey": "tech",
       "topicLabel": "Tech & sciences",
       "source": "Le Monde Pixels",
@@ -1488,7 +1670,7 @@
       "pubDate": "2026-12-23T05:00:20.000Z"
     },
     {
-      "id": "economie-pea ce qu il faut savoir avant d-2",
+      "id": "economie-pea ce qu il faut savoir avant d-3",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "Le Monde Éco",
@@ -1500,188 +1682,6 @@
       "resume": "Investir en Bourse sans choisir soi-même ses actions ni surveiller les marchés : c’est la promesse de la gestion sous mandat du plan d’épargne en actions. Une formule dont les frais et les performances varient selon les établissements.",
       "lien": "https://www.lemonde.fr/argent/article/2026/12/23/pea-ce-qu-il-faut-savoir-avant-de-confier-la-gestion-de-son-portefeuille-a-un-professionnel_6824841_1657007.html",
       "pubDate": "2026-12-23T05:00:17.000Z"
-    },
-    {
-      "id": "tech-l ia est une drogue dure qui met-1",
-      "topicKey": "tech",
-      "topicLabel": "Tech & sciences",
-      "source": "Le Monde Pixels",
-      "perspective": "France / UE",
-      "kind": "independent",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "« L’IA est une drogue dure qui met en péril les soubassements de nos sociétés »",
-      "resume": "L’intelligence artificielle crée un phénomène de dépendance chez l’utilisateur et agit sur l’économie de manière prédatrice, estime la philosophe Fanny Lederlin dans une tribune au « Monde ».",
-      "lien": "https://www.lemonde.fr/idees/article/2026/12/23/l-ia-est-une-drogue-dure-qui-met-en-peril-les-soubassements-de-nos-societes_6824840_3232.html",
-      "pubDate": "2026-12-23T05:00:10.000Z"
-    },
-    {
-      "id": "tech-gta vi et le personnage de lucia-2",
-      "topicKey": "tech",
-      "topicLabel": "Tech & sciences",
-      "source": "Le Monde Pixels",
-      "perspective": "France / UE",
-      "kind": "independent",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "« GTA VI » et le personnage de Lucia, illustration de la défaite des machos du jeu vidéo",
-      "resume": "Une poignée de militants réactionnaires et d’agitateurs professionnels dénoncent la présence d’un personnage féminin que les joueurs peuvent incarner dans le titre de Rockstar Games. Le succès planétaire du jeu montre qu’ils sont…",
-      "lien": "https://www.lemonde.fr/pixels/article/2026/12/23/gta-vi-et-le-personnage-de-lucia-illustration-de-la-defaite-des-machos-du-jeu-video_6824839_4408996.html",
-      "pubDate": "2026-12-23T05:00:06.000Z"
-    },
-    {
-      "id": "environnement-les sangliers proliferent et rav-0",
-      "topicKey": "environnement",
-      "topicLabel": "Environnement",
-      "source": "Le Monde Planète",
-      "perspective": "France / UE",
-      "kind": "independent",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Les sangliers prolifèrent et ravagent les cultures, semant la discorde entre agriculteurs et chasseurs",
-      "resume": "Au sortir d’un été trop sec et trop chaud pour leurs exploitations, les agriculteurs font face depuis l’automne aux dégâts des sangliers sur leurs parcelles. Les destructions provoquées par cette espèce proliférante sont à la charge de…",
-      "lien": "https://www.lemonde.fr/planete/article/2026/12/23/les-sangliers-proliferent-et-ravagent-les-cultures-semant-la-discorde-entre-agriculteurs-et-chasseurs_6824838_3244.html",
-      "pubDate": "2026-12-23T05:00:00.000Z"
-    },
-    {
-      "id": "culture-he was hollywood showbiz mourns -2",
-      "topicKey": "culture",
-      "topicLabel": "Culture",
-      "source": "BBC Culture",
-      "perspective": "UK / Culture",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "'He was Hollywood': Showbiz mourns Clint Eastwood after his death at 96",
-      "resume": "Peers remember Eastwood's prolific career spanning seven decades – and his friendship behind the scenes.",
-      "lien": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
-      "pubDate": "2026-12-23T04:51:32.000Z"
-    },
-    {
-      "id": "economie-noel et nouvel an anticiper ses -3",
-      "topicKey": "economie",
-      "topicLabel": "Économie",
-      "source": "Le Monde Éco",
-      "perspective": "France / UE",
-      "kind": "independent",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Noël et Nouvel An : anticiper ses virements pour éviter les mauvaises surprises",
-      "resume": "Les virements classiques vont être suspendus durant plusieurs jours pendant les fêtes. Mais d’autres solutions existent pour transférer de l’argent.",
-      "lien": "https://www.lemonde.fr/argent/article/2026/12/23/noel-et-nouvel-an-anticiper-ses-virements-pour-eviter-les-mauvaises-surprises_6824833_1657007.html",
-      "pubDate": "2026-12-23T04:30:09.000Z"
-    },
-    {
-      "id": "culture-lily collins hints emily in pari-4",
-      "topicKey": "culture",
-      "topicLabel": "Culture",
-      "source": "BBC Culture",
-      "perspective": "UK / Culture",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Lily Collins hints Emily in Paris could return after final series",
-      "resume": "After six years of berets, pastries and selfies, Emily in Paris is sashaying into its last season.",
-      "lien": "https://www.bbc.co.uk/news/articles/cqrkg3pj5157o?at_medium=RSS&at_campaign=rss",
-      "pubDate": "2026-12-23T04:06:40.000Z"
-    },
-    {
-      "id": "chine_asie-china s modernising army makes r-5",
-      "topicKey": "chine_asie",
-      "topicLabel": "Chine & Asie",
-      "source": "SCMP China",
-      "perspective": "Chine / Hong Kong",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "China’s modernising army makes running repairs on damaged drone with 3D printers",
-      "resume": "Chinese military cadets have used 3D printing to repair a damaged unmanned aircraft during a field exercise, underscoring Beijing’s continuing push to modernise battle readiness. The exercise pointed to the potential of the technology to…",
-      "lien": "https://www.scmp.com/news/china/military/article/3379068/chinas-modernising-army-makes-running-repairs-damaged-drone-3d-printers",
-      "pubDate": "2026-12-23T04:00:12.000Z"
-    },
-    {
-      "id": "tech-agents take the wheel robinhood -4",
-      "topicKey": "tech",
-      "topicLabel": "Tech & sciences",
-      "source": "SCMP Tech",
-      "perspective": "Asie / Tech",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Agents take the wheel: Robinhood’s AI retail trading leap draws contrast with China",
-      "resume": "US retail brokerage Robinhood has opened its platform to artificial intelligence agents that can trade stocks and other investments on behalf of clients, marking a deeper adoption of the cutting-edge technology in financial markets in…",
-      "lien": "https://www.scmp.com/business/china-business/article/3378990/agents-take-wheel-robinhoods-ai-retail-trading-leap-draws-contrast-china",
-      "pubDate": "2026-12-23T04:00:09.000Z"
-    },
-    {
-      "id": "monde-visite de gadi eisenkot aux etat-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "RFI",
-      "perspective": "Francophonie / Monde",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Visite de Gadi Eisenkot aux États-Unis: le Premier ministre israélien qualifie Donald Trump de «meilleur ami d'Israël»",
-      "resume": "« Une discussion fertile », c'est ainsi que Donald Trump a qualifié sa rencontre avec le nouveau Premier ministre israélien, mardi 22 décembre. Pour son premier déplacement à l'étranger depuis son accession au pouvoir, Gadi Eisenkot était…",
-      "lien": "https://www.rfi.fr/fr/am%C3%A9riques/20261223-visite-de-gadi-eisenkot-aux-%C3%A9tats-unis-le-premier-ministre-isra%C3%A9lien-qualifie-donald-trump-de-meilleur-ami-d-isra%C3%ABl",
-      "pubDate": "2026-12-23T03:35:05.000Z"
-    },
-    {
-      "id": "declarations-pas de plan immediat sur l iran -3",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "Google News · France/UE",
-      "perspective": "Déclarations FR/UE",
-      "kind": "aggregator",
-      "lang": "fr-FR",
-      "isDeclaration": true,
-      "titre": "\"Pas de plan immédiat\" sur l'Iran, affirme Trump après sa rencontre avec Eisenkot - Bourse Direct",
-      "resume": "\"Pas de plan immédiat\" sur l'Iran, affirme Trump après sa rencontre avec Eisenkot &nbsp;&nbsp; Bourse Direct",
-      "lien": "https://news.google.com/rss/articles/CBMinAJBVV95cUxNTFl1SnFEcVd0X09jQWlFTU03V1FKQ1k0VkVHXzNZSUVxN2JsUG1hOHRjYkZRNno5Sk9TT1MwS1pnYXl4MVJDZjJHTEFnZ181SEpaUkdyQXJlYjZxNDMxU0d0UlNncVFLZDhHMzBSb1pHT2Q0eFY5NTNydklodDczYWZlbExlTXhiOTNwNS1RVEd6QUJiVndqRGpMMVZCVmlwTWdXYkRLM0VxRjdHTmVRbGZRR0tHbmJfSFB0ZTBuaXZvTF9mRHhFZ0ZJMFBXVUVUZzE5QTdnN0twNmlxM3hKaUEyVmVOdHgzOHBBalVmTEtOZFFDSnZQUnlYRklZSC1KSlprWlJwWGJfN3JYYjVkbGtIOEhOYlJUV2JnSw?oc=5",
-      "pubDate": "2026-12-23T03:19:00.000Z"
-    },
-    {
-      "id": "economie-dunesday lifts hollywood box off-2",
-      "topicKey": "economie",
-      "topicLabel": "Économie",
-      "source": "BBC Business",
-      "perspective": "UK / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic",
-      "resume": "The milestone comes after a record-breaking weekend for Dune: Part Three and Avengers: Doomsday.",
-      "lien": "https://www.bbc.co.uk/news/articles/cxj004drvqj2o?at_medium=RSS&at_campaign=rss",
-      "pubDate": "2026-12-23T03:03:02.000Z"
-    },
-    {
-      "id": "culture-clint eastwood the man with no n-0",
-      "topicKey": "culture",
-      "topicLabel": "Culture",
-      "source": "BBC Culture",
-      "perspective": "UK / Culture",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Clint Eastwood: The Man With No Name who became a giant of American cinema",
-      "resume": "Eastwood led the revival of the western genre and proved himself just as successful behind the camera.",
-      "lien": "https://www.bbc.co.uk/news/articles/cle0xl2xxx7o?at_medium=RSS&at_campaign=rss",
-      "pubDate": "2026-12-23T02:27:39.000Z"
-    },
-    {
-      "id": "culture-clint eastwood a monumental figu-1",
-      "topicKey": "culture",
-      "topicLabel": "Culture",
-      "source": "The Guardian Culture",
-      "perspective": "UK / Culture",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Clint Eastwood – a monumental figure in movie-making",
-      "resume": "Steely performances in the ‘Dollars’ and Dirty Harry movies made a star of Clint Eastwood. His accomplishments as an actor, director and producer over his eight-decade career cultivated a legendary status ‘The poncho. The cigar. The…",
-      "lien": "https://www.theguardian.com/film/2026/dec/22/clint-eastwood-a-monumental-figure-in-movie-making",
-      "pubDate": "2026-12-23T02:20:57.000Z"
     }
   ]
 }
