@@ -1,10 +1,150 @@
 {
-  "generatedAt": "2026-12-24T20:32:07.047Z",
+  "generatedAt": "2026-12-24T21:29:15.925Z",
   "count": 120,
   "sourcesCount": 35,
   "items": [
     {
-      "id": "declarations-us considers various options reg-0",
+      "id": "culture-comment le peintre maurice utril-0",
+      "topicKey": "culture",
+      "topicLabel": "Culture",
+      "source": "France Info Culture",
+      "perspective": "France / UE",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Comment le peintre Maurice Utrillo a sublim&#xE9; Montmartre sous la neige",
+      "resume": "Grise, rose, parfois bleue, la neige n'est jamais tout &#xE0; fait blanche dans les tableaux de Maurice Utrillo. &#xC0; Paris, le mus&#xE9;e Carnavalet vient de sortir de ses r&#xE9;serves une toile de d&#xE9;cembre 1931 qui n'avait pas…",
+      "lien": "https://www.franceinfo.fr/culture/arts-expos/peinture/comment-le-peintre-maurice-utrillo-a-sublime-montmartre-sous-la-neige_8343446.html#xtor=RSS-3-%5Bculture%5D",
+      "pubDate": "2026-12-24T21:11:04.000Z"
+    },
+    {
+      "id": "chine_asie-trump says he ll sign sweeping c-0",
+      "topicKey": "chine_asie",
+      "topicLabel": "Chine & Asie",
+      "source": "SCMP China",
+      "perspective": "Chine / Hong Kong",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Trump says he’ll sign sweeping chip bills as China vows ‘resolute countermeasures’",
+      "resume": "US President Donald Trump on Thursday said that he will reluctantly sign a package of sweeping China-specific export control bills, a day after Washington and Beijing extended their trade agreement for six more months. “I think it’s a bill…",
+      "lien": "https://www.scmp.com/news/china/diplomacy/article/3379293/trump-says-hell-sign-sweeping-chip-bills-china-vows-resolute-countermeasures",
+      "pubDate": "2026-12-24T21:07:24.000Z"
+    },
+    {
+      "id": "declarations-vatican s special envoy to ukrai-0",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Vatican’s special envoy to Ukraine satisfied with work on humanitarian issues",
+      "resume": "The humanitarian efforts can lead to peace, Matteo Zuppi said",
+      "lien": "https://tass.com/world/2240921",
+      "pubDate": "2026-12-24T21:02:39.000Z"
+    },
+    {
+      "id": "culture-i play rocky comment sylvester s-1",
+      "topicKey": "culture",
+      "topicLabel": "Culture",
+      "source": "France Info Culture",
+      "perspective": "France / UE",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "\"I play Rocky\" : comment Sylvester Stallone est devenu le mythique boxeur ?",
+      "resume": "Comment Sylvester Stallone est devenu \"Rocky\" ? Vous vous posez la question ? Le film \"I play Rocky\", est sorti mercredi 23 d&#xE9;cembre dans les salles et raconte comment l'acteur a tordu la main &#xE0; Hollywood pour imposer et incarner…",
+      "lien": "https://www.franceinfo.fr/culture/cinema/i-play-rocky-comment-sylvester-stallone-est-devenu-le-mythique-boxeur_8342945.html#xtor=RSS-3-%5Bculture%5D",
+      "pubDate": "2026-12-24T21:00:02.000Z"
+    },
+    {
+      "id": "declarations-if territorial issues in ukraine-1",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "If territorial issues in Ukraine are to be resolved, referendum needed — Putin",
+      "resume": "The Russian president added that for the referendum to be a full-fledged one, the Constitutional Court of Ukraine needs to take part in it",
+      "lien": "https://tass.com/politics/2240919",
+      "pubDate": "2026-12-24T20:56:26.000Z"
+    },
+    {
+      "id": "economie-haute garonne xa0 une bataille j-0",
+      "topicKey": "economie",
+      "topicLabel": "Économie",
+      "source": "France Info Éco",
+      "perspective": "France / UE",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Haute-Garonne&#xA0;: une bataille judiciaire longue de dix ans pour des copropri&#xE9;taires",
+      "resume": "Les habitants d'une r&#xE9;sidence de Cugnaux (Haute-Garonne) vivent depuis plusieurs ann&#xE9;es avec un parking souterrain r&#xE9;guli&#xE8;rement inond&#xE9;. Au terme d'une longue bataille, la justice leur accorde plus d'un million…",
+      "lien": "https://www.franceinfo.fr/economie/immobilier/haute-garonne-une-bataille-judiciaire-longue-de-dix-ans-pour-des-coproprietaires_8343440.html#xtor=RSS-3-%5Beconomie%5D",
+      "pubDate": "2026-12-24T20:55:53.000Z"
+    },
+    {
+      "id": "monde-quatre mois c est trop court xa0-1",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "France Info Monde",
+      "perspective": "France / UE",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "\"Quatre mois, c'est trop court\"&#xA0;: aux Philippines, le No&#xEB;l le plus long du monde commence en septembre",
+      "resume": "Aux Philippines, les festivit&#xE9;s de No&#xEB;l d&#xE9;butent d&#xE8;s le mois de septembre et se poursuivent jusqu'en janvier dans certaines r&#xE9;gions. Entre traditions religieuses, parcs d'attractions et mus&#xE9;e consacr&#xE9; au…",
+      "lien": "https://www.franceinfo.fr/decouverte/noel/quatre-mois-c-est-trop-court-aux-philippines-le-noel-le-plus-long-du-monde-commence-en-septembre_8343410.html#xtor=RSS-3-%5Bmonde%5D",
+      "pubDate": "2026-12-24T20:40:19.000Z"
+    },
+    {
+      "id": "culture-r xe9 veillon de no xeb l xa0 po-2",
+      "topicKey": "culture",
+      "topicLabel": "Culture",
+      "source": "France Info Culture",
+      "perspective": "France / UE",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "R&#xE9;veillon de No&#xEB;l&#xA0;: pourquoi il est d&#xE9;conseill&#xE9; de faire go&#xFB;ter de l'alcool aux adolescents",
+      "resume": "&#xC0; l'occasion des f&#xEA;tes de fin d'ann&#xE9;e, certains parents autorisent leurs enfants &#xE0; tremper les l&#xE8;vres dans une coupe de champagne. Un geste en apparence anodin qui peut pourtant avoir des cons&#xE9;quences sur leur…",
+      "lien": "https://www.franceinfo.fr/decouverte/noel/reveillon-de-noel-pourquoi-il-est-deconseille-de-faire-gouter-de-l-alcool-aux-adolescents_8343431.html#xtor=RSS-3-%5Bculture%5D",
+      "pubDate": "2026-12-24T20:39:46.000Z"
+    },
+    {
+      "id": "declarations-iran won 039 t limit scope of it-2",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Iran won&#039;t limit scope of its response in case of new aggression — ambassador to Tunisia",
+      "resume": "Mir Massoud Hosseinian rejected US President Donald Trump’s statements about the alleged destruction of Iran’s military capabilities",
+      "lien": "https://tass.com/world/2240917",
+      "pubDate": "2026-12-24T20:37:29.000Z"
+    },
+    {
+      "id": "monde-jerusalem daily palestinians mar-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Jerusalem Daily: Palestinians mark a muted Christmas Eve",
+      "resume": "Palestinians mark a muted Christmas Eve under occupation.",
+      "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/24/jerusalem-daily-palestinians-mark-a-muted-christmas-eve?traffic_source=rss",
+      "pubDate": "2026-12-24T20:30:39.000Z"
+    },
+    {
+      "id": "declarations-us considers various options reg-3",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -18,7 +158,21 @@
       "pubDate": "2026-12-24T20:27:03.000Z"
     },
     {
-      "id": "declarations-no casualties in tula region sch-1",
+      "id": "monde-raging storm leaves more than 25-1",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Raging storm leaves more than 250,000 US homes powerless before Christmas",
+      "resume": "Massive cross-country winter storm has hammered US power grid, grounding flights and snarling holiday travel nationwide.",
+      "lien": "https://www.aljazeera.com/news/2026/12/24/raging-storm-leaves-more-than-250000-us-homes-powerless-before-christmas?traffic_source=rss",
+      "pubDate": "2026-12-24T20:24:59.000Z"
+    },
+    {
+      "id": "declarations-no casualties in tula region sch-4",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -32,7 +186,7 @@
       "pubDate": "2026-12-24T20:19:42.000Z"
     },
     {
-      "id": "monde-could temporary ceasefires lead -0",
+      "id": "monde-could temporary ceasefires lead -2",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -60,7 +214,7 @@
       "pubDate": "2026-12-24T20:13:15.000Z"
     },
     {
-      "id": "declarations-at least three people killed in -2",
+      "id": "declarations-at least three people killed in -5",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -86,34 +240,6 @@
       "resume": "Le grand magasin parisien, qui a connu de nombreux revers ces derniers mois, avait été placé en redressement judiciaire début novembre. Il s’apprête à être placé en liquidation judiciaire.",
       "lien": "https://www.lemonde.fr/economie/article/2026/12/24/le-bhv-marais-et-son-antenne-de-parly-2-vont-definitivement-fermer-leurs-portes-le-27-decembre-au-soir_6825127_3234.html",
       "pubDate": "2026-12-24T20:12:23.000Z"
-    },
-    {
-      "id": "declarations-in brief foreign ministry on ukr-3",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "IN BRIEF: Foreign Ministry on Ukrainian attacks, ‘painful boomerang,’ ‘military Schengen’",
-      "resume": "Russia \"seeks to use all available opportunities to create conditions conducive to finding a negotiated solution\" to the Ukrainian conflict, Spokeswoman Maria Zakharova said",
-      "lien": "https://tass.com/politics/2240907",
-      "pubDate": "2026-12-24T20:07:11.000Z"
-    },
-    {
-      "id": "monde-quatre mois c est trop court xa0-1",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "France Info Monde",
-      "perspective": "France / UE",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "\"Quatre mois, c'est trop court\"&#xA0;: aux Philippines, le No&#xEB;l le plus long du monde commence en septembre",
-      "resume": "Aux Philippines, les festivit&#xE9;s de No&#xEB;l d&#xE9;butent d&#xE8;s le mois de septembre et se poursuivent jusqu'en janvier dans certaines r&#xE9;gions. Entre traditions religieuses, parcs d'attractions et mus&#xE9;e consacr&#xE9; au…",
-      "lien": "https://www.franceinfo.fr/decouverte/noel/quatre-mois-c-est-trop-court-aux-philippines-le-noel-le-plus-long-du-monde-commence-en-septembre_8343410.html#xtor=RSS-3-%5Bmonde%5D",
-      "pubDate": "2026-12-24T20:06:11.000Z"
     },
     {
       "id": "monde-bethl xe9 em a donn xe9 le coup -3",
@@ -153,12 +279,12 @@
       "lang": "fr-FR",
       "isDeclaration": false,
       "titre": "Trump décidera dans les \"prochaines semaines\" d'une éventuelle intervention militaire contre Cuba",
-      "resume": "Donald Trump a affirmé jeudi qu'il déciderait \"au cours des prochaines semaines\" d'une éventuelle intervention militaire des États-Unis contre Cuba, au moment où Washington intensifie sa pression contre l'île communiste.",
+      "resume": "Donald Trump a affirmé jeudi qu'il déciderait \"au cours des prochaines semaines\" d'une éventuelle intervention militaire des États-Unis contre Cuba, au moment où Washington intensifie sa pression sur l'île communiste.",
       "lien": "https://www.france24.com/fr/am%C3%A9riques/20261224-trump-d%C3%A9cidera-dans-les-prochaines-semaines-d-une-%C3%A9ventuelle-intervention-militaire-contre-cuba",
       "pubDate": "2026-12-24T19:53:53.000Z"
     },
     {
-      "id": "monde-al jazeera reporter shares chris-1",
+      "id": "monde-al jazeera reporter shares chris-3",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -200,20 +326,6 @@
       "pubDate": "2026-12-24T19:50:30.000Z"
     },
     {
-      "id": "declarations-air attack kills and wounds peop-4",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Air attack kills and wounds people in Iraq — media",
-      "resume": "News portal Baghdad Today quoted sources as saying that it was most likely a targeted attack on the vehicles",
-      "lien": "https://tass.com/world/2240905",
-      "pubDate": "2026-12-24T19:41:23.000Z"
-    },
-    {
       "id": "sante-je n arrive pas xe0 r xe9 aliser-0",
       "topicKey": "sante",
       "topicLabel": "Santé",
@@ -242,7 +354,7 @@
       "pubDate": "2026-12-24T19:39:11.000Z"
     },
     {
-      "id": "monde-explosion hits vehicles in forme-2",
+      "id": "monde-explosion hits vehicles in forme-4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -298,21 +410,7 @@
       "pubDate": "2026-12-24T19:33:27.000Z"
     },
     {
-      "id": "declarations-khalifa haftar announces transfe-5",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Khalifa Haftar announces transfer of command over Libyan National Army to his son",
-      "resume": "Field Marshal Haftar also called on Libyans to unite and overcome their differences",
-      "lien": "https://tass.com/world/2240903",
-      "pubDate": "2026-12-24T19:28:46.000Z"
-    },
-    {
-      "id": "monde-three killed several injured in -3",
+      "id": "monde-three killed several injured in -5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -354,7 +452,7 @@
       "pubDate": "2026-12-24T19:23:56.000Z"
     },
     {
-      "id": "economie-le bhv embl xe9 matique grand ma-0",
+      "id": "economie-le bhv embl xe9 matique grand ma-1",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "France Info Éco",
@@ -366,20 +464,6 @@
       "resume": "Le BHV du centre commercial Parly 2, dans les Yvelines, est lui aussi concern&#xE9; par cette annonce.",
       "lien": "https://www.franceinfo.fr/economie/commerce/le-bhv-emblematique-grand-magasin-de-paris-fermera-definitivement-ses-portes-le-27-decembre-au-soir_8343392.html#xtor=RSS-3-%5Beconomie%5D",
       "pubDate": "2026-12-24T19:19:04.000Z"
-    },
-    {
-      "id": "monde-ufo transparency or political di-4",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "UFO transparency or political distraction? Critics doubt Trump’s disclosure",
-      "resume": "Critics say the Trump administration has dropped important standards on how to sift through reports of UFO sightings.",
-      "lien": "https://www.aljazeera.com/news/2026/12/24/ufo-transparency-or-political-distraction-critics-doubt-trumps-disclosure?traffic_source=rss",
-      "pubDate": "2026-12-24T19:17:56.000Z"
     },
     {
       "id": "economie-canadian banks seek to ease cash-3",
@@ -452,20 +536,6 @@
       "pubDate": "2026-12-24T18:56:40.000Z"
     },
     {
-      "id": "monde-astronauts spacewalk to fix inte-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Astronauts spacewalk to fix International Space Station cooling equipment",
-      "resume": "US, Canadian astronauts are on the first in series of spacewalks to replace a faulty pump on one of two cooling systems.",
-      "lien": "https://www.aljazeera.com/news/2026/12/24/astronauts-spacewalk-to-fix-international-space-station-cooling-equipment?traffic_source=rss",
-      "pubDate": "2026-12-24T18:51:14.000Z"
-    },
-    {
       "id": "tech-celebrate nature 039 s wild and -0",
       "topicKey": "tech",
       "topicLabel": "Tech & sciences",
@@ -520,6 +590,20 @@
       "resume": "Déclarations enflammées, billets érotiques et cœurs brisés… La chercheuse Eva Lia Wyss et son équipe ont récolté au fil des ans plus de 50 000 messages d’amants et d’amoureux. Leur travail met en lumière la complexité des relations…",
       "lien": "https://www.courrierinternational.com/long-format/reportage-l-incroyable-collection-de-lettres-d-amour-des-archives-de-coblence_245029_1",
       "pubDate": "2026-12-24T18:08:12.000Z"
+    },
+    {
+      "id": "declarations-president trump says he will sig-4",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "Google News · Dirigeants",
+      "perspective": "Interviews & propos",
+      "kind": "aggregator",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "President Trump Says He Will Sign AI Export Control Bills - The Information",
+      "resume": "President Trump Says He Will Sign AI Export Control Bills &nbsp;&nbsp; The Information",
+      "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMmVSSlljNGR3RjR1bmVOVFdyWDcyOVJrNUw2WW55M3R5UkZQN3M5RVJMMklLbExWZzIxckVRY24xdFh4ZUdaa3dOV24zSzNmdlZWaHRvOHlmMGZOa2NZTEpobVJtRHhqUC0yMHhlZERFM0dJMlNHblVfSFp5NlZUS05EUktSMHJWanlJVG5VeXp6cmZIbElhM1Jicw?oc=5",
+      "pubDate": "2026-12-24T18:07:00.000Z"
     },
     {
       "id": "economie-la difficulte de surveiller l ia-2",
@@ -578,7 +662,7 @@
       "pubDate": "2026-12-24T17:27:30.000Z"
     },
     {
-      "id": "economie-mon vol a xe9 t xe9 retard xe9 p-2",
+      "id": "economie-mon vol a xe9 t xe9 retard xe9 p-3",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "France Info Éco",
@@ -634,21 +718,7 @@
       "pubDate": "2026-12-24T17:14:35.000Z"
     },
     {
-      "id": "economie-avec no xeb l les casiers automa-5",
-      "topicKey": "economie",
-      "topicLabel": "Économie",
-      "source": "France Info Éco",
-      "perspective": "France / UE",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Avec No&#xEB;l, les casiers automatiques d&#xE9;bordent de colis",
-      "resume": "Alors qu'il ne reste que quelques heures pour r&#xE9;cup&#xE9;rer les cadeaux de No&#xEB;l, nombreux seront livr&#xE9;s dans des lockers, des casiers automatiques ouverts jour et nuit. Beaucoup arrivent &#xE0; saturation.",
-      "lien": "https://www.franceinfo.fr/economie/avec-noel-les-casiers-automatiques-debordent-de-colis_8342951.html#xtor=RSS-3-%5Beconomie%5D",
-      "pubDate": "2026-12-24T17:14:05.000Z"
-    },
-    {
-      "id": "culture-mort de clint eastwood xa0 le r -0",
+      "id": "culture-mort de clint eastwood xa0 le r -4",
       "topicKey": "culture",
       "topicLabel": "Culture",
       "source": "France Info Culture",
@@ -718,7 +788,7 @@
       "pubDate": "2026-12-24T16:58:08.000Z"
     },
     {
-      "id": "economie-r xe9 veillon de no xeb l les su-4",
+      "id": "economie-r xe9 veillon de no xeb l les su-5",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "France Info Éco",
@@ -788,7 +858,7 @@
       "pubDate": "2026-12-24T16:40:19.000Z"
     },
     {
-      "id": "culture-mort de clint eastwood xa0 les c-1",
+      "id": "culture-mort de clint eastwood xa0 les c-5",
       "topicKey": "culture",
       "topicLabel": "Culture",
       "source": "France Info Culture",
@@ -856,34 +926,6 @@
       "resume": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having…",
       "lien": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
       "pubDate": "2026-12-24T16:13:17.000Z"
-    },
-    {
-      "id": "culture-i play rocky comment sylvester s-2",
-      "topicKey": "culture",
-      "topicLabel": "Culture",
-      "source": "France Info Culture",
-      "perspective": "France / UE",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "\"I Play Rocky\" : comment Sylvester Stallone est devenu Rocky",
-      "resume": "Rocky Balboa est de retour sur le ring. \"I Play Rocky\", en salles depuis le 23 d&#xE9;cembre, est un biopic qui raconte les d&#xE9;buts difficiles de Sylvester Stallone, pr&#xEA;t &#xE0; tout pour imposer son sc&#xE9;nario et incarner…",
-      "lien": "https://www.franceinfo.fr/culture/cinema/sorties-de-films/i-play-rocky-comment-sylvester-stallone-est-devenu-rocky_8343152.html#xtor=RSS-3-%5Bculture%5D",
-      "pubDate": "2026-12-24T16:11:25.000Z"
-    },
-    {
-      "id": "culture-quand la st xe9 r xe9 o dopait l-3",
-      "topicKey": "culture",
-      "topicLabel": "Culture",
-      "source": "France Info Culture",
-      "perspective": "France / UE",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Quand la st&#xE9;r&#xE9;o dopait la pop",
-      "resume": "Pendant ces vacances, nous explorons les r&#xE9;volutions technologiques qui ont transform&#xE9; les musiques populaires. Aujourd'hui, la passion de certains artistes pour des effets sonores qui touchent un public de plus en plus…",
-      "lien": "https://www.franceinfo.fr/replay-radio/ces-chansons-qui-font-l-actu/quand-la-stereo-dopait-la-pop_8314716.html#xtor=RSS-3-%5Bculture%5D",
-      "pubDate": "2026-12-24T16:10:56.000Z"
     },
     {
       "id": "sante-emmanuel macron annonce que le r-1",
@@ -1068,21 +1110,7 @@
       "pubDate": "2026-12-24T15:23:55.000Z"
     },
     {
-      "id": "culture-je suis tr xe8 s inquiet xa0 xe0-4",
-      "topicKey": "culture",
-      "topicLabel": "Culture",
-      "source": "France Info Culture",
-      "perspective": "France / UE",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "\"Je suis tr&#xE8;s inquiet\"&#xA0;: &#xE0; Nice, le pr&#xE9;sident du mus&#xE9;e national du sport Vincent Duluc ne cache pas son anxi&#xE9;t&#xE9; concernant l'avenir de l'&#xE9;tablissement",
-      "resume": "La ministre des Sports, Marina Ferrari, assure chercher \"en interne\" les cr&#xE9;dits n&#xE9;cessaires pour assurer le fonctionnement du mus&#xE9;e. Pour Vincent Duluc, on se rapproche d'une impasse.",
-      "lien": "https://www.franceinfo.fr/culture/arts-expos/je-suis-tres-inquiet-a-nice-le-president-du-musee-national-du-sport-vincent-duluc-ne-cache-pas-son-anxiete-concernant-l-avenir-de-l-etablissement_8342948.html#xtor=RSS-3-%5Bculture%5D",
-      "pubDate": "2026-12-24T15:17:29.000Z"
-    },
-    {
-      "id": "economie-l espoir c est que ces vitroplan-1",
+      "id": "economie-l espoir c est que ces vitroplan-2",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "France Info Éco",
@@ -1180,7 +1208,7 @@
       "pubDate": "2026-12-24T15:00:23.000Z"
     },
     {
-      "id": "economie-indre et loire xe0 esvres sur in-3",
+      "id": "economie-indre et loire xe0 esvres sur in-4",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "France Info Éco",
@@ -1292,7 +1320,7 @@
       "pubDate": "2026-12-24T14:00:06.000Z"
     },
     {
-      "id": "chine_asie-very difficult miami talks and t-0",
+      "id": "chine_asie-very difficult miami talks and t-1",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP China",
@@ -1390,7 +1418,7 @@
       "pubDate": "2026-12-24T13:22:27.000Z"
     },
     {
-      "id": "chine_asie-china unveils plans for key moon-1",
+      "id": "chine_asie-china unveils plans for key moon-2",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP China",
@@ -1500,20 +1528,6 @@
       "resume": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
       "lien": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
       "pubDate": "2026-12-24T12:52:12.000Z"
-    },
-    {
-      "id": "declarations-exclusive china weighs broader r-4",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "Google News · Dirigeants",
-      "perspective": "Interviews & propos",
-      "kind": "aggregator",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "EXCLUSIVE: China weighs broader rare earth export curbs in showdown over US chip bill, sources say - Reuters",
-      "resume": "EXCLUSIVE: China weighs broader rare earth export curbs in showdown over US chip bill, sources say &nbsp;&nbsp; Reuters",
-      "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOQ3BseWtsOFN5NzhOcW1UMzVnMXE4RmlUWHluSlhweWtDMGNpOUQxaGRnYkJNUHpid2JmSldSeUV1SDBkWFVDZ1JfNnBWOGFCMzJwS1k4UHJjY2YwR3BaN3EweU9FbnVhSXl5SW9YMGNoamdhV3BvNE9JWjF0WVdXaDhLR1cwbEJrcjNEVVFZWDFIeGMzYlFJTDhEUzhwak9odEtBYno4akY0TGtmQTA1NWZRUl9MUWlCbjZCalFraTJGd19hMnc?oc=5",
-      "pubDate": "2026-12-24T12:51:53.000Z"
     },
     {
       "id": "monde-dutch court orders meta to halt -2",
@@ -1628,7 +1642,7 @@
       "pubDate": "2026-12-24T12:00:10.000Z"
     },
     {
-      "id": "chine_asie-forget christmas eve chinese sta-2",
+      "id": "chine_asie-forget christmas eve chinese sta-3",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP China",
@@ -1668,20 +1682,6 @@
       "resume": "Zoe Sugg suddenly stopped posting in 2025 and acknowledged her millions of fans will \"have questions\".",
       "lien": "https://www.bbc.co.uk/news/articles/cmvgg59z9x9wo?at_medium=RSS&at_campaign=rss",
       "pubDate": "2026-12-24T11:35:53.000Z"
-    },
-    {
-      "id": "tech-en coree du sud bientot des droi-4",
-      "topicKey": "tech",
-      "topicLabel": "Tech & sciences",
-      "source": "Le Monde Pixels",
-      "perspective": "France / UE",
-      "kind": "independent",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "En Corée du Sud, bientôt des droits d’auteur pour des chansons créées avec l’IA",
-      "resume": "Après plusieurs mois de débats, et le succès d’un titre chanté par un personnage créé par l’IA, la Corée du Sud va passer le cap à partir du 4 janvier.",
-      "lien": "https://www.lemonde.fr/international/article/2026/12/24/en-coree-du-sud-bientot-des-droits-d-auteur-pour-des-chansons-creees-avec-l-ia_6825077_3210.html",
-      "pubDate": "2026-12-24T11:26:45.000Z"
     }
   ]
 }
