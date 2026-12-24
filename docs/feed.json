@@ -1,8 +1,106 @@
 {
-  "generatedAt": "2026-12-24T22:31:23.345Z",
+  "generatedAt": "2026-12-24T23:32:08.019Z",
   "count": 120,
-  "sourcesCount": 34,
+  "sourcesCount": 35,
   "items": [
+    {
+      "id": "monde-christmas eve storm bring flight-2",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "BBC World",
+      "perspective": "UK / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Christmas Eve storm bring flight chaos and flood warnings to US",
+      "resume": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
+      "lien": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
+      "pubDate": "2026-12-24T23:14:29.000Z"
+    },
+    {
+      "id": "declarations-trump expresses hope ceasefire b-0",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Trump expresses hope ceasefire between Russia, Ukraine to be observed",
+      "resume": "The US will \"see what happens,\" the president said",
+      "lien": "https://tass.com/world/2240935",
+      "pubDate": "2026-12-24T23:05:24.000Z"
+    },
+    {
+      "id": "monde-pope leo on christmas eve appeal-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "SCMP World",
+      "perspective": "Asie / International",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Pope Leo, on Christmas Eve, appeals for unity in ‘complicated’ world",
+      "resume": "Pope Leo on Thursday lamented the “tangled ⁠threads” of world ⁠affairs as he compared current geopolitical ⁠tensions to those at the height of the Cold War in the 1960s, and urged people in a Christmas Eve sermon to serve God by helping…",
+      "lien": "https://www.scmp.com/news/world/europe/article/3379296/pope-leo-christmas-eve-appeals-unity-complicated-world",
+      "pubDate": "2026-12-24T23:02:08.000Z"
+    },
+    {
+      "id": "economie-evergrande s downfall to hsbc ex-0",
+      "topicKey": "economie",
+      "topicLabel": "Économie",
+      "source": "SCMP Business",
+      "perspective": "Asie / Économie",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Evergrande’s downfall to HSBC expansion: our most read business stories in 2026",
+      "resume": "While Hong Kong is celebrating another fruitful year of initial public offerings, the mainland Chinese economy faces questions about its property market struggles and consumption appetite. Below are some of the most read business stories…",
+      "lien": "https://www.scmp.com/business/banking-finance/article/3379257/evergrandes-downfall-hsbc-expansion-our-most-read-business-stories-2026",
+      "pubDate": "2026-12-24T23:00:10.000Z"
+    },
+    {
+      "id": "monde-france un systeme de messagerie -2",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "RFI",
+      "perspective": "Francophonie / Monde",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "France: un système de messagerie du ministère de l'Intérieur visé par une cyberattaque",
+      "resume": "Les autorités ont annoncé ce jeudi 24 décembre 2026 l'ouverture d'une enquête suite à une cyberattaque visant la messagerie des agents administratifs du ministère français de l'Intérieur, avec au moins une vingtaine de comptes touchés sur…",
+      "lien": "https://www.rfi.fr/fr/france/20261224-france-un-syst%C3%A8me-de-messagerie-du-minist%C3%A8re-de-l-int%C3%A9rieur-vis%C3%A9-par-une-cyberattaque",
+      "pubDate": "2026-12-24T22:37:18.000Z"
+    },
+    {
+      "id": "declarations-china launches three yaogan 51 r-1",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "China launches three Yaogan-51 remote sensing satellites",
+      "resume": "The satellites are primarily intended for conducting scientific experiments and studying the electromagnetic environment",
+      "lien": "https://tass.com/science/2240931",
+      "pubDate": "2026-12-24T22:33:31.000Z"
+    },
+    {
+      "id": "monde-us military to support deportati-1",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "SCMP World",
+      "perspective": "Asie / International",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "US military to support deportation efforts with planes and National Guard, memos say",
+      "resume": "The US military agreed this week to provide planes for hundreds of hours to support the Trump administration’s deportation efforts, with the Defence Department authorising nine flights a week to transport immigrants in the country…",
+      "lien": "https://www.scmp.com/news/world/united-states-canada/article/3379295/us-military-support-deportation-efforts-planes-and-national-guard-memos-say",
+      "pubDate": "2026-12-24T22:33:11.000Z"
+    },
     {
       "id": "sante-stepson visits sir ranulph fienn-0",
       "topicKey": "sante",
@@ -18,7 +116,7 @@
       "pubDate": "2026-12-24T22:28:24.000Z"
     },
     {
-      "id": "monde-what s behind the record 1 trill-0",
+      "id": "monde-what s behind the 1 trillion us -0",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -26,7 +124,7 @@
       "kind": "public",
       "lang": "en-US",
       "isDeclaration": false,
-      "titre": "What’s behind the record $1 trillion US holiday shopping spree?",
+      "titre": "What’s behind the $1 trillion US holiday shopping spree?",
       "resume": "US spending surges 5 percent this holiday season despite persistent concerns about affordability and inflation.",
       "lien": "https://www.aljazeera.com/economy/2026/12/24/whats-behind-the-record-1-trillion-us-holiday-shopping-spree?traffic_source=rss",
       "pubDate": "2026-12-24T22:08:21.000Z"
@@ -60,7 +158,7 @@
       "pubDate": "2026-12-24T22:00:11.000Z"
     },
     {
-      "id": "declarations-s 400 components ready for being-0",
+      "id": "declarations-s 400 components ready for being-2",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -74,7 +172,7 @@
       "pubDate": "2026-12-24T21:59:23.000Z"
     },
     {
-      "id": "monde-ukraine and russia trade blame o-0",
+      "id": "monde-ukraine and russia trade blame o-2",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "SCMP World",
@@ -102,7 +200,7 @@
       "pubDate": "2026-12-24T21:40:24.000Z"
     },
     {
-      "id": "monde-syrie l explosion d une voiture -1",
+      "id": "monde-syrie l explosion d une voiture -0",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "RFI",
@@ -116,7 +214,7 @@
       "pubDate": "2026-12-24T21:33:31.000Z"
     },
     {
-      "id": "declarations-two attacks by ukrainian army re-1",
+      "id": "declarations-two attacks by ukrainian army re-3",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -172,7 +270,7 @@
       "pubDate": "2026-12-24T21:29:16.000Z"
     },
     {
-      "id": "declarations-factbox how catholics celebrate -2",
+      "id": "declarations-factbox how catholics celebrate -4",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -198,20 +296,6 @@
       "resume": "Au Sénégal, les déclarations d'Ousmane Sonko sont dans le viseur de l'Office nationale de lutte contre la corruption. Ce mardi lors d'une conférence de presse, le Président de l'Assemblée nationale a révélé avoir subi une tentative de…",
       "lien": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261224-s%C3%A9n%C3%A9gal-l-ofnac-ouvre-une-enqu%C3%AAte-anti-corruption-apr%C3%A8s-des-propos-d-ousmane-sonko",
       "pubDate": "2026-12-24T21:25:59.000Z"
-    },
-    {
-      "id": "monde-christmas eve storms bring fligh-2",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "BBC World",
-      "perspective": "UK / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Christmas Eve storms bring flight chaos and flood warnings to US",
-      "resume": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
-      "lien": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
-      "pubDate": "2026-12-24T21:22:33.000Z"
     },
     {
       "id": "culture-comment le peintre maurice utril-0",
@@ -242,7 +326,7 @@
       "pubDate": "2026-12-24T21:07:24.000Z"
     },
     {
-      "id": "declarations-vatican s special envoy to ukrai-3",
+      "id": "declarations-vatican s special envoy to ukrai-5",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -268,20 +352,6 @@
       "resume": "Comment Sylvester Stallone est devenu \"Rocky\" ? Vous vous posez la question ? Le film \"I play Rocky\", est sorti mercredi 23 d&#xE9;cembre dans les salles et raconte comment l'acteur a tordu la main &#xE0; Hollywood pour imposer et incarner…",
       "lien": "https://www.franceinfo.fr/culture/cinema/i-play-rocky-comment-sylvester-stallone-est-devenu-le-mythique-boxeur_8342945.html#xtor=RSS-3-%5Bculture%5D",
       "pubDate": "2026-12-24T21:00:02.000Z"
-    },
-    {
-      "id": "declarations-if territorial issues in ukraine-4",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "If territorial issues in Ukraine are to be resolved, referendum needed — Putin",
-      "resume": "The Russian president added that for the referendum to be a full-fledged one, the Constitutional Court of Ukraine needs to take part in it",
-      "lien": "https://tass.com/politics/2240919",
-      "pubDate": "2026-12-24T20:56:26.000Z"
     },
     {
       "id": "monde-we re on constant combat alert u-1",
@@ -338,20 +408,6 @@
       "resume": "&#xC0; l'occasion des f&#xEA;tes de fin d'ann&#xE9;e, certains parents autorisent leurs enfants &#xE0; tremper les l&#xE8;vres dans une coupe de champagne. Un geste en apparence anodin qui peut pourtant avoir des cons&#xE9;quences sur leur…",
       "lien": "https://www.franceinfo.fr/decouverte/noel/reveillon-de-noel-pourquoi-il-est-deconseille-de-faire-gouter-de-l-alcool-aux-adolescents_8343431.html#xtor=RSS-3-%5Bculture%5D",
       "pubDate": "2026-12-24T20:39:46.000Z"
-    },
-    {
-      "id": "declarations-iran won 039 t limit scope of it-5",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Iran won&#039;t limit scope of its response in case of new aggression — ambassador to Tunisia",
-      "resume": "Mir Massoud Hosseinian rejected US President Donald Trump’s statements about the alleged destruction of Iran’s military capabilities",
-      "lien": "https://tass.com/world/2240917",
-      "pubDate": "2026-12-24T20:37:29.000Z"
     },
     {
       "id": "monde-jerusalem daily palestinians mar-2",
@@ -494,7 +550,7 @@
       "pubDate": "2026-12-24T19:41:16.000Z"
     },
     {
-      "id": "monde-seismes au venezuela une etude e-3",
+      "id": "monde-seismes au venezuela une etude e-4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "RFI",
@@ -536,7 +592,7 @@
       "pubDate": "2026-12-24T19:34:27.000Z"
     },
     {
-      "id": "monde-wretched weather in us prompts h-1",
+      "id": "monde-wretched weather in us prompts h-3",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "SCMP World",
@@ -634,7 +690,7 @@
       "pubDate": "2026-12-24T18:58:46.000Z"
     },
     {
-      "id": "monde-emmanuel macron demande au presi-2",
+      "id": "monde-emmanuel macron demande au presi-3",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "RFI",
@@ -688,6 +744,20 @@
       "resume": "Déclarations enflammées, billets érotiques et cœurs brisés… La chercheuse Eva Lia Wyss et son équipe ont récolté au fil des ans plus de 50 000 messages d’amants et d’amoureux. Leur travail met en lumière la complexité des relations…",
       "lien": "https://www.courrierinternational.com/long-format/reportage-l-incroyable-collection-de-lettres-d-amour-des-archives-de-coblence_245029_1",
       "pubDate": "2026-12-24T18:08:12.000Z"
+    },
+    {
+      "id": "declarations-president trump says he will sig-5",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "Google News · Dirigeants",
+      "perspective": "Interviews & propos",
+      "kind": "aggregator",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "President Trump Says He Will Sign AI Export Control Bills - The Information",
+      "resume": "President Trump Says He Will Sign AI Export Control Bills &nbsp;&nbsp; The Information",
+      "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMmVSSlljNGR3RjR1bmVOVFdyWDcyOVJrNUw2WW55M3R5UkZQN3M5RVJMMklLbExWZzIxckVRY24xdFh4ZUdaa3dOV24zSzNmdlZWaHRvOHlmMGZOa2NZTEpobVJtRHhqUC0yMHhlZERFM0dJMlNHblVfSFp5NlZUS05EUktSMHJWanlJVG5VeXp6cmZIbElhM1Jicw?oc=5",
+      "pubDate": "2026-12-24T18:07:00.000Z"
     },
     {
       "id": "economie-la difficulte de surveiller l ia-2",
@@ -760,7 +830,7 @@
       "pubDate": "2026-12-24T17:22:24.000Z"
     },
     {
-      "id": "monde-surveillance aerienne autorisati-4",
+      "id": "monde-surveillance aerienne autorisati-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "RFI",
@@ -886,7 +956,7 @@
       "pubDate": "2026-12-24T16:40:54.000Z"
     },
     {
-      "id": "monde-astronauts make christmas eve sp-2",
+      "id": "monde-astronauts make christmas eve sp-4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "SCMP World",
@@ -912,20 +982,6 @@
       "resume": "Le traitement à base de daraxonrasib était autorisé depuis la mi-novembre dans l’Union européenne, mais pas encore en France. Le 22 décembre, une patiente française a saisi la Cour de justice de la République à ce sujet, pour…",
       "lien": "https://www.lemonde.fr/sante/article/2026/12/24/cancer-du-pancreas-emmanuel-macron-annonce-un-accord-pour-un-acces-accelere-au-medicament-rasonque-en-france_6825113_1651302.html",
       "pubDate": "2026-12-24T16:40:19.000Z"
-    },
-    {
-      "id": "declarations-watch cnbc s full interview with-5",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "Google News · Dirigeants",
-      "perspective": "Interviews & propos",
-      "kind": "aggregator",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Watch CNBC's full interview with Pelgo CEO Chieh Huang - CNBC",
-      "resume": "Watch CNBC's full interview with Pelgo CEO Chieh Huang &nbsp;&nbsp; CNBC",
-      "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTDJfMnJndHFTUGV0cWRVeGVFbXprR3gzSWF3a3ZIMmFKTjMwYUl3SF8tUDFhRXRxMjdLVDUwMUl2WnZVaVZ4RThhWV80QnFEUHdiV25ySi02TlExQmxrREhaTjM0cFBJcWtLNTJ0QmxQU3J2SExzaTdnVmVsaXZCU2Q5WDZKVTR6NWU1NEdOTk95Q2o5Y1d2RVhITzU?oc=5",
-      "pubDate": "2026-12-24T16:37:28.000Z"
     },
     {
       "id": "culture-mort de clint eastwood xa0 les c-5",
@@ -1108,20 +1164,6 @@
       "resume": "Lloyd Bass from Ashford says: \"I probably have the best job in the world.\"",
       "lien": "https://www.bbc.co.uk/news/articles/ck5yyx31z25do?at_medium=RSS&at_campaign=rss",
       "pubDate": "2026-12-24T15:42:59.000Z"
-    },
-    {
-      "id": "monde-onu ce que dit la crise de succe-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "RFI",
-      "perspective": "Francophonie / Monde",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "ONU: ce que dit la crise de succession d'Antonio Guterres sur l'état des Nations unies",
-      "resume": "La crise de succession continue aux Nations unies, faute d'avoir pu désigner un nouveau secrétaire général avant le départ d'Antonio Guterres, dont le mandat s'achève le 31 décembre. Fait plutôt rare, la secrétaire générale adjointe,…",
-      "lien": "https://www.rfi.fr/fr/monde/20261224-onu-ce-que-dit-la-crise-de-succession-d-antonio-guterres-sur-l-%C3%A9tat-des-nations-unies",
-      "pubDate": "2026-12-24T15:41:24.000Z"
     },
     {
       "id": "monde-at least 19 people killed in sui-3",
@@ -1320,7 +1362,7 @@
       "pubDate": "2026-12-24T14:25:11.000Z"
     },
     {
-      "id": "monde-en direct ukraine la treve de no-0",
+      "id": "monde-guerre en ukraine une premiere j-1",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "RFI",
@@ -1328,7 +1370,7 @@
       "kind": "public",
       "lang": "fr-FR",
       "isDeclaration": false,
-      "titre": "EN DIRECT - Ukraine: la trêve de Noël «respectée par les deux parties» selon Poutine, Zelensky dénonce des «violations»",
+      "titre": "Guerre en Ukraine: une première journée de trêve globalement respectée malgré des «violations»",
       "resume": "Le président ukrainien a fait état jeudi 24 décembre d'une situation « calme » dans l'ensemble en Ukraine à l'occasion du cessez-le-feu de Noël entre Moscou et Kiev, entrée en vigueur mercredi soir. Mais Volodymyr Zelensky évoque certaines…",
       "lien": "https://www.rfi.fr/fr/europe/20261224-en-direct-ukraine-kiev-et-moscou-s-accusent-mutuellement-de-violer-la-tr%C3%AAve-de-no%C3%ABl-malgr%C3%A9-une-situation-calme",
       "pubDate": "2026-12-24T14:04:58.000Z"
@@ -1572,7 +1614,7 @@
       "pubDate": "2026-12-24T12:52:12.000Z"
     },
     {
-      "id": "monde-dutch court orders meta to halt -3",
+      "id": "monde-dutch court orders meta to halt -5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "SCMP World",
@@ -1640,48 +1682,6 @@
       "resume": "Just over 5,300 people were in hospital with flu last week and another 2,000 admitted with Covid in England.",
       "lien": "https://www.bbc.co.uk/news/articles/c6lyy0lzdee0o?at_medium=RSS&at_campaign=rss",
       "pubDate": "2026-12-24T12:08:05.000Z"
-    },
-    {
-      "id": "sante-we had to put three babies in on-3",
-      "topicKey": "sante",
-      "topicLabel": "Santé",
-      "source": "The Guardian Health",
-      "perspective": "UK / Santé",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "‘We had to put three babies in one incubator’: life, death and hope on a Gaza neonatal ward",
-      "resume": "Al-Sahaba is one of few operational neonatal intensive care units in Gaza, and doctors face impossible decisions to help babies survive In the white-panelled room lie seven small arcs, beeping. Each one holds a newborn, some of them tiny…",
-      "lien": "https://www.theguardian.com/global-development/2026/dec/24/life-death-hope-on-gaza-neonatal-ward",
-      "pubDate": "2026-12-24T12:00:24.000Z"
-    },
-    {
-      "id": "environnement-could placing datacenters at sea-2",
-      "topicKey": "environnement",
-      "topicLabel": "Environnement",
-      "source": "The Guardian Env.",
-      "perspective": "UK / Monde",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Could placing datacenters at sea avoid the environmental harms they pose on land?",
-      "resume": "Ocean-powered AI datacenters may threaten whales and birds, and regulations are unclear. Some experts say it is worth the costs Sending datacenters out to sea could be the solution to environmental harms they pose on land, according to the…",
-      "lien": "https://www.theguardian.com/us-news/2026/dec/24/ocean-powered-ai-datacenters-land-harms",
-      "pubDate": "2026-12-24T12:00:22.000Z"
-    },
-    {
-      "id": "tech-we made some big predictions for-3",
-      "topicKey": "tech",
-      "topicLabel": "Tech & sciences",
-      "source": "Ars Technica",
-      "perspective": "US / Tech",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "We made some big predictions for 2026 in spaceflight. How did we do?",
-      "resume": "We're still waiting on 14 of the 20 things we thought might happen in 2026.",
-      "lien": "https://arstechnica.com/space/2026/12/we-made-some-big-predictions-for-2026-in-spaceflight-how-did-we-do/",
-      "pubDate": "2026-12-24T12:00:10.000Z"
     }
   ]
 }
