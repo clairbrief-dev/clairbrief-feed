@@ -1,10 +1,52 @@
 {
-  "generatedAt": "2026-12-24T08:54:24.101Z",
+  "generatedAt": "2026-12-24T09:45:06.053Z",
   "count": 120,
-  "sourcesCount": 34,
+  "sourcesCount": 33,
   "items": [
     {
-      "id": "declarations-russia ukraine to hold exchange -0",
+      "id": "environnement-en polynesie la depression zita -0",
+      "topicKey": "environnement",
+      "topicLabel": "Environnement",
+      "source": "Le Monde Planète",
+      "perspective": "France / UE",
+      "kind": "independent",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "En Polynésie, la dépression Zita attendue pour jeudi soir, les restrictions maritimes prolongées",
+      "resume": "Des vents allant jusqu’à 150 km/h sont attendus sur certains atolls, le pic de cette dépression tropicale étant prévu pour jeudi soir en Polynésie (vendredi en journée, heure de Paris).",
+      "lien": "https://www.lemonde.fr/planete/article/2026/12/24/en-polynesie-la-depression-zita-attendue-pour-jeudi-soir-les-restrictions-maritimes-prolongees_6825062_3244.html",
+      "pubDate": "2026-12-24T09:36:34.000Z"
+    },
+    {
+      "id": "monde-voldymyr zelensky propose de pro-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "France Info Monde",
+      "perspective": "France / UE",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Voldymyr Zelensky propose de prolonger la tr&#xEA;ve de No&#xEB;l en Ukraine, \"occasion unique\" pour une paix plus durable, juge l'UE",
+      "resume": "De son c&#xF4;t&#xE9;, la Russie a accus&#xE9; l'Ukraine d'avoir viol&#xE9; la tr&#xEA;ve, rapportant des centaines d'attaques de drones et d'artillerie.",
+      "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/voldymyr-zelensky-propose-de-prolonger-la-treve-de-noel-en-ukraine-occasion-unique-pour-une-paix-plus-durable-juge-l-ue_8342582.html#xtor=RSS-3-%5Bmonde%5D",
+      "pubDate": "2026-12-24T09:36:18.000Z"
+    },
+    {
+      "id": "monde-les autorit xe9 s russes rappell-2",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "France Info Monde",
+      "perspective": "France / UE",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Les autorit&#xE9;s russes rappellent leur \"confiance\" dans le respect de la tr&#xEA;ve avec l'Ukraine, qui a commenc&#xE9; cette nuit",
+      "resume": "Apr&#xE8;s des frappes intenses la nuit pr&#xE9;c&#xE9;dente, le cessez-le-feu a &#xE9;t&#xE9; respect&#xE9; dans la nuit de mercredi &#xE0; jeudi. Mais les Russes profitent de cette accalmie pour rappeler leur hostilit&#xE9; au…",
+      "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/les-autorites-russes-rappellent-leur-confiance-dans-le-respect-de-la-treve-avec-l-ukraine-qui-a-commence-cette-nuit_8342543.html#xtor=RSS-3-%5Bmonde%5D",
+      "pubDate": "2026-12-24T09:30:45.000Z"
+    },
+    {
+      "id": "declarations-russian azerbaijani presidents d-0",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -12,13 +54,83 @@
       "kind": "state",
       "lang": "en-US",
       "isDeclaration": true,
-      "titre": "Russia, Ukraine to hold exchange of fallen servicemen’s bodies in Gomel Region on Dec. 24",
-      "resume": "The previous exchange of the bodies of fallen fighters took place between Russia and Ukraine on November 26",
-      "lien": "https://tass.com/world/2240411",
-      "pubDate": "2026-12-24T08:48:25.000Z"
+      "titre": "Russian, Azerbaijani presidents discuss bilateral ties, regional issues by phone",
+      "resume": "Vladimir Putin extended his birthday greetings and best wishes to Ilham Aliyev, who thanked him for the congratulations",
+      "lien": "https://tass.com/world/2240445",
+      "pubDate": "2026-12-24T09:30:05.000Z"
     },
     {
-      "id": "declarations-china urges kiev to understand p-1",
+      "id": "chine_asie-suspected ai hack hits singapore-0",
+      "topicKey": "chine_asie",
+      "topicLabel": "Chine & Asie",
+      "source": "SCMP Asia",
+      "perspective": "Asie-Pacifique",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Suspected AI hack hits Singapore health group, 1.1m residents’ data exposed",
+      "resume": "Singapore public healthcare group NHG Health ⁠was the ⁠target of a suspected ⁠cyberattack perpetrated using AI tools, and could potentially have leaked the personal data of more than 1 million residents, it said in a joint press release…",
+      "lien": "https://www.scmp.com/news/asia/southeast-asia/article/3379266/suspected-ai-hack-hits-singapore-health-group-11m-residents-data-exposed",
+      "pubDate": "2026-12-24T09:29:08.000Z"
+    },
+    {
+      "id": "economie-farage says tax authorities are -4",
+      "topicKey": "economie",
+      "topicLabel": "Économie",
+      "source": "The Guardian Business",
+      "perspective": "UK / Monde",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Farage says tax authorities are ‘all over’ him, prompting fresh speculation about HMRC investigation",
+      "resume": "Exclusive: Reform UK leader claims on US podcast that he has been subject to previously unknown inquiries from tax officials Nigel Farage has complained that tax authorities are “all over” him in comments to a US podcast that have renewed…",
+      "lien": "https://www.theguardian.com/politics/2026/dec/23/nigel-farage-tax-authorities-hmrc-investigation-speculation",
+      "pubDate": "2026-12-24T09:26:38.000Z"
+    },
+    {
+      "id": "monde-en images mexique etats unis tur-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "France 24",
+      "perspective": "France / Int.",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "En images : Mexique, États-Unis, Turquie... la Super Lune observée dans le monde",
+      "resume": "Le phénomène de Super Lune a été observé dans la nuit de mercredi à jeudi. L'astre a atteint son rapprochement maximal avec la Terre, ce qui n'était pas arrivé depuis 2018. Il est apparu plus grand et plus brillant.",
+      "lien": "https://www.france24.com/fr/sciences/20261224-en-images-mexique-%C3%A9tats-unis-turquie-ph%C3%A9nom%C3%A8ne-super-lune-observ%C3%A9e-monde",
+      "pubDate": "2026-12-24T09:25:55.000Z"
+    },
+    {
+      "id": "economie-santa rally drives london stock -0",
+      "topicKey": "economie",
+      "topicLabel": "Économie",
+      "source": "The Guardian Business",
+      "perspective": "UK / Monde",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Santa rally drives London stock market towards record high; Imperial Brands ‘minded to recommend’ £30bn takeover offer – business live",
+      "resume": "Rolling coverage of the latest economic and financial news US and China agree to extend trade truce for another six months A Santa rally is underway across other European markets – those which are open, anyway. In Paris, the CAC 40 index…",
+      "lien": "https://www.theguardian.com/business/live/2026/dec/24/santa-rally-stock-markets-us-china-trade-truce-imperial-brands-takeover-latest-news-updates",
+      "pubDate": "2026-12-24T09:25:05.000Z"
+    },
+    {
+      "id": "monde-2027 l avancee du scrutin pour e-1",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "France 24",
+      "perspective": "France / Int.",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "2027: l'avancée du scrutin pour éviter le 1er mai indigne LFI",
+      "resume": "Le scrutin est avancé : l'élection présidentielle 2027 aura finalement lieu les 11 et 25 avril prochains, une semaine avant les dates initialement prévues, a annoncé mercredi l'Elysée. Un changement qui permet d'éviter un second tour au…",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261224-2027-l-avanc%C3%A9e-du-scrutin-pour-%C3%A9viter-le-1er-mai-indigne-lfi",
+      "pubDate": "2026-12-24T09:24:58.000Z"
+    },
+    {
+      "id": "declarations-israel pledges to step up gaza p-1",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -26,13 +138,13 @@
       "kind": "state",
       "lang": "en-US",
       "isDeclaration": true,
-      "titre": "China urges Kiev to understand President Xi Jinping&#039;s principles on Ukraine settlement",
-      "resume": "China&#039;s position on the Ukraine crisis remains \"consistent and clear,\" Foreign Ministry Spokesman Guo Jiakun said",
-      "lien": "https://tass.com/world/2240409",
-      "pubDate": "2026-12-24T08:47:56.000Z"
+      "titre": "Israel pledges to step up Gaza peace plan implementation in coming days — media",
+      "resume": "The agreements were reached during recent talks between Israeli Prime Minister Gadi Eisenkot and US President Donald Trump",
+      "lien": "https://tass.com/world/2240437",
+      "pubDate": "2026-12-24T09:23:53.000Z"
     },
     {
-      "id": "declarations-russian envoy highlights progres-2",
+      "id": "declarations-houthis claim attack on gas plan-2",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -40,13 +152,293 @@
       "kind": "state",
       "lang": "en-US",
       "isDeclaration": true,
-      "titre": "Russian envoy highlights progress toward peace in Ukraine",
-      "resume": "\"Peacemaking efforts of President Trump and his team continue as the Christmas ceasefire begins and work on peace and postwar security architecture advances,\" Kirill Dmitriev stated",
-      "lien": "https://tass.com/politics/2240403",
-      "pubDate": "2026-12-24T08:47:29.000Z"
+      "titre": "Houthis claim attack on gas plant in Saudi Arabia",
+      "resume": "According to Houthi military spokesman Yahya Saree, the strike caused major fire at the plant",
+      "lien": "https://tass.com/world/2240441",
+      "pubDate": "2026-12-24T09:21:38.000Z"
     },
     {
-      "id": "culture-menace terroriste cyberattaque l-0",
+      "id": "monde-trump mene des exercices militai-2",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "France 24",
+      "perspective": "France / Int.",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Trump mène des exercices militaires près de Cuba sur fond de tensions accrues",
+      "resume": "Anne Corpet analyse la situation.",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261224-trump-m%C3%A8ne-des-exercices-militaires-pr%C3%A8s-de-cuba-sur-fond-de-tensions-accrues",
+      "pubDate": "2026-12-24T09:21:32.000Z"
+    },
+    {
+      "id": "monde-pour echapper a l apocalypse les-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Courrier Int.",
+      "perspective": "Presse internationale",
+      "kind": "independent",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Pour échapper à l’apocalypse, les ultrariches ont un plan : un ranch en Argentine",
+      "resume": "Un groupe de riches entrepreneurs de la tech a transformé un ranch perdu dans l’extrême Ouest argentin en refuge postapocalyptique. Le plus loin possible des puissances nucléaires, il devrait, à terme, devenir autosuffisant, et même créer…",
+      "lien": "https://www.courrierinternational.com/long-format/reportage-pour-echapper-a-l-apocalypse-les-ultrariches-ont-un-plan-un-ranch-en-argentine_265490_2",
+      "pubDate": "2026-12-24T09:21:19.000Z"
+    },
+    {
+      "id": "chine_asie-china patrols near sabina shoal -0",
+      "topicKey": "chine_asie",
+      "topicLabel": "Chine & Asie",
+      "source": "SCMP China",
+      "perspective": "Chine / Hong Kong",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "China patrols near Sabina Shoal in push for routine presence in contested waters",
+      "resume": "The Chinese coastguard has highlighted its “regular” patrols near a strategic and contested South China Sea shoal, part of Beijing’s efforts to project a routine presence in the area. On its social media account on Wednesday, the China…",
+      "lien": "https://www.scmp.com/news/china/diplomacy/article/3379263/china-patrols-near-sabina-shoal-push-routine-presence-contested-waters",
+      "pubDate": "2026-12-24T09:18:46.000Z"
+    },
+    {
+      "id": "economie-repas de no xeb l xa0 une b xfb -0",
+      "topicKey": "economie",
+      "topicLabel": "Économie",
+      "source": "France Info Éco",
+      "perspective": "France / UE",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Repas de No&#xEB;l&#xA0;: \"Une b&#xFB;che pour 4 personnes, c'est environ 45&#xA0;euros\", rappelle le chef p&#xE2;tissier Pierre Herm&#xE9;",
+      "resume": "Le chef p&#xE2;tissier Pierre Herm&#xE9; est l'invit&#xE9; de la Matinale de franceinfo, jeudi 24&#xA0;d&#xE9;cembre, jour du r&#xE9;veillon de No&#xEB;l. Il a pr&#xE9;sent&#xE9; sa b&#xFB;che d'exception pour les f&#xEA;tes.",
+      "lien": "https://www.franceinfo.fr/economie/repas-de-noel-une-buche-pour-4-personnes-c-est-environ-45-euros-rappelle-le-chef-patissier-pierre-herme_8342597.html#xtor=RSS-3-%5Beconomie%5D",
+      "pubDate": "2026-12-24T09:15:59.000Z"
+    },
+    {
+      "id": "monde-au liban le hezbollah annonce la-1",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "France Info Monde",
+      "perspective": "France / UE",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Au Liban, le Hezbollah annonce la suspension des manifestations pour No&#xEB;l",
+      "resume": "Le mouvement a toutefois averti que la mobilisation \"reprendra apr&#xE8;s cette f&#xEA;te\".",
+      "lien": "https://www.franceinfo.fr/monde/proche-orient/liban/au-liban-le-hezbollah-annonce-la-suspension-des-manifestations-pour-noel_8342612.html#xtor=RSS-3-%5Bmonde%5D",
+      "pubDate": "2026-12-24T09:15:43.000Z"
+    },
+    {
+      "id": "monde-ukraine debut de la treve de noe-3",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "France 24",
+      "perspective": "France / Int.",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Ukraine : début de la trêve de Noël après une journée de frappes russes massives",
+      "resume": "Emmanuelle Chaze, notre correspondante à Kiev, décrypte la situation.",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261224-ukraine-d%C3%A9but-de-la-tr%C3%AAve-de-no%C3%ABl-apr%C3%A8s-une-journ%C3%A9e-de-frappes-russes-massives",
+      "pubDate": "2026-12-24T09:11:59.000Z"
+    },
+    {
+      "id": "economie-une gr xe8 ve chez transdev pert-4",
+      "topicKey": "economie",
+      "topicLabel": "Économie",
+      "source": "France Info Éco",
+      "perspective": "France / UE",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Une gr&#xE8;ve chez Transdev perturbe les trains de la ligne Marseille-Nice les 24 et 25&#xA0;d&#xE9;cembre",
+      "resume": "Le syndicat SUD-Rail alerte sur la d&#xE9;gradation des conditions de travail et r&#xE9;clame de meilleurs salaires. Jeudi, jour du r&#xE9;veillon de No&#xEB;l, 13 trains de la ligne Marseille-Nice seront supprim&#xE9;s.",
+      "lien": "https://www.franceinfo.fr/economie/transports/sncf/greve-a-la-sncf/une-greve-a-la-sncf-perturbe-les-trains-de-la-ligne-marseille-nice-les-24-et-25-decembre_8342495.html#xtor=RSS-3-%5Beconomie%5D",
+      "pubDate": "2026-12-24T09:11:19.000Z"
+    },
+    {
+      "id": "declarations-taking control of cuba would bri-3",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Taking control of Cuba would bring US no economic benefits — Trump",
+      "resume": "Cuba doesn&#039;t have oil, the US president noted",
+      "lien": "https://tass.com/world/2240435",
+      "pubDate": "2026-12-24T09:10:08.000Z"
+    },
+    {
+      "id": "monde-ukraine entree en vigueur d un c-4",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "France 24",
+      "perspective": "France / Int.",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Ukraine : entrée en vigueur d'un cessez-le-feu de 48h pour Noël",
+      "resume": "Olivier Weber, écrivain voyageur et grand reporter, est en direct de Kiev.",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261224-ukraine-entr%C3%A9e-en-vigueur-d-un-cessez-le-feu-de-48h-pour-no%C3%ABl",
+      "pubDate": "2026-12-24T09:05:29.000Z"
+    },
+    {
+      "id": "monde-ma mere et moi deux suisses a l -1",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Courrier Int.",
+      "perspective": "Presse internationale",
+      "kind": "independent",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Ma mère et moi, deux Suisses, à l’assaut d’un hypermarché français",
+      "resume": "La crise économique pointe le bout de son nez aussi du côté de la Confédération helvétique. C’est pourquoi certains habitants du grand Genève n’hésitent plus à se rendre dans les communes frontalières françaises pour faire leurs courses à…",
+      "lien": "https://www.courrierinternational.com/article/recit-ma-mere-et-moi-deux-suisses-a-l-assaut-d-un-hypermarche-francais_294923",
+      "pubDate": "2026-12-24T09:02:05.000Z"
+    },
+    {
+      "id": "declarations-putin aliyev reaffirm commitment-4",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Putin, Aliyev reaffirm commitment to strategic partnership between Russia, Azerbaijan",
+      "resume": "The Russian president called Aliyev to personally congratulate his Azerbaijani counterpart on his 65th birthday",
+      "lien": "https://tass.com/politics/2240415",
+      "pubDate": "2026-12-24T09:01:17.000Z"
+    },
+    {
+      "id": "tech-component shortages stall china -0",
+      "topicKey": "tech",
+      "topicLabel": "Tech & sciences",
+      "source": "SCMP Tech",
+      "perspective": "Asie / Tech",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Component shortages stall China’s top DUV toolmaker as it lags far behind ASML: report",
+      "resume": "China’s domestic efforts to build deep ultraviolet (DUV) lithography machines – key systems used to manufacture semiconductor chips – still face serious production challenges, according to research firm SemiAnalysis, after the US Congress…",
+      "lien": "https://www.scmp.com/tech/tech-war/article/3379256/component-shortages-stall-chinas-top-duv-toolmaker-it-lags-far-behind-asml-report",
+      "pubDate": "2026-12-24T09:00:31.000Z"
+    },
+    {
+      "id": "chine_asie-amid political instability malay-1",
+      "topicKey": "chine_asie",
+      "topicLabel": "Chine & Asie",
+      "source": "SCMP Asia",
+      "perspective": "Asie-Pacifique",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Amid political instability, Malaysia’s military modernisation faces a resilience test",
+      "resume": "Malaysia’s latest political turmoil is unlikely to derail its long-term defence strategy, analysts say, although prolonged instability could slow efforts to modernise its military as maritime security challenges mount. The resignation of…",
+      "lien": "https://www.scmp.com/week-asia/politics/article/3379258/amid-political-instability-malaysias-military-modernisation-faces-resilience-test",
+      "pubDate": "2026-12-24T09:00:22.000Z"
+    },
+    {
+      "id": "economie-eoliennes et panneaux solaires u-0",
+      "topicKey": "economie",
+      "topicLabel": "Économie",
+      "source": "Le Monde Éco",
+      "perspective": "France / UE",
+      "kind": "independent",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Eoliennes et panneaux solaires : un essor inégalement réparti sur le territoire",
+      "resume": "La France compte quelque 10 000 mâts d’éoliennes regroupés dans 2 500 sites, principalement dans les régions Hauts-de-France et Grand-Est. Quelque 1,4 million d’installations solaires sont raccordées au réseau électrique, surtout en…",
+      "lien": "https://www.lemonde.fr/economie/article/2026/12/24/eoliennes-et-panneaux-solaires-un-essor-inegalement-reparti-sur-le-territoire_6825060_3234.html",
+      "pubDate": "2026-12-24T09:00:14.000Z"
+    },
+    {
+      "id": "culture-derriere les indignations contre-0",
+      "topicKey": "culture",
+      "topicLabel": "Culture",
+      "source": "Le Monde Culture",
+      "perspective": "France / UE",
+      "kind": "independent",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "« Derrière les indignations contre le “Noël woke” se joue le maintien d’un ordre symbolique qui a longtemps exigé des femmes qu’elles restent à leur place »",
+      "resume": "Dans une tribune au « Monde », un collectif de chrétiens engagés au sein de la Commission d’études sur la place des femmes dans l’Eglise dénonce la réappropriation des symboles chrétiens par des courants catholiques identitaires qui font…",
+      "lien": "https://www.lemonde.fr/le-monde-des-religions/article/2026/12/24/derriere-les-indignations-contre-le-noel-woke-se-joue-le-maintien-d-un-ordre-symbolique-qui-a-longtemps-exige-des-femmes-qu-elles-restent-a-leur-place_6825059_6038514.html",
+      "pubDate": "2026-12-24T09:00:10.000Z"
+    },
+    {
+      "id": "economie-les virements bancaires classiqu-1",
+      "topicKey": "economie",
+      "topicLabel": "Économie",
+      "source": "France Info Éco",
+      "perspective": "France / UE",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Les virements bancaires classiques interrompus pendant les f&#xEA;tes",
+      "resume": "&#xC0; l&#x2019;approche des f&#xEA;tes de fin d&#x2019;ann&#xE9;e, mieux vaut anticiper ses op&#xE9;rations bancaires. Les virements classiques entre banques seront suspendus du 25 au 27 d&#xE9;cembre 2026, puis du 1er au 3 janvier 2027…",
+      "lien": "https://www.franceinfo.fr/economie/votre-argent/les-virements-bancaires-classiques-interrompus-pendant-les-fetes_8341376.html#xtor=RSS-3-%5Beconomie%5D",
+      "pubDate": "2026-12-24T09:00:02.000Z"
+    },
+    {
+      "id": "declarations-beijing ready to deepen strategi-5",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Beijing ready to deepen strategic cooperation with Moscow — Foreign Ministry",
+      "resume": "Chinese Foreign Ministry Spokesperson Guo Jiakun noted that the China-Russia comprehensive strategic partnership is steadily developing under the strategic guidance of the two countries’ leaders",
+      "lien": "https://tass.com/world/2240413",
+      "pubDate": "2026-12-24T08:59:49.000Z"
+    },
+    {
+      "id": "economie-l ia annonce une nouvelle ere do-1",
+      "topicKey": "economie",
+      "topicLabel": "Économie",
+      "source": "Le Monde Éco",
+      "perspective": "France / UE",
+      "kind": "independent",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "« L’IA annonce une nouvelle ère dont elle sera la signature, mais l’année 2026 a été celle des avertissements »",
+      "resume": "L’intelligence artificielle, qui promet et accomplit déjà autant qu’elle suscite de frayeur, sera demain l’une des clés de la prépondérance stratégique des Etats, observe Alain Frachon, chroniqueur au « Monde ».",
+      "lien": "https://www.lemonde.fr/idees/article/2026/12/24/l-ia-annonce-une-nouvelle-ere-dont-elle-sera-la-signature-mais-l-annee-2026-a-ete-celle-des-avertissements_6825058_3232.html",
+      "pubDate": "2026-12-24T08:59:28.000Z"
+    },
+    {
+      "id": "monde-death toll from nepal flood disa-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Death toll from Nepal flood disaster rises to 4,568",
+      "resume": "At least 541 people, including 38 ⁠foreigners, are among those who have been declared ​dead after August floods.",
+      "lien": "https://www.aljazeera.com/news/2026/12/24/death-toll-from-nepal-flood-disaster-rises-to-4568?traffic_source=rss",
+      "pubDate": "2026-12-24T08:57:40.000Z"
+    },
+    {
+      "id": "sante-la loi p xe9 rennisant l utilisa-0",
+      "topicKey": "sante",
+      "topicLabel": "Santé",
+      "source": "France Info Santé",
+      "perspective": "France / UE",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "La loi p&#xE9;rennisant l'utilisation des titres-restaurant au supermarch&#xE9; promulgu&#xE9;e",
+      "resume": "Un plafond diff&#xE9;renci&#xE9; des titres-restaurant est &#xE9;galement instaur&#xE9; &#xE0; partir de 2028, pour favoriser les restaurants.",
+      "lien": "https://www.franceinfo.fr/sante/alimentation/la-loi-perennisant-l-utilisation-des-titres-restaurant-au-supermarche-promulguee_8342576.html#xtor=RSS-3-%5Bsante%5D",
+      "pubDate": "2026-12-24T08:51:24.000Z"
+    },
+    {
+      "id": "culture-menace terroriste cyberattaque l-1",
       "topicKey": "culture",
       "topicLabel": "Culture",
       "source": "France Info Culture",
@@ -60,7 +452,7 @@
       "pubDate": "2026-12-24T08:47:13.000Z"
     },
     {
-      "id": "monde-suicide attack kills several at -0",
+      "id": "monde-suicide attack kills several at -1",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -72,20 +464,6 @@
       "resume": "At least 12 people have been killed in a suicide attack during a funeral ceremony near Peshawar, Pakistan.",
       "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/24/suicide-attack-kills-several-at-funeral-in-pakistan?traffic_source=rss",
       "pubDate": "2026-12-24T08:46:50.000Z"
-    },
-    {
-      "id": "declarations-high key rate drone attacks rank-3",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "High key rate, drone attacks rank as year’s top events for businesses — RSPP",
-      "resume": "According to the survey, 86.1% of respondents identified the persistently high key rate as the main event of the year, while 84.7% cited intensified drone attacks",
-      "lien": "https://tass.com/economy/2240407",
-      "pubDate": "2026-12-24T08:46:35.000Z"
     },
     {
       "id": "monde-two day christmas ceasefire betw-0",
@@ -102,20 +480,6 @@
       "pubDate": "2026-12-24T08:44:03.000Z"
     },
     {
-      "id": "declarations-foreign made missile likely used-4",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Foreign-made missile likely used in attack on Leningrad Region — expert",
-      "resume": "Denis Fedutinov noted that Ukraine has previously deployed foreign-made cruise missiles",
-      "lien": "https://tass.com/defense/2240405",
-      "pubDate": "2026-12-24T08:42:51.000Z"
-    },
-    {
       "id": "economie-hkma warns lenders to stay alert-0",
       "topicKey": "economie",
       "topicLabel": "Économie",
@@ -130,7 +494,7 @@
       "pubDate": "2026-12-24T08:41:07.000Z"
     },
     {
-      "id": "monde-les squishies sont mous mignons -0",
+      "id": "monde-les squishies sont mous mignons -2",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Courrier Int.",
@@ -158,49 +522,21 @@
       "pubDate": "2026-12-24T08:38:11.000Z"
     },
     {
-      "id": "economie-une gr xe8 ve chez transdev pert-2",
-      "topicKey": "economie",
-      "topicLabel": "Économie",
-      "source": "France Info Éco",
-      "perspective": "France / UE",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Une gr&#xE8;ve chez Transdev perturbe les trains de la ligne Marseille-Nice les 24 et 25&#xA0;d&#xE9;cembre",
-      "resume": "Le syndicat SUD-RAIL alerte sur la d&#xE9;gradation des conditions de travail et r&#xE9;clame de meilleurs salaires. Jeudi, jour du r&#xE9;veillon de No&#xEB;l, 13 trains de la ligne Marseille-Nice seront supprim&#xE9;s.",
-      "lien": "https://www.franceinfo.fr/economie/transports/sncf/greve-a-la-sncf/une-greve-a-la-sncf-perturbe-les-trains-de-la-ligne-marseille-nice-les-24-et-25-decembre_8342495.html#xtor=RSS-3-%5Beconomie%5D",
-      "pubDate": "2026-12-24T08:37:05.000Z"
-    },
-    {
-      "id": "declarations-talks on ukraine depend on kiev -5",
+      "id": "declarations-france free of bird flu minister-5",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
+      "source": "Google News · Dirigeants",
+      "perspective": "Interviews & propos",
+      "kind": "aggregator",
       "lang": "en-US",
       "isDeclaration": true,
-      "titre": "Talks on Ukraine depend on Kiev showing flexibility, says State Duma member",
-      "resume": "Major General Leonid Ivlev emphasized that Russia is ready to resume trilateral talks on Ukraine",
-      "lien": "https://tass.com/politics/2240401",
-      "pubDate": "2026-12-24T08:35:44.000Z"
+      "titre": "France free of bird flu, minister says - Reuters",
+      "resume": "France free of bird flu, minister says &nbsp;&nbsp; Reuters",
+      "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOYXE2cGxnNnJvYWVleDlQc0prUDRyNnNQRF9ZT0d2YWRtRTZBaDQ2dkJZNGZtM2J2YVpMNjQwSW9ZdEdmb1N2VlVCSkVxVDlxdFJCUDNLNjJDN2Vrc284LU9xQkdUdEVsUTU1ZnZVdFY0bFotdG5uOXV0a1JwTUl6VFBkWEdnQW82Q2ZpcGczd3dqb0lxc3JyTzFmV3hiYzk1N3I2aUUwSXFfdw?oc=5",
+      "pubDate": "2026-12-24T08:34:56.000Z"
     },
     {
-      "id": "monde-les autorit xe9 s russes rappell-0",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "France Info Monde",
-      "perspective": "France / UE",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Les autorit&#xE9;s russes rappellent leur \"confiance\" dans le respect de la tr&#xEA;ve avec l'Ukraine, qui a commenc&#xE9; cette nuit",
-      "resume": "Apr&#xE8;s des frappes intenses la nuit pr&#xE9;c&#xE9;dente, le cessez-le-feu a &#xE9;t&#xE9; respect&#xE9; dans la nuit de mercredi &#xE0; jeudi. Mais les Russes profitent de cette accalmie pour rappeler leur hostilit&#xE9; au…",
-      "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/les-autorites-russes-rappellent-leur-confiance-dans-le-respect-de-la-treve-avec-l-ukraine-qui-a-commence-cette-nuit_8342543.html#xtor=RSS-3-%5Bmonde%5D",
-      "pubDate": "2026-12-24T08:28:55.000Z"
-    },
-    {
-      "id": "monde-l espagne ce pays ou le temps pa-1",
+      "id": "monde-l espagne ce pays ou le temps pa-3",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Courrier Int.",
@@ -214,7 +550,7 @@
       "pubDate": "2026-12-24T08:25:48.000Z"
     },
     {
-      "id": "monde-what s an fp 7 ukraine s first i-1",
+      "id": "monde-what s an fp 7 ukraine s first l-2",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -222,7 +558,7 @@
       "kind": "public",
       "lang": "en-US",
       "isDeclaration": false,
-      "titre": "What’s an FP-7, Ukraine’s first indigenously produced ballistic missile?",
+      "titre": "What’s an FP-7, Ukraine’s first locally produced ballistic missile?",
       "resume": "President Zelenskyy lauds Ukraine&#039;s FP-7 missile success as a pivotal advancement in the nation&#039;s defence capabilities.",
       "lien": "https://www.aljazeera.com/news/2026/12/24/whats-an-fp-7-ukraines-first-indigenously-produced-ballistic-missile?traffic_source=rss",
       "pubDate": "2026-12-24T08:25:13.000Z"
@@ -242,7 +578,7 @@
       "pubDate": "2026-12-24T08:25:01.000Z"
     },
     {
-      "id": "monde-church vandalised ahead of chris-2",
+      "id": "monde-church vandalised ahead of chris-3",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -254,20 +590,6 @@
       "resume": "Church vandalised ahead of Christmas in Syria",
       "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/24/church-vandalised-ahead-of-christmas-in-syria?traffic_source=rss",
       "pubDate": "2026-12-24T08:22:59.000Z"
-    },
-    {
-      "id": "economie-santa rally drives london stock -0",
-      "topicKey": "economie",
-      "topicLabel": "Économie",
-      "source": "The Guardian Business",
-      "perspective": "UK / Monde",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Santa rally drives London stock market towards record high; Imperial Brands ‘minded to recommend’ £30bn takeover offer – business live",
-      "resume": "Rolling coverage of the latest economic and financial news US and China agree to extend trade truce for another six months The London stock market has opened higher, on the final trading day before Christmas. The FTSE 100 share index has…",
-      "lien": "https://www.theguardian.com/business/live/2026/dec/24/santa-rally-stock-markets-us-china-trade-truce-imperial-brands-takeover-latest-news-updates",
-      "pubDate": "2026-12-24T08:21:37.000Z"
     },
     {
       "id": "monde-presidentielle 2027 apres les no-2",
@@ -284,7 +606,7 @@
       "pubDate": "2026-12-24T08:16:00.000Z"
     },
     {
-      "id": "tech-singapour la societe megaspeed b-0",
+      "id": "tech-singapour la societe megaspeed b-1",
       "topicKey": "tech",
       "topicLabel": "Tech & sciences",
       "source": "Le Monde Pixels",
@@ -295,10 +617,10 @@
       "titre": "Singapour : la société Megaspeed bientôt inculpée pour détournement de puces Nvidia vers la Chine",
       "resume": "Une enquête porte sur de possibles détournements de puces liées à l’intelligence artificielle, en violation des contrôles américains à l’exportation de semi-conducteurs « avancés ».",
       "lien": "https://www.lemonde.fr/international/article/2026/12/24/singapour-la-societe-megaspeed-bientot-inculpee-pour-detournement-de-puces-nvidia-vers-la-chine_6825054_3210.html",
-      "pubDate": "2026-12-24T08:15:42.000Z"
+      "pubDate": "2026-12-24T08:15:40.000Z"
     },
     {
-      "id": "monde-south korean students protest ag-3",
+      "id": "monde-south korean students protest ag-4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -312,7 +634,7 @@
       "pubDate": "2026-12-24T08:07:24.000Z"
     },
     {
-      "id": "chine_asie-this is my reward thai police ar-0",
+      "id": "chine_asie-this is my reward thai police ar-2",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP Asia",
@@ -326,7 +648,7 @@
       "pubDate": "2026-12-24T08:05:47.000Z"
     },
     {
-      "id": "monde-the arab world must tame the pan-4",
+      "id": "monde-the arab world must tame the pan-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -340,7 +662,7 @@
       "pubDate": "2026-12-24T08:04:35.000Z"
     },
     {
-      "id": "chine_asie-bangladesh orders j 10ce fighter-0",
+      "id": "chine_asie-bangladesh orders j 10ce fighter-1",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP China",
@@ -382,7 +704,7 @@
       "pubDate": "2026-12-24T08:00:10.000Z"
     },
     {
-      "id": "culture-un jour une visite pour preparer-0",
+      "id": "culture-un jour une visite pour preparer-1",
       "topicKey": "culture",
       "topicLabel": "Culture",
       "source": "Le Monde Culture",
@@ -396,7 +718,7 @@
       "pubDate": "2026-12-24T08:00:06.000Z"
     },
     {
-      "id": "culture-trois associations lgbt portent -1",
+      "id": "culture-trois associations lgbt portent -2",
       "topicKey": "culture",
       "topicLabel": "Culture",
       "source": "France Info Culture",
@@ -405,12 +727,12 @@
       "lang": "fr-FR",
       "isDeclaration": false,
       "titre": "Trois associations LGBT+ portent plainte contre Cyril Hanouna pour transphobie",
-      "resume": "Mousse, STOP Homophobie et Familles LGBT reprochent &#xE0; l'animateur d'avoir qualifi&#xE9; de \"conneries\" les transitions de genre lors d'un d&#xE9;bat en plateau &#xE0; l'automne.",
+      "resume": "Mousse, Stop homophobie et Familles LGBT reprochent &#xE0; l'animateur d'avoir qualifi&#xE9; de \"conneries\" les transitions de genre lors d'un d&#xE9;bat en plateau &#xE0; l'automne.",
       "lien": "https://www.franceinfo.fr/culture/tv/cyril-hanouna/trois-associations-lgbt-portent-plainte-contre-cyril-hanouna-pour-transphobie_8342522.html#xtor=RSS-3-%5Bculture%5D",
       "pubDate": "2026-12-24T07:56:03.000Z"
     },
     {
-      "id": "tech-les derapages des modeles d ia d-1",
+      "id": "tech-les derapages des modeles d ia d-2",
       "topicKey": "tech",
       "topicLabel": "Tech & sciences",
       "source": "Le Monde Pixels",
@@ -424,7 +746,7 @@
       "pubDate": "2026-12-24T07:54:17.000Z"
     },
     {
-      "id": "monde-en ukraine malgr xe9 la nuit cal-1",
+      "id": "monde-en ukraine malgr xe9 la nuit cal-3",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France Info Monde",
@@ -438,35 +760,7 @@
       "pubDate": "2026-12-24T07:50:08.000Z"
     },
     {
-      "id": "monde-cristiano ronaldo encore un peu -0",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "France 24",
-      "perspective": "France / Int.",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Cristiano Ronaldo encore un peu plus près des 1 000 buts en carrière",
-      "resume": "Buteur en finale de la Supercoupe d'Arabie saoudite avec son club d'Al-Nassr, Cristiano Ronaldo n'est plus qu'à 8 unités de la barre symbolique et historique des 1 000 buts en carrière.",
-      "lien": "https://www.france24.com/fr/%C3%A9missions/sports/20261224-cristiano-ronaldo-encore-un-peu-plus-pr%C3%A8s-des-1-000-buts-en-carri%C3%A8re",
-      "pubDate": "2026-12-24T07:47:18.000Z"
-    },
-    {
-      "id": "monde-can india challenge china s manu-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Can India challenge China’s manufacturing dominance?",
-      "resume": "India&#039;s trade deals with the US, EU and Canada open new markets but industrial bottlenecks and reliance on China remain.",
-      "lien": "https://www.aljazeera.com/video/counting-the-cost/2026/12/24/can-india-challenge-chinas-manufacturing-dominance?traffic_source=rss",
-      "pubDate": "2026-12-24T07:46:27.000Z"
-    },
-    {
-      "id": "economie-r xe9 veillon de no xeb l rush d-0",
+      "id": "economie-r xe9 veillon de no xeb l rush d-2",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "France Info Éco",
@@ -480,7 +774,7 @@
       "pubDate": "2026-12-24T07:34:25.000Z"
     },
     {
-      "id": "chine_asie-beijing launches maritime operat-1",
+      "id": "chine_asie-beijing launches maritime operat-2",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP China",
@@ -494,7 +788,7 @@
       "pubDate": "2026-12-24T07:32:15.000Z"
     },
     {
-      "id": "economie-de l argentine au br xe9 sil l a-1",
+      "id": "economie-de l argentine au br xe9 sil l a-3",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "France Info Éco",
@@ -508,7 +802,7 @@
       "pubDate": "2026-12-24T07:24:51.000Z"
     },
     {
-      "id": "economie-jimmy lai l xe9 pine dans les re-3",
+      "id": "economie-jimmy lai l xe9 pine dans les re-5",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "France Info Éco",
@@ -522,7 +816,7 @@
       "pubDate": "2026-12-24T07:12:40.000Z"
     },
     {
-      "id": "culture-reportage ce n est pas un cadeau-2",
+      "id": "culture-reportage ce n est pas un cadeau-3",
       "topicKey": "culture",
       "topicLabel": "Culture",
       "source": "France Info Culture",
@@ -534,34 +828,6 @@
       "resume": "Au refuge SPA d'Orgeval dans les Yvelines, le personnel fait preuve d'une grande prudence &#xE0; l'approche des f&#xEA;tes. Dans un sondage, sept Fran&#xE7;ais sur dix ont affirm&#xE9; ne pas vouloir d'un animal comme cadeau de No&#xEB;l.",
       "lien": "https://www.franceinfo.fr/environnement/biodiversite/animaux/reportage-ce-n-est-pas-un-cadeau-qu-on-deballe-la-spa-rappelle-qu-on-n-offre-pas-un-animal-a-la-legere_8340671.html#xtor=RSS-3-%5Bculture%5D",
       "pubDate": "2026-12-24T07:10:58.000Z"
-    },
-    {
-      "id": "monde-explosion en serbie xa0 la russi-4",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "France Info Monde",
-      "perspective": "France / UE",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Explosion en Serbie&#xA0;: la Russie &#xE0; la man&#x153;uvre&#xA0;?",
-      "resume": "La question de la responsabilit&#xE9; russe se pose dans l'explosion de l'usine en Serbie, selon le New York Times. Des drones pourraient &#xEA;tre responsables de cette d&#xE9;flagration.",
-      "lien": "https://www.franceinfo.fr/replay-jt/franceinfo/21h-minuit/23-heures/explosion-en-serbie-la-russie-a-la-man-uvre_8342480.html#xtor=RSS-3-%5Bmonde%5D",
-      "pubDate": "2026-12-24T07:10:11.000Z"
-    },
-    {
-      "id": "monde-le bilan de la coul xe9 e de bou-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "France Info Monde",
-      "perspective": "France / UE",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Le bilan de la coul&#xE9;e de boue dans les Andes, au P&#xE9;rou, s'alourdit &#xE0; 61 morts",
-      "resume": "Le d&#xE9;sastre a frapp&#xE9; la localit&#xE9; de San Gab&#xE1;n, en raison d'intenses chutes de pluie que les autorit&#xE9;s lient au ph&#xE9;nom&#xE8;ne m&#xE9;t&#xE9;orologique El Ni&#xF1;o.",
-      "lien": "https://www.franceinfo.fr/environnement/crise-climatique/el-nino/le-bilan-de-la-coulee-de-boue-dans-les-andes-au-perou-s-alourdit-a-61-morts_8342432.html#xtor=RSS-3-%5Bmonde%5D",
-      "pubDate": "2026-12-24T07:08:13.000Z"
     },
     {
       "id": "economie-western oil firms profits likely-2",
@@ -578,7 +844,7 @@
       "pubDate": "2026-12-24T07:00:55.000Z"
     },
     {
-      "id": "sante-feux d x2019 artifice bouchons d-0",
+      "id": "sante-feux d x2019 artifice bouchons d-1",
       "topicKey": "sante",
       "topicLabel": "Santé",
       "source": "France Info Santé",
@@ -592,7 +858,7 @@
       "pubDate": "2026-12-24T07:00:20.000Z"
     },
     {
-      "id": "tech-chinese podcast platform accuses-0",
+      "id": "tech-chinese podcast platform accuses-1",
       "topicKey": "tech",
       "topicLabel": "Tech & sciences",
       "source": "SCMP Tech",
@@ -606,7 +872,7 @@
       "pubDate": "2026-12-24T07:00:17.000Z"
     },
     {
-      "id": "chine_asie-sk chairman to pay ex wife us 70-1",
+      "id": "chine_asie-sk chairman to pay ex wife us 70-3",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP Asia",
@@ -634,21 +900,7 @@
       "pubDate": "2026-12-24T06:46:25.000Z"
     },
     {
-      "id": "monde-ukraine en direct cinq pays de l-1",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "France 24",
-      "perspective": "France / Int.",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Ukraine en direct : cinq pays de l'UE, dont la France, appellent à \"un cessez le feu total et continu\"",
-      "resume": "Premier jour de trêve entre l'Ukraine et la Russie, jeudi, pour les fêtes de fin d'année. L'Union européenne et cinq pays (la France, l'Allemagne, le Royaume-Uni, l'Italie et la Pologne) ont, dans un communiqué, appelé à \"un cessez le feu…",
-      "lien": "https://www.france24.com/fr/europe/20261224-en-direct-russie-affirme-frappes-drones-ukrainiennes-font-mort-malgr%C3%A9-tr%C3%AAve-no%C3%ABl-cessez-le-feu-guerre",
-      "pubDate": "2026-12-24T06:46:15.000Z"
-    },
-    {
-      "id": "culture-combien all i want for christmas-4",
+      "id": "culture-combien all i want for christmas-5",
       "topicKey": "culture",
       "topicLabel": "Culture",
       "source": "France Info Culture",
@@ -660,34 +912,6 @@
       "resume": "Trente-deux ans apr&#xE8;s sa sortie, \"All I Want for Christmas Is You\" reste un incontournable des f&#xEA;tes et une v&#xE9;ritable machine &#xE0; cash. Le titre aurait rapport&#xE9; environ 103 millions de dollars, selon une estimation…",
       "lien": "https://www.franceinfo.fr/culture/musique/combien-all-i-want-for-christmas-is-you-rapporte-t-il-chaque-annee-a-mariah-carey_8341967.html#xtor=RSS-3-%5Bculture%5D",
       "pubDate": "2026-12-24T06:43:47.000Z"
-    },
-    {
-      "id": "monde-presidentielle les candidats sor-2",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "France 24",
-      "perspective": "France / Int.",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Présidentielle : les candidats sortent le grand jeu pour convaincre à Noël",
-      "resume": "Jeux des 7 familles, intelligence artificielle ou bingo politique... À l'approche de Noël, les candidats à l'élection présidentielle multiplient les initiatives pour alimenter les discussions pendant les fêtes de fin d'année. Leur objectif…",
-      "lien": "https://www.france24.com/fr/france/20261224-pr%C3%A9sidentielle-candidats-sortent-grand-jeu-pour-convaincre-no%C3%ABl-7-familles-ia-lfi",
-      "pubDate": "2026-12-24T06:38:42.000Z"
-    },
-    {
-      "id": "economie-avec un nouvel emprunt de 340 xa-4",
-      "topicKey": "economie",
-      "topicLabel": "Économie",
-      "source": "France Info Éco",
-      "perspective": "France / UE",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Avec un nouvel emprunt de 340&#xA0;milliards d'euros, la dette fran&#xE7;aise va battre un nouveau record en 2027",
-      "resume": "&#xC0; la veille des &#xE9;lections pr&#xE9;sidentielles, la France s'appr&#xEA;te &#xE0; emprunter un nouveau montant exorbitant avec des taux d'int&#xE9;r&#xEA;t toujours plus &#xE9;lev&#xE9;s.",
-      "lien": "https://www.franceinfo.fr/replay-radio/le-brief-eco/avec-un-nouvel-emprunt-de-340-milliards-d-euros-la-dette-francaise-va-battre-un-nouveau-record-en-2027_8314548.html#xtor=RSS-3-%5Beconomie%5D",
-      "pubDate": "2026-12-24T06:37:04.000Z"
     },
     {
       "id": "culture-tracy beaker star s struggle wit-2",
@@ -702,20 +926,6 @@
       "resume": "Dani Harmer says an important lesson has been to have the confidence to advocate for herself.",
       "lien": "https://www.bbc.co.uk/news/articles/c5n4e0ede7ewo?at_medium=RSS&at_campaign=rss",
       "pubDate": "2026-12-24T06:28:22.000Z"
-    },
-    {
-      "id": "economie-reportage tous les ans je me dis-5",
-      "topicKey": "economie",
-      "topicLabel": "Économie",
-      "source": "France Info Éco",
-      "perspective": "France / UE",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "REPORTAGE. \"Tous les ans je me dis que l'ann&#xE9;e prochaine je commence en septembre\"&#xA0;: derni&#xE8;re ligne droite pour trouver les cadeaux de No&#xEB;l",
-      "resume": "Les plus organis&#xE9;s ont fini leurs achats depuis plusieurs jours, voire semaines. Mais jeudi, dans les magasins, il y a encore ceux qui n'ont pas r&#xE9;ussi &#xE0; &#xE9;viter la cohue et le stress. Et ceux qui profitent des…",
-      "lien": "https://www.franceinfo.fr/culture/noel-fetes-de-fin-annees/reportage-tous-les-ans-je-me-dis-que-l-annee-prochaine-je-commence-en-septembre-derniere-ligne-droite-pour-trouver-les-cadeaux-de-noel_8342045.html#xtor=RSS-3-%5Beconomie%5D",
-      "pubDate": "2026-12-24T06:25:14.000Z"
     },
     {
       "id": "culture-oh yes it is panto proving a lif-1",
@@ -744,6 +954,20 @@
       "resume": "À Beyrouth et ses banlieues, les tensions persistent après une nouvelle journée de protestations des partisans du Hezbollah, mercredi 23 décembre, marquée par des actes de vandalisme et des violences. Pendant des heures, ils ont bloqué des…",
       "lien": "https://www.rfi.fr/fr/moyen-orient/20261224-liban-le-hezbollah-intensifie-les-blocages-%C3%A0-beyrouth-et-promet-de-poursuivre-la-mobilisation",
       "pubDate": "2026-12-24T06:22:41.000Z"
+    },
+    {
+      "id": "declarations-denmark s aggressive green targe-2",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "Google News · Dirigeants",
+      "perspective": "Interviews & propos",
+      "kind": "aggregator",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Denmark’s ‘aggressive’ green targets not holding back economy, says minister - The Guardian",
+      "resume": "Denmark’s ‘aggressive’ green targets not holding back economy, says minister &nbsp;&nbsp; The Guardian",
+      "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOQnlSR1F4TUg1UHdMUkFVTmRWMHlKWl95VUVlYW5oNzlHRkhPLVMyMXBRS3pXMlVlX2RXemVfaGZTV1pJNy1IZFhFbmVNcGNwWGFsVHROLXVHc3dFc2ZTWkhCNDBLSnhLaHhqeWI1WHZoeFBucEp5ZXpSTFZiNlRoNXo3TmwtcWtVSHJHOHNTSGxyNkI1QzRjd2RSNkxnWklkMnNfZm5rTWdkcmd0?oc=5",
+      "pubDate": "2026-12-24T06:02:00.000Z"
     },
     {
       "id": "economie-denmark s aggressive green targe-3",
@@ -788,7 +1012,7 @@
       "pubDate": "2026-12-24T06:00:09.000Z"
     },
     {
-      "id": "chine_asie-no sambal no life indonesia s ea-2",
+      "id": "chine_asie-no sambal no life indonesia s ea-4",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP Asia",
@@ -800,20 +1024,6 @@
       "resume": "Every morning at 2am, staff at Warung Pak Chandra in South Jakarta head to the market to buy several kilograms of fresh chillies, much of which will end up on diners’ tables free of charge. For owner Chandra Drews, that generosity is…",
       "lien": "https://www.scmp.com/week-asia/economics/article/3379187/no-sambal-no-life-indonesias-eateries-face-heat-soaring-chilli-prices",
       "pubDate": "2026-12-24T06:00:07.000Z"
-    },
-    {
-      "id": "declarations-denmark s aggressive green targe-2",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "Google News · Dirigeants",
-      "perspective": "Interviews & propos",
-      "kind": "aggregator",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Denmark’s ‘aggressive’ green targets not holding back economy, says minister - The Guardian",
-      "resume": "Denmark’s ‘aggressive’ green targets not holding back economy, says minister &nbsp;&nbsp; The Guardian",
-      "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOQnlSR1F4TUg1UHdMUkFVTmRWMHlKWl95VUVlYW5oNzlHRkhPLVMyMXBRS3pXMlVlX2RXemVfaGZTV1pJNy1IZFhFbmVNcGNwWGFsVHROLXVHc3dFc2ZTWkhCNDBLSnhLaHhqeWI1WHZoeFBucEp5ZXpSTFZiNlRoNXo3TmwtcWtVSHJHOHNTSGxyNkI1QzRjd2RSNkxnWklkMnNfZm5rTWdkcmd0?oc=5",
-      "pubDate": "2026-12-24T06:00:00.000Z"
     },
     {
       "id": "monde-dozens missing in peru as mounta-0",
@@ -828,20 +1038,6 @@
       "resume": "The death toll from a mud-and-rock avalanche on a road in southeastern Peru rose to 61 on Wednesday, following the disaster triggered by rains linked to the El Nino weather phenomenon. There are now 61 confirmed deaths and 60 people…",
       "lien": "https://www.scmp.com/news/world/americas/article/3379224/dozens-missing-peru-mountain-mudslide-death-toll-passes-60",
       "pubDate": "2026-12-24T05:46:50.000Z"
-    },
-    {
-      "id": "monde-le bilan de la coulee de boue da-3",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "France 24",
-      "perspective": "France / Int.",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Le bilan de la coulée de boue dans les Andes au Pérou s'alourdit à 61 morts",
-      "resume": "Au moins 61 autres sont mortes dans la coulée de boue qui a enseveli des véhicules circulant sur une route des Andes, dans le sud-est du Pérou, selon un nouveau bilan officiel revu à la hausse mercredi.",
-      "lien": "https://www.france24.com/fr/am%C3%A9riques/20261224-le-bilan-de-la-coul%C3%A9e-de-boue-dans-les-andes-au-p%C3%A9rou-s-alourdit-%C3%A0-61-morts",
-      "pubDate": "2026-12-24T05:21:55.000Z"
     },
     {
       "id": "environnement-apod 2026 december 24 a christma-0",
@@ -886,7 +1082,7 @@
       "pubDate": "2026-12-24T05:00:53.000Z"
     },
     {
-      "id": "culture-a nice les martiniquais edouard -1",
+      "id": "culture-a nice les martiniquais edouard -2",
       "topicKey": "culture",
       "topicLabel": "Culture",
       "source": "Le Monde Culture",
@@ -900,7 +1096,7 @@
       "pubDate": "2026-12-24T05:00:30.000Z"
     },
     {
-      "id": "chine_asie-choking haze deadly floods and f-3",
+      "id": "chine_asie-choking haze deadly floods and f-5",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP Asia",
@@ -914,7 +1110,7 @@
       "pubDate": "2026-12-24T05:00:09.000Z"
     },
     {
-      "id": "economie-quand le transporteur de lingots-0",
+      "id": "economie-quand le transporteur de lingots-2",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "Le Monde Éco",
@@ -928,7 +1124,7 @@
       "pubDate": "2026-12-24T05:00:06.000Z"
     },
     {
-      "id": "economie-les bonnes affaires de la famill-1",
+      "id": "economie-les bonnes affaires de la famill-3",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "Le Monde Éco",
@@ -942,7 +1138,7 @@
       "pubDate": "2026-12-24T05:00:04.000Z"
     },
     {
-      "id": "environnement-episode el nino on va vers un et-0",
+      "id": "environnement-episode el nino on va vers un et-2",
       "topicKey": "environnement",
       "topicLabel": "Environnement",
       "source": "Le Monde Planète",
@@ -956,7 +1152,7 @@
       "pubDate": "2026-12-24T05:00:04.000Z"
     },
     {
-      "id": "sante-la solitude augmente le risque d-1",
+      "id": "sante-la solitude augmente le risque d-2",
       "topicKey": "sante",
       "topicLabel": "Santé",
       "source": "France Info Santé",
@@ -970,7 +1166,7 @@
       "pubDate": "2026-12-24T05:00:04.000Z"
     },
     {
-      "id": "monde-et si comme les islandais on pas-2",
+      "id": "monde-et si comme les islandais on pas-4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Courrier Int.",
@@ -984,21 +1180,7 @@
       "pubDate": "2026-12-24T04:58:44.000Z"
     },
     {
-      "id": "declarations-porte des pyrenees ou en est le -4",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "Google News · France/UE",
-      "perspective": "Déclarations FR/UE",
-      "kind": "aggregator",
-      "lang": "fr-FR",
-      "isDeclaration": true,
-      "titre": "Porte des Pyrénées : où en est le dossier de cet immense centre commercial au sud de Toulouse? \"On n’a jamais été aussi près\", affirme le président du Muretain Agglo - ladepeche.fr",
-      "resume": "Porte des Pyrénées : où en est le dossier de cet immense centre commercial au sud de Toulouse? \"On n’a jamais été aussi près\", affirme le président du Muretain Agglo &nbsp;&nbsp; ladepeche.fr",
-      "lien": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQOVhtLWVjVV82UGpKaFZUUnJSWnM5bVNfamUwZG1RRUswQi1mRnY0bkh2RDBjVzdZX1VRQ3NON1JGZVJYWVFsMXN3N1A0TUdON3drSzJTWDRaMTh4bThXM0lyMjA0ZE5kTnZ3eEJ5UWN0eUFHZlpCSUdJR0ZudXNGZDhxaW5lMHp1dXBmZ2VzMWV0amlraDZTZ21zaFRxTVpKaFZaeDlqNzF0RnE2d3JRb0xHd3RfT1JOcklUVWRKaE1MQ29KYzJLR2t3MGlZZ1AzYmtyY0hQZi1qR05ZUG5rdm9jQ194R2M1OVNWa2RjRHlGTDAwMVNwRWZJSjR1c2g4QkdhSkFZMm9mY3VrODNma2RsWmtNQmQ4Y01XcA?oc=5",
-      "pubDate": "2026-12-24T04:58:00.000Z"
-    },
-    {
-      "id": "monde-onu bolivie et treve commerciale-3",
+      "id": "monde-onu bolivie et treve commerciale-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Courrier Int.",
@@ -1006,24 +1188,10 @@
       "kind": "independent",
       "lang": "fr-FR",
       "isDeclaration": false,
-      "titre": "ONU, Bolivie et trêve commerciale Chine-États-Unis : les informations de la nuit",
+      "titre": "ONU, Bolivie et trêve commerciale Chine–États-Unis : les informations de la nuit",
       "resume": "Les principales actualités de ces dernières heures vues par la presse internationale.",
       "lien": "https://www.courrierinternational.com/article/pendant-que-vous-dormiez-onu-bolivie-et-treve-commerciale-chine-etats-unis-les-informations-de-la-nuit_297730",
-      "pubDate": "2026-12-24T04:55:41.000Z"
-    },
-    {
-      "id": "monde-debut de la treve de noel en ukr-4",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Courrier Int.",
-      "perspective": "Presse internationale",
-      "kind": "independent",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Début de la trêve de Noël en Ukraine, après 24 heures de bombardements russes intensifs",
-      "resume": "Les hostilités entre Russes et Ukrainiens ont cessé mercredi soir, pour une courte trêve de Noël de 48 heures. Le cessez-le-feu a toutefois été précédé d’une journée de frappes russes massives, visant notamment les infrastructures…",
-      "lien": "https://www.courrierinternational.com/article/geopolitique-debut-de-la-treve-de-noel-en-ukraine-apres-24-heures-de-bombardements-russes-intensifs_297729",
-      "pubDate": "2026-12-24T04:55:06.000Z"
+      "pubDate": "2026-12-24T04:55:40.000Z"
     },
     {
       "id": "economie-us and china agree to extend tra-0",
@@ -1040,7 +1208,7 @@
       "pubDate": "2026-12-24T04:50:47.000Z"
     },
     {
-      "id": "environnement-la premiere chose que j ai voulu-1",
+      "id": "environnement-la premiere chose que j ai voulu-3",
       "topicKey": "environnement",
       "topicLabel": "Environnement",
       "source": "Le Monde Planète",
@@ -1052,34 +1220,6 @@
       "resume": "Pendant soixante ans, une usine toulousaine de recyclage de batteries de voitures a rejeté des poussières de métaux lourds sur 250 hectares autour du site. En octobre, 28 riverains, dont les terrains sont pollués au plomb, ont engagé une…",
       "lien": "https://www.lemonde.fr/m-le-mag/article/2026/12/24/la-premiere-chose-que-j-ai-voulu-faire-c-est-partir-en-courant-mais-on-s-est-endettes-on-ne-peut-pas-partir-et-puis-qui-voudrait-d-un-jardin-pollue-a-toulouse-le-plomb-empoisonne-la-vie-d-un-quartier_6825040_4500055.html",
       "pubDate": "2026-12-24T04:45:09.000Z"
-    },
-    {
-      "id": "monde-au defi du marshmallow les enfan-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Courrier Int.",
-      "perspective": "Presse internationale",
-      "kind": "independent",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Au défi du marshmallow, les enfants sont meilleurs que les patrons",
-      "resume": "Bâtir à plusieurs une tour en spaghettis crus surmontée d’un bonbon : ce test imaginé par le designer Peter Skillman a fait le tour du monde. Mais pourquoi les dirigeants d’entreprise et les étudiants en commerce le réussissent-ils…",
-      "lien": "https://www.courrierinternational.com/article/courrier-ados-au-defi-du-marshmallow-les-enfants-sont-meilleurs-que-les-patrons_291526",
-      "pubDate": "2026-12-24T04:39:02.000Z"
-    },
-    {
-      "id": "chine_asie-philippines doubles down on saba-4",
-      "topicKey": "chine_asie",
-      "topicLabel": "Chine & Asie",
-      "source": "SCMP Asia",
-      "perspective": "Asie-Pacifique",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Philippines doubles down on Sabah claim after 7 Filipinos jailed in Malaysia",
-      "resume": "The Philippines has reaffirmed its territorial claim over parts of Malaysia’s Sabah state after seven Filipino nationals were sentenced to 15 years’ imprisonment each over firearms, weapons and immigration offences in the neighbouring…",
-      "lien": "https://www.scmp.com/news/asia/southeast-asia/article/3379211/philippines-doubles-down-sabah-claim-after-7-filipinos-jailed-malaysia",
-      "pubDate": "2026-12-24T04:30:15.000Z"
     },
     {
       "id": "chine_asie-singapore bus driver shot dead b-1",
@@ -1110,7 +1250,7 @@
       "pubDate": "2026-12-24T04:00:38.000Z"
     },
     {
-      "id": "environnement-au venezuela six mois apres les -2",
+      "id": "environnement-au venezuela six mois apres les -4",
       "topicKey": "environnement",
       "topicLabel": "Environnement",
       "source": "Le Monde Planète",
@@ -1124,7 +1264,7 @@
       "pubDate": "2026-12-24T04:00:25.000Z"
     },
     {
-      "id": "chine_asie-china launches one of earth s br-2",
+      "id": "chine_asie-china launches one of earth s br-3",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP China",
@@ -1138,7 +1278,7 @@
       "pubDate": "2026-12-24T04:00:09.000Z"
     },
     {
-      "id": "economie-serie harry potter avant meme sa-2",
+      "id": "economie-serie harry potter avant meme sa-4",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "Le Monde Éco",
@@ -1194,21 +1334,7 @@
       "pubDate": "2026-12-24T03:20:17.000Z"
     },
     {
-      "id": "chine_asie-malaysia s king orders resigned -5",
-      "topicKey": "chine_asie",
-      "topicLabel": "Chine & Asie",
-      "source": "SCMP Asia",
-      "perspective": "Asie-Pacifique",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Malaysia’s king orders resigned Umno ministers to stay in Anwar’s government",
-      "resume": "Malaysia’s King Sultan Ibrahim Iskandar on Thursday ordered all ministers and their deputies to remain in Prime Minister Anwar Ibrahim’s government, saying the administration should be allowed to complete its full term. The royal…",
-      "lien": "https://www.scmp.com/week-asia/politics/article/3379196/malaysias-king-orders-resigned-umno-ministers-stay-anwars-government",
-      "pubDate": "2026-12-24T03:16:30.000Z"
-    },
-    {
-      "id": "chine_asie-secondary explosions risk after -3",
+      "id": "chine_asie-secondary explosions risk after -4",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP China",
@@ -1222,7 +1348,7 @@
       "pubDate": "2026-12-24T03:10:30.000Z"
     },
     {
-      "id": "tech-china s robotics sector hunts fo-1",
+      "id": "tech-china s robotics sector hunts fo-2",
       "topicKey": "tech",
       "topicLabel": "Tech & sciences",
       "source": "SCMP Tech",
@@ -1320,7 +1446,7 @@
       "pubDate": "2026-12-24T01:46:12.000Z"
     },
     {
-      "id": "chine_asie-pakistani astronaut reveals how -4",
+      "id": "chine_asie-pakistani astronaut reveals how -5",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP China",
@@ -1362,7 +1488,7 @@
       "pubDate": "2026-12-23T23:35:30.000Z"
     },
     {
-      "id": "economie-rer b le trafic restera partiell-3",
+      "id": "economie-rer b le trafic restera partiell-5",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "Le Monde Éco",
@@ -1460,20 +1586,6 @@
       "pubDate": "2026-12-23T22:46:32.000Z"
     },
     {
-      "id": "monde-ukraine apres une journee de fra-4",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "France 24",
-      "perspective": "France / Int.",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Ukraine : après une journée de frappes russes massives, la trêve de Noël a commencé",
-      "resume": "La Russie et l'Ukraine ont entamé, mercredi soir, le premier de trois cessez-le-feu prévus pendant les fêtes de fin d'année, après des frappes russes qui ont fait au moins 12 morts et privé 330 000 foyers d'électricité à Kiev. Le Kremlin…",
-      "lien": "https://www.france24.com/fr/europe/20261223-ukraine-russie-debut-treve-noel-frappes-russes-massives-poutine-zelensky",
-      "pubDate": "2026-12-23T22:42:56.000Z"
-    },
-    {
       "id": "environnement-curiosity blog sols 5111 5124 ro-1",
       "topicKey": "environnement",
       "topicLabel": "Environnement",
@@ -1486,62 +1598,6 @@
       "resume": "Written by Lucy Thompson, Senior Research Scientist, University of New Brunswick, Canada Earth planning date: Monday, Dec. 21, 2026 I have the privilege of composing our last blog of the year as we plan our 14 sols of holiday activities,…",
       "lien": "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/",
       "pubDate": "2026-12-23T22:42:08.000Z"
-    },
-    {
-      "id": "economie-les etats unis et la chine prolo-4",
-      "topicKey": "economie",
-      "topicLabel": "Économie",
-      "source": "Le Monde Éco",
-      "perspective": "France / UE",
-      "kind": "independent",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Les Etats-Unis et la Chine prolongent la trêve sur les droits de douane jusqu’en juillet",
-      "resume": "« [Cette décision vise à] éviter des interruptions évitables à l’économie, alors que nous cherchons à rebâtir nos industries critiques », a affirmé le secrétaire au Trésor américain, Scott Bessent.",
-      "lien": "https://www.lemonde.fr/international/article/2026/12/23/les-etats-unis-et-la-chine-prolongent-la-treve-sur-les-droits-de-douane-jusqu-en-juillet_6824925_3210.html",
-      "pubDate": "2026-12-23T22:29:57.000Z"
-    },
-    {
-      "id": "declarations-trump administration says the u -5",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "Google News · Dirigeants",
-      "perspective": "Interviews & propos",
-      "kind": "aggregator",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Trump administration says the U.S. and China have agreed to extend their trade truce for 6 months - PBS",
-      "resume": "Trump administration says the U.S. and China have agreed to extend their trade truce for 6 months &nbsp;&nbsp; PBS",
-      "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOTk9DR0hxVUFIQk1GZjg5NXNtVWt2c1J4cnJOaV9FVjZuZHpVWERLa2pKNGlodGhGWTk2dlo4VWEwVmZsMnJLUVNqWklIT0k1V05LMGRsd0tpRFJqUnlkSDBHbnhjM0FzaWhHaWRDdnlsc25SYjVkV0E1ZS1nRUdWWWkzUHlWV3NhQmlSZTlxRXY2WHRPTDVybWVRUFczeFozUWhmM1I0aWFZUjY3QkZJYTlLejg5R2NnS2xySzVoMkNETW1tZEVhMEtqcE9qRmc?oc=5",
-      "pubDate": "2026-12-23T22:24:08.000Z"
-    },
-    {
-      "id": "monde-droits de douane la chine et les-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "France 24",
-      "perspective": "France / Int.",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Droits de douane : la Chine et les États-Unis prolongent leur trêve commerciale jusqu'au 10 juillet",
-      "resume": "Afin d'éviter de déstabiliser l'économie, les États-Unis et la Chine vont prolonger jusqu'au 10 juillet la trêve sur les droits de douane qu'ils s'appliquent réciproquement, a annoncé mercredi le secrétaire américain au Trésor. Malgré…",
-      "lien": "https://www.france24.com/fr/%C3%A9co-tech/20261223-droits-de-douane-la-chine-et-les-%C3%A9tats-unis-prolongent-leur-tr%C3%AAve-commerciale-jusqu-au-10-juillet",
-      "pubDate": "2026-12-23T22:07:51.000Z"
-    },
-    {
-      "id": "chine_asie-chinese ultra thin heat shield b-5",
-      "topicKey": "chine_asie",
-      "topicLabel": "Chine & Asie",
-      "source": "SCMP China",
-      "perspective": "Chine / Hong Kong",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Chinese ultra-thin heat shield becomes new hot property in aerogel technology",
-      "resume": "It is about as thick as cardboard, can withstand heat as high as molten lava and is the latest in aerogel technology drawing attention to Chinese advances in materials science. The ultra-thin heat shield, which can survive temperatures…",
-      "lien": "https://www.scmp.com/news/china/science/article/3379147/chinese-ultra-thin-heat-shield-becomes-new-hot-property-aerogel-technology",
-      "pubDate": "2026-12-23T22:00:13.000Z"
     },
     {
       "id": "environnement-millions in california brace for-0",
@@ -1626,62 +1682,6 @@
       "resume": "SpaceX says Air Force agreed with its restrictions on Ukrainian drone communications.",
       "lien": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/",
       "pubDate": "2026-12-23T21:00:50.000Z"
-    },
-    {
-      "id": "monde-trump administration blocked fro-0",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "The Guardian World",
-      "perspective": "UK / Monde",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Trump administration blocked from deporting Somali immigrants admitted as refugees",
-      "resume": "Boston judge temporarily halts move until January while he considers legal challenge brought by advocacy groups A US federal ⁠judge has temporarily blocked the Trump administration from ⁠making more than 4,400 ⁠Somali immigrants who were…",
-      "lien": "https://www.theguardian.com/us-news/2026/dec/23/judge-blocks-somali-refugee-deportations-trump",
-      "pubDate": "2026-12-23T20:55:41.000Z"
-    },
-    {
-      "id": "environnement-la polynesie francaise placee en-3",
-      "topicKey": "environnement",
-      "topicLabel": "Environnement",
-      "source": "Le Monde Planète",
-      "perspective": "France / UE",
-      "kind": "independent",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "La Polynésie française placée en vigilance rouge à l’approche de la dépression tropicale Zita",
-      "resume": "Quatre atolls de la collectivité d’outre-mer de l’océan Pacifique sont menacés depuis mardi par le vent, la pluie et un risque de submersion par les vagues.",
-      "lien": "https://www.lemonde.fr/planete/article/2026/12/23/la-polynesie-francaise-placee-en-vigilance-rouge-a-l-approche-de-la-depression-tropicale-zita_6824922_3244.html",
-      "pubDate": "2026-12-23T20:29:21.000Z"
-    },
-    {
-      "id": "economie-farage says tax authorities are -4",
-      "topicKey": "economie",
-      "topicLabel": "Économie",
-      "source": "The Guardian Business",
-      "perspective": "UK / Monde",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Farage says tax authorities are ‘all over’ him, prompting fresh speculation about HMRC investigation",
-      "resume": "Exclusive: Reform UK leader’s comments to US podcast are first time he has revealed existence of inquiries from tax officials Nigel Farage has complained that tax authorities are “all over” him in comments to a US podcast that have renewed…",
-      "lien": "https://www.theguardian.com/politics/2026/dec/23/nigel-farage-tax-authorities-hmrc-investigation-speculation",
-      "pubDate": "2026-12-23T20:00:41.000Z"
-    },
-    {
-      "id": "sante-cancer du pancr xe9 as un traite-2",
-      "topicKey": "sante",
-      "topicLabel": "Santé",
-      "source": "France Info Santé",
-      "perspective": "France / UE",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Cancer du pancr&#xE9;as : un traitement novateur bloqu&#xE9; en France",
-      "resume": "Disponible en Allemagne, en Italie, en Autriche, mais pas en France ! Pourquoi le Rasonque, un m&#xE9;dicament novateur pour lutter contre le cancer du pancr&#xE9;as, n&#x2019;est toujours accessible pour les patients fran&#xE7;ais ? Il…",
-      "lien": "https://www.franceinfo.fr/sante/cancer-du-pancreas-un-traitement-novateur-bloque-en-france_8341640.html#xtor=RSS-3-%5Bsante%5D",
-      "pubDate": "2026-12-23T20:00:01.000Z"
     }
   ]
 }
