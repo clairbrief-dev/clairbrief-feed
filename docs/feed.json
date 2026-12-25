@@ -1,10 +1,80 @@
 {
-  "generatedAt": "2026-12-25T21:30:12.372Z",
+  "generatedAt": "2026-12-25T22:33:12.251Z",
   "count": 120,
-  "sourcesCount": 28,
+  "sourcesCount": 29,
   "items": [
     {
-      "id": "declarations-student list presidential candid-0",
+      "id": "monde-christmas truce between russia a-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "BBC World",
+      "perspective": "UK / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Christmas truce between Russia and Ukraine ends with no reports of major strikes",
+      "resume": "The short ceasefire was the first of three brokered by the US earlier this month covering Christmas, the New Year and the Orthodox Christmas.",
+      "lien": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+      "pubDate": "2026-12-25T22:23:34.000Z"
+    },
+    {
+      "id": "declarations-iraq based militia says it attac-0",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Iraq-based militia says it attacked US base in Kuwait",
+      "resume": "Kataib Hezbollah said that the attack was performed \"in response to aggressive US moves against Iraq,\" namely \"an attack on a vehicle in the Al Batha area of Iraq&#039;s Dhi Qar province\"",
+      "lien": "https://tass.com/world/2241423",
+      "pubDate": "2026-12-25T22:17:42.000Z"
+    },
+    {
+      "id": "monde-iran threatens us ai infrastruct-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Iran threatens US AI infrastructure if war resumes. What is at stake?",
+      "resume": "Iran&#039;s spokesman threatens US-linked AI infrastructure across the Gulf as it warns against renewed military action.",
+      "lien": "https://www.aljazeera.com/news/2026/12/25/iran-threatens-us-ai-infrastructure-if-war-resumes-what-is-at-stake?traffic_source=rss",
+      "pubDate": "2026-12-25T22:13:39.000Z"
+    },
+    {
+      "id": "monde-analyst criticises closure of al-1",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Analyst criticises closure of Al Jazeera in Pakistan",
+      "resume": "Analyst criticises closure of Al Jazeera in Pakistan",
+      "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/25/analyst-criticises-closure-of-al-jazeera-in-pakistan?traffic_source=rss",
+      "pubDate": "2026-12-25T21:58:09.000Z"
+    },
+    {
+      "id": "declarations-christmas truce announced by rus-1",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Christmas truce announced by Russian president ends",
+      "resume": "The Russian Defense Ministry said Russian forces strictly observed the ceasefire",
+      "lien": "https://tass.com/defense/2241419",
+      "pubDate": "2026-12-25T21:30:59.000Z"
+    },
+    {
+      "id": "declarations-student list presidential candid-2",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -18,7 +88,7 @@
       "pubDate": "2026-12-25T21:23:14.000Z"
     },
     {
-      "id": "declarations-uefa wants to see russia stay in-1",
+      "id": "declarations-uefa wants to see russia stay in-3",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -46,21 +116,7 @@
       "pubDate": "2026-12-25T21:15:05.000Z"
     },
     {
-      "id": "monde-christmas truce between russia a-0",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "BBC World",
-      "perspective": "UK / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Christmas truce between Russia and Ukraine ends with no reports of major strikes",
-      "resume": "The short ceasefire was the first of three brokered by the US earlier this month covering Christmas, the New Year and the Orthodox Christmas.",
-      "lien": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-      "pubDate": "2026-12-25T21:14:34.000Z"
-    },
-    {
-      "id": "declarations-decree on holidays in maldives p-2",
+      "id": "declarations-decree on holidays in maldives p-4",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -74,7 +130,7 @@
       "pubDate": "2026-12-25T21:12:20.000Z"
     },
     {
-      "id": "monde-retour pour un meilleur futur a -0",
+      "id": "monde-retour pour un meilleur futur a -1",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "RFI",
@@ -88,7 +144,7 @@
       "pubDate": "2026-12-25T21:06:13.000Z"
     },
     {
-      "id": "declarations-high time for us to stop support-3",
+      "id": "declarations-high time for us to stop support-5",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -116,7 +172,21 @@
       "pubDate": "2026-12-25T21:01:04.000Z"
     },
     {
-      "id": "monde-uk homeless remain on streets de-0",
+      "id": "monde-nba wembanyama et les spurs pren-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "France 24",
+      "perspective": "France / Int.",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "NBA : Wembanyama et les Spurs prennent leur revanche face aux Knicks",
+      "resume": "Les San Antonio Spurs ont remporté leur match contre les Knicks lors du célèbre Christmas Day de la NBA, vendredi. Malgré une belle égalisation des New-Yorkais à trois minutes de la fin, Victor Wembanyama a scellé l'écart. Il offre sa…",
+      "lien": "https://www.france24.com/fr/sports/20261225-nba-wembanyama-et-les-spurs-prennent-leur-revanche-face-aux-knicks",
+      "pubDate": "2026-12-25T20:59:40.000Z"
+    },
+    {
+      "id": "monde-uk homeless remain on streets de-2",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -130,7 +200,21 @@
       "pubDate": "2026-12-25T20:56:10.000Z"
     },
     {
-      "id": "monde-christmas gifts bring cheer to c-1",
+      "id": "declarations-trump to sign bill restricting c-1",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "Google News · Dirigeants",
+      "perspective": "Interviews & propos",
+      "kind": "aggregator",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation - Reuters",
+      "resume": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation &nbsp;&nbsp; Reuters",
+      "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQzZQU1VYUUZWdUpPTDdpR0U4ZmpvLUlxb3lxY2VYV2F5WmdmZDNDcGMtaURZUFpqVkFLOXgtRTBHaF9JQkh4ZWN0aHQ4eThKZ3VOZjA5NlM0cjhqb0NFNXAxbkVyT1IyWmZNTzZpU3FYMDFaSnM3OTktYU1pOEpoUWhJcWtlTExleGxhaWxSekZ3enlwZVBDcGNoWQ?oc=5",
+      "pubDate": "2026-12-25T20:56:06.000Z"
+    },
+    {
+      "id": "monde-christmas gifts bring cheer to c-3",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -142,34 +226,6 @@
       "resume": "Christmas gifts brought joy to children receiving Ebola treatment in eastern DR Congo.",
       "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/25/christmas-gifts-bring-cheer-to-children-with-ebola-in-dr-congo?traffic_source=rss",
       "pubDate": "2026-12-25T20:51:52.000Z"
-    },
-    {
-      "id": "declarations-russian aquatics federation head-4",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Russian Aquatics Federation head may invest in infrastructure for international events",
-      "resume": "Earlier, Russian President Vladimir Putin instructed the government to consider nominating Russia as a candidate to host the 2030 European Aquatics Championships and the 2031 or 2033 World Championships",
-      "lien": "https://tass.com/sports/2241403",
-      "pubDate": "2026-12-25T20:51:39.000Z"
-    },
-    {
-      "id": "declarations-moldova promises to pay off debt-5",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Moldova promises to pay off debt to CIS upon exiting — agency",
-      "resume": "Moldpres cited Foreign Minister Mihai Popsoi as also saying that Chisinau considers the debt estimate presented by the CIS secretariat to be inflated",
-      "lien": "https://tass.com/world/2241401",
-      "pubDate": "2026-12-25T20:47:47.000Z"
     },
     {
       "id": "monde-pour son discours de no xeb l ch-0",
@@ -186,7 +242,35 @@
       "pubDate": "2026-12-25T20:38:49.000Z"
     },
     {
-      "id": "monde-ukrainians fear renewed attacks -2",
+      "id": "declarations-finnish president says downed ob-5",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "Google News · Dirigeants",
+      "perspective": "Interviews & propos",
+      "kind": "aggregator",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Finnish president says downed object probably Russian missile - WORLD News Group",
+      "resume": "Finnish president says downed object probably Russian missile &nbsp;&nbsp; WORLD News Group",
+      "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNLWR0ZklYS3dmbUc4aThHQy1mQm5pV0t6Y1Q4Mks1SUpfeXlYdGpZeGdIVWtlbHFHRjJIbGp2Q1RjLTBYcHVTR2NiOF9RbTdOOFBxMkpDQUlLR01NME9wdzBKWVg5WUNVa3dLdmhXY3lmZ0o5bGZTQm9HRVFFbWZ1M01MbHR3Mi05MzdJR0otYjFtYXFVYXE3MQ?oc=5",
+      "pubDate": "2026-12-25T20:34:00.000Z"
+    },
+    {
+      "id": "monde-au perou le bilan de la coulee d-1",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "France 24",
+      "perspective": "France / Int.",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Au Pérou, le bilan de la coulée de boue s'alourdit et dépasse 70 morts",
+      "resume": "Au moins 73 personnes sont mortes dans la coulée de boue qui a touché lundi une localité située dans les Andes, au Pérou, selon un nouveau bilan officiel. Les équipes de secours, dont l'armée, sont mobilisées pour retrouver les victimes,…",
+      "lien": "https://www.france24.com/fr/am%C3%A9riques/20261225-au-p%C3%A9rou-le-bilan-de-la-coul%C3%A9e-de-boue-s-alourdit-%C3%A0-plus-de-70-morts",
+      "pubDate": "2026-12-25T20:31:33.000Z"
+    },
+    {
+      "id": "monde-ukrainians fear renewed attacks -4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -214,7 +298,7 @@
       "pubDate": "2026-12-25T20:18:19.000Z"
     },
     {
-      "id": "monde-as trump again threatens iran wh-3",
+      "id": "monde-as trump again threatens iran wh-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -256,21 +340,7 @@
       "pubDate": "2026-12-25T19:49:16.000Z"
     },
     {
-      "id": "monde-pakistan shuts al jazeera bureau-4",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Pakistan shuts Al Jazeera bureau in Islamabad",
-      "resume": "CCTV captures security officials taking part in the closure of Al Jazeera’s Islamabad bureau.",
-      "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/25/pakistan-shuts-al-jazeera-bureau-in-islamabad?traffic_source=rss",
-      "pubDate": "2026-12-25T19:45:43.000Z"
-    },
-    {
-      "id": "monde-south african influencer sbahle -5",
+      "id": "monde-south african influencer sbahle -4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "BBC World",
@@ -282,20 +352,6 @@
       "resume": "Police say Mpisane, a fitness influencer and reality TV star, had been stabbed.",
       "lien": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
       "pubDate": "2026-12-25T19:26:38.000Z"
-    },
-    {
-      "id": "monde-israeli strikes leave widespread-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Israeli strikes leave widespread destruction across Gaza",
-      "resume": "Israeli strikes leave widespread destruction across Gaza",
-      "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/25/israeli-strikes-leave-widespread-destruction-across-gaza?traffic_source=rss",
-      "pubDate": "2026-12-25T19:15:44.000Z"
     },
     {
       "id": "monde-en isra xeb l gadi eisenkot veut-2",
@@ -354,6 +410,20 @@
       "pubDate": "2026-12-25T18:38:38.000Z"
     },
     {
+      "id": "monde-madagascar une task force mise e-2",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "France 24",
+      "perspective": "France / Int.",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Madagascar : une task force mise en place pour fêter Noël en sécurité",
+      "resume": "🇲🇬 À Madagascar, attaques et vols à main armée se multiplient pendant les fêtes de fin d'année. Les malfaiteurs cherchent à réunir de l’argent pour les célébrer. Face à ce banditisme saisonnier, la police mène depuis deux mois une…",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261225-madagascar-une-task-force-mise-en-place-pour-f%C3%AAter-no%C3%ABl-en-s%C3%A9curit%C3%A9",
+      "pubDate": "2026-12-25T18:13:00.000Z"
+    },
+    {
       "id": "economie-presidentielle 2027 bercy missio-0",
       "topicKey": "economie",
       "topicLabel": "Économie",
@@ -366,20 +436,6 @@
       "resume": "Les ministres des comptes publics et de l’économie espèrent ainsi mettre la question des finances publiques au centre des débats à l’approche du scrutin. Le sujet étant, selon Bercy, ignoré par la plupart des candidats.",
       "lien": "https://www.lemonde.fr/politique/article/2026/12/25/jean-luc-tavernier-xavier-jaravel-natacha-valla-xavier-ragot-bercy-missionne-quatre-economistes-pour-faire-des-propositions-concretes-afin-de-reduire-le-deficit_6825301_823448.html",
       "pubDate": "2026-12-25T18:11:54.000Z"
-    },
-    {
-      "id": "declarations-finland says object it shot down-3",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "Google News · Dirigeants",
-      "perspective": "Interviews & propos",
-      "kind": "aggregator",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Finland says object it shot down was likely to have been a Russian cruise missile - Reuters",
-      "resume": "Finland says object it shot down was likely to have been a Russian cruise missile &nbsp;&nbsp; Reuters",
-      "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ?oc=5",
-      "pubDate": "2026-12-25T18:11:14.000Z"
     },
     {
       "id": "sante-100 000 cancer patients kept wai-0",
@@ -522,6 +578,20 @@
       "pubDate": "2026-12-25T17:20:17.000Z"
     },
     {
+      "id": "monde-victor wembanyama de retour a ne-3",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "France 24",
+      "perspective": "France / Int.",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Victor Wembanyama de retour à New York pour les Christmas Games",
+      "resume": "C’est le retour des traditionnels Christmas Games du basketball aux États-Unis et, par la même occasion, les retrouvailles de Victor Wembanyama avec New York. Au Madison Square Garden, les Spurs affrontent les Knicks, six mois après leur…",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261225-victor-wembanyama-de-retour-%C3%A0-new-york-pour-les-christmas-games",
+      "pubDate": "2026-12-25T17:07:26.000Z"
+    },
+    {
       "id": "culture-en ecosse le charme insolite des-1",
       "topicKey": "culture",
       "topicLabel": "Culture",
@@ -562,6 +632,20 @@
       "resume": "Britain’s King Charles used his annual Christmas message on Friday to deliver another warning about the rise of artificial intelligence, saying the “white heat of technology” should never be allowed to burn brighter than the light of…",
       "lien": "https://www.scmp.com/news/world/europe/article/3379370/king-charles-warns-ai-must-not-eclipse-humanity-christmas-message",
       "pubDate": "2026-12-25T16:56:47.000Z"
+    },
+    {
+      "id": "monde-interdite au pakistan al jazeera-4",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "France 24",
+      "perspective": "France / Int.",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Interdite au Pakistan, Al Jazeera dénonce \"une grave escalade\" contre la liberté de la presse",
+      "resume": "Le Pakistan a invalidé vendredi les licences permettant à Al Jazeera de travailler dans le pays, \"une grave escalade\" contre la liberté de la presse selon la chaîne qatarie.",
+      "lien": "https://www.france24.com/fr/asie-pacifique/20261225-interdite-au-pakistan-al-jazeera-d%C3%A9nonce-une-grave-escalade-contre-la-libert%C3%A9-de-la-presse",
+      "pubDate": "2026-12-25T16:49:50.000Z"
     },
     {
       "id": "monde-cuba les panneaux solaires chino-2",
@@ -718,6 +802,20 @@
       "pubDate": "2026-12-25T15:50:02.000Z"
     },
     {
+      "id": "monde-trois morts dans des affrontemen-5",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "France 24",
+      "perspective": "France / Int.",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Trois morts dans des affrontements à la frontière entre le Soudan et Addis Abeba",
+      "resume": "L'Éthiopie joue-t-elle un rôle dans la guerre au Soudan ? La tension monte entre Khartoum et Addis Abeba, à tel point que des affrontements ont éclaté à la frontière. D’après une source médicale, trois personnes ont été tuées. Les Forces…",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261225-trois-morts-dans-des-affrontements-%C3%A0-la-fronti%C3%A8re-entre-le-soudan-et-addis-abeba",
+      "pubDate": "2026-12-25T15:36:48.000Z"
+    },
+    {
       "id": "russie_eurasie-navalnaya thanks britain for bac-0",
       "topicKey": "russie_eurasie",
       "topicLabel": "Russie & Eurasie",
@@ -774,20 +872,6 @@
       "pubDate": "2026-12-25T15:19:36.000Z"
     },
     {
-      "id": "declarations-finnish president says downed ob-2",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "Google News · Dirigeants",
-      "perspective": "Interviews & propos",
-      "kind": "aggregator",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Finnish president says downed object was likely a Russian cruise missile - AP News",
-      "resume": "Finnish president says downed object was likely a Russian cruise missile &nbsp;&nbsp; AP News",
-      "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMnUtVWFuX0NueGllZlluVmNpZ1VoZ19uQkVYVXBSMnRYSnNRTVVEajJOU3dqV2NTVUw3SVVfUWFOQWNtbk9RVHBTTUJkSXNIMG5CR3lKNzE0THltaFpSdElyQVU2d24xUjFBYVFMaTlLckY0Zk15UWxaUTVJaG4wbzFFbFhVaWdDRG9BYzNfOWxVMFI1TmVzUVVmNA?oc=5",
-      "pubDate": "2026-12-25T15:15:00.000Z"
-    },
-    {
       "id": "environnement-30 c a tel aviv 25 c a jerusalem-1",
       "topicKey": "environnement",
       "topicLabel": "Environnement",
@@ -830,20 +914,6 @@
       "pubDate": "2026-12-25T15:00:07.000Z"
     },
     {
-      "id": "economie-la television contrainte de se t-2",
-      "topicKey": "economie",
-      "topicLabel": "Économie",
-      "source": "Le Monde Éco",
-      "perspective": "France / UE",
-      "kind": "independent",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "La télévision contrainte de se transformer pour éviter de disparaître",
-      "resume": "L’annonce du rachat de M6 par TF1, début décembre, est venue rappeler à quel point la vidéo à la demande et les médias sociaux poussent la télévision linéaire à revoir son modèle. Une évolution qui met au défi la régulation du secteur.",
-      "lien": "https://www.lemonde.fr/economie/article/2026/12/25/la-television-contrainte-de-se-transformer-pour-eviter-de-disparaitre_6825276_3234.html",
-      "pubDate": "2026-12-25T15:00:03.000Z"
-    },
-    {
       "id": "sante-qu est ce qu on mange quand il f-1",
       "topicKey": "sante",
       "topicLabel": "Santé",
@@ -856,6 +926,20 @@
       "resume": "Chaque hiver, la question se r&#xE9;p&#xE8;te : que manger pour faire grimper sa temp&#xE9;rature interne ? Chacun a son petit truc, entre le plat bien gras ou le piment, mais cela fonctionne-t-il vraiment ? Et bien, pas vraiment !",
       "lien": "https://www.franceinfo.fr/sante/qu-est-ce-qu-on-mange-quand-il-fait-froid_8343095.html#xtor=RSS-3-%5Bsante%5D",
       "pubDate": "2026-12-25T15:00:02.000Z"
+    },
+    {
+      "id": "economie-la television contrainte de se t-2",
+      "topicKey": "economie",
+      "topicLabel": "Économie",
+      "source": "Le Monde Éco",
+      "perspective": "France / UE",
+      "kind": "independent",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "La télévision contrainte de se transformer pour éviter de disparaître",
+      "resume": "L’annonce du rachat de M6 par TF1, début décembre, est venue rappeler à quel point la vidéo à la demande et les médias sociaux poussent la télévision linéaire à revoir son modèle. Une évolution qui met au défi la régulation du secteur.",
+      "lien": "https://www.lemonde.fr/economie/article/2026/12/25/la-television-contrainte-de-se-transformer-pour-eviter-de-disparaitre_6825276_3234.html",
+      "pubDate": "2026-12-25T15:00:00.000Z"
     },
     {
       "id": "sante-l acc xe8 s acc xe9 l xe9 r xe9 -2",
@@ -1278,7 +1362,7 @@
       "pubDate": "2026-12-25T10:00:03.000Z"
     },
     {
-      "id": "declarations-iraq s prime minister says army -1",
+      "id": "declarations-iraq s prime minister says army -2",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "Google News · Dirigeants",
@@ -1516,7 +1600,7 @@
       "pubDate": "2026-12-25T06:29:15.000Z"
     },
     {
-      "id": "monde-en direct guerre en ukraine la t-1",
+      "id": "monde-en direct guerre en ukraine la t-0",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "RFI",
@@ -1598,90 +1682,6 @@
       "resume": "Hong Kong’s strong initial public offering (IPO) market in 2026 has not only brought bigger bonuses for bankers but also generated more money for charity, according to stock exchange data. The charitable foundation of bourse operator Hong…",
       "lien": "https://www.scmp.com/business/markets/article/3379092/hong-kongs-ipo-wave-spreads-wealth-donations-hkex-charity-foundation-surge",
       "pubDate": "2026-12-25T05:00:08.000Z"
-    },
-    {
-      "id": "chine_asie-trump signals selective china ch-4",
-      "topicKey": "chine_asie",
-      "topicLabel": "Chine & Asie",
-      "source": "SCMP China",
-      "perspective": "Chine / Hong Kong",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Trump signals selective China chip curbs, Beijing vows to retaliate",
-      "resume": "Beijing warned on Friday of retaliation after US President Donald Trump signalled that his administration could enforce new US restrictions on China’s access to advanced AI chips. Trump suggested the most sophisticated semiconductors would…",
-      "lien": "https://www.scmp.com/news/china/diplomacy/article/3379308/trump-signals-selective-china-chip-curbs-saying-only-elite-tech-limits",
-      "pubDate": "2026-12-25T04:21:36.000Z"
-    },
-    {
-      "id": "chine_asie-type 05 vehicles the pla s armou-5",
-      "topicKey": "chine_asie",
-      "topicLabel": "Chine & Asie",
-      "source": "SCMP China",
-      "perspective": "Chine / Hong Kong",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Type 05 vehicles: the PLA’s armoured vanguard in a Taiwan attack?",
-      "resume": "If the People’s Liberation Army ever attempts an amphibious landing on Taiwan, its Type 05 armoured vehicles are likely to play a central role in the operation, according to US defence analysts. Launched from amphibious ships offshore,…",
-      "lien": "https://www.scmp.com/news/china/military/article/3379303/type-05-vehicles-plas-armoured-vanguard-taiwan-attack",
-      "pubDate": "2026-12-25T04:12:32.000Z"
-    },
-    {
-      "id": "tech-china s quest to close ai and te-3",
-      "topicKey": "tech",
-      "topicLabel": "Tech & sciences",
-      "source": "SCMP Tech",
-      "perspective": "Asie / Tech",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "China’s quest to close AI and tech gaps with US – and how far it has come in 2026",
-      "resume": "Catch up on some of SCMP’s biggest stories about AI and tech developments in China this year. If you would like to see more of our reporting, please consider subscribing. 1. The AI industrial revolution: why US faces a historic tech…",
-      "lien": "https://www.scmp.com/tech/article/3378465/chinas-quest-close-ai-and-tech-gaps-us-and-how-far-it-has-come-2026",
-      "pubDate": "2026-12-25T03:20:07.000Z"
-    },
-    {
-      "id": "tech-tencent restructures hunyuan ai -4",
-      "topicKey": "tech",
-      "topicLabel": "Tech & sciences",
-      "source": "SCMP Tech",
-      "perspective": "Asie / Tech",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Tencent restructures Hunyuan AI team amid ‘life and death’ race: source",
-      "resume": "Tencent Holdings has “restructured” its Hunyuan artificial intelligence team to better compete in the intensifying global and domestic AI race, though it has not conducted mass lay-offs, a person familiar with the matter told the South…",
-      "lien": "https://www.scmp.com/tech/big-tech/article/3379278/tencent-restructures-hunyuan-ai-team-amid-life-and-death-race-source",
-      "pubDate": "2026-12-25T03:00:13.000Z"
-    },
-    {
-      "id": "monde-study estimates venezuela twin q-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "SCMP World",
-      "perspective": "Asie / International",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Study estimates Venezuela twin quakes killed 5 times more than official toll",
-      "resume": "The twin earthquakes that struck Venezuela in June may have killed nearly 35,000 people, five times more than the official toll, consulting firm Anova, which examined 1,000 stricken buildings, said on Thursday. The back-to-back quakes,…",
-      "lien": "https://www.scmp.com/news/world/americas/article/3379300/study-estimates-venezuela-twin-quakes-killed-5-times-more-official-toll",
-      "pubDate": "2026-12-25T02:58:01.000Z"
-    },
-    {
-      "id": "economie-hong kong s strong ipo market dr-3",
-      "topicKey": "economie",
-      "topicLabel": "Économie",
-      "source": "SCMP Business",
-      "perspective": "Asie / Économie",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Hong Kong’s strong IPO market driving investment bank hiring spree: Robert Walters",
-      "resume": "Hong Kong’s investment banking sector is seeing robust hiring demand and rising year-end bonuses amid the city’s growing initial public offering (IPO) market, attracting talent from other financial service hubs, according to recruitment…",
-      "lien": "https://www.scmp.com/business/banking-finance/article/3379262/hong-kongs-strong-ipo-market-driving-investment-bank-hiring-spree-robert-walters",
-      "pubDate": "2026-12-25T02:00:17.000Z"
     }
   ]
 }
