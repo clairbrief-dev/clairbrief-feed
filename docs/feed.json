@@ -1,10 +1,136 @@
 {
-  "generatedAt": "2026-12-25T00:43:55.087Z",
+  "generatedAt": "2026-12-25T01:54:11.938Z",
   "count": 120,
-  "sourcesCount": 36,
+  "sourcesCount": 35,
   "items": [
     {
-      "id": "monde-trump says rubio talks to cuba a-0",
+      "id": "declarations-brazil to develop its own proces-0",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Brazil to develop its own processing of rare-earth metals — Lula da Silva",
+      "resume": "According to the Brazilian president, the country will manufacture \"products with high added value: smartphones, computers, and batteries for electric vehicles\"",
+      "lien": "https://tass.com/world/2240951",
+      "pubDate": "2026-12-25T01:46:49.000Z"
+    },
+    {
+      "id": "monde-christmas eve storm bring flight-2",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "BBC World",
+      "perspective": "UK / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Christmas Eve storm bring flight chaos and flood warnings to US",
+      "resume": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
+      "lien": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
+      "pubDate": "2026-12-25T01:21:15.000Z"
+    },
+    {
+      "id": "monde-gaza s christians mark fourth ch-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Gaza’s Christians mark fourth Christmas amid genocide",
+      "resume": "Palestinian Christians gathered for Christmas Eve Mass, praying for peace as the four year long genocide continues.",
+      "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/25/gazas-christians-mark-fourth-christmas-amid-genocide?traffic_source=rss",
+      "pubDate": "2026-12-25T01:19:07.000Z"
+    },
+    {
+      "id": "declarations-trump says us to decide in comin-1",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Trump says US to decide in coming weeks whether military action in Cuba necessary",
+      "resume": "The US president responded \"I don’t know\" when asked whether Cuban leadership could change due to US military involvement",
+      "lien": "https://tass.com/world/2240949",
+      "pubDate": "2026-12-25T01:17:49.000Z"
+    },
+    {
+      "id": "monde-libya reopens tripoli internatio-1",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Libya reopens Tripoli International Airport after 12 years of closure",
+      "resume": "Prime Minister Dbeibah says Terminal 1 is ready for passengers, with construction to begin on a second terminal.",
+      "lien": "https://www.aljazeera.com/news/2026/12/25/libya-reopens-tripoli-international-airport-after-12-years-of-closure?traffic_source=rss",
+      "pubDate": "2026-12-25T01:15:21.000Z"
+    },
+    {
+      "id": "declarations-us to sell patriot interceptors -2",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "US to sell Patriot interceptors to NATO countries for transferring them to Ukraine — Trump",
+      "resume": "The US president emphasized that the conflict \"should end\"",
+      "lien": "https://tass.com/world/2240947",
+      "pubDate": "2026-12-25T00:55:00.000Z"
+    },
+    {
+      "id": "environnement-en polynesie la depression tropi-0",
+      "topicKey": "environnement",
+      "topicLabel": "Environnement",
+      "source": "Le Monde Planète",
+      "perspective": "France / UE",
+      "kind": "independent",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "En Polynésie, la dépression tropicale Zita a engendré des dégâts matériels sans faire de victime, ni de blessé",
+      "resume": "Les alertes cycloniques ont été levées, jeudi, pour les quatre atolls – Mataiva, Tikehau, Rangiroa et Makatea – placés en vigilance rouge. Des restrictions de sortie ou de circulation restent en vigueur face à des conditions…",
+      "lien": "https://www.lemonde.fr/planete/article/2026/12/25/en-polynesie-la-depression-tropicale-zita-a-engendre-des-degats-materiels-sans-faire-de-victime-ni-de-blesse_6825130_3244.html",
+      "pubDate": "2026-12-25T00:44:00.000Z"
+    },
+    {
+      "id": "declarations-trump to sign bill restricting c-4",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "Google News · Dirigeants",
+      "perspective": "Interviews & propos",
+      "kind": "aggregator",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation - Reuters",
+      "resume": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation &nbsp;&nbsp; Reuters",
+      "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQzZQU1VYUUZWdUpPTDdpR0U4ZmpvLUlxb3lxY2VYV2F5WmdmZDNDcGMtaURZUFpqVkFLOXgtRTBHaF9JQkh4ZWN0aHQ4eThKZ3VOZjA5NlM0cjhqb0NFNXAxbkVyT1IyWmZNTzZpU3FYMDFaSnM3OTktYU1pOEpoUWhJcWtlTExleGxhaWxSekZ3enlwZVBDcGNoWQ?oc=5",
+      "pubDate": "2026-12-25T00:41:20.000Z"
+    },
+    {
+      "id": "monde-a christmas message from the int-2",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "A Christmas message from the International Space Station",
+      "resume": "Crew members from Expedition 75 aboard the International Space Station shared their favourite Christmas traditions.",
+      "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-christmasinspace?traffic_source=rss",
+      "pubDate": "2026-12-25T00:36:09.000Z"
+    },
+    {
+      "id": "monde-trump says rubio talks to cuba a-3",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -32,7 +158,7 @@
       "pubDate": "2026-12-25T00:06:55.000Z"
     },
     {
-      "id": "declarations-burnham will not change london s-0",
+      "id": "declarations-burnham will not change london s-3",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -44,20 +170,6 @@
       "resume": "The softening of rhetoric is accompanied by record-high military budgets and the strengthening of the UK’s military alliances directed against Russia, Yelena Ananyeva, head of the UK Studies Center at the Russian Academy of Sciences’…",
       "lien": "https://tass.com/politics/2240939",
       "pubDate": "2026-12-25T00:06:43.000Z"
-    },
-    {
-      "id": "declarations-trump says will not veto us chip-3",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "Google News · Dirigeants",
-      "perspective": "Interviews & propos",
-      "kind": "aggregator",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Trump says will not veto US chip export control bill - AFP.com",
-      "resume": "Trump says will not veto US chip export control bill &nbsp;&nbsp; AFP.com",
-      "lien": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNWU5SU1BxSDFYYjhjWUlPOFRBUHhNeWJndjVVekdIZ2g1Z2NOVHJIeE8zby1GbFhEZ2Q1ODYzU1AzRjJmcTlxM0xPaHBkU1RHcGlNMnpsbEQ2Yk9kVi1rcUctSldwT2xvU1J5Z1J1Zi0tOVIyOHRlVTR4Ykh0dFNvWA?oc=5",
-      "pubDate": "2026-12-25T00:02:09.000Z"
     },
     {
       "id": "chine_asie-why japan s nuclear submarine pu-0",
@@ -74,7 +186,7 @@
       "pubDate": "2026-12-25T00:00:08.000Z"
     },
     {
-      "id": "monde-iran war live us says iran lying-1",
+      "id": "monde-iran war live us says iran lying-4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -88,7 +200,7 @@
       "pubDate": "2026-12-25T00:00:00.000Z"
     },
     {
-      "id": "declarations-musk says ukraine intentionally -1",
+      "id": "declarations-musk says ukraine intentionally -4",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -102,7 +214,7 @@
       "pubDate": "2026-12-24T23:45:35.000Z"
     },
     {
-      "id": "monde-in call with macron iranian pres-2",
+      "id": "monde-in call with macron iranian pres-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -130,35 +242,7 @@
       "pubDate": "2026-12-24T23:36:47.000Z"
     },
     {
-      "id": "monde-libya s eastern commander hands -3",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Libya’s eastern commander hands military command to son in succession move",
-      "resume": "Eastern Libya&#039;s military commander Khalifa Haftar has handed control of the armed forces to his son, Saddam Haftar.",
-      "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/24/25-12-clip-libya-khalifa-haftar-saddam-haftar?traffic_source=rss",
-      "pubDate": "2026-12-24T23:28:18.000Z"
-    },
-    {
-      "id": "monde-christmas eve storm bring flight-2",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "BBC World",
-      "perspective": "UK / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Christmas Eve storm bring flight chaos and flood warnings to US",
-      "resume": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
-      "lien": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
-      "pubDate": "2026-12-24T23:14:29.000Z"
-    },
-    {
-      "id": "declarations-trump expresses hope ceasefire b-2",
+      "id": "declarations-trump expresses hope ceasefire b-5",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -167,7 +251,7 @@
       "lang": "en-US",
       "isDeclaration": true,
       "titre": "Trump expresses hope ceasefire between Russia, Ukraine to be observed",
-      "resume": "The US will \"see what happens,\" the president said",
+      "resume": "The US president said he had held phone conversations with Vladimir Zelensky and Vladimir Putin, though he did not specify when his conversation with the Russian leader took place",
       "lien": "https://tass.com/world/2240935",
       "pubDate": "2026-12-24T23:05:24.000Z"
     },
@@ -228,20 +312,6 @@
       "pubDate": "2026-12-24T22:37:18.000Z"
     },
     {
-      "id": "declarations-china launches three yaogan 51 r-3",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "China launches three Yaogan-51 remote sensing satellites",
-      "resume": "The satellites are primarily intended for conducting scientific experiments and studying the electromagnetic environment",
-      "lien": "https://tass.com/science/2240931",
-      "pubDate": "2026-12-24T22:33:31.000Z"
-    },
-    {
       "id": "monde-us military to support deportati-1",
       "topicKey": "monde",
       "topicLabel": "Monde",
@@ -268,20 +338,6 @@
       "resume": "Alex Millington-Cotes describes the \"very emotional\" moment he sees the explorer during a visit on Wednesday.",
       "lien": "https://www.bbc.co.uk/news/articles/cmkggzp653n9o?at_medium=RSS&at_campaign=rss",
       "pubDate": "2026-12-24T22:28:24.000Z"
-    },
-    {
-      "id": "monde-what s behind the 1 trillion us -4",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "What’s behind the $1 trillion US holiday shopping spree?",
-      "resume": "US spending surges 5 percent this holiday season despite persistent concerns about affordability and inflation.",
-      "lien": "https://www.aljazeera.com/economy/2026/12/24/whats-behind-the-record-1-trillion-us-holiday-shopping-spree?traffic_source=rss",
-      "pubDate": "2026-12-24T22:08:21.000Z"
     },
     {
       "id": "monde-aux xc9 tats unis une temp xea t-0",
@@ -312,20 +368,6 @@
       "pubDate": "2026-12-24T22:00:11.000Z"
     },
     {
-      "id": "declarations-s 400 components ready for being-4",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "S-400 components ready for being supplied to Indonesia from Turkey — portal",
-      "resume": "According to the report, Indonesia has become a new buyer of the air defense missile systems that Turkey purchased from Russia",
-      "lien": "https://tass.com/world/2240929",
-      "pubDate": "2026-12-24T21:59:23.000Z"
-    },
-    {
       "id": "monde-ukraine and russia trade blame o-2",
       "topicKey": "monde",
       "topicLabel": "Monde",
@@ -354,7 +396,7 @@
       "pubDate": "2026-12-24T21:40:24.000Z"
     },
     {
-      "id": "monde-syrie l explosion d une voiture -1",
+      "id": "monde-syrie l explosion d une voiture -0",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "RFI",
@@ -366,20 +408,6 @@
       "resume": "Une explosion meurtrière est survenue à Damas ce jeudi 24 décembre, à la veille de Noël. Au moins trois personnes ont été tuées et sept autre blessées, selon le ministère de la Santé, après la détonation d’un engin dans un taxi près d’un…",
       "lien": "https://www.rfi.fr/fr/moyen-orient/20261224-syrie-l-explosion-d-une-voiture-fait-trois-morts-et-sept-bless%C3%A9s-%C3%A0-damas",
       "pubDate": "2026-12-24T21:33:31.000Z"
-    },
-    {
-      "id": "declarations-two attacks by ukrainian army re-5",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Two attacks by Ukrainian army recorded in DPR during Christmas truce",
-      "resume": "The attacks were observed in the Gorlovka direction",
-      "lien": "https://tass.com/emergencies/2240927",
-      "pubDate": "2026-12-24T21:31:18.000Z"
     },
     {
       "id": "culture-musicians emotional tribute to g-0",
@@ -408,20 +436,6 @@
       "resume": "Depuis mercredi 23&#xA0;d&#xE9;cembre, le cessez-le-feu entre l'Ukraine et la Russie est en vigueur, mais il reste particuli&#xE8;rement fragile. Cette tr&#xEA;ve fait, au moins, du bien au moral des troupes.",
       "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-un-noel-particulier-sur-le-front_8343383.html#xtor=RSS-3-%5Bmonde%5D",
       "pubDate": "2026-12-24T21:29:23.000Z"
-    },
-    {
-      "id": "monde-the un s blue helmets who risks -5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "The UN’s blue helmets: Who risks their lives to keep the peace?",
-      "resume": "The top ten contributors to UN peacekeeping missions are all countries from the Global South.",
-      "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/24/the-uns-blue-helmets-who-risks-their-lives-to-keep-the-peace?traffic_source=rss",
-      "pubDate": "2026-12-24T21:29:16.000Z"
     },
     {
       "id": "monde-senegal l ofnac ouvre une enquet-0",
@@ -606,7 +620,7 @@
       "pubDate": "2026-12-24T19:53:53.000Z"
     },
     {
-      "id": "declarations-trump says he ll sign chips expo-1",
+      "id": "declarations-trump says he ll sign chips expo-2",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "Google News · Dirigeants",
@@ -914,7 +928,7 @@
       "pubDate": "2026-12-24T17:00:28.000Z"
     },
     {
-      "id": "environnement-jo 2030 le premier poste d emiss-0",
+      "id": "environnement-jo 2030 le premier poste d emiss-1",
       "topicKey": "environnement",
       "topicLabel": "Environnement",
       "source": "Le Monde Planète",
@@ -992,8 +1006,8 @@
       "kind": "independent",
       "lang": "en-US",
       "isDeclaration": false,
-      "titre": "Astronauts make Christmas Eve spacewalk to replace ISS cooling pump",
-      "resume": "Two astronauts aboard the International Space Station (ISS) were making a Christmas Eve spacewalk on Thursday to replace a failed cooling pump on the orbiting laboratory. Canadian Joshua Kutryk and Nasa’s Anil Menon began the spacewalk at…",
+      "titre": "Astronauts make Christmas Eve spacewalk to repair failed ISS cooling pump",
+      "resume": "Two astronauts aboard the International Space Station made a more than six-hour Christmas Eve spacewalk on Thursday to begin the replacement of a failed cooling pump on the orbiting laboratory. Canadian Joshua Kutryk and Nasa’s Anil Menon…",
       "lien": "https://www.scmp.com/news/world/united-states-canada/article/3379291/astronauts-make-christmas-eve-spacewalk-replace-iss-cooling-pump",
       "pubDate": "2026-12-24T16:40:33.000Z"
     },
@@ -1096,7 +1110,7 @@
       "pubDate": "2026-12-24T16:08:00.000Z"
     },
     {
-      "id": "environnement-sainte soline la prefecture auto-1",
+      "id": "environnement-sainte soline la prefecture auto-2",
       "topicKey": "environnement",
       "topicLabel": "Environnement",
       "source": "Le Monde Planète",
@@ -1166,7 +1180,7 @@
       "pubDate": "2026-12-24T15:52:53.000Z"
     },
     {
-      "id": "environnement-aux etats unis les fetes de noel-2",
+      "id": "environnement-aux etats unis les fetes de noel-3",
       "topicKey": "environnement",
       "topicLabel": "Environnement",
       "source": "Le Monde Planète",
@@ -1175,7 +1189,7 @@
       "lang": "fr-FR",
       "isDeclaration": false,
       "titre": "Aux Etats-Unis, les fêtes de Noël perturbées par de fortes pluies, de la neige et du blizzard",
-      "resume": "Le pays était coupé en deux, jeudi, avec de fortes chutes de neige dans le Nord-Ouest et le Midwest, tandis que l’Est recevait des pluies intenses. Dans la matinée, plus de 226 000 foyers et entreprises étaient privés d’électricité.",
+      "resume": "Le pays était coupé en deux, jeudi, avec de fortes chutes de neige dans le Nord-Ouest et le Midwest, tandis que l’Est recevait des pluies intenses. Dans l’après-midi, plus de 254 000 foyers et entreprises étaient privés d’électricité.",
       "lien": "https://www.lemonde.fr/international/article/2026/12/24/aux-etats-unis-les-fetes-de-noel-perturbees-par-de-fortes-pluies-de-la-neige-et-du-blizzard_6825103_3210.html",
       "pubDate": "2026-12-24T15:50:09.000Z"
     },
@@ -1404,7 +1418,7 @@
       "pubDate": "2026-12-24T14:25:11.000Z"
     },
     {
-      "id": "monde-guerre en ukraine une premiere j-0",
+      "id": "monde-guerre en ukraine une premiere j-1",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "RFI",
@@ -1460,7 +1474,7 @@
       "pubDate": "2026-12-24T13:59:06.000Z"
     },
     {
-      "id": "declarations-emmanuel macron affirme avoir de-4",
+      "id": "declarations-emmanuel macron affirme avoir de-5",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "Google News · France/UE",
@@ -1586,7 +1600,7 @@
       "pubDate": "2026-12-24T13:08:03.000Z"
     },
     {
-      "id": "environnement-grippe aviaire plus aucun foyer -4",
+      "id": "environnement-grippe aviaire plus aucun foyer -5",
       "topicKey": "environnement",
       "topicLabel": "Environnement",
       "source": "Le Monde Planète",
@@ -1668,20 +1682,6 @@
       "resume": "A Dutch court on Thursday ordered US tech giant Meta Platforms to immediately halt sales of its smart glasses in the Netherlands, ruling that the devices posed an unacceptable threat to privacy by enabling widespread covert ‌filming.…",
       "lien": "https://www.scmp.com/news/world/europe/article/3379285/dutch-court-orders-meta-halt-smart-glasses-sales-over-privacy-fears",
       "pubDate": "2026-12-24T12:49:18.000Z"
-    },
-    {
-      "id": "chine_asie-why sheikh hasina s vow to retur-3",
-      "topicKey": "chine_asie",
-      "topicLabel": "Chine & Asie",
-      "source": "BBC Asia",
-      "perspective": "UK / Asie",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Why Sheikh Hasina's vow to return is dividing Bangladesh",
-      "resume": "What to know about Sheikh Hasina's promised return to Bangladesh, where she faces the death sentence.",
-      "lien": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o?at_medium=RSS&at_campaign=rss",
-      "pubDate": "2026-12-24T12:46:02.000Z"
     }
   ]
 }
