@@ -1,8 +1,148 @@
 {
-  "generatedAt": "2026-12-24T23:32:08.019Z",
+  "generatedAt": "2026-12-25T00:43:55.087Z",
   "count": 120,
-  "sourcesCount": 35,
+  "sourcesCount": 36,
   "items": [
+    {
+      "id": "monde-trump says rubio talks to cuba a-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Trump says Rubio talks to Cuba ‘a lot’, calls island a ‘failed nation’",
+      "resume": "US president does not rule out seeking regime change during remarks on Christmas Eve.",
+      "lien": "https://www.aljazeera.com/news/2026/12/25/trump-says-rubio-talks-to-cuba-a-lot-calls-island-a-failed-nation?traffic_source=rss",
+      "pubDate": "2026-12-25T00:21:25.000Z"
+    },
+    {
+      "id": "sante-what it s like to work the chris-0",
+      "topicKey": "sante",
+      "topicLabel": "Santé",
+      "source": "BBC Health",
+      "perspective": "UK / Santé",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "What it's like to work the Christmas shift - by those on the NHS front line",
+      "resume": "We spoke to health professionals up and down the country about why they really value their Christmas working for their patients.",
+      "lien": "https://www.bbc.co.uk/news/articles/c65y1n0vmzx3o?at_medium=RSS&at_campaign=rss",
+      "pubDate": "2026-12-25T00:06:55.000Z"
+    },
+    {
+      "id": "declarations-burnham will not change london s-0",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Burnham will not change London’s line of confrontation with Russia — expert",
+      "resume": "The softening of rhetoric is accompanied by record-high military budgets and the strengthening of the UK’s military alliances directed against Russia, Yelena Ananyeva, head of the UK Studies Center at the Russian Academy of Sciences’…",
+      "lien": "https://tass.com/politics/2240939",
+      "pubDate": "2026-12-25T00:06:43.000Z"
+    },
+    {
+      "id": "declarations-trump says will not veto us chip-3",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "Google News · Dirigeants",
+      "perspective": "Interviews & propos",
+      "kind": "aggregator",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Trump says will not veto US chip export control bill - AFP.com",
+      "resume": "Trump says will not veto US chip export control bill &nbsp;&nbsp; AFP.com",
+      "lien": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNWU5SU1BxSDFYYjhjWUlPOFRBUHhNeWJndjVVekdIZ2g1Z2NOVHJIeE8zby1GbFhEZ2Q1ODYzU1AzRjJmcTlxM0xPaHBkU1RHcGlNMnpsbEQ2Yk9kVi1rcUctSldwT2xvU1J5Z1J1Zi0tOVIyOHRlVTR4Ykh0dFNvWA?oc=5",
+      "pubDate": "2026-12-25T00:02:09.000Z"
+    },
+    {
+      "id": "chine_asie-why japan s nuclear submarine pu-0",
+      "topicKey": "chine_asie",
+      "topicLabel": "Chine & Asie",
+      "source": "SCMP Asia",
+      "perspective": "Asie-Pacifique",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Why Japan’s nuclear submarine push stirs fears of underwater arms race in Northeast Asia",
+      "resume": "Japan’s move to consider acquiring nuclear-powered submarines could intensify an emerging underwater arms race with North and South Korea, as each country’s efforts to strengthen its defences fuel insecurity among its neighbours, according…",
+      "lien": "https://www.scmp.com/week-asia/politics/article/3379284/why-japans-nuclear-submarine-push-stirs-fears-underwater-arms-race-northeast-asia",
+      "pubDate": "2026-12-25T00:00:08.000Z"
+    },
+    {
+      "id": "monde-iran war live us says iran lying-1",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Iran war live: US says Iran ‘lying’ about tankers hitting mines in Hormuz",
+      "resume": "Iran says 14 tankers have hit mines near the Strait of Hormuz in two days, but the US calls the reports false.",
+      "lien": "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz?traffic_source=rss",
+      "pubDate": "2026-12-25T00:00:00.000Z"
+    },
+    {
+      "id": "declarations-musk says ukraine intentionally -1",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Musk says Ukraine intentionally violated terms of Starlink use",
+      "resume": "The SpaceX head made this statement in response to a post by US Representative Jimmy Panetta, in which the latter criticized restrictions placed on Starlink’s operation in Ukraine",
+      "lien": "https://tass.com/world/2240937",
+      "pubDate": "2026-12-24T23:45:35.000Z"
+    },
+    {
+      "id": "monde-in call with macron iranian pres-2",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "In call with Macron, Iranian president rejects cyberattack accusations",
+      "resume": "French president urges Tehran to stop &#039;hostile actions&#039; as Paris blames the IRGC for hacks on supermarket fridges.",
+      "lien": "https://www.aljazeera.com/news/2026/12/24/in-call-with-macron-iranian-president-rejects-cyberattack-accusations?traffic_source=rss",
+      "pubDate": "2026-12-24T23:37:00.000Z"
+    },
+    {
+      "id": "monde-thailande trois militants pro de-5",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "RFI",
+      "perspective": "Francophonie / Monde",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Thaïlande: trois militants pro-démocratie emprisonnés pour crime de lèse-majesté",
+      "resume": "Un tribunal thaïlandais a reconnu, jeudi 24 décembre, trois figures d'un mouvement réclamant une réforme de la monarchie en 2020, coupables de lèse-majesté. Ils ont été condamnés à deux ans de prison.",
+      "lien": "https://www.rfi.fr/fr/asie-pacifique/20261224-tha%C3%AFlande-trois-militants-pro-d%C3%A9mocratie-emprisonn%C3%A9s-pour-crime-de-l%C3%A8se-majest%C3%A9",
+      "pubDate": "2026-12-24T23:36:47.000Z"
+    },
+    {
+      "id": "monde-libya s eastern commander hands -3",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Libya’s eastern commander hands military command to son in succession move",
+      "resume": "Eastern Libya&#039;s military commander Khalifa Haftar has handed control of the armed forces to his son, Saddam Haftar.",
+      "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/24/25-12-clip-libya-khalifa-haftar-saddam-haftar?traffic_source=rss",
+      "pubDate": "2026-12-24T23:28:18.000Z"
+    },
     {
       "id": "monde-christmas eve storm bring flight-2",
       "topicKey": "monde",
@@ -18,7 +158,7 @@
       "pubDate": "2026-12-24T23:14:29.000Z"
     },
     {
-      "id": "declarations-trump expresses hope ceasefire b-0",
+      "id": "declarations-trump expresses hope ceasefire b-2",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -60,6 +200,20 @@
       "pubDate": "2026-12-24T23:00:10.000Z"
     },
     {
+      "id": "monde-un juge americain suspend le pla-3",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "RFI",
+      "perspective": "Francophonie / Monde",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Un juge américain suspend le plan d'expulsion de réfugiés somaliens de l'administration Trump",
+      "resume": "Coup d’arrêt, au moins temporaire, à la politique migratoire de Donald Trump. Un juge fédéral américain a suspendu mercredi 23 décembre la décision de l’administration visant à expulser plus de 4 400 réfugiés somaliens. Arrivés depuis…",
+      "lien": "https://www.rfi.fr/fr/afrique/20261224-un-juge-am%C3%A9ricain-suspend-le-plan-d-expulsion-de-r%C3%A9fugi%C3%A9s-somaliens-de-l-administration-trump",
+      "pubDate": "2026-12-24T22:48:20.000Z"
+    },
+    {
       "id": "monde-france un systeme de messagerie -2",
       "topicKey": "monde",
       "topicLabel": "Monde",
@@ -74,7 +228,7 @@
       "pubDate": "2026-12-24T22:37:18.000Z"
     },
     {
-      "id": "declarations-china launches three yaogan 51 r-1",
+      "id": "declarations-china launches three yaogan 51 r-3",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -102,7 +256,7 @@
       "pubDate": "2026-12-24T22:33:11.000Z"
     },
     {
-      "id": "sante-stepson visits sir ranulph fienn-0",
+      "id": "sante-stepson visits sir ranulph fienn-1",
       "topicKey": "sante",
       "topicLabel": "Santé",
       "source": "BBC Health",
@@ -116,7 +270,7 @@
       "pubDate": "2026-12-24T22:28:24.000Z"
     },
     {
-      "id": "monde-what s behind the 1 trillion us -0",
+      "id": "monde-what s behind the 1 trillion us -4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -158,7 +312,7 @@
       "pubDate": "2026-12-24T22:00:11.000Z"
     },
     {
-      "id": "declarations-s 400 components ready for being-2",
+      "id": "declarations-s 400 components ready for being-4",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -200,7 +354,7 @@
       "pubDate": "2026-12-24T21:40:24.000Z"
     },
     {
-      "id": "monde-syrie l explosion d une voiture -0",
+      "id": "monde-syrie l explosion d une voiture -1",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "RFI",
@@ -214,7 +368,7 @@
       "pubDate": "2026-12-24T21:33:31.000Z"
     },
     {
-      "id": "declarations-two attacks by ukrainian army re-3",
+      "id": "declarations-two attacks by ukrainian army re-5",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -256,7 +410,7 @@
       "pubDate": "2026-12-24T21:29:23.000Z"
     },
     {
-      "id": "monde-the un s blue helmets who risks -1",
+      "id": "monde-the un s blue helmets who risks -5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -268,20 +422,6 @@
       "resume": "The top ten contributors to UN peacekeeping missions are all countries from the Global South.",
       "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/24/the-uns-blue-helmets-who-risks-their-lives-to-keep-the-peace?traffic_source=rss",
       "pubDate": "2026-12-24T21:29:16.000Z"
-    },
-    {
-      "id": "declarations-factbox how catholics celebrate -4",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "FACTBOX: How Catholics celebrate Christmas",
-      "resume": "On December 25, Catholic churches hold three festive liturgies: at night, in the morning and during the day. After the solemn services, families gather for Christmas lunch or dinner",
-      "lien": "https://tass.com/society/2240923",
-      "pubDate": "2026-12-24T21:27:13.000Z"
     },
     {
       "id": "monde-senegal l ofnac ouvre une enquet-0",
@@ -324,20 +464,6 @@
       "resume": "US President Donald Trump on Thursday said that he will reluctantly sign a package of sweeping China-specific export control bills, a day after Washington and Beijing extended their trade agreement for six more months. “I think it’s a bill…",
       "lien": "https://www.scmp.com/news/china/diplomacy/article/3379293/trump-says-hell-sign-sweeping-chip-bills-china-vows-resolute-countermeasures",
       "pubDate": "2026-12-24T21:07:24.000Z"
-    },
-    {
-      "id": "declarations-vatican s special envoy to ukrai-5",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Vatican’s special envoy to Ukraine satisfied with work on humanitarian issues",
-      "resume": "The humanitarian efforts can lead to peace, Matteo Zuppi said",
-      "lien": "https://tass.com/world/2240921",
-      "pubDate": "2026-12-24T21:02:39.000Z"
     },
     {
       "id": "culture-i play rocky comment sylvester s-1",
@@ -410,46 +536,18 @@
       "pubDate": "2026-12-24T20:39:46.000Z"
     },
     {
-      "id": "monde-jerusalem daily palestinians mar-2",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Jerusalem Daily: Palestinians mark a muted Christmas Eve",
-      "resume": "Palestinians mark a muted Christmas Eve under occupation.",
-      "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/24/jerusalem-daily-palestinians-mark-a-muted-christmas-eve?traffic_source=rss",
-      "pubDate": "2026-12-24T20:30:39.000Z"
-    },
-    {
-      "id": "monde-raging storm leaves more than 25-3",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Raging storm leaves more than 250,000 US homes powerless before Christmas",
-      "resume": "Massive cross-country winter storm has hammered US power grid, grounding flights and snarling holiday travel nationwide.",
-      "lien": "https://www.aljazeera.com/news/2026/12/24/raging-storm-leaves-more-than-250000-us-homes-powerless-before-christmas?traffic_source=rss",
-      "pubDate": "2026-12-24T20:24:59.000Z"
-    },
-    {
-      "id": "monde-could temporary ceasefires lead -4",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Could temporary ceasefires lead to lasting peace in Ukraine?",
-      "resume": "Zelenskyy and EU call for short pauses to become long-term peace.",
-      "lien": "https://www.aljazeera.com/video/inside-story/2026/12/24/could-temporary-ceasefires-lead-to-lasting-peace-in-ukraine?traffic_source=rss",
-      "pubDate": "2026-12-24T20:19:29.000Z"
+      "id": "declarations-argentine javier milei affirme q-3",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "Google News · France/UE",
+      "perspective": "Déclarations FR/UE",
+      "kind": "aggregator",
+      "lang": "fr-FR",
+      "isDeclaration": true,
+      "titre": "Argentine: Javier Milei affirme que les États-Unis l'aideront à \"récupérer\" les îles Malouines - tv5monde",
+      "resume": "Argentine: Javier Milei affirme que les États-Unis l'aideront à \"récupérer\" les îles Malouines &nbsp;&nbsp; tv5monde",
+      "lien": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOUWV5ZGN0M1BRRWJhLUZBRFJhUkpSZ3d3ZkRfZmpzbE5EVEo2NGRZdnZZdFdPeXdvekJyRERQYXVwZ3JZRzg1S1NUeEZPMUZFZEZOMXY3QTcxbV8wSzZ6YzhlYm5vLURxU0k5WHZFVW1GZnpuTmgybDBVRzlZeTBTN056NVVCUmZjZjZJbEhwSi1jN1dwWndYcm1xSGJmajVBYU90UV9SOGw4VkIwZU5MdVZDYUNmZDNYcFhEZVAwSC1vRG80STJMbzF3am9GeGJwaGkwc2EwUTh0UjQ?oc=5",
+      "pubDate": "2026-12-24T20:28:00.000Z"
     },
     {
       "id": "economie-le bhv marais et son antenne de -0",
@@ -508,20 +606,6 @@
       "pubDate": "2026-12-24T19:53:53.000Z"
     },
     {
-      "id": "monde-al jazeera reporter shares chris-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Al Jazeera reporter shares Christmas Eve in her hometown Bethlehem",
-      "resume": "Al Jazeera’s Nida Ibrahim reflects on Christmas Eve in her hometown of Bethlehem, in the occupied West Bank.",
-      "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/24/aje-onl-nf_inside-bethlehem-on-christmas-eve-with-nida-ibrahim-241226?traffic_source=rss",
-      "pubDate": "2026-12-24T19:52:23.000Z"
-    },
-    {
       "id": "declarations-trump says he ll sign chips expo-1",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
@@ -548,20 +632,6 @@
       "resume": "Son cri de col&#xE8;re a &#xE9;mu la France enti&#xE8;re&#xA0;: atteinte d'un cancer du pancr&#xE9;as, Val&#xE9;rie Paecht a lanc&#xE9; un appel lundi, dans le \"20 Heures\", pour avoir acc&#xE8;s &#xE0; un traitement r&#xE9;volutionnaire et…",
       "lien": "https://www.franceinfo.fr/sante/cancer/je-n-arrive-pas-a-realiser-valerie-paecht-atteinte-d-un-cancer-du-pancreas-va-recevoir-un-acces-accelere-au-rasonque_8343386.html#xtor=RSS-3-%5Bsante%5D",
       "pubDate": "2026-12-24T19:41:16.000Z"
-    },
-    {
-      "id": "monde-seismes au venezuela une etude e-4",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "RFI",
-      "perspective": "Francophonie / Monde",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Séismes au Venezuela: une étude estime à 34 800 le nombre de victimes, loin du bilan officiel",
-      "resume": "Au Venezuela, le double-séisme survenu le 24 juin 2026 pourrait bien avoir fait près de 35 000 victimes. Une étude d'un consultant privé estime que le bilan serait en réalité bien plus élevé que celui annoncé par le gouvernement, qui…",
-      "lien": "https://www.rfi.fr/fr/am%C3%A9riques/20261224-s%C3%A9ismes-au-venezuela-une-%C3%A9tude-estime-%C3%A0-34-800-le-nombre-de-victimes-loin-du-bilan-officiel",
-      "pubDate": "2026-12-24T19:39:11.000Z"
     },
     {
       "id": "monde-donald trump affirme qu il d xe9-4",
@@ -634,7 +704,7 @@
       "pubDate": "2026-12-24T19:19:04.000Z"
     },
     {
-      "id": "economie-canadian banks seek to ease cash-3",
+      "id": "economie-demand for cash jumps in canada -3",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "BBC Business",
@@ -642,7 +712,7 @@
       "kind": "public",
       "lang": "en-US",
       "isDeclaration": false,
-      "titre": "Canadian banks seek to ease cash shortage concerns after cyber-attack warning",
+      "titre": "Demand for cash jumps in Canada after cyber-attack warning",
       "resume": "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.",
       "lien": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
       "pubDate": "2026-12-24T19:16:27.000Z"
@@ -690,20 +760,6 @@
       "pubDate": "2026-12-24T18:58:46.000Z"
     },
     {
-      "id": "monde-emmanuel macron demande au presi-3",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "RFI",
-      "perspective": "Francophonie / Monde",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Emmanuel Macron demande au président iranien de cesser les «actions hostiles» contre la France",
-      "resume": "Le président français a échangé au téléphone avec son homologue iranien jeudi 24 décembre 2026, fustigeant des actions menées à l'encontre de la France, sans en préciser la nature exacte. Le chef d'État iranien, Massoud Pezeshkian, a…",
-      "lien": "https://www.rfi.fr/fr/moyen-orient/20261224-emmanuel-macron-demande-au-pr%C3%A9sident-iranien-de-cesser-les-actions-hostiles-contre-la-france",
-      "pubDate": "2026-12-24T18:56:40.000Z"
-    },
-    {
       "id": "tech-celebrate nature 039 s wild and -0",
       "topicKey": "tech",
       "topicLabel": "Tech & sciences",
@@ -744,20 +800,6 @@
       "resume": "Déclarations enflammées, billets érotiques et cœurs brisés… La chercheuse Eva Lia Wyss et son équipe ont récolté au fil des ans plus de 50 000 messages d’amants et d’amoureux. Leur travail met en lumière la complexité des relations…",
       "lien": "https://www.courrierinternational.com/long-format/reportage-l-incroyable-collection-de-lettres-d-amour-des-archives-de-coblence_245029_1",
       "pubDate": "2026-12-24T18:08:12.000Z"
-    },
-    {
-      "id": "declarations-president trump says he will sig-5",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "Google News · Dirigeants",
-      "perspective": "Interviews & propos",
-      "kind": "aggregator",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "President Trump Says He Will Sign AI Export Control Bills - The Information",
-      "resume": "President Trump Says He Will Sign AI Export Control Bills &nbsp;&nbsp; The Information",
-      "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMmVSSlljNGR3RjR1bmVOVFdyWDcyOVJrNUw2WW55M3R5UkZQN3M5RVJMMklLbExWZzIxckVRY24xdFh4ZUdaa3dOV24zSzNmdlZWaHRvOHlmMGZOa2NZTEpobVJtRHhqUC0yMHhlZERFM0dJMlNHblVfSFp5NlZUS05EUktSMHJWanlJVG5VeXp6cmZIbElhM1Jicw?oc=5",
-      "pubDate": "2026-12-24T18:07:00.000Z"
     },
     {
       "id": "economie-la difficulte de surveiller l ia-2",
@@ -828,20 +870,6 @@
       "resume": "Aux &#xC9;tats-Unis, No&#xEB;l sera mouvement&#xE9; cette ann&#xE9;e&#xA0;: une puissante temp&#xEA;te traverse le centre du pays. Un mauvais temps qui perturbe les transports, en cette p&#xE9;riode particuli&#xE8;rement charg&#xE9;e dans…",
       "lien": "https://www.franceinfo.fr/monde/usa/mon-vol-a-ete-retarde-puis-annule-puis-reprogramme-aux-etats-unis-une-puissante-tempete-de-neige-paralyse-les-transports-la-veille-de-noel_8343068.html#xtor=RSS-3-%5Beconomie%5D",
       "pubDate": "2026-12-24T17:22:24.000Z"
-    },
-    {
-      "id": "monde-surveillance aerienne autorisati-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "RFI",
-      "perspective": "Francophonie / Monde",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Surveillance aérienne, autorisation, code couleur: quand les autorités prennent très au sérieux l’arrivée du Père Noël",
-      "resume": "À l'approche du réveillon de Noël, plusieurs pays et communes sortent des textes aussi officiels qu'insolites pour encadrer la tant attendue tournée de l'homme en rouge. Autorisation de survol, contrôle de sécurité du traîneau ou encore…",
-      "lien": "https://www.rfi.fr/fr/g%C3%A9n%C3%A9ral/20261224-surveillance-a%C3%A9rienne-autorisation-code-couleur-quand-les-autorit%C3%A9s-prennent-tr%C3%A8s-au-s%C3%A9rieux-l-arriv%C3%A9e-du-p%C3%A8re-no%C3%ABl",
-      "pubDate": "2026-12-24T17:14:48.000Z"
     },
     {
       "id": "monde-zelensky and putin say truce lar-0",
@@ -1166,6 +1194,20 @@
       "pubDate": "2026-12-24T15:42:59.000Z"
     },
     {
+      "id": "monde-onu ce que dit la crise de succe-4",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "RFI",
+      "perspective": "Francophonie / Monde",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "ONU: ce que dit la crise de succession d'Antonio Guterres sur l'état des Nations unies",
+      "resume": "La crise de succession continue aux Nations unies, faute d'avoir pu désigner un nouveau secrétaire général avant le départ d'Antonio Guterres, dont le mandat s'achève le 31 décembre. Fait plutôt rare, la secrétaire générale adjointe,…",
+      "lien": "https://www.rfi.fr/fr/monde/20261224-onu-ce-que-dit-la-crise-de-succession-d-antonio-guterres-sur-l-%C3%A9tat-des-nations-unies",
+      "pubDate": "2026-12-24T15:41:24.000Z"
+    },
+    {
       "id": "monde-at least 19 people killed in sui-3",
       "topicKey": "monde",
       "topicLabel": "Monde",
@@ -1362,7 +1404,7 @@
       "pubDate": "2026-12-24T14:25:11.000Z"
     },
     {
-      "id": "monde-guerre en ukraine une premiere j-1",
+      "id": "monde-guerre en ukraine une premiere j-0",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "RFI",
@@ -1418,7 +1460,7 @@
       "pubDate": "2026-12-24T13:59:06.000Z"
     },
     {
-      "id": "declarations-emmanuel macron affirme avoir de-3",
+      "id": "declarations-emmanuel macron affirme avoir de-4",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "Google News · France/UE",
@@ -1640,48 +1682,6 @@
       "resume": "What to know about Sheikh Hasina's promised return to Bangladesh, where she faces the death sentence.",
       "lien": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o?at_medium=RSS&at_campaign=rss",
       "pubDate": "2026-12-24T12:46:02.000Z"
-    },
-    {
-      "id": "declarations-l iran ne cedera pas aux sanctio-1",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "Google News · France/UE",
-      "perspective": "Déclarations FR/UE",
-      "kind": "aggregator",
-      "lang": "fr-FR",
-      "isDeclaration": true,
-      "titre": "L'Iran ne cédera pas aux sanctions américaines, affirme le ministre Araghchi - Euronews.com",
-      "resume": "L'Iran ne cédera pas aux sanctions américaines, affirme le ministre Araghchi &nbsp;&nbsp; Euronews.com",
-      "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNOER2WUhFWmEtVm56blFhZi1HZzREZUdDZzhEaUtBZ1dZY2JqeTJ3WnhqdC1ibG0wWlNtQnpiQzlaUWVmaXdsYzExcXE0QXRnWWV3QUM4TU94YTFSMHdHSmpJcUk3eGp1YXNPZGxJTG5PS2FnWVVJSzhIR1RCWlFjdlVUTXNuNmxRZFIzOGJsRFdKeVpGaUhLWm52WE4yRnByMlNBYjFGdkZLT2RfLUE?oc=5",
-      "pubDate": "2026-12-24T12:35:28.000Z"
-    },
-    {
-      "id": "tech-meta ordered to stop selling sma-4",
-      "topicKey": "tech",
-      "topicLabel": "Tech & sciences",
-      "source": "The Verge",
-      "perspective": "US / Tech",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Meta ordered to stop selling smart glasses in the Netherlands",
-      "resume": "A Dutch court today ordered Meta to halt sales of its smart glasses across the country. The judge found that Meta failed to implement safeguards that would protect the privacy of other people, and that it violates Europe's GDPR regulations…",
-      "lien": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
-      "pubDate": "2026-12-24T12:34:55.000Z"
-    },
-    {
-      "id": "sante-flu cases in hospital ease ahead-1",
-      "topicKey": "sante",
-      "topicLabel": "Santé",
-      "source": "BBC Health",
-      "perspective": "UK / Santé",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Flu cases in hospital ease ahead of Christmas but numbers remain high",
-      "resume": "Just over 5,300 people were in hospital with flu last week and another 2,000 admitted with Covid in England.",
-      "lien": "https://www.bbc.co.uk/news/articles/c6lyy0lzdee0o?at_medium=RSS&at_campaign=rss",
-      "pubDate": "2026-12-24T12:08:05.000Z"
     }
   ]
 }
