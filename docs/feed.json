@@ -1,10 +1,164 @@
 {
-  "generatedAt": "2026-12-25T02:43:38.779Z",
+  "generatedAt": "2026-12-25T03:45:10.989Z",
   "count": 120,
-  "sourcesCount": 33,
+  "sourcesCount": 34,
   "items": [
     {
-      "id": "monde-argentina s milei bets on trump -0",
+      "id": "declarations-rodriguez announces growth in ve-0",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Rodriguez announces growth in Venezuela’s economy in Christmas greeting",
+      "resume": "The country’s authorized president added that the economy is expected to double in size in the next five years",
+      "lien": "https://tass.com/world/2240961",
+      "pubDate": "2026-12-25T03:35:28.000Z"
+    },
+    {
+      "id": "monde-floods kill at least 115 in dr c-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Floods kill at least 115 in DR Congo’s capital, affecting 5,600 households",
+      "resume": "Poor drainage exacerbates risks in Kinshasa, where rapid urbanisation leaves residents vulnerable to flash flooding.",
+      "lien": "https://www.aljazeera.com/news/2026/12/25/floods-kill-at-least-115-in-dr-congos-capital-affecting-5600-households?traffic_source=rss",
+      "pubDate": "2026-12-25T03:31:33.000Z"
+    },
+    {
+      "id": "tech-china s quest to close ai and te-0",
+      "topicKey": "tech",
+      "topicLabel": "Tech & sciences",
+      "source": "SCMP Tech",
+      "perspective": "Asie / Tech",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "China’s quest to close AI and tech gaps with US – and how far it has come in 2026",
+      "resume": "Catch up on some of SCMP’s biggest stories about AI and tech developments in China this year. If you would like to see more of our reporting, please consider subscribing. 1. The AI industrial revolution: why US faces a historic tech…",
+      "lien": "https://www.scmp.com/tech/article/3378465/chinas-quest-close-ai-and-tech-gaps-us-and-how-far-it-has-come-2026",
+      "pubDate": "2026-12-25T03:20:07.000Z"
+    },
+    {
+      "id": "declarations-tightening of us controls on chi-1",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Tightening of US controls on chip exports to undermine economic order — Chinese embassy",
+      "resume": "Spokesperson Liu Chang said that the legislation, which may be adopted, \"is a serious departure from the common understanding between the two presidents\" and earlier agreements attained during China-US consultations",
+      "lien": "https://tass.com/economy/2240957",
+      "pubDate": "2026-12-25T03:11:11.000Z"
+    },
+    {
+      "id": "monde-eisenkot talks with top us democ-1",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Eisenkot talks with top US Democrats, seeks ‘broad’ support for Israel",
+      "resume": "Eisenkot speaks separately to Democrat leadership, reiterates commitment to Trump&#039;s 20-point plan for Gaza.",
+      "lien": "https://www.aljazeera.com/news/2026/12/25/eisenkot-talks-with-top-us-democrats-seeks-broad-support-for-israel?traffic_source=rss",
+      "pubDate": "2026-12-25T03:07:41.000Z"
+    },
+    {
+      "id": "tech-tencent restructures hunyuan ai -1",
+      "topicKey": "tech",
+      "topicLabel": "Tech & sciences",
+      "source": "SCMP Tech",
+      "perspective": "Asie / Tech",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Tencent restructures Hunyuan AI team amid ‘life and death’ race: source",
+      "resume": "Tencent Holdings has “restructured” its Hunyuan artificial intelligence team to better compete in the intensifying global and domestic AI race, though it has not conducted mass lay-offs, a person familiar with the matter told the South…",
+      "lien": "https://www.scmp.com/tech/big-tech/article/3379278/tencent-restructures-hunyuan-ai-team-amid-life-and-death-race-source",
+      "pubDate": "2026-12-25T03:00:13.000Z"
+    },
+    {
+      "id": "chine_asie-why health insurance still leave-0",
+      "topicKey": "chine_asie",
+      "topicLabel": "Chine & Asie",
+      "source": "SCMP Asia",
+      "perspective": "Asie-Pacifique",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Why health insurance still leaves Filipinos and Indonesians with hefty medical bills",
+      "resume": "When Anna paid 120,000 pesos (US$1,870) for a hysterectomy in 2023 despite her contributions to the Philippines’ state health insurance scheme as a government employee, she wondered about the adequacy of her coverage. The 45-year-old said…",
+      "lien": "https://www.scmp.com/week-asia/health-environment/article/3379281/why-health-insurance-still-leaves-filipinos-and-indonesians-hefty-medical-bills",
+      "pubDate": "2026-12-25T03:00:09.000Z"
+    },
+    {
+      "id": "monde-study estimates venezuela twin q-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "SCMP World",
+      "perspective": "Asie / International",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Study estimates Venezuela twin quakes killed 5 times more than official toll",
+      "resume": "The twin earthquakes that struck Venezuela in June may have killed nearly 35,000 people, five times more than the official toll, consulting firm Anova, which examined 1,000 stricken buildings, said on Thursday. The back-to-back quakes,…",
+      "lien": "https://www.scmp.com/news/world/americas/article/3379300/study-estimates-venezuela-twin-quakes-killed-5-times-more-official-toll",
+      "pubDate": "2026-12-25T02:58:01.000Z"
+    },
+    {
+      "id": "monde-crowds block city entrances amid-2",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Crowds block city entrances amid threat of protest at Arab lawmaker’s home",
+      "resume": "Crowds blocked entrances to the Israeli city of Taybeh after a protest was allegedly planned outside Ahmad Tibi&#039;s home.",
+      "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/25/crowds-block-city-entrances-amid-threat-of-protest-at-arab-lawmakers-home?traffic_source=rss",
+      "pubDate": "2026-12-25T02:37:00.000Z"
+    },
+    {
+      "id": "monde-you ve arrested santa man dresse-3",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "‘You’ve arrested Santa,’ man dressed up as Santa Claus says after arrest",
+      "resume": "A man dressed up as Santa Claus found himself on the naughty list after allegedly driving under the influence.",
+      "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-santaclausarrested?traffic_source=rss",
+      "pubDate": "2026-12-25T02:30:55.000Z"
+    },
+    {
+      "id": "monde-can libya overcome its divisions-4",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Can Libya overcome its divisions and build a unified army?",
+      "resume": "Saddam Haftar&#039;s appointment raises new questions about Washington&#039;s push to unite the country&#039;s rival forces.",
+      "lien": "https://www.aljazeera.com/news/2026/12/25/can-libya-overcome-its-divisions-and-build-a-unified-army?traffic_source=rss",
+      "pubDate": "2026-12-25T02:30:16.000Z"
+    },
+    {
+      "id": "monde-argentina s milei bets on trump -1",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "SCMP World",
@@ -46,7 +200,7 @@
       "pubDate": "2026-12-25T02:00:12.000Z"
     },
     {
-      "id": "declarations-brazil to develop its own proces-0",
+      "id": "declarations-brazil to develop its own proces-2",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -74,7 +228,7 @@
       "pubDate": "2026-12-25T01:21:15.000Z"
     },
     {
-      "id": "monde-gaza s christians mark fourth ch-0",
+      "id": "monde-gaza s christians mark fourth ch-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -88,7 +242,7 @@
       "pubDate": "2026-12-25T01:19:07.000Z"
     },
     {
-      "id": "declarations-trump says us to decide in comin-1",
+      "id": "declarations-trump says us to decide in comin-3",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -100,20 +254,6 @@
       "resume": "The US president responded \"I don’t know\" when asked whether Cuban leadership could change due to US military involvement",
       "lien": "https://tass.com/world/2240949",
       "pubDate": "2026-12-25T01:17:49.000Z"
-    },
-    {
-      "id": "monde-libya reopens tripoli internatio-1",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Libya reopens Tripoli International Airport after 12 years of closure",
-      "resume": "Prime Minister Dbeibah says Terminal 1 is ready for passengers, with construction to begin on a second terminal.",
-      "lien": "https://www.aljazeera.com/news/2026/12/25/libya-reopens-tripoli-international-airport-after-12-years-of-closure?traffic_source=rss",
-      "pubDate": "2026-12-25T01:15:21.000Z"
     },
     {
       "id": "declarations-tech ceo s top interview tip be -5",
@@ -130,7 +270,7 @@
       "pubDate": "2026-12-25T01:00:00.000Z"
     },
     {
-      "id": "declarations-us to sell patriot interceptors -2",
+      "id": "declarations-us to sell patriot interceptors -4",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -172,34 +312,6 @@
       "pubDate": "2026-12-25T00:41:20.000Z"
     },
     {
-      "id": "monde-a christmas message from the int-2",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "A Christmas message from the International Space Station",
-      "resume": "Crew members from Expedition 75 aboard the International Space Station shared their favourite Christmas traditions.",
-      "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-christmasinspace?traffic_source=rss",
-      "pubDate": "2026-12-25T00:36:09.000Z"
-    },
-    {
-      "id": "monde-trump says rubio talks to cuba a-3",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Trump says Rubio talks to Cuba ‘a lot’, calls island a ‘failed nation’",
-      "resume": "US president does not rule out seeking regime change during remarks on Christmas Eve.",
-      "lien": "https://www.aljazeera.com/news/2026/12/25/trump-says-rubio-talks-to-cuba-a-lot-calls-island-a-failed-nation?traffic_source=rss",
-      "pubDate": "2026-12-25T00:21:25.000Z"
-    },
-    {
       "id": "sante-what it s like to work the chris-0",
       "topicKey": "sante",
       "topicLabel": "Santé",
@@ -214,7 +326,7 @@
       "pubDate": "2026-12-25T00:06:55.000Z"
     },
     {
-      "id": "declarations-burnham will not change london s-3",
+      "id": "declarations-burnham will not change london s-5",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -228,7 +340,7 @@
       "pubDate": "2026-12-25T00:06:43.000Z"
     },
     {
-      "id": "chine_asie-why japan s nuclear submarine pu-0",
+      "id": "chine_asie-why japan s nuclear submarine pu-1",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP Asia",
@@ -240,48 +352,6 @@
       "resume": "Japan’s move to consider acquiring nuclear-powered submarines could intensify an emerging underwater arms race with North and South Korea, as each country’s efforts to strengthen its defences fuel insecurity among its neighbours, according…",
       "lien": "https://www.scmp.com/week-asia/politics/article/3379284/why-japans-nuclear-submarine-push-stirs-fears-underwater-arms-race-northeast-asia",
       "pubDate": "2026-12-25T00:00:08.000Z"
-    },
-    {
-      "id": "monde-iran war live us says iran lying-4",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Iran war live: US says Iran ‘lying’ about tankers hitting mines in Hormuz",
-      "resume": "Iran says 14 tankers have hit mines near the Strait of Hormuz in two days, but the US calls the reports false.",
-      "lien": "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz?traffic_source=rss",
-      "pubDate": "2026-12-25T00:00:00.000Z"
-    },
-    {
-      "id": "declarations-musk says ukraine intentionally -4",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Musk says Ukraine intentionally violated terms of Starlink use",
-      "resume": "The SpaceX head made this statement in response to a post by US Representative Jimmy Panetta, in which the latter criticized restrictions placed on Starlink’s operation in Ukraine",
-      "lien": "https://tass.com/world/2240937",
-      "pubDate": "2026-12-24T23:45:35.000Z"
-    },
-    {
-      "id": "monde-in call with macron iranian pres-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "In call with Macron, Iranian president rejects cyberattack accusations",
-      "resume": "French president urges Tehran to stop &#039;hostile actions&#039; as Paris blames the IRGC for hacks on supermarket fridges.",
-      "lien": "https://www.aljazeera.com/news/2026/12/24/in-call-with-macron-iranian-president-rejects-cyberattack-accusations?traffic_source=rss",
-      "pubDate": "2026-12-24T23:37:00.000Z"
     },
     {
       "id": "monde-thailande trois militants pro de-5",
@@ -298,21 +368,7 @@
       "pubDate": "2026-12-24T23:36:47.000Z"
     },
     {
-      "id": "declarations-trump expresses hope ceasefire b-5",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Trump expresses hope ceasefire between Russia, Ukraine to be observed",
-      "resume": "The US president said he had held phone conversations with Vladimir Zelensky and Vladimir Putin, though he did not specify when his conversation with the Russian leader took place",
-      "lien": "https://tass.com/world/2240935",
-      "pubDate": "2026-12-24T23:05:24.000Z"
-    },
-    {
-      "id": "monde-pope leo on christmas eve appeal-1",
+      "id": "monde-pope leo on christmas eve appeal-2",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "SCMP World",
@@ -368,7 +424,7 @@
       "pubDate": "2026-12-24T22:37:18.000Z"
     },
     {
-      "id": "monde-us military to support deportati-2",
+      "id": "monde-us military to support deportati-3",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "SCMP World",
@@ -424,7 +480,7 @@
       "pubDate": "2026-12-24T22:00:11.000Z"
     },
     {
-      "id": "monde-ukraine and russia trade blame o-3",
+      "id": "monde-fragile christmas truce largely -4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "SCMP World",
@@ -432,7 +488,7 @@
       "kind": "independent",
       "lang": "en-US",
       "isDeclaration": false,
-      "titre": "Ukraine and Russia trade blame over violations as Christmas truce begins",
+      "titre": "Fragile Christmas truce largely holds in Ukraine as Kyiv and Moscow trade blame",
       "resume": "Ukraine and Russia began the first of three holiday ceasefires with no major assaults or strikes reported on Thursday, though each accused the other of violations and Moscow rebuffed a call from Kyiv for the truce to be extended. Ukrainian…",
       "lien": "https://www.scmp.com/news/world/russia-central-asia/article/3379294/ukraine-and-russia-trade-blame-over-violations-christmas-truce-begins",
       "pubDate": "2026-12-24T21:52:08.000Z"
@@ -732,7 +788,7 @@
       "pubDate": "2026-12-24T19:34:27.000Z"
     },
     {
-      "id": "monde-wretched weather in us prompts h-4",
+      "id": "monde-wretched weather in us prompts h-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "SCMP World",
@@ -1052,20 +1108,6 @@
       "resume": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
       "lien": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
       "pubDate": "2026-12-24T16:40:54.000Z"
-    },
-    {
-      "id": "monde-astronauts make christmas eve sp-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "SCMP World",
-      "perspective": "Asie / International",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Astronauts make Christmas Eve spacewalk to repair failed ISS cooling pump",
-      "resume": "Two astronauts aboard the International Space Station made a more than six-hour Christmas Eve spacewalk on Thursday to begin the replacement of a failed cooling pump on the orbiting laboratory. Canadian Joshua Kutryk and Nasa’s Anil Menon…",
-      "lien": "https://www.scmp.com/news/world/united-states-canada/article/3379291/astronauts-make-christmas-eve-spacewalk-replace-iss-cooling-pump",
-      "pubDate": "2026-12-24T16:40:33.000Z"
     },
     {
       "id": "sante-cancer du pancreas emmanuel macr-0",
@@ -1640,48 +1682,6 @@
       "resume": "The lowdown on the effect that drove the FTSE 100 towards a record high on Christmas Eve A “Santa rally” drove the UK’s stock market towards a record high on Christmas Eve, the last trading day before Christmas. The FTSE 100 share index –…",
       "lien": "https://www.theguardian.com/business/2026/dec/24/santa-rally-ftse-100-stock-markets",
       "pubDate": "2026-12-24T13:09:06.000Z"
-    },
-    {
-      "id": "tech-meta employees knew ai answers m-2",
-      "topicKey": "tech",
-      "topicLabel": "Tech & sciences",
-      "source": "The Verge",
-      "perspective": "US / Tech",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
-      "resume": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting…",
-      "lien": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
-      "pubDate": "2026-12-24T13:08:03.000Z"
-    },
-    {
-      "id": "environnement-grippe aviaire plus aucun foyer -5",
-      "topicKey": "environnement",
-      "topicLabel": "Environnement",
-      "source": "Le Monde Planète",
-      "perspective": "France / UE",
-      "kind": "independent",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Grippe aviaire : plus aucun foyer en France, mais le risque reste « élevé »",
-      "resume": "Malgré cette « bonne nouvelle », selon la ministre de l’agriculture, il y a « une probabilité assez importante que de nouveaux foyers apparaissent » dans l’Hexagone.",
-      "lien": "https://www.lemonde.fr/planete/article/2026/12/24/grippe-aviaire-plus-aucun-foyer-en-france-mais-le-risque-reste-eleve_6825089_3244.html",
-      "pubDate": "2026-12-24T13:06:52.000Z"
-    },
-    {
-      "id": "tech-the best tech of 2026 wasn 039 t-2",
-      "topicKey": "tech",
-      "topicLabel": "Tech & sciences",
-      "source": "Ars Technica",
-      "perspective": "US / Tech",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "The best tech of 2026 wasn&#039;t the stuff companies wanted me to buy",
-      "resume": "Cheap hardware, custom firmware, and the enduring joy of doing it yourself.",
-      "lien": "https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less/",
-      "pubDate": "2026-12-24T13:00:41.000Z"
     }
   ]
 }
