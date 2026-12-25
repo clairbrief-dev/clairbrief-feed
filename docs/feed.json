@@ -1,10 +1,24 @@
 {
-  "generatedAt": "2026-12-25T22:33:12.251Z",
+  "generatedAt": "2026-12-25T23:28:46.191Z",
   "count": 120,
-  "sourcesCount": 29,
+  "sourcesCount": 28,
   "items": [
     {
-      "id": "monde-christmas truce between russia a-0",
+      "id": "monde-stampede at christmas charity ev-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "SCMP World",
+      "perspective": "Asie / International",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Stampede at Christmas charity event in Nigeria leaves at least 19 dead",
+      "resume": "A stampede in southern Nigeria killed at least 19 people on Friday, as crowds gathered to collect food and other items at a Christmas charity event, police said. Another 12 people were injured at the event organised by a senator at the…",
+      "lien": "https://www.scmp.com/news/world/africa/article/3379372/stampede-christmas-charity-event-nigeria-leaves-least-19-dead",
+      "pubDate": "2026-12-25T23:26:01.000Z"
+    },
+    {
+      "id": "monde-russia launches missile attack o-0",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "BBC World",
@@ -12,13 +26,83 @@
       "kind": "public",
       "lang": "en-US",
       "isDeclaration": false,
-      "titre": "Christmas truce between Russia and Ukraine ends with no reports of major strikes",
-      "resume": "The short ceasefire was the first of three brokered by the US earlier this month covering Christmas, the New Year and the Orthodox Christmas.",
+      "titre": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+      "resume": "Kyiv Mayor Vitaly Klitschko reported explosions in the city, urging residents to shelter.",
       "lien": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-      "pubDate": "2026-12-25T22:23:34.000Z"
+      "pubDate": "2026-12-25T23:21:36.000Z"
     },
     {
-      "id": "declarations-iraq based militia says it attac-0",
+      "id": "declarations-fifa ready to reinstate russian -0",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "FIFA ready to reinstate Russian teams upon switch to Asia, Russian football chief suggests",
+      "resume": "Alexander Dyukov said his assessment of the situation regarding the return of Russian teams to international tournaments is based on \"our communications with FIFA\"",
+      "lien": "https://tass.com/sports/2241427",
+      "pubDate": "2026-12-25T23:18:04.000Z"
+    },
+    {
+      "id": "monde-brazil swelters on christmas day-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Brazil swelters on Christmas Day as Rio hits its highest heat alert",
+      "resume": "Sao Paulo, country&#039;s most populous city, is also under heat alert, recording highest temperature in three years.",
+      "lien": "https://www.aljazeera.com/news/2026/12/25/brazil-swelters-on-christmas-day-as-rio-hits-its-highest-heat-alert?traffic_source=rss",
+      "pubDate": "2026-12-25T23:08:46.000Z"
+    },
+    {
+      "id": "environnement-en equateur au moins huit morts -0",
+      "topicKey": "environnement",
+      "topicLabel": "Environnement",
+      "source": "Le Monde Planète",
+      "perspective": "France / UE",
+      "kind": "independent",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "En Equateur, au moins huit morts après des inondations et des glissements de terrain liés à El Niño",
+      "resume": "Les précipitations, commencées jeudi, ont provoqué des glissements de terrain qui ont détruit des maisons et enseveli leurs habitants dans la zone côtière d’Esmeraldas, dans le nord-ouest du pays.",
+      "lien": "https://www.lemonde.fr/climat/article/2026/12/26/en-equateur-au-moins-huit-morts-apres-des-inondations-et-des-glissements-de-terrain-lies-a-el-nino_6825328_1652612.html",
+      "pubDate": "2026-12-25T23:04:39.000Z"
+    },
+    {
+      "id": "economie-wall st and european financial c-0",
+      "topicKey": "economie",
+      "topicLabel": "Économie",
+      "source": "SCMP Business",
+      "perspective": "Asie / Économie",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Wall St and European financial CEOs adopt Chinese names to build trust with Beijing",
+      "resume": "As Wall Street and European financial giants knock on the door of China’s vast capital markets, many executives use Chinese names – and fluency in the language, in some cases – to draw closer personal ties with Beijing’s regulatory…",
+      "lien": "https://www.scmp.com/business/banking-finance/article/3374004/wall-st-and-european-financial-ceos-adopt-chinese-names-build-trust-beijing",
+      "pubDate": "2026-12-25T23:00:09.000Z"
+    },
+    {
+      "id": "declarations-putin thanks russian government -1",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Putin thanks Russian government, parliament for work to draft 2027-2029 budget",
+      "resume": "The Russian president noted that the drafting \"involved working across all tracks, and with all ministries and agencies\"",
+      "lien": "https://tass.com/politics/2241425",
+      "pubDate": "2026-12-25T22:45:31.000Z"
+    },
+    {
+      "id": "declarations-iraq based militia says it attac-2",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -32,7 +116,7 @@
       "pubDate": "2026-12-25T22:17:42.000Z"
     },
     {
-      "id": "monde-iran threatens us ai infrastruct-0",
+      "id": "monde-iran threatens us ai infrastruct-1",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -46,7 +130,7 @@
       "pubDate": "2026-12-25T22:13:39.000Z"
     },
     {
-      "id": "monde-analyst criticises closure of al-1",
+      "id": "monde-analyst criticises closure of al-2",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -60,7 +144,21 @@
       "pubDate": "2026-12-25T21:58:09.000Z"
     },
     {
-      "id": "declarations-christmas truce announced by rus-1",
+      "id": "declarations-finland says object it shot down-2",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "Google News · Dirigeants",
+      "perspective": "Interviews & propos",
+      "kind": "aggregator",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Finland says object it shot down was 'highly likely' Russian cruise missile, reports new airspace violation - Reuters",
+      "resume": "Finland says object it shot down was 'highly likely' Russian cruise missile, reports new airspace violation &nbsp;&nbsp; Reuters",
+      "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ?oc=5",
+      "pubDate": "2026-12-25T21:40:21.000Z"
+    },
+    {
+      "id": "declarations-christmas truce announced by rus-3",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -74,7 +172,7 @@
       "pubDate": "2026-12-25T21:30:59.000Z"
     },
     {
-      "id": "declarations-student list presidential candid-2",
+      "id": "declarations-student list presidential candid-4",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -88,7 +186,7 @@
       "pubDate": "2026-12-25T21:23:14.000Z"
     },
     {
-      "id": "declarations-uefa wants to see russia stay in-3",
+      "id": "declarations-uefa wants to see russia stay in-5",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -116,20 +214,6 @@
       "pubDate": "2026-12-25T21:15:05.000Z"
     },
     {
-      "id": "declarations-decree on holidays in maldives p-4",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Decree on holidays in Maldives primarily cover inhabited islands — Russian consul general",
-      "resume": "Alexey Idamkin added that Christmas and New Year, despite not being Islamic holidays, are traditionally celebrated on the resort islands",
-      "lien": "https://tass.com/politics/2241407",
-      "pubDate": "2026-12-25T21:12:20.000Z"
-    },
-    {
       "id": "monde-retour pour un meilleur futur a -1",
       "topicKey": "monde",
       "topicLabel": "Monde",
@@ -142,20 +226,6 @@
       "resume": "Ce 25 décembre 2026, François Hollande a partagé, sur le réseau social X, une vidéo réalisée grâce à l'intelligence artificielle directement inspirée du film Retour vers le futur. Dans ce clip publié dans la nuit du 24 au 25 décembre par…",
       "lien": "https://www.rfi.fr/fr/france/20261225-retour-pour-un-meilleur-futur-%C3%A0-quatre-mois-de-la-pr%C3%A9sidentielle-fran%C3%A7ois-hollande-relaye-une-vid%C3%A9o-%C3%A9nigmatique",
       "pubDate": "2026-12-25T21:06:13.000Z"
-    },
-    {
-      "id": "declarations-high time for us to stop support-5",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "High time for US to stop supporting Zelensky — former Trump aide",
-      "resume": "This is how Michael Flynn commented on reports that the GPT-6.3 Astra AI transcribed part of a conversation that took place in March 2025 between Vladimir Zelensky and then Prime Minister of the UK Keir Starmer. According to this…",
-      "lien": "https://tass.com/world/2241405",
-      "pubDate": "2026-12-25T21:02:56.000Z"
     },
     {
       "id": "culture-bruce willis wife calls for us d-3",
@@ -186,7 +256,7 @@
       "pubDate": "2026-12-25T20:59:40.000Z"
     },
     {
-      "id": "monde-uk homeless remain on streets de-2",
+      "id": "monde-uk homeless remain on streets de-3",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -200,21 +270,7 @@
       "pubDate": "2026-12-25T20:56:10.000Z"
     },
     {
-      "id": "declarations-trump to sign bill restricting c-1",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "Google News · Dirigeants",
-      "perspective": "Interviews & propos",
-      "kind": "aggregator",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation - Reuters",
-      "resume": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation &nbsp;&nbsp; Reuters",
-      "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQzZQU1VYUUZWdUpPTDdpR0U4ZmpvLUlxb3lxY2VYV2F5WmdmZDNDcGMtaURZUFpqVkFLOXgtRTBHaF9JQkh4ZWN0aHQ4eThKZ3VOZjA5NlM0cjhqb0NFNXAxbkVyT1IyWmZNTzZpU3FYMDFaSnM3OTktYU1pOEpoUWhJcWtlTExleGxhaWxSekZ3enlwZVBDcGNoWQ?oc=5",
-      "pubDate": "2026-12-25T20:56:06.000Z"
-    },
-    {
-      "id": "monde-christmas gifts bring cheer to c-3",
+      "id": "monde-christmas gifts bring cheer to c-4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -242,20 +298,6 @@
       "pubDate": "2026-12-25T20:38:49.000Z"
     },
     {
-      "id": "declarations-finnish president says downed ob-5",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "Google News · Dirigeants",
-      "perspective": "Interviews & propos",
-      "kind": "aggregator",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Finnish president says downed object probably Russian missile - WORLD News Group",
-      "resume": "Finnish president says downed object probably Russian missile &nbsp;&nbsp; WORLD News Group",
-      "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNLWR0ZklYS3dmbUc4aThHQy1mQm5pV0t6Y1Q4Mks1SUpfeXlYdGpZeGdIVWtlbHFHRjJIbGp2Q1RjLTBYcHVTR2NiOF9RbTdOOFBxMkpDQUlLR01NME9wdzBKWVg5WUNVa3dLdmhXY3lmZ0o5bGZTQm9HRVFFbWZ1M01MbHR3Mi05MzdJR0otYjFtYXFVYXE3MQ?oc=5",
-      "pubDate": "2026-12-25T20:34:00.000Z"
-    },
-    {
       "id": "monde-au perou le bilan de la coulee d-1",
       "topicKey": "monde",
       "topicLabel": "Monde",
@@ -270,7 +312,7 @@
       "pubDate": "2026-12-25T20:31:33.000Z"
     },
     {
-      "id": "monde-ukrainians fear renewed attacks -4",
+      "id": "monde-ukrainians fear renewed attacks -5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -296,20 +338,6 @@
       "resume": "Des pluies diluviennes se sont abattues sur la capitale de la R&#xE9;publique d&#xE9;mocratique du Congo depuis lundi 21 d&#xE9;cembre, provoquant notamment l'effondrement de plusieurs b&#xE2;timents. Au moins 115 personnes ont perdu la…",
       "lien": "https://www.franceinfo.fr/monde/afrique/republique-democratique-du-congo/j-ai-tout-perdu-les-inondations-font-au-moins-115-morts-a-kinshasa-en-republique-democratique-du-congo_8344658.html#xtor=RSS-3-%5Bmonde%5D",
       "pubDate": "2026-12-25T20:18:19.000Z"
-    },
-    {
-      "id": "monde-as trump again threatens iran wh-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "As Trump again threatens Iran, what are the war’s prospects in 2027?",
-      "resume": "A likely breakthrough in diplomacy and more negative impacts on global energy trade are some of the predictions.",
-      "lien": "https://www.aljazeera.com/news/2026/12/25/as-trump-again-threatens-iran-what-are-the-wars-prospects-in-2027?traffic_source=rss",
-      "pubDate": "2026-12-25T20:12:52.000Z"
     },
     {
       "id": "culture-pour nous c est culte xa0 pr xe8-1",
@@ -564,7 +592,7 @@
       "pubDate": "2026-12-25T17:23:47.000Z"
     },
     {
-      "id": "environnement-le fleuve paraguay atteint un ni-0",
+      "id": "environnement-le fleuve paraguay atteint un ni-1",
       "topicKey": "environnement",
       "topicLabel": "Environnement",
       "source": "Le Monde Planète",
@@ -576,6 +604,20 @@
       "resume": "Le niveau va encore augmenter, des pluies sont attendues pour les 26 et 27 décembre, ainsi que pour le week-end suivant, faisant redouter les prochains jours pour les autorités locales.",
       "lien": "https://www.lemonde.fr/international/article/2026/12/25/le-fleuve-paraguay-atteint-un-niveau-record-a-asuncion-du-fait-des-pluies-liees-a-el-nino_6825294_3210.html",
       "pubDate": "2026-12-25T17:20:17.000Z"
+    },
+    {
+      "id": "declarations-finnish president says it s high-0",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "Google News · Dirigeants",
+      "perspective": "Interviews & propos",
+      "kind": "aggregator",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Finnish president says it's 'highly likley' downed object was a Russian cruise missile - PBS",
+      "resume": "Finnish president says it's 'highly likley' downed object was a Russian cruise missile &nbsp;&nbsp; PBS",
+      "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPamp0Tldldm55NEYxZW1YRTFCRXhiZ0FaOThZVnB5bUdmTi1XSmhVbnN3LTFDeS1Wa1N5MWJtQlBQcVRkeEsxSXZjMU9CMVYyX2J3cjRCLThhVEpycjhBallxRTNuMmRvTXpnZ0didkhBNDZVNWlGaVp6U1FFZVdZZ2hVWDNQUndMUGdaYVRCeXZLR1RRWUhQN1NsRjlwckNOWDJpeXg2SFZGc0hpak9STWRvUW5VNTlFVnc?oc=5",
+      "pubDate": "2026-12-25T17:12:47.000Z"
     },
     {
       "id": "monde-victor wembanyama de retour a ne-3",
@@ -620,7 +662,7 @@
       "pubDate": "2026-12-25T17:00:07.000Z"
     },
     {
-      "id": "monde-king charles warns ai must not e-0",
+      "id": "monde-king charles warns ai must not e-1",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "SCMP World",
@@ -662,7 +704,7 @@
       "pubDate": "2026-12-25T16:48:44.000Z"
     },
     {
-      "id": "declarations-finnish president says object in-0",
+      "id": "declarations-finnish president says object in-1",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "Google News · Dirigeants",
@@ -872,7 +914,7 @@
       "pubDate": "2026-12-25T15:19:36.000Z"
     },
     {
-      "id": "environnement-30 c a tel aviv 25 c a jerusalem-1",
+      "id": "environnement-30 c a tel aviv 25 c a jerusalem-2",
       "topicKey": "environnement",
       "topicLabel": "Environnement",
       "source": "Le Monde Planète",
@@ -1040,7 +1082,7 @@
       "pubDate": "2026-12-25T14:00:06.000Z"
     },
     {
-      "id": "environnement-kinshasa les images des inondati-2",
+      "id": "environnement-kinshasa les images des inondati-3",
       "topicKey": "environnement",
       "topicLabel": "Environnement",
       "source": "Le Monde Planète",
@@ -1096,7 +1138,7 @@
       "pubDate": "2026-12-25T13:00:13.000Z"
     },
     {
-      "id": "environnement-agnes maatoug la juriste du parq-3",
+      "id": "environnement-agnes maatoug la juriste du parq-4",
       "topicKey": "environnement",
       "topicLabel": "Environnement",
       "source": "Le Monde Planète",
@@ -1138,7 +1180,7 @@
       "pubDate": "2026-12-25T12:30:08.000Z"
     },
     {
-      "id": "monde-finland says downed unmanned obj-2",
+      "id": "monde-finland says downed unmanned obj-3",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "SCMP World",
@@ -1292,7 +1334,7 @@
       "pubDate": "2026-12-25T11:00:02.000Z"
     },
     {
-      "id": "monde-trump questions suspected russia-3",
+      "id": "monde-trump questions suspected russia-4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "SCMP World",
@@ -1362,7 +1404,7 @@
       "pubDate": "2026-12-25T10:00:03.000Z"
     },
     {
-      "id": "declarations-iraq s prime minister says army -2",
+      "id": "declarations-iraq s prime minister says army -3",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "Google News · Dirigeants",
@@ -1390,7 +1432,7 @@
       "pubDate": "2026-12-25T09:43:06.000Z"
     },
     {
-      "id": "environnement-rdc au moins 115 morts et 12 dis-4",
+      "id": "environnement-rdc au moins 115 morts et 12 dis-5",
       "topicKey": "environnement",
       "topicLabel": "Environnement",
       "source": "Le Monde Planète",
@@ -1502,7 +1544,7 @@
       "pubDate": "2026-12-25T08:00:16.000Z"
     },
     {
-      "id": "economie-repair and insurance obstacles c-0",
+      "id": "economie-repair and insurance obstacles c-1",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "SCMP Business",
@@ -1544,7 +1586,7 @@
       "pubDate": "2026-12-25T07:14:47.000Z"
     },
     {
-      "id": "economie-from citadel ceo s donation to c-1",
+      "id": "economie-from citadel ceo s donation to c-2",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "SCMP Business",
@@ -1586,7 +1628,7 @@
       "pubDate": "2026-12-25T07:00:04.000Z"
     },
     {
-      "id": "monde-chinese princeton student freed -4",
+      "id": "monde-chinese princeton student freed -5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "SCMP World",
@@ -1600,7 +1642,7 @@
       "pubDate": "2026-12-25T06:29:15.000Z"
     },
     {
-      "id": "monde-en direct guerre en ukraine la t-0",
+      "id": "monde-en direct fin de la treve de noe-0",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "RFI",
@@ -1608,8 +1650,8 @@
       "kind": "public",
       "lang": "fr-FR",
       "isDeclaration": false,
-      "titre": "EN DIRECT - Guerre en Ukraine: la trêve de Noël s'achève entre Moscou et Kiev",
-      "resume": "Le cessez-le-feu de 48 heures entre l'Ukraine et la Russie a pris fin ce vendredi 25 décembre à 21h01 (UT), sur fond de violations signalées par les deux camps et de refus de Moscou de répondre aux appels à sa prolongation.",
+      "titre": "EN DIRECT - Fin de la trêve de Noël entre Moscou et Kiev, des explosions dans la capitale ukrainienne",
+      "resume": "Le cessez-le-feu de 48 heures entre l'Ukraine et la Russie a pris fin ce vendredi 25 décembre à 21h01 (UT), sur fond de violations signalées par les deux camps et de refus de Moscou de répondre aux appels à sa prolongation. Un peu plus…",
       "lien": "https://www.rfi.fr/fr/europe/20261225-en-direct-guerre-en-ukraine-second-jour-de-la-tr%C3%AAve-de-no%C3%ABl-globalement-respect%C3%A9-par-kiev-et-moscou",
       "pubDate": "2026-12-25T06:15:13.000Z"
     },
@@ -1628,20 +1670,6 @@
       "pubDate": "2026-12-25T06:00:45.000Z"
     },
     {
-      "id": "environnement-a kinshasa au moins 115 morts da-5",
-      "topicKey": "environnement",
-      "topicLabel": "Environnement",
-      "source": "Le Monde Planète",
-      "perspective": "France / UE",
-      "kind": "independent",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "A Kinshasa, au moins 115 morts dans des inondations provoquées par de fortes pluies",
-      "resume": "Les précipitations, combinées à un système de drainage urbain défaillant, ont fait déborder la rivière Ndjili et son affluent, qui traversent la capitale de la RDC. Au moins 5 600 foyers ont été touchés.",
-      "lien": "https://www.lemonde.fr/afrique/article/2026/12/25/a-kinshasa-au-moins-115-morts-dans-des-inondations-provoquees-par-de-fortes-pluies_6825235_3212.html",
-      "pubDate": "2026-12-25T05:33:09.000Z"
-    },
-    {
       "id": "tech-singapore files charges against -2",
       "topicKey": "tech",
       "topicLabel": "Tech & sciences",
@@ -1654,34 +1682,6 @@
       "resume": "Megaspeed International – the Singapore-based cloud-computing firm embroiled in the controversy around Jensen Huang, founder and CEO of US chip giant Nvidia – will face criminal charges in its home territory on Monday, adding to the…",
       "lien": "https://www.scmp.com/tech/tech-war/article/3379312/singapore-files-charges-against-megaspeed-deepening-firms-woes-amid-jensen-huang-affair",
       "pubDate": "2026-12-25T05:30:06.000Z"
-    },
-    {
-      "id": "environnement-apod 2026 december 25 star formi-0",
-      "topicKey": "environnement",
-      "topicLabel": "Environnement",
-      "source": "NASA Breaking",
-      "perspective": "Espace / Climat",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel",
-      "resume": "APOD Science APOD APOD: 2026 December 25 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our…",
-      "lien": "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/",
-      "pubDate": "2026-12-25T05:05:00.000Z"
-    },
-    {
-      "id": "economie-hong kong s ipo wave spreads the-2",
-      "topicKey": "economie",
-      "topicLabel": "Économie",
-      "source": "SCMP Business",
-      "perspective": "Asie / Économie",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Hong Kong’s IPO wave spreads the wealth as donations to HKEX charity foundation surge",
-      "resume": "Hong Kong’s strong initial public offering (IPO) market in 2026 has not only brought bigger bonuses for bankers but also generated more money for charity, according to stock exchange data. The charitable foundation of bourse operator Hong…",
-      "lien": "https://www.scmp.com/business/markets/article/3379092/hong-kongs-ipo-wave-spreads-wealth-donations-hkex-charity-foundation-surge",
-      "pubDate": "2026-12-25T05:00:08.000Z"
     }
   ]
 }
