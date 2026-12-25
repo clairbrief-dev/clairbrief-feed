@@ -1,10 +1,290 @@
 {
-  "generatedAt": "2026-12-25T08:52:51.972Z",
+  "generatedAt": "2026-12-25T09:42:02.185Z",
   "count": 120,
-  "sourcesCount": 32,
+  "sourcesCount": 33,
   "items": [
     {
-      "id": "declarations-us unlikely to invade cuba in 20-0",
+      "id": "declarations-us cannot allow cuba to acquire -0",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "US cannot allow Cuba to acquire offensive weapons — Trump",
+      "resume": "The US president described Cuba as a \"failed nation\" in a \"very weakened state\"",
+      "lien": "https://tass.com/world/2241051",
+      "pubDate": "2026-12-25T09:37:16.000Z"
+    },
+    {
+      "id": "monde-direct guerre en ukraine derni x-1",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "France Info Monde",
+      "perspective": "France / UE",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "DIRECT. Guerre en Ukraine : derni&#xE8;res heures de la tr&#xEA;ve avec la Russie pour No&#xEB;l",
+      "resume": "La pause dans les hostilit&#xE9;s pour les festivit&#xE9;s de fin d'ann&#xE9;e, qui a commenc&#xE9; mercredi soir, doit s'achever dans la soir&#xE9;e de vendredi.",
+      "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/direct-guerre-en-ukraine-dernieres-heures-de-treve-pour-noel-avec-la-russie_8344076.html#xtor=RSS-3-%5Bmonde%5D",
+      "pubDate": "2026-12-25T09:37:07.000Z"
+    },
+    {
+      "id": "environnement-rdc au moins 115 morts et 12 dis-0",
+      "topicKey": "environnement",
+      "topicLabel": "Environnement",
+      "source": "Le Monde Planète",
+      "perspective": "France / UE",
+      "kind": "independent",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "RDC : au moins 115 morts et 12 disparus à Kinshasa à la suite des pluies diluviennes",
+      "resume": "Des pluies diluviennes ont frappé la mégalopole d’environ 17 millions d’habitants au cours de la nuit de lundi à mardi, faisant 34 morts, puis pendant la nuit de mercredi à jeudi, faisant 81 morts, a déclaré le gouverneur de la province de…",
+      "lien": "https://www.lemonde.fr/afrique/article/2026/12/25/rdc-au-moins-115-morts-et-12-disparus-a-kinshasa-a-la-suite-des-pluies-diluviennes_6825246_3212.html",
+      "pubDate": "2026-12-25T09:35:21.000Z"
+    },
+    {
+      "id": "monde-le bangladesh sous tension avant-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "France 24",
+      "perspective": "France / Int.",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Le Bangladesh sous tension avant le retour samedi de l'ex-Première ministre Hasina, condamnée à mort",
+      "resume": "Les Bangladais craignent un nouveau déchaînement de violence avec l'annonce du \"retour au pays\" samedi de l'ex-Première ministre autoritaire Sheikh Hasina, condamnée à mort par contumace, après deux ans d'exil en Inde.",
+      "lien": "https://www.france24.com/fr/asie-pacifique/20261225-bangladesh-sous-tension-avant-retour-samedi-ex-premi%C3%A8re-ministre-sheikh-hasina-condamn%C3%A9e-mort-contumace",
+      "pubDate": "2026-12-25T09:34:46.000Z"
+    },
+    {
+      "id": "culture-le livre est devenu le nouveau c-0",
+      "topicKey": "culture",
+      "topicLabel": "Culture",
+      "source": "Le Monde Culture",
+      "perspective": "France / UE",
+      "kind": "independent",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "« Le livre est devenu le nouveau code du raffinement des élites, disqualifiant dans le même temps la culture de masse numérique »",
+      "resume": "A mesure que les pratiques de lecture déclinent, le livre est de plus en plus présent en tant qu’accessoire dans l’univers du luxe. Cette évolution pourrait éloigner encore davantage certains publics de la lecture, estime le sociologue…",
+      "lien": "https://www.lemonde.fr/idees/article/2026/12/25/le-livre-est-devenu-le-nouveau-code-du-raffinement-des-elites-disqualifiant-dans-le-meme-temps-la-culture-de-masse-numerique_6825245_3232.html",
+      "pubDate": "2026-12-25T09:30:06.000Z"
+    },
+    {
+      "id": "monde-the language of jesus on the lip-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "The language of Jesus, on the lips of Syria’s children",
+      "resume": "In Syria&#039;s mountains, Christians and Muslims are striving to keep their shared language alive.",
+      "lien": "https://www.aljazeera.com/features/longform/2026/12/25/the-language-of-jesus-on-the-lips-of-syrias-children?traffic_source=rss",
+      "pubDate": "2026-12-25T09:28:42.000Z"
+    },
+    {
+      "id": "declarations-trump to sign bill restricting c-1",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "Google News · Dirigeants",
+      "perspective": "Interviews & propos",
+      "kind": "aggregator",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation - Reuters",
+      "resume": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation &nbsp;&nbsp; Reuters",
+      "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQzZQU1VYUUZWdUpPTDdpR0U4ZmpvLUlxb3lxY2VYV2F5WmdmZDNDcGMtaURZUFpqVkFLOXgtRTBHaF9JQkh4ZWN0aHQ4eThKZ3VOZjA5NlM0cjhqb0NFNXAxbkVyT1IyWmZNTzZpU3FYMDFaSnM3OTktYU1pOEpoUWhJcWtlTExleGxhaWxSekZ3enlwZVBDcGNoWQ?oc=5",
+      "pubDate": "2026-12-25T09:26:50.000Z"
+    },
+    {
+      "id": "russie_eurasie-russia accuses ukraine of 3 210 -0",
+      "topicKey": "russie_eurasie",
+      "topicLabel": "Russie & Eurasie",
+      "source": "The Moscow Times",
+      "perspective": "Russie / Indépendant",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Russia Accuses Ukraine of 3,210 Ceasefire Violations",
+      "resume": "The Kremlin claimed that Russian troops were strictly observing the temporary truce despite Ukrainian President Zelensky reporting civilian deaths near the front lines.",
+      "lien": "https://www.themoscowtimes.com/2026/12/25/russia-accuses-ukraine-of-3-210-ceasefire-violations-a812613",
+      "pubDate": "2026-12-25T09:19:35.000Z"
+    },
+    {
+      "id": "monde-cancer du pancreas comment le da-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Courrier Int.",
+      "perspective": "Presse internationale",
+      "kind": "independent",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Cancer du pancréas : comment le daraxonrasib a fait disparaître des tumeurs",
+      "resume": "De nouveaux essais sur le daraxonrasib confirment que ce médicament a permis de doubler la durée de survie de patients atteints d’un cancer du pancréas, une maladie particulièrement meurtrière. Mieux, chez un petit nombre d’entre eux, les…",
+      "lien": "https://www.courrierinternational.com/article/medecine-cancer-du-pancreas-comment-le-daraxonrasib-a-fait-disparaitre-des-tumeurs_288896_1",
+      "pubDate": "2026-12-25T09:14:51.000Z"
+    },
+    {
+      "id": "monde-en ukraine la tr xea ve de no xe-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "France Info Monde",
+      "perspective": "France / UE",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "En Ukraine, la tr&#xEA;ve de No&#xEB;l menac&#xE9;e",
+      "resume": "En Ukraine, la tr&#xEA;ve de No&#xEB;l avec la Russie semble avoir &#xE9;t&#xE9; respect&#xE9;e. Mais les hostilit&#xE9;s devraient reprendre ce soir. Volodymyr Zelensky aurait souhait&#xE9; prolonger ce cessez-le-feu.",
+      "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/en-ukraine-la-treve-de-noel-menacee_8344100.html#xtor=RSS-3-%5Bmonde%5D",
+      "pubDate": "2026-12-25T09:11:11.000Z"
+    },
+    {
+      "id": "monde-pope prays for peace of christma-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "BBC World",
+      "perspective": "UK / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
+      "resume": "The pontiff's comments come as a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding.",
+      "lien": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
+      "pubDate": "2026-12-25T09:02:53.000Z"
+    },
+    {
+      "id": "monde-syrians celebrate christmas amid-1",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Syrians celebrate Christmas amid instability",
+      "resume": "Christian Syrians celebrate Christmas in Damascus, hoping for peace and stability",
+      "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/25/syrians-celebrate-christmas-amid-instability?traffic_source=rss",
+      "pubDate": "2026-12-25T09:00:52.000Z"
+    },
+    {
+      "id": "sante-time and a great healer italy s -0",
+      "topicKey": "sante",
+      "topicLabel": "Santé",
+      "source": "The Guardian Health",
+      "perspective": "UK / Santé",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Time and a great healer: Italy’s oldest doctor still practising aged 102",
+      "resume": "Dr Antonio Castracane says he has patients that have been with him for more than 50 years and one, who is in her 70s, points out that he delivered her Entering Dr Antonio Castracane’s surgery is like stepping back in time. The spacious…",
+      "lien": "https://www.theguardian.com/society/2026/dec/25/italy-oldest-doctor-antonio-castracane",
+      "pubDate": "2026-12-25T09:00:48.000Z"
+    },
+    {
+      "id": "tech-gta dans le monde des premiers s-0",
+      "topicKey": "tech",
+      "topicLabel": "Tech & sciences",
+      "source": "Le Monde Pixels",
+      "perspective": "France / UE",
+      "kind": "independent",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "« GTA » dans « Le Monde », des premiers scandales au phénomène mondial de la pop culture",
+      "resume": "Sorti le 19 novembre, le sixième opus du jeu vidéo, au lancement record, a été salué par la presse. C’est le 14 janvier 1998 que « Grand Theft Auto », son nom complet, est apparu pour la première fois dans le quotidien, au sein de la…",
+      "lien": "https://www.lemonde.fr/m-le-mag/article/2026/12/25/gta-dans-le-monde-des-premiers-scandales-au-phenomene-mondial-de-la-pop-culture_6825243_4500055.html",
+      "pubDate": "2026-12-25T09:00:15.000Z"
+    },
+    {
+      "id": "monde-serie musique jeu video la selec-1",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Courrier Int.",
+      "perspective": "Presse internationale",
+      "kind": "independent",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Série, musique, jeu vidéo : la sélection de “Courrier ados”",
+      "resume": "Parce qu’on est parfois en panne d’inspiration pour occuper ses journées de vacances et qu’il fait bon rester au chaud, voici quelques recommandations issues du cahier “Courrier ados”, proposé avec le numéro 1885-86-87 de “Courrier…",
+      "lien": "https://www.courrierinternational.com/stories/culture-serie-musique-jeu-video-la-selection-de-courrier-ados_297137",
+      "pubDate": "2026-12-25T09:00:10.000Z"
+    },
+    {
+      "id": "economie-lyon instaure une taxe jusqu x20-0",
+      "topicKey": "economie",
+      "topicLabel": "Économie",
+      "source": "France Info Éco",
+      "perspective": "France / UE",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Lyon instaure une taxe jusqu&#x2019;&#xE0; 60% pour remettre les logements vacants sur le march&#xE9;",
+      "resume": "Un gros changement se profile pour les propri&#xE9;taires d'ici quelques jours en France avec l'entr&#xE9;e en vigueur de la nouvelle taxe unique sur les logements vacants au 1er&#xA0;janvier.",
+      "lien": "https://www.franceinfo.fr/replay-radio/le-tour-de-la-question/lyon-instaure-une-taxe-jusqu-a-60-pour-remettre-les-logements-vacants-sur-le-marche_8343986.html#xtor=RSS-3-%5Beconomie%5D",
+      "pubDate": "2026-12-25T08:59:11.000Z"
+    },
+    {
+      "id": "monde-l xe9 lection pr xe9 sidentielle-2",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "France Info Monde",
+      "perspective": "France / UE",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "\"L'&#xE9;lection pr&#xE9;sidentielle fran&#xE7;aise permettrait &#xE0; Vladimir Poutine de changer l'&#xE9;quilibre des forces en Europe\", estime Garry Kasparov",
+      "resume": "Le champion d'&#xE9;checs russe, dissident politique en exil depuis 2013, a &#xE9;voqu&#xE9; vendredi sur France Culture, le d&#xE9;fi que repr&#xE9;sentent pour le r&#xE9;gime de Vladimir Poutine les &#xE9;ch&#xE9;ances &#xE9;lectorales…",
+      "lien": "https://www.franceinfo.fr/monde/russie/vladimir-poutine/l-election-presidentielle-francaise-permettrait-a-vladimir-poutine-de-changer-l-equilibre-des-forces-en-europe-estime-garry-kasparov_8344082.html#xtor=RSS-3-%5Bmonde%5D",
+      "pubDate": "2026-12-25T08:58:26.000Z"
+    },
+    {
+      "id": "monde-trump set to sign bill seeking a-2",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Trump set to sign bill seeking AI chip curbs on China: What we know",
+      "resume": "The US president says he will sign into law a sweeping overhaul of export controls prompted by the Nvidia scandal.",
+      "lien": "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know?traffic_source=rss",
+      "pubDate": "2026-12-25T08:54:51.000Z"
+    },
+    {
+      "id": "monde-pope leo xiv calls for peace aro-3",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Pope Leo XIV calls for peace around the world at Christmas mass",
+      "resume": "Pope Leo XIV delivered a message of hope and peace during Christmas Eve Mass",
+      "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/25/pope-leo-xiv-calls-for-peace-around-the-world-at-christmas-mass?traffic_source=rss",
+      "pubDate": "2026-12-25T08:49:21.000Z"
+    },
+    {
+      "id": "monde-a christmas of grief for venezue-4",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "A Christmas of grief for Venezuela families six months after earthquake",
+      "resume": "Six months after deadly earthquakes, Venezuelan families returned to the ruins on Christmas Eve to remember loved ones.",
+      "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/25/a-christmas-of-grief-for-venezuela-families-six-months-after-earthquake?traffic_source=rss",
+      "pubDate": "2026-12-25T08:46:24.000Z"
+    },
+    {
+      "id": "declarations-us unlikely to invade cuba in 20-1",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -18,7 +298,7 @@
       "pubDate": "2026-12-25T08:39:53.000Z"
     },
     {
-      "id": "monde-neige vent et pluies torrentiell-0",
+      "id": "monde-neige vent et pluies torrentiell-3",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France Info Monde",
@@ -32,7 +312,7 @@
       "pubDate": "2026-12-25T08:32:04.000Z"
     },
     {
-      "id": "monde-aux pays bas la justice interdit-1",
+      "id": "monde-aux pays bas la justice interdit-4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France Info Monde",
@@ -46,7 +326,7 @@
       "pubDate": "2026-12-25T08:16:31.000Z"
     },
     {
-      "id": "monde-cape town l ete la culture et l -0",
+      "id": "monde-cape town l ete la culture et l -2",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Courrier Int.",
@@ -60,7 +340,7 @@
       "pubDate": "2026-12-25T08:15:06.000Z"
     },
     {
-      "id": "monde-in argentina and beyond imf surc-0",
+      "id": "monde-in argentina and beyond imf surc-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -74,7 +354,7 @@
       "pubDate": "2026-12-25T08:15:01.000Z"
     },
     {
-      "id": "monde-cuba la chine met en garde washi-0",
+      "id": "monde-cuba la chine met en garde washi-2",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France 24",
@@ -88,7 +368,7 @@
       "pubDate": "2026-12-25T08:13:08.000Z"
     },
     {
-      "id": "declarations-europe is seeking to give ukrain-1",
+      "id": "declarations-europe is seeking to give ukrain-2",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -102,7 +382,7 @@
       "pubDate": "2026-12-25T08:11:48.000Z"
     },
     {
-      "id": "declarations-no one in cuba considers surrend-2",
+      "id": "declarations-no one in cuba considers surrend-3",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -116,7 +396,7 @@
       "pubDate": "2026-12-25T08:11:41.000Z"
     },
     {
-      "id": "declarations-russian embassy pledges every ef-3",
+      "id": "declarations-russian embassy pledges every ef-4",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -130,7 +410,7 @@
       "pubDate": "2026-12-25T08:10:20.000Z"
     },
     {
-      "id": "declarations-no revival of strategic dialogue-4",
+      "id": "declarations-no revival of strategic dialogue-5",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -142,34 +422,6 @@
       "resume": "Gennady Gatilov stressed that, despite signals from US President Donald Trump about his intention to move beyond his predecessor’s legacy, no substantial progress in bilateral relations had been made so far",
       "lien": "https://tass.com/politics/2241005",
       "pubDate": "2026-12-25T08:08:27.000Z"
-    },
-    {
-      "id": "monde-christmas is becoming a luxury f-1",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Christmas is becoming a luxury for too many Africans",
-      "resume": "Despite economic growth, African families are struggling to put food on the table and reunite with loved ones.",
-      "lien": "https://www.aljazeera.com/opinions/2026/12/25/christmas-is-becoming-a-luxury-for-too-many-africans?traffic_source=rss",
-      "pubDate": "2026-12-25T08:06:18.000Z"
-    },
-    {
-      "id": "declarations-moldovan leader seeks to mask fa-5",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Moldovan leader seeks to mask failures with claims about Transnistria — Russian diplomat",
-      "resume": "Maria Zakharova commented on Sandu’s claim that Russia had left Transnistrian residents to fend for themselves",
-      "lien": "https://tass.com/politics/2241003",
-      "pubDate": "2026-12-25T08:01:27.000Z"
     },
     {
       "id": "economie-hmrc was owed 27bn in overdue ta-0",
@@ -209,7 +461,7 @@
       "lang": "en-US",
       "isDeclaration": false,
       "titre": "Stealth-ready? China’s Shandong appears to have left dry dock after a year-long overhaul",
-      "resume": "China’s second aircraft carrier, the Shandong, appeared to leave dry dock earlier this week, marking a major step towards the completion of its nearly year-long maintenance. A commercial satellite image widely circulated on social media…",
+      "resume": "China’s second aircraft carrier, the Shandong, appeared to leave dry dock earlier this week in a major step towards completing nearly a year of maintenance. A commercial satellite image widely circulated on social media showed the Shandong…",
       "lien": "https://www.scmp.com/news/china/military/article/3379329/stealth-ready-chinas-shandong-appears-have-left-dry-dock-after-year-long-overhaul",
       "pubDate": "2026-12-25T08:00:16.000Z"
     },
@@ -228,7 +480,7 @@
       "pubDate": "2026-12-25T08:00:11.000Z"
     },
     {
-      "id": "culture-las vegas en pleine alsace le ro-0",
+      "id": "culture-las vegas en pleine alsace le ro-1",
       "topicKey": "culture",
       "topicLabel": "Culture",
       "source": "Le Monde Culture",
@@ -256,21 +508,7 @@
       "pubDate": "2026-12-25T07:57:01.000Z"
     },
     {
-      "id": "monde-japan boosts five year spending -2",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Japan boosts five-year spending on US troops to record $10.25bn",
-      "resume": "Tokyo commits to hosting US troops amid rising regional tensions, raising its contribution by 51 percent.",
-      "lien": "https://www.aljazeera.com/news/2026/12/25/japan-boosts-five-year-spending-on-us-troops-to-record-10-25bn?traffic_source=rss",
-      "pubDate": "2026-12-25T07:47:58.000Z"
-    },
-    {
-      "id": "monde-l annee 2026 vue par les photogr-1",
+      "id": "monde-l annee 2026 vue par les photogr-3",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Courrier Int.",
@@ -284,21 +522,7 @@
       "pubDate": "2026-12-25T07:33:07.000Z"
     },
     {
-      "id": "monde-russia launches blitz on ukraine-3",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Russia launches blitz on Ukraine before ceasefire, insists it is winning",
-      "resume": "Russia launches major air attacks on Ukraine before planned Christmas ceasefire, targeting Kyiv and other cities.",
-      "lien": "https://www.aljazeera.com/news/2026/12/25/russia-launches-blitz-on-ukraine-before-ceasefire-insists-it-is-winning?traffic_source=rss",
-      "pubDate": "2026-12-25T07:26:31.000Z"
-    },
-    {
-      "id": "economie-disney ast xe9 rix le puy du fou-0",
+      "id": "economie-disney ast xe9 rix le puy du fou-1",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "France Info Éco",
@@ -354,20 +578,6 @@
       "pubDate": "2026-12-25T07:14:47.000Z"
     },
     {
-      "id": "monde-richarlison leaves tottenham to -4",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Richarlison leaves Tottenham to join Trabzonspor, links up with Salah",
-      "resume": "Richarlison, who had six months remaining on his Tottenham contract, was the club&#039;s top scorer last season.",
-      "lien": "https://www.aljazeera.com/sports/2026/12/25/richarlison-trabzonspor-turkiye-mo-salah-tottenham-hotspur-transfer?traffic_source=rss",
-      "pubDate": "2026-12-25T07:11:28.000Z"
-    },
-    {
       "id": "sante-document franceinfo cancer du pa-1",
       "topicKey": "sante",
       "topicLabel": "Santé",
@@ -376,13 +586,13 @@
       "kind": "public",
       "lang": "fr-FR",
       "isDeclaration": false,
-      "titre": "DOCUMENT FRANCEINFO. Cancer du pancr&#xE9;as&#xA0;: l&#x2019;acc&#xE8;s au Rasonque \"est le plus beau cadeau de No&#xEB;l que j'aie pu recevoir\", d&#xE9;clare Val&#xE9;rie Paecht",
+      "titre": "DOCUMENT FRANCEINFO. Cancer du pancr&#xE9;as&#xA0;: l'acc&#xE8;s au Rasonque \"est le plus beau cadeau de No&#xEB;l que j'aie pu recevoir\", d&#xE9;clare Val&#xE9;rie Paecht",
       "resume": "Val&#xE9;rie Paecht, invit&#xE9;e de franceinfo vendredi, a lanc&#xE9; d&#xE9;but d&#xE9;cembre une p&#xE9;tition pour d&#xE9;noncer les lenteurs administratives sur l'acc&#xE8;s au traitement.",
       "lien": "https://www.franceinfo.fr/sante/cancer/l-acces-accelere-au-nouveau-traitement-contre-le-cancer-du-pancreas-est-le-plus-beau-cadeau-de-noel-que-j-aie-pu-recevoir-salue-valerie-paecht_8344028.html#xtor=RSS-3-%5Bsante%5D",
       "pubDate": "2026-12-25T07:08:50.000Z"
     },
     {
-      "id": "monde-trinit xe9 et tobago rompt ses r-2",
+      "id": "monde-trinit xe9 et tobago rompt ses r-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France Info Monde",
@@ -438,20 +648,6 @@
       "pubDate": "2026-12-25T07:00:04.000Z"
     },
     {
-      "id": "monde-campus am xe9 ricains l eldorado-3",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "France Info Monde",
-      "perspective": "France / UE",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Campus am&#xE9;ricains, l'eldorado des athl&#xE8;tes fran&#xE7;ais",
-      "resume": "Pour les athl&#xE8;tes de haut niveau, le r&#xEA;ve am&#xE9;ricain demeure. Infrastructures de pointe, bourses universitaires et encadrement professionnel : les &#xC9;tats-Unis continuent d'attirer de nombreux sportifs fran&#xE7;ais et…",
-      "lien": "https://www.franceinfo.fr/sports/campus-americains-l-eldorado-des-athletes-francais_8319981.html#xtor=RSS-3-%5Bmonde%5D",
-      "pubDate": "2026-12-25T07:00:02.000Z"
-    },
-    {
       "id": "monde-donald trump se donne quelques s-3",
       "topicKey": "monde",
       "topicLabel": "Monde",
@@ -466,34 +662,6 @@
       "pubDate": "2026-12-25T06:59:43.000Z"
     },
     {
-      "id": "monde-peru landslide death toll climbs-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Peru landslide death toll climbs to 64 as rescue operations continue",
-      "resume": "The landslide is the second in as many weeks to strike the country, following heavy rains linked to El Nino phenomenon.",
-      "lien": "https://www.aljazeera.com/news/2026/12/25/peru-landslide-death-toll-climbs-to-64-as-rescue-operations-continue?traffic_source=rss",
-      "pubDate": "2026-12-25T06:55:02.000Z"
-    },
-    {
-      "id": "monde-les chr xe9 tiens de plus en plu-4",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "France Info Monde",
-      "perspective": "France / UE",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Les chr&#xE9;tiens de plus en plus minoritaires au Proche-Orient",
-      "resume": "&#xC0; Bethl&#xE9;em, en Cisjordanie occup&#xE9;e, le grand sapin de No&#xEB;l a bien &#xE9;t&#xE9; illumin&#xE9; sur la place de la Mangeoire. Messe de minuit et c&#xE9;l&#xE9;brations de No&#xEB;l ont eu lieu dans cette r&#xE9;gion,…",
-      "lien": "https://www.franceinfo.fr/replay-radio/d-un-monde-a-l-autre/les-chretiens-de-plus-en-plus-rares-au-proche-orient_8314455.html#xtor=RSS-3-%5Bmonde%5D",
-      "pubDate": "2026-12-25T06:52:53.000Z"
-    },
-    {
       "id": "declarations-iraq s prime minister says army -0",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
@@ -506,20 +674,6 @@
       "resume": "Iraq’s prime minister says army to be deployed across country &nbsp;&nbsp; Al Jazeera",
       "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbkxKOE4xZ2xtbEJERjY2TFlfVUNNa2tUUlBpUndPakJIU09sUDk3UUpKU21NWjRhZFVqckhlU004cUw4ZXNqNHRkdFkwQW9xTzlYWmVGVDVxdTBRd3lha1JSWDVSVVkxbWJYMktOWVpjMjBVdjdZWXlKT3hFU2hRMXJraU52R0Y3WXI2N2YxMG1JUEV5S3UzZU5maFBtZmVMVGlLUtIBqgFBVV95cUxQeXJLR3NYVDEyaWVEZWRHLURzemZWbXliUENyU0tWVUNqVlFBeVlpb3lVZEg3Y2o4cTZZZW5zQTlXWktsLWpHdE56aC1aOTZ6S21UbzFyWFVWNE5BSUN3NjhhSnhfbVdsTDVnNnJ5RW03SG1pSG9DNjNuMTdpYkxyajNOcjFId0dHMHVEbmpuelNnZDBKS0NmN0VKTXBPT0pDRFhra2ViUzVUZw?oc=5",
       "pubDate": "2026-12-25T06:44:03.000Z"
-    },
-    {
-      "id": "monde-le pape l xe9 on xiv esp xe8 re -5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "France Info Monde",
-      "perspective": "France / UE",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Le pape L&#xE9;on XIV esp&#xE8;re que \"la paix de No&#xEB;l\" se r&#xE9;pandra sur toute la Terre",
-      "resume": "Le pape a fait cette d&#xE9;claration lors de la messe du r&#xE9;veillon de No&#xEB;l &#xE0; Rome, jeudi soir. Il doit d&#xE9;livrer sa traditionnelle b&#xE9;n&#xE9;diction de No&#xEB;l vendredi &#xE0; midi.",
-      "lien": "https://www.franceinfo.fr/monde/vatican/pape-leon-xiv/le-pape-leon-xiv-espere-que-la-paix-de-noel-se-repandra-sur-toute-la-terre_8344010.html#xtor=RSS-3-%5Bmonde%5D",
-      "pubDate": "2026-12-25T06:42:14.000Z"
     },
     {
       "id": "chine_asie-malaysia s johari shrugs off umn-3",
@@ -592,7 +746,7 @@
       "pubDate": "2026-12-25T06:23:28.000Z"
     },
     {
-      "id": "monde-guerre en ukraine en direct au m-1",
+      "id": "monde-guerre en ukraine en direct au m-3",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France 24",
@@ -606,7 +760,7 @@
       "pubDate": "2026-12-25T06:17:11.000Z"
     },
     {
-      "id": "monde-en direct guerre en ukraine seco-1",
+      "id": "monde-en direct guerre en ukraine seco-0",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "RFI",
@@ -662,21 +816,7 @@
       "pubDate": "2026-12-25T05:56:52.000Z"
     },
     {
-      "id": "monde-pope prays for peace of christma-0",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "BBC World",
-      "perspective": "UK / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
-      "resume": "The pontiff's comments come as a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding.",
-      "lien": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
-      "pubDate": "2026-12-25T05:56:40.000Z"
-    },
-    {
-      "id": "monde-de rome a bethleem les appels a -0",
+      "id": "monde-de rome a bethleem les appels a -1",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "RFI",
@@ -690,7 +830,7 @@
       "pubDate": "2026-12-25T05:47:24.000Z"
     },
     {
-      "id": "monde-en images inde mexique russie le-2",
+      "id": "monde-en images inde mexique russie le-4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France 24",
@@ -704,7 +844,7 @@
       "pubDate": "2026-12-25T05:39:48.000Z"
     },
     {
-      "id": "environnement-a kinshasa au moins 115 morts da-0",
+      "id": "environnement-a kinshasa au moins 115 morts da-1",
       "topicKey": "environnement",
       "topicLabel": "Environnement",
       "source": "Le Monde Planète",
@@ -732,7 +872,7 @@
       "pubDate": "2026-12-25T05:30:06.000Z"
     },
     {
-      "id": "economie-achat en ligne ou en magasin pro-1",
+      "id": "economie-achat en ligne ou en magasin pro-2",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "France Info Éco",
@@ -788,7 +928,7 @@
       "pubDate": "2026-12-25T05:00:08.000Z"
     },
     {
-      "id": "culture-l exposition bruxelles 1900 au p-1",
+      "id": "culture-l exposition bruxelles 1900 au p-2",
       "topicKey": "culture",
       "topicLabel": "Culture",
       "source": "Le Monde Culture",
@@ -802,21 +942,7 @@
       "pubDate": "2026-12-25T05:00:07.000Z"
     },
     {
-      "id": "declarations-trump to sign bill restricting c-5",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "Google News · Dirigeants",
-      "perspective": "Interviews & propos",
-      "kind": "aggregator",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation - Reuters",
-      "resume": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation &nbsp;&nbsp; Reuters",
-      "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQzZQU1VYUUZWdUpPTDdpR0U4ZmpvLUlxb3lxY2VYV2F5WmdmZDNDcGMtaURZUFpqVkFLOXgtRTBHaF9JQkh4ZWN0aHQ4eThKZ3VOZjA5NlM0cjhqb0NFNXAxbkVyT1IyWmZNTzZpU3FYMDFaSnM3OTktYU1pOEpoUWhJcWtlTExleGxhaWxSekZ3enlwZVBDcGNoWQ?oc=5",
-      "pubDate": "2026-12-25T04:54:35.000Z"
-    },
-    {
-      "id": "monde-les marches de noel ou la nostal-2",
+      "id": "monde-les marches de noel ou la nostal-4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Courrier Int.",
@@ -830,7 +956,7 @@
       "pubDate": "2026-12-25T04:41:06.000Z"
     },
     {
-      "id": "monde-vers une nouvelle ere au moyen o-3",
+      "id": "monde-vers une nouvelle ere au moyen o-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Courrier Int.",
@@ -842,34 +968,6 @@
       "resume": "Après plus d’un siècle de domination par les puissances mondiales, qui ont dominé la région, découpé des frontières, érigé de nouveaux pays et profité des ressources énergétiques – s’y entretuant même par procuration –, la guerre en Iran…",
       "lien": "https://www.courrierinternational.com/article/analyse-vers-une-nouvelle-ere-au-moyen-orient-sans-interventions-etrangeres_290926",
       "pubDate": "2026-12-25T04:32:04.000Z"
-    },
-    {
-      "id": "monde-lunettes connectees puces electr-4",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Courrier Int.",
-      "perspective": "Presse internationale",
-      "kind": "independent",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Lunettes connectées, puces électroniques et détroit d’Ormuz : les informations de la nuit",
-      "resume": "Les principales actualités de ces dernières heures vues par la presse internationale.",
-      "lien": "https://www.courrierinternational.com/article/pendant-que-vous-dormiez-lunettes-connectees-puces-electroniques-et-detroit-d-ormuz-les-informations-de-la-nuit_297895",
-      "pubDate": "2026-12-25T04:31:47.000Z"
-    },
-    {
-      "id": "monde-la treve de noel globalement res-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Courrier Int.",
-      "perspective": "Presse internationale",
-      "kind": "independent",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "La trêve de Noël “globalement respectée” par la Russie et l’Ukraine",
-      "resume": "La trêve entrée en vigueur mercredi soir en Ukraine a été “globalement respectée” jeudi par Kiev et Moscou, observe la presse internationale. Volodymyr Zelensky et les Européens appellent à une extension du cessez-le-feu mais Vladimir…",
-      "lien": "https://www.courrierinternational.com/article/geopolitique-la-treve-de-noel-globalement-respectee-par-la-russie-et-l-ukraine_297894",
-      "pubDate": "2026-12-25T04:31:25.000Z"
     },
     {
       "id": "chine_asie-trump signals selective china ch-1",
@@ -928,7 +1026,7 @@
       "pubDate": "2026-12-25T03:20:07.000Z"
     },
     {
-      "id": "monde-le pape leon xiv prie pour la pa-3",
+      "id": "monde-le pape leon xiv prie pour la pa-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France 24",
@@ -1026,7 +1124,7 @@
       "pubDate": "2026-12-25T01:21:15.000Z"
     },
     {
-      "id": "environnement-en polynesie la depression tropi-1",
+      "id": "environnement-en polynesie la depression tropi-2",
       "topicKey": "environnement",
       "topicLabel": "Environnement",
       "source": "Le Monde Planète",
@@ -1180,20 +1278,6 @@
       "pubDate": "2026-12-24T21:31:04.000Z"
     },
     {
-      "id": "monde-senegal l ofnac ouvre une enquet-4",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "France 24",
-      "perspective": "France / Int.",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Sénégal: l'Ofnac ouvre une enquête anti-corruption après des propos d'Ousmane Sonko",
-      "resume": "Au Sénégal, les déclarations d'Ousmane Sonko sont dans le viseur de l'Office nationale de lutte contre la corruption. Ce mardi lors d'une conférence de presse, le Président de l'Assemblée nationale a révélé avoir subi une tentative de…",
-      "lien": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261224-s%C3%A9n%C3%A9gal-l-ofnac-ouvre-une-enqu%C3%AAte-anti-corruption-apr%C3%A8s-des-propos-d-ousmane-sonko",
-      "pubDate": "2026-12-24T21:25:59.000Z"
-    },
-    {
       "id": "chine_asie-trump says he ll sign sweeping c-5",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
@@ -1222,7 +1306,7 @@
       "pubDate": "2026-12-24T20:56:02.000Z"
     },
     {
-      "id": "economie-haute garonne xa0 une bataille j-2",
+      "id": "economie-haute garonne xa0 une bataille j-3",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "France Info Éco",
@@ -1278,21 +1362,7 @@
       "pubDate": "2026-12-24T20:02:23.000Z"
     },
     {
-      "id": "monde-trump decidera dans les prochain-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "France 24",
-      "perspective": "France / Int.",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Trump décidera dans les \"prochaines semaines\" d'une éventuelle intervention militaire contre Cuba",
-      "resume": "Donald Trump a affirmé jeudi qu'il déciderait \"au cours des prochaines semaines\" d'une éventuelle intervention militaire des États-Unis contre Cuba, au moment où Washington intensifie sa pression sur l'île communiste.",
-      "lien": "https://www.france24.com/fr/am%C3%A9riques/20261224-trump-d%C3%A9cidera-dans-les-prochaines-semaines-d-une-%C3%A9ventuelle-intervention-militaire-contre-cuba",
-      "pubDate": "2026-12-24T19:53:53.000Z"
-    },
-    {
-      "id": "declarations-trump says he ll sign chips expo-4",
+      "id": "declarations-trump says he ll sign chips expo-5",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "Google News · Dirigeants",
@@ -1334,7 +1404,7 @@
       "pubDate": "2026-12-24T19:23:56.000Z"
     },
     {
-      "id": "economie-le bhv embl xe9 matique grand ma-3",
+      "id": "economie-le bhv embl xe9 matique grand ma-4",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "France Info Éco",
@@ -1362,7 +1432,7 @@
       "pubDate": "2026-12-24T19:16:27.000Z"
     },
     {
-      "id": "sante-fear among doctors after ai foun-0",
+      "id": "sante-fear among doctors after ai foun-1",
       "topicKey": "sante",
       "topicLabel": "Santé",
       "source": "The Guardian Health",
@@ -1376,7 +1446,7 @@
       "pubDate": "2026-12-24T19:00:31.000Z"
     },
     {
-      "id": "tech-le ministere de l interieur vise-0",
+      "id": "tech-le ministere de l interieur vise-1",
       "topicKey": "tech",
       "topicLabel": "Tech & sciences",
       "source": "Le Monde Pixels",
@@ -1413,7 +1483,7 @@
       "lang": "fr-FR",
       "isDeclaration": false,
       "titre": "La difficulté de surveiller l’IA suscite une nouvelle vague d’inquiétudes : « La technologie va trop vite »",
-      "resume": "Un rapport sur les modèles d’intelligence artificielle du laboratoire d’Anthropic ainsi que la démission d’un cadre de Google DeepMind ravivent les débats sur les risques liés à cette technologie, qui auront marqué l’année 2026.",
+      "resume": "Un rapport sur les modèles d’intelligence artificielle du laboratoire d’Anthropic ainsi que la démission d’un cadre de Google DeepMind ravivent les débats sur les risques liés à cette technologie qui auront marqué l’année 2026.",
       "lien": "https://www.lemonde.fr/economie/article/2026/12/24/la-difficulte-de-surveiller-l-ia-suscite-une-nouvelle-vague-d-inquietudes-la-technologie-va-trop-vite_6825120_3234.html",
       "pubDate": "2026-12-24T18:00:09.000Z"
     },
@@ -1432,20 +1502,6 @@
       "pubDate": "2026-12-24T18:00:02.000Z"
     },
     {
-      "id": "economie-mon vol a xe9 t xe9 retard xe9 p-5",
-      "topicKey": "economie",
-      "topicLabel": "Économie",
-      "source": "France Info Éco",
-      "perspective": "France / UE",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "\"Mon vol a &#xE9;t&#xE9; retard&#xE9;, puis annul&#xE9;, puis reprogramm&#xE9;\" : aux &#xC9;tats-Unis, une puissante temp&#xEA;te de neige paralyse les transports la veille de No&#xEB;l",
-      "resume": "Aux &#xC9;tats-Unis, No&#xEB;l sera mouvement&#xE9; cette ann&#xE9;e&#xA0;: une puissante temp&#xEA;te traverse le centre du pays. Un mauvais temps qui perturbe les transports, en cette p&#xE9;riode particuli&#xE8;rement charg&#xE9;e dans…",
-      "lien": "https://www.franceinfo.fr/monde/usa/mon-vol-a-ete-retarde-puis-annule-puis-reprogramme-aux-etats-unis-une-puissante-tempete-de-neige-paralyse-les-transports-la-veille-de-noel_8343068.html#xtor=RSS-3-%5Beconomie%5D",
-      "pubDate": "2026-12-24T17:22:24.000Z"
-    },
-    {
       "id": "russie_eurasie-zelensky and putin say truce lar-0",
       "topicKey": "russie_eurasie",
       "topicLabel": "Russie & Eurasie",
@@ -1460,7 +1516,7 @@
       "pubDate": "2026-12-24T17:14:35.000Z"
     },
     {
-      "id": "sante-public warning needed as vulnera-1",
+      "id": "sante-public warning needed as vulnera-2",
       "topicKey": "sante",
       "topicLabel": "Santé",
       "source": "The Guardian Health",
@@ -1474,7 +1530,7 @@
       "pubDate": "2026-12-24T17:00:28.000Z"
     },
     {
-      "id": "environnement-jo 2030 le premier poste d emiss-2",
+      "id": "environnement-jo 2030 le premier poste d emiss-3",
       "topicKey": "environnement",
       "topicLabel": "Environnement",
       "source": "Le Monde Planète",
@@ -1530,7 +1586,7 @@
       "pubDate": "2026-12-24T16:40:19.000Z"
     },
     {
-      "id": "culture-emily in paris saison 6 sur netf-2",
+      "id": "culture-emily in paris saison 6 sur netf-3",
       "topicKey": "culture",
       "topicLabel": "Culture",
       "source": "Le Monde Culture",
@@ -1572,7 +1628,7 @@
       "pubDate": "2026-12-24T16:08:00.000Z"
     },
     {
-      "id": "environnement-sainte soline la prefecture auto-3",
+      "id": "environnement-sainte soline la prefecture auto-4",
       "topicKey": "environnement",
       "topicLabel": "Environnement",
       "source": "Le Monde Planète",
@@ -1586,7 +1642,7 @@
       "pubDate": "2026-12-24T16:04:06.000Z"
     },
     {
-      "id": "culture-mohamed mounir el king de la pop-3",
+      "id": "culture-mohamed mounir el king de la pop-4",
       "topicKey": "culture",
       "topicLabel": "Culture",
       "source": "Le Monde Culture",
@@ -1600,7 +1656,7 @@
       "pubDate": "2026-12-24T16:00:22.000Z"
     },
     {
-      "id": "culture-les 32 meilleurs albums de 2026 -4",
+      "id": "culture-les 32 meilleurs albums de 2026 -5",
       "topicKey": "culture",
       "topicLabel": "Culture",
       "source": "Le Monde Culture",
@@ -1614,7 +1670,7 @@
       "pubDate": "2026-12-24T16:00:07.000Z"
     },
     {
-      "id": "declarations-council president miller issues -2",
+      "id": "declarations-council president miller issues -4",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "Google News · Dirigeants",
@@ -1626,62 +1682,6 @@
       "resume": "Council President Miller Issues Statement Following Mayor’s Veto of No Right on Red &nbsp;&nbsp; Providence City Council (.gov)",
       "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNME9WeExvU0RvWng5MGQ0RnpNTWpUc050N24zdnBwaTFXTUhoMjkwcHVoRklNM3V4R1R3c3JrTGh1Zk91eF9lRDEwTG1PR3BiYVFFMWZfcERORVI1aEM4QUFVR2NjczhDSWttT19FTGVpWllMRW90MzU0Y2hpLVJJX3hKaUVHQVRjU3Q1M2R1THFfWVc0YUFBazJjek01SnJNaFRQWGo5UjFHQk5Vb3BUVmlaWmhYdHE5ODVDUEJteVBxVzA4VXc?oc=5",
       "pubDate": "2026-12-24T15:55:22.000Z"
-    },
-    {
-      "id": "environnement-aux etats unis les fetes de noel-4",
-      "topicKey": "environnement",
-      "topicLabel": "Environnement",
-      "source": "Le Monde Planète",
-      "perspective": "France / UE",
-      "kind": "independent",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Aux Etats-Unis, les fêtes de Noël perturbées par de fortes pluies, de la neige et du blizzard",
-      "resume": "Le pays était coupé en deux, jeudi, avec de fortes chutes de neige dans le Nord-Ouest et le Midwest, tandis que l’Est recevait des pluies intenses. Dans l’après-midi, plus de 254 000 foyers et entreprises étaient privés d’électricité.",
-      "lien": "https://www.lemonde.fr/international/article/2026/12/24/aux-etats-unis-les-fetes-de-noel-perturbees-par-de-fortes-pluies-de-la-neige-et-du-blizzard_6825103_3210.html",
-      "pubDate": "2026-12-24T15:50:09.000Z"
-    },
-    {
-      "id": "culture-hollywood stunt co ordinator on -3",
-      "topicKey": "culture",
-      "topicLabel": "Culture",
-      "source": "BBC Culture",
-      "perspective": "UK / Culture",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Hollywood stunt co-ordinator on his dream job",
-      "resume": "Lloyd Bass from Ashford says: \"I probably have the best job in the world.\"",
-      "lien": "https://www.bbc.co.uk/news/articles/ck5yyx31z25do?at_medium=RSS&at_campaign=rss",
-      "pubDate": "2026-12-24T15:42:59.000Z"
-    },
-    {
-      "id": "monde-at least 19 people killed in sui-3",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "BBC World",
-      "perspective": "UK / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "At least 19 people killed in suicide bombing at Pakistan funeral",
-      "resume": "Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further.",
-      "lien": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
-      "pubDate": "2026-12-24T15:31:12.000Z"
-    },
-    {
-      "id": "economie-tobacco giant imperial brands se-0",
-      "topicKey": "economie",
-      "topicLabel": "Économie",
-      "source": "BBC Business",
-      "perspective": "UK / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
-      "resume": "Imperial Brands, which owns Davidoff cigarettes and Blu Vapes, would be the latest big UK company to leave the FTSE 100.",
-      "lien": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
-      "pubDate": "2026-12-24T15:28:06.000Z"
     }
   ]
 }
