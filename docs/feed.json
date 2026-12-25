@@ -1,8 +1,218 @@
 {
-  "generatedAt": "2026-12-25T04:48:45.639Z",
+  "generatedAt": "2026-12-25T05:46:54.801Z",
   "count": 120,
-  "sourcesCount": 34,
+  "sourcesCount": 35,
   "items": [
+    {
+      "id": "declarations-moscow washington should coopera-0",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Moscow, Washington should cooperate in Arctic — presidential envoy",
+      "resume": "Kirill Dmitriev commented on US President Donald Trump’s statement that Russia has around 45 icebreakers, while the US has only one",
+      "lien": "https://tass.com/politics/2240981",
+      "pubDate": "2026-12-25T05:41:49.000Z"
+    },
+    {
+      "id": "monde-en images inde mexique russie le-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "France 24",
+      "perspective": "France / Int.",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "En images : Inde, Mexique, Russie... Les pères Noël à travers le monde",
+      "resume": "À quelques jours du réveillon, les pères Noël se sont montrés dans plusieurs villes du monde. Des bonnets rouges et des barbes blanches ont fait irruption dans les rues allemandes, la mer Égée en Grèce ou encore des lieux historiques en…",
+      "lien": "https://www.france24.com/fr/europe/20261225-en-images-inde-mexique-russie-f%C3%AAtes-p%C3%A8res-no%C3%ABl-travers-monde",
+      "pubDate": "2026-12-25T05:39:48.000Z"
+    },
+    {
+      "id": "environnement-a kinshasa au moins 115 morts da-0",
+      "topicKey": "environnement",
+      "topicLabel": "Environnement",
+      "source": "Le Monde Planète",
+      "perspective": "France / UE",
+      "kind": "independent",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "A Kinshasa, au moins 115 morts dans des inondations provoquées par de fortes pluies",
+      "resume": "Les précipitations, combinées à un système de drainage urbain défaillant, ont fait déborder la rivière Ndjili et son affluent, qui traversent la capitale congolaise. Au moins 5 600 foyers ont été touchés et 12 personnes sont portées…",
+      "lien": "https://www.lemonde.fr/afrique/article/2026/12/25/a-kinshasa-au-moins-115-morts-dans-des-inondations-provoquees-par-de-fortes-pluies_6825235_3212.html",
+      "pubDate": "2026-12-25T05:33:10.000Z"
+    },
+    {
+      "id": "declarations-un continues to turn blind eye t-1",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "UN continues to turn blind eye to reports of torture in Ukraine — Russian envoy",
+      "resume": "Gennady Gatilov recalled that the OHCHR is part of the UN Secretariat, whose staff, under Article 100 of the UN Charter, must uphold the principles of impartiality and objectivity",
+      "lien": "https://tass.com/politics/2240979",
+      "pubDate": "2026-12-25T05:31:57.000Z"
+    },
+    {
+      "id": "tech-singapore files charges against -0",
+      "topicKey": "tech",
+      "topicLabel": "Tech & sciences",
+      "source": "SCMP Tech",
+      "perspective": "Asie / Tech",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Singapore files charges against Megaspeed, deepening firm’s woes amid Jensen Huang affair",
+      "resume": "Megaspeed International – the Singapore-based cloud-computing firm embroiled in the controversy around Jensen Huang, founder and CEO of US chip giant Nvidia – will face criminal charges in its home territory on Monday, adding to the…",
+      "lien": "https://www.scmp.com/tech/tech-war/article/3379312/singapore-files-charges-against-megaspeed-deepening-firms-woes-amid-jensen-huang-affair",
+      "pubDate": "2026-12-25T05:30:06.000Z"
+    },
+    {
+      "id": "monde-khartoum s christians look to ch-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Khartoum’s Christians look to church for hope after years of Sudan war",
+      "resume": "Scattered congregations make it hard for Christians returning to Sudan&#039;s capital to worship together again.",
+      "lien": "https://www.aljazeera.com/news/2026/12/25/khartoums-christians-look-to-church-for-hope-after-years-of-sudan-war?traffic_source=rss",
+      "pubDate": "2026-12-25T05:28:55.000Z"
+    },
+    {
+      "id": "economie-achat en ligne ou en magasin pro-0",
+      "topicKey": "economie",
+      "topicLabel": "Économie",
+      "source": "France Info Éco",
+      "perspective": "France / UE",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Achat en ligne ou en magasin, produits sp&#xE9;cifiques&#x2026; Pouvez-vous toujours faire rembourser un cadeau&#xA0;?",
+      "resume": "Entre les jouets d&#xE9;fectueux ou les v&#xEA;tements pas &#xE0; la bonne taille, le P&#xE8;re No&#xEB;l ne fait pas toujours des heureux. Il existe plusieurs cas de figure o&#xF9; le remboursement d'un cadeau peut s'av&#xE9;rer utile,…",
+      "lien": "https://www.franceinfo.fr/decouverte/noel/achat-en-ligne-ou-en-magasin-produits-specifiques-pouvez-vous-toujours-faire-rembourser-un-cadeau_8343395.html#xtor=RSS-3-%5Beconomie%5D",
+      "pubDate": "2026-12-25T05:25:06.000Z"
+    },
+    {
+      "id": "culture-i play rocky roma elastica xa0 u-0",
+      "topicKey": "culture",
+      "topicLabel": "Culture",
+      "source": "France Info Culture",
+      "perspective": "France / UE",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "\"I Play Rocky\", \"\"Roma Elastica\",&#xA0;\"Une Famille de Singapour\"&#xA0;: quels sont les films &#xE0; voir (ou pas) cette semaine au cin&#xE9;ma&#xA0;?",
+      "resume": "D&#xE9;couvrez les critiques de notre s&#xE9;lection des films sortis en salles le mercredi 23&#xA0;d&#xE9;cembre&#xA0;2026.",
+      "lien": "https://www.franceinfo.fr/culture/cinema/sorties-de-films/i-play-rocky-roma-elastica-une-famille-de-singapour-quels-sont-les-films-a-voir-ou-pas-cette-semaine-au-cinema_8338460.html#xtor=RSS-3-%5Bculture%5D",
+      "pubDate": "2026-12-25T05:05:02.000Z"
+    },
+    {
+      "id": "environnement-apod 2026 december 25 star formi-0",
+      "topicKey": "environnement",
+      "topicLabel": "Environnement",
+      "source": "NASA Breaking",
+      "perspective": "Espace / Climat",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel",
+      "resume": "APOD Science APOD APOD: 2026 December 25 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our…",
+      "lien": "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/",
+      "pubDate": "2026-12-25T05:05:00.000Z"
+    },
+    {
+      "id": "economie-hong kong s ipo wave spreads the-0",
+      "topicKey": "economie",
+      "topicLabel": "Économie",
+      "source": "SCMP Business",
+      "perspective": "Asie / Économie",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Hong Kong’s IPO wave spreads the wealth as donations to HKEX charity foundation surge",
+      "resume": "Hong Kong’s strong initial public offering (IPO) market in 2026 has not only brought bigger bonuses for bankers but also generated more money for charity, according to stock exchange data. The charitable foundation of bourse operator Hong…",
+      "lien": "https://www.scmp.com/business/markets/article/3379092/hong-kongs-ipo-wave-spreads-wealth-donations-hkex-charity-foundation-surge",
+      "pubDate": "2026-12-25T05:00:08.000Z"
+    },
+    {
+      "id": "culture-l exposition bruxelles 1900 au p-0",
+      "topicKey": "culture",
+      "topicLabel": "Culture",
+      "source": "Le Monde Culture",
+      "perspective": "France / UE",
+      "kind": "independent",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "L’exposition « Bruxelles 1900 » au Petit Palais, à Paris, plonge dans le bouillonnement artistique d’une époque",
+      "resume": "Les 250 œuvres de l’exposition – peintures, sculptures, arts décoratifs, affiches, bijoux, photographies et même architecture – témoignent de l’effervescence artistique qui anima la capitale belge à l’aube du XXᵉ siècle.",
+      "lien": "https://www.lemonde.fr/culture/article/2026/12/25/l-exposition-bruxelles-1900-au-petit-palais-a-paris-plonge-dans-le-bouillonnement-artistique-d-une-epoque_6825229_3246.html",
+      "pubDate": "2026-12-25T05:00:07.000Z"
+    },
+    {
+      "id": "declarations-roscosmos proposes selecting tra-2",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Roscosmos proposes selecting, training cosmonaut from Turkmenistan",
+      "resume": "A spaceflight by a cosmonaut from Turkmenistan would help strengthen the nation’s standing on the global space stage, CEO Dmitry Bakanov said",
+      "lien": "https://tass.com/science/2240973",
+      "pubDate": "2026-12-25T04:58:44.000Z"
+    },
+    {
+      "id": "monde-openai reveals details about wed-1",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "OpenAI reveals details about ‘wedding’ organised by its AI agents",
+      "resume": "AI agents exchanged vows, kissed, danced and expressed jealousy in 3D game, report says.",
+      "lien": "https://www.aljazeera.com/news/2026/12/25/openai-reveals-details-about-wedding-organised-by-its-ai-agents?traffic_source=rss",
+      "pubDate": "2026-12-25T04:58:44.000Z"
+    },
+    {
+      "id": "chine_asie-deterrence japan to pay record u-1",
+      "topicKey": "chine_asie",
+      "topicLabel": "Chine & Asie",
+      "source": "SCMP Asia",
+      "perspective": "Asie-Pacifique",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "‘Deterrence’: Japan to pay record US$10 billion to host US forces",
+      "resume": "Japan will increase its contribution to the cost of hosting US troops by more than 50 per cent to a ‌record 1.66 trillion yen (US$10.25 billion) over five years, the government said on Friday. Japan’s contribution, known as “host nation…",
+      "lien": "https://www.scmp.com/news/asia/east-asia/article/3379310/deterrence-japan-pay-record-us10-billion-host-us-forces",
+      "pubDate": "2026-12-25T04:54:14.000Z"
+    },
+    {
+      "id": "monde-china accuses us of weaponising -2",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "China accuses US of ‘weaponising’ trade as Trump to sign chip export bill",
+      "resume": "Beijing&#039;s embassy warns of &#039;resolute countermeasures&#039; as Trump says he will sign a bill curbing AI chip sales to China.",
+      "lien": "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill?traffic_source=rss",
+      "pubDate": "2026-12-25T04:52:42.000Z"
+    },
     {
       "id": "monde-les marches de noel ou la nostal-0",
       "topicKey": "monde",
@@ -60,7 +270,7 @@
       "pubDate": "2026-12-25T04:31:25.000Z"
     },
     {
-      "id": "declarations-tehran supports russia s initiat-0",
+      "id": "declarations-tehran supports russia s initiat-3",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -88,7 +298,7 @@
       "pubDate": "2026-12-25T04:26:03.000Z"
     },
     {
-      "id": "declarations-europe will not like kaliningrad-1",
+      "id": "declarations-europe will not like kaliningrad-4",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -102,7 +312,7 @@
       "pubDate": "2026-12-25T04:24:54.000Z"
     },
     {
-      "id": "declarations-trump to sign bill restricting c-3",
+      "id": "declarations-trump to sign bill restricting c-4",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "Google News · Dirigeants",
@@ -116,7 +326,7 @@
       "pubDate": "2026-12-25T04:23:59.000Z"
     },
     {
-      "id": "monde-christmas eve flooding hits cali-0",
+      "id": "monde-christmas eve flooding hits cali-3",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -144,7 +354,7 @@
       "pubDate": "2026-12-25T04:21:36.000Z"
     },
     {
-      "id": "monde-trinidad and tobago downgrades t-1",
+      "id": "monde-trinidad and tobago downgrades t-4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -186,7 +396,7 @@
       "pubDate": "2026-12-25T04:12:32.000Z"
     },
     {
-      "id": "monde-trump welcomes russia ukraine ch-2",
+      "id": "monde-trump welcomes russia ukraine ch-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -200,7 +410,7 @@
       "pubDate": "2026-12-25T03:58:01.000Z"
     },
     {
-      "id": "declarations-one of oldest department stores -2",
+      "id": "declarations-one of oldest department stores -5",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -228,49 +438,7 @@
       "pubDate": "2026-12-25T03:50:01.000Z"
     },
     {
-      "id": "monde-cars swept away by flash floods -3",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Cars swept away by flash floods in DR Congo amid deadly torrential rains",
-      "resume": "At least 115 people have been killed by flash floods in DR Congo’s capital, Kinshasa.",
-      "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/25/cars-swept-away-by-flash-floods-in-dr-congo-amid-deadly-torrential-rains?traffic_source=rss",
-      "pubDate": "2026-12-25T03:45:37.000Z"
-    },
-    {
-      "id": "declarations-rodriguez announces growth in ve-3",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Rodriguez announces growth in Venezuela’s economy in Christmas greeting",
-      "resume": "The country’s authorized president added that the economy is expected to double in size in the next five years",
-      "lien": "https://tass.com/world/2240961",
-      "pubDate": "2026-12-25T03:35:28.000Z"
-    },
-    {
-      "id": "monde-floods kill at least 115 in dr c-4",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Floods kill at least 115 in DR Congo’s capital, affecting 5,600 households",
-      "resume": "Poor drainage exacerbates risks in Kinshasa, where rapid urbanisation leaves residents vulnerable to flash flooding.",
-      "lien": "https://www.aljazeera.com/news/2026/12/25/floods-kill-at-least-115-in-dr-congos-capital-affecting-5600-households?traffic_source=rss",
-      "pubDate": "2026-12-25T03:31:33.000Z"
-    },
-    {
-      "id": "tech-china s quest to close ai and te-0",
+      "id": "tech-china s quest to close ai and te-1",
       "topicKey": "tech",
       "topicLabel": "Tech & sciences",
       "source": "SCMP Tech",
@@ -298,35 +466,7 @@
       "pubDate": "2026-12-25T03:16:22.000Z"
     },
     {
-      "id": "declarations-tightening of us controls on chi-4",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Tightening of US controls on chip exports to undermine economic order — Chinese embassy",
-      "resume": "Spokesperson Liu Chang said that the legislation, which may be adopted, \"is a serious departure from the common understanding between the two presidents\" and earlier agreements attained during China-US consultations",
-      "lien": "https://tass.com/economy/2240957",
-      "pubDate": "2026-12-25T03:11:11.000Z"
-    },
-    {
-      "id": "monde-eisenkot talks with top us democ-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Eisenkot talks with top US Democrats, seeks ‘broad’ support for Israel",
-      "resume": "Eisenkot speaks separately to Democrat leadership, reiterates commitment to Trump&#039;s 20-point plan for Gaza.",
-      "lien": "https://www.aljazeera.com/news/2026/12/25/eisenkot-talks-with-top-us-democrats-seeks-broad-support-for-israel?traffic_source=rss",
-      "pubDate": "2026-12-25T03:07:41.000Z"
-    },
-    {
-      "id": "tech-tencent restructures hunyuan ai -1",
+      "id": "tech-tencent restructures hunyuan ai -2",
       "topicKey": "tech",
       "topicLabel": "Tech & sciences",
       "source": "SCMP Tech",
@@ -340,7 +480,7 @@
       "pubDate": "2026-12-25T03:00:13.000Z"
     },
     {
-      "id": "chine_asie-why health insurance still leave-0",
+      "id": "chine_asie-why health insurance still leave-2",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP Asia",
@@ -382,7 +522,7 @@
       "pubDate": "2026-12-25T02:07:42.000Z"
     },
     {
-      "id": "economie-hong kong s strong ipo market dr-0",
+      "id": "economie-hong kong s strong ipo market dr-1",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "SCMP Business",
@@ -410,20 +550,6 @@
       "pubDate": "2026-12-25T02:00:12.000Z"
     },
     {
-      "id": "declarations-brazil to develop its own proces-5",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Brazil to develop its own processing of rare-earth metals — Lula da Silva",
-      "resume": "According to the Brazilian president, the country will manufacture \"products with high added value: smartphones, computers, and batteries for electric vehicles\"",
-      "lien": "https://tass.com/world/2240951",
-      "pubDate": "2026-12-25T01:46:49.000Z"
-    },
-    {
       "id": "monde-christmas eve storms bring fligh-2",
       "topicKey": "monde",
       "topicLabel": "Monde",
@@ -438,7 +564,7 @@
       "pubDate": "2026-12-25T01:21:15.000Z"
     },
     {
-      "id": "declarations-tech ceo s top interview tip be -4",
+      "id": "declarations-tech ceo s top interview tip be -3",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "Google News · Dirigeants",
@@ -452,7 +578,7 @@
       "pubDate": "2026-12-25T01:00:00.000Z"
     },
     {
-      "id": "environnement-en polynesie la depression tropi-0",
+      "id": "environnement-en polynesie la depression tropi-1",
       "topicKey": "environnement",
       "topicLabel": "Environnement",
       "source": "Le Monde Planète",
@@ -480,7 +606,7 @@
       "pubDate": "2026-12-25T00:06:55.000Z"
     },
     {
-      "id": "chine_asie-why japan s nuclear submarine pu-1",
+      "id": "chine_asie-why japan s nuclear submarine pu-3",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP Asia",
@@ -508,7 +634,7 @@
       "pubDate": "2026-12-24T23:02:08.000Z"
     },
     {
-      "id": "economie-evergrande s downfall to hsbc ex-1",
+      "id": "economie-evergrande s downfall to hsbc ex-2",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "SCMP Business",
@@ -676,7 +802,7 @@
       "pubDate": "2026-12-24T21:29:23.000Z"
     },
     {
-      "id": "monde-senegal l ofnac ouvre une enquet-0",
+      "id": "monde-senegal l ofnac ouvre une enquet-1",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France 24",
@@ -690,7 +816,7 @@
       "pubDate": "2026-12-24T21:25:59.000Z"
     },
     {
-      "id": "culture-comment le peintre maurice utril-0",
+      "id": "culture-comment le peintre maurice utril-1",
       "topicKey": "culture",
       "topicLabel": "Culture",
       "source": "France Info Culture",
@@ -718,7 +844,7 @@
       "pubDate": "2026-12-24T21:07:24.000Z"
     },
     {
-      "id": "culture-i play rocky comment sylvester s-1",
+      "id": "culture-i play rocky comment sylvester s-2",
       "topicKey": "culture",
       "topicLabel": "Culture",
       "source": "France Info Culture",
@@ -746,7 +872,7 @@
       "pubDate": "2026-12-24T20:56:02.000Z"
     },
     {
-      "id": "economie-haute garonne xa0 une bataille j-0",
+      "id": "economie-haute garonne xa0 une bataille j-1",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "France Info Éco",
@@ -774,7 +900,7 @@
       "pubDate": "2026-12-24T20:40:19.000Z"
     },
     {
-      "id": "culture-r xe9 veillon de no xeb l xa0 po-2",
+      "id": "culture-r xe9 veillon de no xeb l xa0 po-3",
       "topicKey": "culture",
       "topicLabel": "Culture",
       "source": "France Info Culture",
@@ -788,7 +914,7 @@
       "pubDate": "2026-12-24T20:39:46.000Z"
     },
     {
-      "id": "declarations-argentine javier milei affirme q-3",
+      "id": "declarations-argentine javier milei affirme q-5",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "Google News · France/UE",
@@ -844,7 +970,7 @@
       "pubDate": "2026-12-24T20:02:23.000Z"
     },
     {
-      "id": "monde-trump decidera dans les prochain-1",
+      "id": "monde-trump decidera dans les prochain-2",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France 24",
@@ -900,7 +1026,7 @@
       "pubDate": "2026-12-24T19:34:52.000Z"
     },
     {
-      "id": "monde-le cessez le feu de noel entre l-2",
+      "id": "monde-le cessez le feu de noel entre l-3",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France 24",
@@ -942,7 +1068,7 @@
       "pubDate": "2026-12-24T19:23:56.000Z"
     },
     {
-      "id": "economie-le bhv embl xe9 matique grand ma-1",
+      "id": "economie-le bhv embl xe9 matique grand ma-2",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "France Info Éco",
@@ -970,7 +1096,7 @@
       "pubDate": "2026-12-24T19:16:27.000Z"
     },
     {
-      "id": "monde-des celebrations de noel plus fe-3",
+      "id": "monde-des celebrations de noel plus fe-4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France 24",
@@ -1026,7 +1152,7 @@
       "pubDate": "2026-12-24T18:44:38.000Z"
     },
     {
-      "id": "monde-le nigeria ferme sa frontiere av-4",
+      "id": "monde-le nigeria ferme sa frontiere av-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France 24",
@@ -1068,21 +1194,7 @@
       "pubDate": "2026-12-24T18:00:02.000Z"
     },
     {
-      "id": "monde-la mere noel est elle une icone -5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "France 24",
-      "perspective": "France / Int.",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "La mère Noël est-elle une icône féministe ?",
-      "resume": "À l'origine cantonnée aux côtés de son mari le Père Noël, la mère Noël a vécu de nombreuses vies depuis sa création, jusqu'à s'émanciper de la tutelle de ce dernier. Alors, le personnage est-il une icône féministe ?",
-      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261224-m%C3%A8re-no%C3%ABl-est-elle-ic%C3%B4ne-f%C3%A9ministe-f%C3%A9minisme-femmes-culture-prime",
-      "pubDate": "2026-12-24T17:27:30.000Z"
-    },
-    {
-      "id": "economie-mon vol a xe9 t xe9 retard xe9 p-3",
+      "id": "economie-mon vol a xe9 t xe9 retard xe9 p-4",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "France Info Éco",
@@ -1110,7 +1222,7 @@
       "pubDate": "2026-12-24T17:14:35.000Z"
     },
     {
-      "id": "culture-mort de clint eastwood xa0 le r -4",
+      "id": "culture-mort de clint eastwood xa0 le r -5",
       "topicKey": "culture",
       "topicLabel": "Culture",
       "source": "France Info Culture",
@@ -1138,7 +1250,7 @@
       "pubDate": "2026-12-24T17:00:28.000Z"
     },
     {
-      "id": "environnement-jo 2030 le premier poste d emiss-1",
+      "id": "environnement-jo 2030 le premier poste d emiss-2",
       "topicKey": "environnement",
       "topicLabel": "Environnement",
       "source": "Le Monde Planète",
@@ -1164,20 +1276,6 @@
       "resume": "King Philippe accuses \"partisan interests\" of prevailing over \"the common good\" in his speech following the resignation of the prime minister.",
       "lien": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno?at_medium=RSS&at_campaign=rss",
       "pubDate": "2026-12-24T16:58:08.000Z"
-    },
-    {
-      "id": "economie-r xe9 veillon de no xeb l les su-5",
-      "topicKey": "economie",
-      "topicLabel": "Économie",
-      "source": "France Info Éco",
-      "perspective": "France / UE",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "R&#xE9;veillon de No&#xEB;l : les supermarch&#xE9;s pris d'assaut pour les courses de derni&#xE8;re minute",
-      "resume": "Pour votre repas de No&#xEB;l du 24 d&#xE9;cembre, il vous manque encore le pain, les hu&#xEE;tres ou la b&#xFB;che ? Aujourd'hui, beaucoup de supermarch&#xE9;s ferment plus t&#xF4;t. Ce midi, c'&#xE9;tait donc la course dans les rayons.…",
-      "lien": "https://www.franceinfo.fr/culture/noel-fetes-de-fin-annees/reveillon-de-noel-les-supermarches-pris-d-assaut-pour-les-courses-de-derniere-minute_8342990.html#xtor=RSS-3-%5Beconomie%5D",
-      "pubDate": "2026-12-24T16:47:59.000Z"
     },
     {
       "id": "economie-sale of meta smart glasses banne-1",
@@ -1208,21 +1306,7 @@
       "pubDate": "2026-12-24T16:40:19.000Z"
     },
     {
-      "id": "culture-mort de clint eastwood xa0 les c-5",
-      "topicKey": "culture",
-      "topicLabel": "Culture",
-      "source": "France Info Culture",
-      "perspective": "France / UE",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Mort de Clint Eastwood&#xA0;: les cowboys du Texas lui tirent leur chapeau tout comme les habitants de la ville californienne de Carmel dont il fut le maire",
-      "resume": "Une pluie d'hommages a suivi la disparition de ce g&#xE9;ant du cin&#xE9;ma am&#xE9;ricain. Des plus grandes stars aux anonymes, la mort de l'Homme des hautes plaines ne laisse personne indiff&#xE9;rent et chacun y va de son anecdote.",
-      "lien": "https://www.franceinfo.fr/culture/cinema/clint-eastwood/mort-de-clint-eastwood-les-cowboys-du-texas-lui-tirent-leur-chapeau-tout-comme-les-habitants-de-la-ville-californienne-de-carmel-dont-il-fut-le-maire_8343164.html#xtor=RSS-3-%5Bculture%5D",
-      "pubDate": "2026-12-24T16:36:42.000Z"
-    },
-    {
-      "id": "culture-emily in paris saison 6 sur netf-0",
+      "id": "culture-emily in paris saison 6 sur netf-1",
       "topicKey": "culture",
       "topicLabel": "Culture",
       "source": "Le Monde Culture",
@@ -1264,7 +1348,7 @@
       "pubDate": "2026-12-24T16:08:00.000Z"
     },
     {
-      "id": "environnement-sainte soline la prefecture auto-2",
+      "id": "environnement-sainte soline la prefecture auto-3",
       "topicKey": "environnement",
       "topicLabel": "Environnement",
       "source": "Le Monde Planète",
@@ -1278,7 +1362,7 @@
       "pubDate": "2026-12-24T16:04:06.000Z"
     },
     {
-      "id": "culture-mohamed mounir el king de la pop-1",
+      "id": "culture-mohamed mounir el king de la pop-2",
       "topicKey": "culture",
       "topicLabel": "Culture",
       "source": "Le Monde Culture",
@@ -1292,7 +1376,7 @@
       "pubDate": "2026-12-24T16:00:22.000Z"
     },
     {
-      "id": "culture-les 32 meilleurs albums de 2026 -2",
+      "id": "culture-les 32 meilleurs albums de 2026 -3",
       "topicKey": "culture",
       "topicLabel": "Culture",
       "source": "Le Monde Culture",
@@ -1320,7 +1404,7 @@
       "pubDate": "2026-12-24T15:55:22.000Z"
     },
     {
-      "id": "environnement-aux etats unis les fetes de noel-3",
+      "id": "environnement-aux etats unis les fetes de noel-4",
       "topicKey": "environnement",
       "topicLabel": "Environnement",
       "source": "Le Monde Planète",
@@ -1404,7 +1488,7 @@
       "pubDate": "2026-12-24T15:23:55.000Z"
     },
     {
-      "id": "economie-l espoir c est que ces vitroplan-2",
+      "id": "economie-l espoir c est que ces vitroplan-3",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "France Info Éco",
@@ -1502,7 +1586,7 @@
       "pubDate": "2026-12-24T15:00:23.000Z"
     },
     {
-      "id": "economie-indre et loire xe0 esvres sur in-4",
+      "id": "economie-indre et loire xe0 esvres sur in-5",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "France Info Éco",
@@ -1598,90 +1682,6 @@
       "resume": "La ville helvétique n’a pas réussi à démocratiser les paiements en bitcoin. Mais elle a attiré de nombreuses entreprises liées à la blockchain et lancé une cryptomonnaie locale qui permet de soutenir les petits commerçants et suscite…",
       "lien": "https://www.lemonde.fr/economie/article/2026/12/24/en-suisse-lugano-la-capitale-europeenne-du-bitcoin-secouee-par-la-crise-des-cryptomonnaies_6825095_3234.html",
       "pubDate": "2026-12-24T14:00:06.000Z"
-    },
-    {
-      "id": "chine_asie-very difficult miami talks and t-5",
-      "topicKey": "chine_asie",
-      "topicLabel": "Chine & Asie",
-      "source": "SCMP China",
-      "perspective": "Chine / Hong Kong",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "‘Very difficult’ Miami talks – and the US-China trade truce that nearly unravelled",
-      "resume": "Before the US and China extended their fragile trade agreement on Wednesday, it came close to unravelling. Just a week earlier in Miami, senior officials from both sides had a “very difficult conversation” regarding the extension of the…",
-      "lien": "https://www.scmp.com/news/china/diplomacy/article/3379280/very-difficult-miami-talks-and-us-china-trade-truce-nearly-unravelled",
-      "pubDate": "2026-12-24T13:59:06.000Z"
-    },
-    {
-      "id": "declarations-emmanuel macron affirme avoir de-4",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "Google News · France/UE",
-      "perspective": "Déclarations FR/UE",
-      "kind": "aggregator",
-      "lang": "fr-FR",
-      "isDeclaration": true,
-      "titre": "Emmanuel Macron affirme avoir demandé au président iranien Massoud Pezeshkian de cesser les «actions hostiles» contre la France - CNews",
-      "resume": "Emmanuel Macron affirme avoir demandé au président iranien Massoud Pezeshkian de cesser les «actions hostiles» contre la France &nbsp;&nbsp; CNews",
-      "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMzk5azJlTlZiRUhtQmRPUGt6aEl6bnJreGxzamluVDhwTW5ZUmhBbjRNSkVKNUU2U2lXZDNqRXFTZlFDaDNnMXFiYjc1ekloTko1ajRGOHU3dXI2cmpZNmRSbjdYMm1vRkRKeExfemdmRVpibHNNS2xXRVh5cXZRaHZJUGM1T1I4aFhRM3lWNDdyVlN0UExjNk5sS2QweXA0SXYzZ0pJYjZ1OWl6OEdrcVp0WFVIOXJHNHc?oc=5",
-      "pubDate": "2026-12-24T13:57:07.000Z"
-    },
-    {
-      "id": "economie-le bad buzz des marches de noel -5",
-      "topicKey": "economie",
-      "topicLabel": "Économie",
-      "source": "Le Monde Éco",
-      "perspective": "France / UE",
-      "kind": "independent",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Le bad buzz des marchés de Noël : « Dans le prix de la tartiflette, il y a un bout de la féerie »",
-      "resume": "Des vidéos virales qui dénoncent le rapport qualité-prix de l’offre alimentaire des marchés de Noël à Paris cumulent des millions de vues sur les réseaux sociaux. L’organisateur de ceux de la Défense et des Champs-Elysées préfère insister…",
-      "lien": "https://www.lemonde.fr/economie/article/2026/12/24/le-bad-buzz-des-marches-de-noel-dans-le-prix-de-la-tartiflette-il-y-a-un-bout-de-la-feerie_6825092_3234.html",
-      "pubDate": "2026-12-24T13:46:31.000Z"
-    },
-    {
-      "id": "declarations-macron affirme avoir demande au -2",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "Google News · France/UE",
-      "perspective": "Déclarations FR/UE",
-      "kind": "aggregator",
-      "lang": "fr-FR",
-      "isDeclaration": true,
-      "titre": "Macron affirme avoir demandé au président iranien de cesser les «actions hostiles» contre la France, Téhéran réfute «fermement» ses accusations - Le Figaro",
-      "resume": "Macron affirme avoir demandé au président iranien de cesser les «actions hostiles» contre la France, Téhéran réfute «fermement» ses accusations &nbsp;&nbsp; Le Figaro",
-      "lien": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOcXZUT00xaC1pT3d2RUZpelQzeFU5T05UaDE4N05LRWhDcm5kR2tPNGhhM2ZIZjFnMFdxNGtlRnZwMExvYmp1M2JBRlc1WVZnOG1GSVhJejY3VEFHMmJoMC1OaS0xUC1zSDdqYnRBVFNhUDRQOTlab2tVV240RlEwTlJtWEZxSjhpcDdydm1JdFpHTndTYjBILW5XMnBxRHBQazh3R0h1WjNzZzhnZ2xHVUpBS180a2Q3QTZKa210SzdTVFgwbmVKajRxVjc2Z0N4WktpUEltWmJnSjVDT2FCVVI1elBRNU1nV2ViT0paTDhXSXpja3ppNnpiVzViSEJ5QkE?oc=5",
-      "pubDate": "2026-12-24T13:43:13.000Z"
-    },
-    {
-      "id": "economie-giant airship company goes into -4",
-      "topicKey": "economie",
-      "topicLabel": "Économie",
-      "source": "BBC Business",
-      "perspective": "UK / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Giant airship company goes into administration",
-      "resume": "The company says it has been unable to secure the necessary funding to take it into production.",
-      "lien": "https://www.bbc.co.uk/news/articles/c5n442ll0mgmo?at_medium=RSS&at_campaign=rss",
-      "pubDate": "2026-12-24T13:34:28.000Z"
-    },
-    {
-      "id": "russie_eurasie-former british defense minister -2",
-      "topicKey": "russie_eurasie",
-      "topicLabel": "Russie & Eurasie",
-      "source": "The Moscow Times",
-      "perspective": "Russie / Indépendant",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Former British Defense Minister Says Russia Summoned Him to Military Court",
-      "resume": "The former defense minister is on Russia’s wanted list for making public calls for “terrorist activity.”",
-      "lien": "https://www.themoscowtimes.com/2026/12/24/former-british-defense-minister-says-russia-summoned-him-to-military-court-a812610",
-      "pubDate": "2026-12-24T13:27:10.000Z"
     }
   ]
 }
