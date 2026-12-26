@@ -1,8 +1,330 @@
 {
-  "generatedAt": "2026-12-26T06:42:22.827Z",
+  "generatedAt": "2026-12-26T07:47:49.751Z",
   "count": 120,
-  "sourcesCount": 31,
+  "sourcesCount": 32,
   "items": [
+    {
+      "id": "sante-certains aliments r xe9 chauffen-0",
+      "topicKey": "sante",
+      "topicLabel": "Santé",
+      "source": "France Info Santé",
+      "perspective": "France / UE",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Certains aliments r&#xE9;chauffent-ils vraiment&#xA0;?",
+      "resume": "C&#x2019;est l&#x2019;hiver, les temp&#xE9;ratures sont en baisse, et on peut se demander ce qu&#x2019;il faut manger pour se r&#xE9;chauffer. Voici quelques &#xE9;l&#xE9;ments de r&#xE9;ponse.",
+      "lien": "https://www.franceinfo.fr/replay-radio/c-est-ma-sante/certains-aliments-rechauffent-ils-vraiment_8314266.html#xtor=RSS-3-%5Bsante%5D",
+      "pubDate": "2026-12-26T07:41:24.000Z"
+    },
+    {
+      "id": "tech-les carpes centenaires du missou-0",
+      "topicKey": "tech",
+      "topicLabel": "Tech & sciences",
+      "source": "France Info Sciences",
+      "perspective": "France / UE",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Les carpes centenaires du Missouri",
+      "resume": "Des chercheurs du Minnesota viennent de s&#x2019;apercevoir que certaines carpes qui nagent dans les cours d&#x2019;eau d&#x2019;aujourd&#x2019;hui sont n&#xE9;es au XIXe&#xA0;si&#xE8;cle. Et plus elles vieillissent, plus elles sont en…",
+      "lien": "https://www.franceinfo.fr/replay-radio/le-billet-sciences-du-week-end/les-carpes-centenaires-du-missouri_8314308.html#xtor=RSS-3-%5Bsciences%5D",
+      "pubDate": "2026-12-26T07:40:28.000Z"
+    },
+    {
+      "id": "monde-how a ground robot helps ukraine-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "SCMP World",
+      "perspective": "Asie / International",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "How a ground robot helps Ukraine evacuate civilians from frontline village",
+      "resume": "When Nina Posunko, 88, first laid eyes on the vehicle that would carry her out of the kill zone, it looked to her like some strange creature. Two days earlier, she had learned how she would leave her frontline village: on a ground robot.…",
+      "lien": "https://www.scmp.com/news/world/russia-central-asia/article/3379391/how-ground-robot-helps-ukraine-evacuate-civilians-frontline-village",
+      "pubDate": "2026-12-26T07:40:08.000Z"
+    },
+    {
+      "id": "monde-au tchad 56 militaires tu xe9 s -0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "France Info Monde",
+      "perspective": "France / UE",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Au Tchad, 56 militaires tu&#xE9;s dans des combats avec Boko Haram, selon l'arm&#xE9;e",
+      "resume": "D'apr&#xE8;s le bilan de l'arm&#xE9;e tchadienne, plus de 200 combattants de Boko Haram, dont quatre hauts responsables du groupe jihadiste, ont &#xE9;t&#xE9; tu&#xE9;s et 79 autres bless&#xE9;s.",
+      "lien": "https://www.franceinfo.fr/monde/afrique/tchad/au-tchad-56-militaires-tues-dans-des-combats-avec-boko-haram-selon-l-armee_8345003.html#xtor=RSS-3-%5Bmonde%5D",
+      "pubDate": "2026-12-26T07:37:21.000Z"
+    },
+    {
+      "id": "monde-russia strikes leave much of kyi-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "BBC World",
+      "perspective": "UK / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Russia strikes leave much of Kyiv without water after Christmas truce ends, says mayor",
+      "resume": "One person was killed and 13 others injured in a strike that damaged a residential building and an educational institution, officials say.",
+      "lien": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+      "pubDate": "2026-12-26T07:32:20.000Z"
+    },
+    {
+      "id": "monde-tchad 56 militaires morts et 145-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "France 24",
+      "perspective": "France / Int.",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Tchad : 56 militaires morts et 145 blessés lors d'une attaque de Boko Haram",
+      "resume": "Au moins 56 soldats de l'armée tchadienne ont été tués et 145 blessés lors d'une attaque de Boko Haram, jeudi 24 décembre, dans la région du lac Tchad, dans un contexte de recrudescence des attaques jihadistes dans la région.",
+      "lien": "https://www.france24.com/fr/afrique/20261226-tchad-56-militaires-morts-et-145-bless%C3%A9s-lors-d-une-attaque-de-boko-haram",
+      "pubDate": "2026-12-26T07:31:21.000Z"
+    },
+    {
+      "id": "monde-ecuador landslides kill at least-5",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "The Guardian World",
+      "perspective": "UK / Monde",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Ecuador landslides kill at least 17 as mudslide death toll in Peru climbs over 70",
+      "resume": "El Niño-related weather disasters have caused havoc in Latin America At least 17 people were killed ⁠in landslides triggered by heavy rains in Ecuador, while the death toll from a mudslide linked to the El Niño in Peru has climbed to 73.…",
+      "lien": "https://www.theguardian.com/environment/2026/dec/26/ecuador-landslides-deadly-mudslide-deaths-peru",
+      "pubDate": "2026-12-26T07:27:33.000Z"
+    },
+    {
+      "id": "economie-je ne consomme pas du tout dans -0",
+      "topicKey": "economie",
+      "topicLabel": "Économie",
+      "source": "France Info Éco",
+      "perspective": "France / UE",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "\"Je ne consomme pas du tout dans ce magasin\"&#xA0;: le boom des plateformes de revente de cartes-cadeaux apr&#xE8;s No&#xEB;l",
+      "resume": "Certains sites proposent une plateforme d'achat et de revente de ces cartes afin de faire le bonheur de quelques-uns et parfois, quelques &#xE9;conomies.",
+      "lien": "https://www.franceinfo.fr/decouverte/noel/je-ne-consomme-pas-du-tout-dans-ce-magasin-le-boom-des-plateformes-de-revente-de-cartes-cadeaux-apres-noel_8344520.html#xtor=RSS-3-%5Beconomie%5D",
+      "pubDate": "2026-12-26T07:19:20.000Z"
+    },
+    {
+      "id": "monde-les conseils de la science pour -0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Courrier Int.",
+      "perspective": "Presse internationale",
+      "kind": "independent",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Les conseils de la science pour optimiser les bienfaits des vacances",
+      "resume": "Frustré de voir se dissiper l’état de bien-être dû à ses congés quelques jours seulement après le retour au bureau, ce journaliste de “New Scientist” a décidé de mettre en pratique les conseils de la science pour se sentir durablement…",
+      "lien": "https://www.courrierinternational.com/article/psychologie-les-conseils-de-la-science-pour-optimiser-les-bienfaits-des-vacances_256051_2",
+      "pubDate": "2026-12-26T07:18:10.000Z"
+    },
+    {
+      "id": "monde-boko haram kills 56 chadian sold-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "The Guardian World",
+      "perspective": "UK / Monde",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence",
+      "resume": "Army says it killed more than 200 of jihadist group’s fighters in clash in Lake Chad area An attack by Boko Haram militants on a Chadian military patrol killed 56 soldiers and wounded 145 in the Lake Chad region, the country’s army said…",
+      "lien": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military",
+      "pubDate": "2026-12-26T07:15:27.000Z"
+    },
+    {
+      "id": "monde-dans un contexte de violences ra-2",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "RFI",
+      "perspective": "Francophonie / Monde",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Dans un contexte de violences racistes, Israël se prépare à de nouvelles manifestations anti-Eisenkot",
+      "resume": "En Israël, la tension ne retombe pas à quelques heures d’une nouvelle manifestation de la droite et de l'extrême droite, prévue samedi 26 décembre contre le gouvernement de Gadi Eisenkot. Depuis deux semaines, les rassemblements se…",
+      "lien": "https://www.rfi.fr/fr/moyen-orient/20261226-dans-un-contexte-de-violences-racistes-isra%C3%ABl-se-pr%C3%A9pare-%C3%A0-de-nouvelles-manifestations-anti-eisenkot",
+      "pubDate": "2026-12-26T07:11:47.000Z"
+    },
+    {
+      "id": "declarations-air defenses down 87 ukrainian d-0",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Air defenses down 87 Ukrainian drones over Russian regions overnight — top brass",
+      "resume": "Air defense units destroyed fixed-wing unmanned aerial vehicles over the territories of the Astrakhan, Belgorod, Bryansk, Voronezh, Saratov, Nizhny Novgorod, Penza and Rostov Regions, the Republic of Chuvashia, the Republics of Mari El and…",
+      "lien": "https://tass.com/defense/2241473",
+      "pubDate": "2026-12-26T07:08:14.000Z"
+    },
+    {
+      "id": "monde-what the middle east needs in 20-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "What the Middle East needs in 2027",
+      "resume": "The region needs states that protect their people, not governments that prioritise their own survival.",
+      "lien": "https://www.aljazeera.com/opinions/2026/12/26/what-the-middle-east-needs-in-2027?traffic_source=rss",
+      "pubDate": "2026-12-26T07:06:49.000Z"
+    },
+    {
+      "id": "declarations-russia strikes ukrainian militar-1",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Russia strikes Ukrainian military targets with high precision weapons as ceasefire expires",
+      "resume": "The Russian Armed Forces carried out a massive strike",
+      "lien": "https://tass.com/defense/2241477",
+      "pubDate": "2026-12-26T07:06:42.000Z"
+    },
+    {
+      "id": "declarations-russian troops strike ship with -2",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Russian troops strike ship with supplies for Ukrainian army in Black Sea",
+      "resume": "A strike was carried out on a sea-going dry cargo ship",
+      "lien": "https://tass.com/defense/2241471",
+      "pubDate": "2026-12-26T07:06:04.000Z"
+    },
+    {
+      "id": "monde-wembanyama inspires spurs win as-1",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Wembanyama inspires Spurs win as LeBron and son Bronny make NBA history",
+      "resume": "Wembanyama scores 41 of San Antonio&#039;s 93 points as the Jameses become first father and son to face off in NBA.",
+      "lien": "https://www.aljazeera.com/sports/2026/12/26/lebron-james-bronny-father-son-lakers-76ers-wembanyama-spurs-nba?traffic_source=rss",
+      "pubDate": "2026-12-26T07:04:22.000Z"
+    },
+    {
+      "id": "monde-humiliation is a pillar of zioni-2",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Humiliation is a pillar of Zionism",
+      "resume": "The rewards for degrading Palestinians help sustain Israel’s colonial system and entrench its racial hierarchies.",
+      "lien": "https://www.aljazeera.com/opinions/2026/12/26/humiliation-is-a-pillar-of-zionism?traffic_source=rss",
+      "pubDate": "2026-12-26T07:00:34.000Z"
+    },
+    {
+      "id": "chine_asie-xi urges politburo to resist cor-0",
+      "topicKey": "chine_asie",
+      "topicLabel": "Chine & Asie",
+      "source": "SCMP China",
+      "perspective": "Chine / Hong Kong",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Xi urges Politburo to resist ‘corrosive influence’ at year-end meeting",
+      "resume": "President Xi Jinping urged Communist Party cadres to “resist predatory luring and corrosive influence” at all times and in all places as he presided over the Politburo’s year-end meeting. The session – often called the “democratic life…",
+      "lien": "https://www.scmp.com/news/china/politics/article/3379388/xi-urges-politburo-resist-corrosive-influence-year-end-meeting",
+      "pubDate": "2026-12-26T07:00:08.000Z"
+    },
+    {
+      "id": "chine_asie-malaysia s sarawak now offers fr-0",
+      "topicKey": "chine_asie",
+      "topicLabel": "Chine & Asie",
+      "source": "SCMP Asia",
+      "perspective": "Asie-Pacifique",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Malaysia’s Sarawak now offers free university education, but can it stem the brain drain?",
+      "resume": "When Richard Lao left Malaysia’s Sarawak at age 19 to study in Singapore, the subsidies that helped pay for his degree came with a condition: he had to work in the city state for three years after graduating. By the time those three years…",
+      "lien": "https://www.scmp.com/week-asia/lifestyle-culture/article/3379334/malaysias-sarawak-now-offers-free-university-education-can-it-stem-brain-drain",
+      "pubDate": "2026-12-26T07:00:06.000Z"
+    },
+    {
+      "id": "monde-inondations au moins 115 morts x-1",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "France Info Monde",
+      "perspective": "France / UE",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Inondations : au moins 115 morts &#xE0; Kinshasa",
+      "resume": "La R&#xE9;publique d&#xE9;mocratique du Congo frapp&#xE9;e par des inondations meurtri&#xE8;res. Au moins 115 personnes ont &#xE9;t&#xE9; tu&#xE9;es dans la capitale, Kinshasa. Provoqu&#xE9;e par des pluies diluviennes, une gigantesque…",
+      "lien": "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/inondations-et-crues/inondations-au-moins-115-morts-a-kinshasa_8344694.html#xtor=RSS-3-%5Bmonde%5D",
+      "pubDate": "2026-12-26T07:00:02.000Z"
+    },
+    {
+      "id": "economie-alpine lance un rappel des mod x-1",
+      "topicKey": "economie",
+      "topicLabel": "Économie",
+      "source": "France Info Éco",
+      "perspective": "France / UE",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Alpine lance un rappel des mod&#xE8;les A390 &#xE0; cause d'un risque incendie",
+      "resume": "Les voitures &#xE9;lectriques A390 de la marque Alpine sont &#xE0; l'arr&#xEA;t forc&#xE9;. Un an apr&#xE8;s le d&#xE9;but de sa commercialisation, le luxueux mod&#xE8;le fait l'objet d'une campagne de rappel en raison d'un risque incendie",
+      "lien": "https://www.franceinfo.fr/economie/automobile/alpine-lance-un-rappel-des-modeles-a390-a-cause-d-un-risque-incendie_8344988.html#xtor=RSS-3-%5Beconomie%5D",
+      "pubDate": "2026-12-26T06:52:51.000Z"
+    },
+    {
+      "id": "monde-manchester united vs nottingham -3",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Manchester United vs Nottingham Forest: Premier League – teams, prediction",
+      "resume": "Manchester United face the latest monumental match in their shock Premier League relegation battle as Forest visit.",
+      "lien": "https://www.aljazeera.com/sports/2026/12/26/manchester-united-vs-nottingham-forest-premier-league-teams-prediction?traffic_source=rss",
+      "pubDate": "2026-12-26T06:44:55.000Z"
+    },
+    {
+      "id": "monde-la finlande suspecte la russie d-2",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "France Info Monde",
+      "perspective": "France / UE",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "La Finlande suspecte la Russie d'une nouvelle violation de son espace a&#xE9;rien",
+      "resume": "Le minist&#xE8;re de la D&#xE9;fense finlandais a annonc&#xE9; vendredi qu'un avion militaire russe &#xE9;tait soup&#xE7;onn&#xE9; d'avoir viol&#xE9; l'espace a&#xE9;rien du pays, au large de Porvoo dans le golfe de Finlande.",
+      "lien": "https://www.franceinfo.fr/monde/russie/la-finlande-suspecte-la-russie-d-une-nouvelle-violation-de-son-espace-aerien_8344979.html#xtor=RSS-3-%5Bmonde%5D",
+      "pubDate": "2026-12-26T06:41:17.000Z"
+    },
     {
       "id": "tech-at huawei ev partner seres ai is-0",
       "topicKey": "tech",
@@ -18,7 +340,7 @@
       "pubDate": "2026-12-26T06:38:09.000Z"
     },
     {
-      "id": "monde-war and inflation define uncerta-0",
+      "id": "monde-war and inflation define uncerta-4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -32,7 +354,7 @@
       "pubDate": "2026-12-26T06:26:45.000Z"
     },
     {
-      "id": "chine_asie-japan lawmakers visit execution -0",
+      "id": "chine_asie-japan lawmakers visit execution -1",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP Asia",
@@ -60,7 +382,7 @@
       "pubDate": "2026-12-26T06:17:30.000Z"
     },
     {
-      "id": "monde-kiev frapp xe9 e par des missile-0",
+      "id": "monde-kiev frapp xe9 e par des missile-3",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France Info Monde",
@@ -74,7 +396,7 @@
       "pubDate": "2026-12-26T06:16:54.000Z"
     },
     {
-      "id": "monde-17 people killed in landslides a-1",
+      "id": "monde-17 people killed in landslides a-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -88,21 +410,7 @@
       "pubDate": "2026-12-26T06:13:54.000Z"
     },
     {
-      "id": "monde-government versus hezbollah can -2",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Government versus Hezbollah: Can Lebanon’s political system change?",
-      "resume": "The Lebanese political system could once again be in a period of transition, analysts say.",
-      "lien": "https://www.aljazeera.com/news/2026/12/26/government-versus-hezbollah-can-lebanons-political-system-change?traffic_source=rss",
-      "pubDate": "2026-12-26T06:09:11.000Z"
-    },
-    {
-      "id": "monde-ukraine en direct kiev ciblee pa-0",
+      "id": "monde-ukraine en direct kiev ciblee pa-1",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France 24",
@@ -116,7 +424,7 @@
       "pubDate": "2026-12-26T06:07:16.000Z"
     },
     {
-      "id": "monde-un drone met des heures xe0 parc-1",
+      "id": "monde-un drone met des heures xe0 parc-4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France Info Monde",
@@ -130,7 +438,7 @@
       "pubDate": "2026-12-26T06:01:23.000Z"
     },
     {
-      "id": "declarations-at least 17 killed by landslides-0",
+      "id": "declarations-at least 17 killed by landslides-3",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -144,7 +452,7 @@
       "pubDate": "2026-12-26T06:00:28.000Z"
     },
     {
-      "id": "monde-pope leo urges awakening of the -0",
+      "id": "monde-pope leo urges awakening of the -1",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "SCMP World",
@@ -158,21 +466,7 @@
       "pubDate": "2026-12-26T06:00:07.000Z"
     },
     {
-      "id": "monde-clarence munyai south africa s m-3",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Clarence Munyai, South Africa’s men’s 200m record holder, dies at 28",
-      "resume": "Munyai had set the South African 200m record of 19.69 seconds in Pretoria in March 2018, a mark that remains unbeaten.",
-      "lien": "https://www.aljazeera.com/sports/2026/12/26/clarence-munyai-south-africa-athletics-men-200m-record-holder-dead?traffic_source=rss",
-      "pubDate": "2026-12-26T05:47:52.000Z"
-    },
-    {
-      "id": "monde-guerre en ukraine vladimir pouti-2",
+      "id": "monde-guerre en ukraine vladimir pouti-1",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "RFI",
@@ -184,34 +478,6 @@
       "resume": "Pour l'année 2027, 286 000 Russes sont appelés sous les drapeaux afin d'effectuer leur service militaire obligatoire. C'est l'objectif chiffré dans le décret signé vendredi 25 décembre par le président Vladimir Poutine, dans le contexte de…",
       "lien": "https://www.rfi.fr/fr/europe/20261226-guerre-en-ukraine-vladimir-poutine-annonce-la-conscription-de-25-000-russes",
       "pubDate": "2026-12-26T05:47:25.000Z"
-    },
-    {
-      "id": "monde-north korea s leader attends ope-4",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "North Korea’s leader attends opening of ski resort with daughter in tow",
-      "resume": "Kim Jong Un&#039;s daughter, Kim Ju Ae, widely seen as his heir, has been increasingly seen at his side.",
-      "lien": "https://www.aljazeera.com/news/2026/12/26/north-koreas-leader-attends-opening-of-ski-resort-with-daughter-in-tow?traffic_source=rss",
-      "pubDate": "2026-12-26T05:32:04.000Z"
-    },
-    {
-      "id": "monde-at least 14 die in retirement ho-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "The Guardian World",
-      "perspective": "UK / Monde",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "At least 14 die in retirement home fire in Brazil",
-      "resume": "Christmas Day blaze that injured eight others under investigation by local authorities At least 14 people were killed and eight injured in a fire at a retirement home in southern Brazil on Friday, a local government official said. The…",
-      "lien": "https://www.theguardian.com/world/2026/dec/26/deadly-retirement-home-fire-brazil",
-      "pubDate": "2026-12-26T05:27:33.000Z"
     },
     {
       "id": "sante-at least 14 elderly killed in re-0",
@@ -226,20 +492,6 @@
       "resume": "A number of other people were rescued from the facility in the southern Santa Catarina state, officials say.",
       "lien": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
       "pubDate": "2026-12-26T05:23:39.000Z"
-    },
-    {
-      "id": "monde-us warship spotted near cuba as -5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "US warship spotted near Cuba as military tensions escalate",
-      "resume": "US Navy warship Hershel \"Woody\" Williams was spotted off the Cuban coast as tensions rise amid fears of a US strike.",
-      "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-clip-us-warship-cuba-military-tensions?traffic_source=rss",
-      "pubDate": "2026-12-26T05:16:38.000Z"
     },
     {
       "id": "culture-chanson fran xe7 aise six jeunes-0",
@@ -326,7 +578,7 @@
       "pubDate": "2026-12-26T05:00:22.000Z"
     },
     {
-      "id": "chine_asie-residents sue developer glp japa-1",
+      "id": "chine_asie-residents sue developer glp japa-2",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP Asia",
@@ -368,7 +620,7 @@
       "pubDate": "2026-12-26T05:00:08.000Z"
     },
     {
-      "id": "monde-estonie des cours de drone dans -2",
+      "id": "monde-estonie des cours de drone dans -5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France Info Monde",
@@ -382,21 +634,21 @@
       "pubDate": "2026-12-26T05:00:01.000Z"
     },
     {
-      "id": "monde-russia strikes leave much of kyi-0",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "BBC World",
-      "perspective": "UK / Monde",
-      "kind": "public",
+      "id": "declarations-finland says object it shot down-1",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "Google News · Dirigeants",
+      "perspective": "Interviews & propos",
+      "kind": "aggregator",
       "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Russia strikes leave much of Kyiv without water after Christmas truce ends, says mayor",
-      "resume": "At least 11 people were reported injured, and water supply cut to the entire eastern part of Ukraine's capital.",
-      "lien": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-      "pubDate": "2026-12-26T04:59:12.000Z"
+      "isDeclaration": true,
+      "titre": "Finland says object it shot down was 'highly likely' Russian cruise missile, reports new airspace violation - Reuters",
+      "resume": "Finland says object it shot down was 'highly likely' Russian cruise missile, reports new airspace violation &nbsp;&nbsp; Reuters",
+      "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ?oc=5",
+      "pubDate": "2026-12-26T04:58:59.000Z"
     },
     {
-      "id": "declarations-peruvian mudslide death toll rea-1",
+      "id": "declarations-peruvian mudslide death toll rea-4",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -424,7 +676,7 @@
       "pubDate": "2026-12-26T04:45:02.000Z"
     },
     {
-      "id": "declarations-ukraine s public debt reaches 24-2",
+      "id": "declarations-ukraine s public debt reaches 24-5",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -438,7 +690,7 @@
       "pubDate": "2026-12-26T04:36:17.000Z"
     },
     {
-      "id": "monde-trente cinq ans apres la fin de -0",
+      "id": "monde-trente cinq ans apres la fin de -1",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Courrier Int.",
@@ -452,7 +704,7 @@
       "pubDate": "2026-12-26T04:35:09.000Z"
     },
     {
-      "id": "monde-la deutsche bahn ferait bien de -1",
+      "id": "monde-la deutsche bahn ferait bien de -2",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Courrier Int.",
@@ -466,7 +718,7 @@
       "pubDate": "2026-12-26T04:35:07.000Z"
     },
     {
-      "id": "monde-un engin volant abattu le 23 dec-2",
+      "id": "monde-un engin volant abattu le 23 dec-3",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Courrier Int.",
@@ -480,7 +732,7 @@
       "pubDate": "2026-12-26T04:32:13.000Z"
     },
     {
-      "id": "monde-ukraine chypre du nord perou et -3",
+      "id": "monde-ukraine chypre du nord perou et -4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Courrier Int.",
@@ -494,7 +746,7 @@
       "pubDate": "2026-12-26T04:31:34.000Z"
     },
     {
-      "id": "monde-de retour sur les ecrans harry p-4",
+      "id": "monde-de retour sur les ecrans harry p-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Courrier Int.",
@@ -522,21 +774,7 @@
       "pubDate": "2026-12-26T04:30:07.000Z"
     },
     {
-      "id": "monde-la revanche du pandoro reste tro-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Courrier Int.",
-      "perspective": "Presse internationale",
-      "kind": "independent",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "La revanche du pandoro, resté trop longtemps à l’ombre du panettone",
-      "resume": "Cantonné au rang de “cousin simplifié” du panettone en Italie, le pandoro profite d’un regain d’intérêt de la part des pâtissiers italiens, qui louent désormais sa complexité gustative et technique. De quoi faire concurrence à son rival…",
-      "lien": "https://www.courrierinternational.com/article/le-courrier-des-recettes-la-revanche-du-pandoro-reste-trop-longtemps-a-l-ombre-du-panettone_295431",
-      "pubDate": "2026-12-26T04:22:04.000Z"
-    },
-    {
-      "id": "monde-at least 17 dead in ecuador land-1",
+      "id": "monde-at least 17 dead in ecuador land-2",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "SCMP World",
@@ -548,34 +786,6 @@
       "resume": "At ‌least 17 people were killed in landslides triggered by heavy rains in northern Ecuador as the country grappled with the El Nino weather phenomenon, Infrastructure Minister Roberto Luque said on Friday. The deaths occurred in the…",
       "lien": "https://www.scmp.com/news/world/americas/article/3379379/least-17-dead-ecuador-landslides-triggered-heavy-rains",
       "pubDate": "2026-12-26T04:15:07.000Z"
-    },
-    {
-      "id": "declarations-russia iran relations remain at -3",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Russia-Iran relations remain at high level — top Iranian diplomat",
-      "resume": "Abbas Araghchi noted that Moscow and Tehran engage in regular political consultations",
-      "lien": "https://tass.com/world/2241457",
-      "pubDate": "2026-12-26T04:13:43.000Z"
-    },
-    {
-      "id": "declarations-at least 13 killed in fire in br-4",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "At least 13 killed in fire in Brazilian retirement home",
-      "resume": "The local City Hall said, as cited by the G1 news portal, that eight more people were rushed to hospitals",
-      "lien": "https://tass.com/emergencies/2241455",
-      "pubDate": "2026-12-26T04:03:12.000Z"
     },
     {
       "id": "monde-la finlande suspecte une nouvell-0",
@@ -592,7 +802,7 @@
       "pubDate": "2026-12-26T04:01:29.000Z"
     },
     {
-      "id": "chine_asie-call of duty cost of living taiw-0",
+      "id": "chine_asie-call of duty cost of living taiw-1",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP China",
@@ -606,7 +816,7 @@
       "pubDate": "2026-12-26T04:00:08.000Z"
     },
     {
-      "id": "chine_asie-palace museum s new branch north-1",
+      "id": "chine_asie-palace museum s new branch north-2",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP China",
@@ -618,20 +828,6 @@
       "resume": "Fresh details of the delayed plans to expand the Palace Museum have been unveiled, with officials saying they hoped to transform the new branch in the north of the city into a cultural and tourism hub. Work on the site in a village in…",
       "lien": "https://www.scmp.com/news/china/article/3379357/palace-museums-new-branch-north-beijing-aims-create-new-cultural-and-tourist-hub",
       "pubDate": "2026-12-26T04:00:06.000Z"
-    },
-    {
-      "id": "declarations-over 60 brazilian cities hit by -5",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Over 60 Brazilian cities hit by floods, two killed",
-      "resume": "The state of Mato Grosso do Sul has been battered by prolonged torrential rains, Agencia Brasil reported",
-      "lien": "https://tass.com/emergencies/2241453",
-      "pubDate": "2026-12-26T03:58:53.000Z"
     },
     {
       "id": "culture-le top 5 des films preferes des -3",
@@ -662,7 +858,7 @@
       "pubDate": "2026-12-26T03:20:09.000Z"
     },
     {
-      "id": "monde-christmas mass in syria s idlib -3",
+      "id": "monde-christmas mass in syria s idlib -4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "SCMP World",
@@ -676,7 +872,7 @@
       "pubDate": "2026-12-26T03:15:06.000Z"
     },
     {
-      "id": "chine_asie-malaysia in 2026 how anwar s all-2",
+      "id": "chine_asie-malaysia in 2026 how anwar s all-3",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP Asia",
@@ -718,7 +914,7 @@
       "pubDate": "2026-12-26T02:00:37.000Z"
     },
     {
-      "id": "monde-ukraine s kyiv under ballistic m-4",
+      "id": "monde-ukraine s kyiv under ballistic m-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "SCMP World",
@@ -746,7 +942,7 @@
       "pubDate": "2026-12-26T02:00:11.000Z"
     },
     {
-      "id": "chine_asie-north korea s kim opens ski reso-3",
+      "id": "chine_asie-north korea s kim opens ski reso-4",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP Asia",
@@ -760,7 +956,7 @@
       "pubDate": "2026-12-26T01:30:11.000Z"
     },
     {
-      "id": "chine_asie-revived trump xi bromance caps a-3",
+      "id": "chine_asie-revived trump xi bromance caps a-4",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP China",
@@ -802,7 +998,7 @@
       "pubDate": "2026-12-26T00:15:05.000Z"
     },
     {
-      "id": "chine_asie-china ramps up studies of gogury-4",
+      "id": "chine_asie-china ramps up studies of gogury-5",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP China",
@@ -816,7 +1012,7 @@
       "pubDate": "2026-12-26T00:00:12.000Z"
     },
     {
-      "id": "chine_asie-airasia hinted the worst was ove-4",
+      "id": "chine_asie-airasia hinted the worst was ove-5",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP Asia",
@@ -828,20 +1024,6 @@
       "resume": "Oscar Joseph Ramos Jnr’s first inkling that he had lost his job as an AirAsia Philippines pilot came when he returned home from a flight to find he was locked out of the company intranet. It was November 24 and just a few hours earlier,…",
       "lien": "https://www.scmp.com/week-asia/economics/article/3379082/airasia-hinted-worst-was-over-day-later-it-cut-250-jobs",
       "pubDate": "2026-12-26T00:00:09.000Z"
-    },
-    {
-      "id": "monde-stampede at christmas charity ev-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "SCMP World",
-      "perspective": "Asie / International",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Stampede at Christmas charity event in Nigeria leaves at least 19 dead",
-      "resume": "A stampede in southern Nigeria killed at least 19 people on Friday, as crowds gathered to collect food and other items at a Christmas charity event, police said. Another 12 people were injured at the event organised by a senator at the…",
-      "lien": "https://www.scmp.com/news/world/africa/article/3379372/stampede-christmas-charity-event-nigeria-leaves-least-19-dead",
-      "pubDate": "2026-12-25T23:26:01.000Z"
     },
     {
       "id": "environnement-en equateur au moins 17 morts ap-1",
@@ -900,7 +1082,7 @@
       "pubDate": "2026-12-25T21:01:04.000Z"
     },
     {
-      "id": "monde-nba wembanyama et les spurs pren-1",
+      "id": "monde-nba wembanyama et les spurs pren-2",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France 24",
@@ -914,21 +1096,21 @@
       "pubDate": "2026-12-25T20:59:40.000Z"
     },
     {
-      "id": "monde-pour son discours de no xeb l ch-3",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "France Info Monde",
+      "id": "culture-pour son discours de no xeb l ch-1",
+      "topicKey": "culture",
+      "topicLabel": "Culture",
+      "source": "France Info Culture",
       "perspective": "France / UE",
       "kind": "public",
       "lang": "fr-FR",
       "isDeclaration": false,
       "titre": "Pour son discours de No&#xEB;l, Charles III rompt avec la tradition et met en garde contre les dangers de l'intelligence artificielle",
       "resume": "Le roi Charles III a choisi sa r&#xE9;sidence priv&#xE9;e de Highgrove pour enregistrer son traditionnel message de No&#xEB;l, diffus&#xE9; vendredi 25 d&#xE9;cembre. Face aux progr&#xE8;s de la technologie, le souverain britannique a…",
-      "lien": "https://www.franceinfo.fr/monde/royaume-uni/roi-charles-iii/pour-son-discours-de-noel-charles-iii-rompt-avec-la-tradition-et-met-en-garde-contre-les-dangers-de-l-intelligence-artificielle_8344670.html#xtor=RSS-3-%5Bmonde%5D",
+      "lien": "https://www.franceinfo.fr/monde/royaume-uni/roi-charles-iii/pour-son-discours-de-noel-charles-iii-rompt-avec-la-tradition-et-met-en-garde-contre-les-dangers-de-l-intelligence-artificielle_8344670.html#xtor=RSS-3-%5Bculture%5D",
       "pubDate": "2026-12-25T20:38:49.000Z"
     },
     {
-      "id": "monde-au perou le bilan de la coulee d-2",
+      "id": "monde-au perou le bilan de la coulee d-3",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France 24",
@@ -940,20 +1122,6 @@
       "resume": "Au moins 73 personnes sont mortes dans la coulée de boue qui a touché lundi une localité située dans les Andes, au Pérou, selon un nouveau bilan officiel. Les équipes de secours, dont l'armée, sont mobilisées pour retrouver les victimes,…",
       "lien": "https://www.france24.com/fr/am%C3%A9riques/20261225-au-p%C3%A9rou-le-bilan-de-la-coul%C3%A9e-de-boue-s-alourdit-%C3%A0-plus-de-70-morts",
       "pubDate": "2026-12-25T20:31:33.000Z"
-    },
-    {
-      "id": "monde-j ai tout perdu xa0 les inondati-4",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "France Info Monde",
-      "perspective": "France / UE",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "\"J'ai tout perdu\"&#xA0;: les inondations font au moins 115 morts &#xE0; Kinshasa, en R&#xE9;publique d&#xE9;mocratique du Congo",
-      "resume": "Des pluies diluviennes se sont abattues sur la capitale de la R&#xE9;publique d&#xE9;mocratique du Congo depuis lundi 21 d&#xE9;cembre, provoquant notamment l'effondrement de plusieurs b&#xE2;timents. Au moins 115 personnes ont perdu la…",
-      "lien": "https://www.franceinfo.fr/monde/afrique/republique-democratique-du-congo/j-ai-tout-perdu-les-inondations-font-au-moins-115-morts-a-kinshasa-en-republique-democratique-du-congo_8344658.html#xtor=RSS-3-%5Bmonde%5D",
-      "pubDate": "2026-12-25T20:18:19.000Z"
     },
     {
       "id": "culture-pour nous c est culte xa0 pr xe8-2",
@@ -984,21 +1152,7 @@
       "pubDate": "2026-12-25T19:26:38.000Z"
     },
     {
-      "id": "monde-en isra xeb l gadi eisenkot veut-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "France Info Monde",
-      "perspective": "France / UE",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "En Isra&#xEB;l, Gadi Eisenkot veut r&#xE9;tablir la pratique des r&#xE9;unions r&#xE9;guli&#xE8;res avec le chef de l'opposition, Benyamin N&#xE9;tanyahou",
-      "resume": "Ce changement de position au sommet de l'Etat intervient &#xE0; la veille d'une nouvelle manifestation contre le gouvernement, appel&#xE9;e par l'ex-Premier ministre.",
-      "lien": "https://www.franceinfo.fr/monde/israel/en-israel-gadi-eisenkot-veut-retablir-la-pratique-des-reunions-regulieres-avec-le-chef-de-l-opposition-benyamin-netanyahou_8344619.html#xtor=RSS-3-%5Bmonde%5D",
-      "pubDate": "2026-12-25T19:09:32.000Z"
-    },
-    {
-      "id": "economie-le loup d intermarch xe9 agace l-0",
+      "id": "economie-le loup d intermarch xe9 agace l-2",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "France Info Éco",
@@ -1026,7 +1180,7 @@
       "pubDate": "2026-12-25T18:38:38.000Z"
     },
     {
-      "id": "monde-madagascar une task force mise e-3",
+      "id": "monde-madagascar une task force mise e-4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France 24",
@@ -1096,7 +1250,7 @@
       "pubDate": "2026-12-25T18:00:06.000Z"
     },
     {
-      "id": "sante-le nouveau traitement contre le -0",
+      "id": "sante-le nouveau traitement contre le -1",
       "topicKey": "sante",
       "topicLabel": "Santé",
       "source": "France Info Santé",
@@ -1138,7 +1292,21 @@
       "pubDate": "2026-12-25T17:20:17.000Z"
     },
     {
-      "id": "monde-victor wembanyama de retour a ne-4",
+      "id": "declarations-finnish president says it s high-0",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "Google News · Dirigeants",
+      "perspective": "Interviews & propos",
+      "kind": "aggregator",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Finnish president says it's 'highly likley' downed object was a Russian cruise missile - PBS",
+      "resume": "Finnish president says it's 'highly likley' downed object was a Russian cruise missile &nbsp;&nbsp; PBS",
+      "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPamp0Tldldm55NEYxZW1YRTFCRXhiZ0FaOThZVnB5bUdmTi1XSmhVbnN3LTFDeS1Wa1N5MWJtQlBQcVRkeEsxSXZjMU9CMVYyX2J3cjRCLThhVEpycjhBallxRTNuMmRvTXpnZ0didkhBNDZVNWlGaVp6U1FFZVdZZ2hVWDNQUndMUGdaYVRCeXZLR1RRWUhQN1NsRjlwckNOWDJpeXg2SFZGc0hpak9STWRvUW5VNTlFVnc?oc=5",
+      "pubDate": "2026-12-25T17:12:47.000Z"
+    },
+    {
+      "id": "monde-victor wembanyama de retour a ne-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France 24",
@@ -1164,20 +1332,6 @@
       "resume": "Dans les années 1970, le photographe Douglas Corrance se lançait dans une série sur les petits bureaux de poste ruraux pour l’office de tourisme britannique. Témoignages d’un passé révolu, ses clichés avaient alors été réunis sur une…",
       "lien": "https://www.lemonde.fr/m-le-mag/article/2026/12/25/en-ecosse-le-charme-insolite-des-bureaux-de-poste-immortalise-par-le-photographe-douglas-corrance_6825291_4500055.html",
       "pubDate": "2026-12-25T17:00:11.000Z"
-    },
-    {
-      "id": "monde-interdite au pakistan al jazeera-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "France 24",
-      "perspective": "France / Int.",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Interdite au Pakistan, Al Jazeera dénonce \"une grave escalade\" contre la liberté de la presse",
-      "resume": "Le Pakistan a invalidé vendredi les licences permettant à Al Jazeera de travailler dans le pays, \"une grave escalade\" contre la liberté de la presse selon la chaîne qatarie.",
-      "lien": "https://www.france24.com/fr/asie-pacifique/20261225-interdite-au-pakistan-al-jazeera-d%C3%A9nonce-une-grave-escalade-contre-la-libert%C3%A9-de-la-presse",
-      "pubDate": "2026-12-25T16:49:50.000Z"
     },
     {
       "id": "culture-le r xe9 volutionnaire micro des-3",
@@ -1208,7 +1362,7 @@
       "pubDate": "2026-12-25T16:20:30.000Z"
     },
     {
-      "id": "economie-c est tellement xe9 loign xe9 de-1",
+      "id": "economie-c est tellement xe9 loign xe9 de-3",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "France Info Éco",
@@ -1222,7 +1376,7 @@
       "pubDate": "2026-12-25T16:18:32.000Z"
     },
     {
-      "id": "economie-la chine pr xe9 dit un chaos pro-2",
+      "id": "economie-la chine pr xe9 dit un chaos pro-4",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "France Info Éco",
@@ -1278,7 +1432,7 @@
       "pubDate": "2026-12-25T15:28:14.000Z"
     },
     {
-      "id": "economie-dans le cantal le village de mur-3",
+      "id": "economie-dans le cantal le village de mur-5",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "France Info Éco",
@@ -1292,17 +1446,17 @@
       "pubDate": "2026-12-25T15:26:41.000Z"
     },
     {
-      "id": "economie-ils sont en train d essayer de v-5",
-      "topicKey": "economie",
-      "topicLabel": "Économie",
-      "source": "France Info Éco",
+      "id": "sante-ils sont en train d essayer de v-4",
+      "topicKey": "sante",
+      "topicLabel": "Santé",
+      "source": "France Info Santé",
       "perspective": "France / UE",
       "kind": "public",
       "lang": "fr-FR",
       "isDeclaration": false,
       "titre": "\"Ils sont en train d'essayer de voler notre gastronomie\"&#xA0;:&#xA0;la F&#xE9;d&#xE9;ration fran&#xE7;aise des producteurs de lait accuse les Etats-Unis de vouloir \"rayer\" la France \"aux mille fromages\"",
       "resume": "Yohann Barbe, pr&#xE9;sident de la F&#xE9;d&#xE9;ration fran&#xE7;aise des producteurs de lait et &#xE9;galement vice-pr&#xE9;sident de la FNSEA, appelle la Commission europ&#xE9;enne &#xE0; surtaxer les produits am&#xE9;ricains pour…",
-      "lien": "https://www.franceinfo.fr/economie/emploi/metiers/agriculture/ils-sont-en-train-d-essayer-de-voler-notre-gastronomie-la-federation-francaise-des-producteurs-de-lait-accuse-les-etats-unis-de-vouloir-rayer-la-france-aux-mille-fromages_8344208.html#xtor=RSS-3-%5Beconomie%5D",
+      "lien": "https://www.franceinfo.fr/economie/emploi/metiers/agriculture/ils-sont-en-train-d-essayer-de-voler-notre-gastronomie-la-federation-francaise-des-producteurs-de-lait-accuse-les-etats-unis-de-vouloir-rayer-la-france-aux-mille-fromages_8344208.html#xtor=RSS-3-%5Bsante%5D",
       "pubDate": "2026-12-25T15:21:04.000Z"
     },
     {
@@ -1334,7 +1488,7 @@
       "pubDate": "2026-12-25T15:05:48.000Z"
     },
     {
-      "id": "sante-qu est ce qu on mange quand il f-1",
+      "id": "sante-qu est ce qu on mange quand il f-2",
       "topicKey": "sante",
       "topicLabel": "Santé",
       "source": "France Info Santé",
@@ -1362,7 +1516,7 @@
       "pubDate": "2026-12-25T15:00:00.000Z"
     },
     {
-      "id": "sante-l acc xe8 s acc xe9 l xe9 r xe9 -2",
+      "id": "sante-l acc xe8 s acc xe9 l xe9 r xe9 -3",
       "topicKey": "sante",
       "topicLabel": "Santé",
       "source": "France Info Santé",
@@ -1374,20 +1528,6 @@
       "resume": "La professeure Cindy Neuzillet et oncologue &#xE0; l&#x2019;h&#xF4;pital Paul-Brousse &#xE0; Villejuif (Val-de-Marne) explique que le Rasonque est \"la premi&#xE8;re g&#xE9;n&#xE9;ration d'une nouvelle &#xE8;re de traitements\".",
       "lien": "https://www.franceinfo.fr/sante/cancer/l-acces-accelere-au-nouveau-traitement-contre-le-cancer-du-pancreas-est-une-avancee-majeure-souligne-une-oncologue_8344424.html#xtor=RSS-3-%5Bsante%5D",
       "pubDate": "2026-12-25T14:47:58.000Z"
-    },
-    {
-      "id": "chine_asie-bangladesh ex pm hasina plans to-5",
-      "topicKey": "chine_asie",
-      "topicLabel": "Chine & Asie",
-      "source": "SCMP Asia",
-      "perspective": "Asie-Pacifique",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Bangladesh ex-PM Hasina plans to return on Monday from India, her party says",
-      "resume": "Sheikh Hasina, ⁠who led Bangladesh for two decades with an increasingly iron grip, survived military rule and many assassination attempts. She is now planning to embark on another risky gamble: returning from exile in India to a country…",
-      "lien": "https://www.scmp.com/news/asia/south-asia/article/3379366/bangladesh-ex-pm-hasina-plans-return-monday-india-her-party-says",
-      "pubDate": "2026-12-25T14:46:57.000Z"
     },
     {
       "id": "economie-etats unis la chine promet une r-5",
@@ -1416,20 +1556,6 @@
       "resume": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
       "lien": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
       "pubDate": "2026-12-25T14:01:20.000Z"
-    },
-    {
-      "id": "chine_asie-can china russia ties survive a -5",
-      "topicKey": "chine_asie",
-      "topicLabel": "Chine & Asie",
-      "source": "SCMP China",
-      "perspective": "Chine / Hong Kong",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Can China-Russia ties survive a shifting balance of power?",
-      "resume": "China and Russia’s celebrated strategic partnership could be put to the test by Beijing’s rising clout and a shrinking military gap, a Chinese observer has warned. Still, that shifting dynamic made a repeat of Cold War patterns unlikely,…",
-      "lien": "https://www.scmp.com/news/china/diplomacy/article/3379356/can-china-russia-ties-survive-shifting-balance-power",
-      "pubDate": "2026-12-25T14:00:08.000Z"
     },
     {
       "id": "environnement-kinshasa les images des inondati-4",
@@ -1516,20 +1642,6 @@
       "pubDate": "2026-12-25T12:09:01.000Z"
     },
     {
-      "id": "economie-le p xe8 re no xeb l ne conna xe-4",
-      "topicKey": "economie",
-      "topicLabel": "Économie",
-      "source": "France Info Éco",
-      "perspective": "France / UE",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "\"Le p&#xE8;re No&#xEB;l ne conna&#xEE;t pas la crise\", assure Franck Mathais, porte-parole de Jou&#xE9;Club",
-      "resume": "Franck Mathais, le porte-parole de Jou&#xE9;Club est l'invit&#xE9; de la Matinale de franceinfo ce vendredi 25&#xA0;d&#xE9;cembre. Il dresse le bilan des achats des Fran&#xE7;ais en ce jour de No&#xEB;l et est venu pr&#xE9;senter les…",
-      "lien": "https://www.franceinfo.fr/decouverte/noel/le-pere-noel-ne-connait-pas-la-crise-assure-franck-mathais-porte-parole-de-joueclub_8344274.html#xtor=RSS-3-%5Beconomie%5D",
-      "pubDate": "2026-12-25T12:07:17.000Z"
-    },
-    {
       "id": "environnement-floating drones use uv light to -0",
       "topicKey": "environnement",
       "topicLabel": "Environnement",
@@ -1558,7 +1670,7 @@
       "pubDate": "2026-12-25T11:29:29.000Z"
     },
     {
-      "id": "sante-rasonque un m xe9 dicament qui r-4",
+      "id": "sante-rasonque un m xe9 dicament qui r-5",
       "topicKey": "sante",
       "topicLabel": "Santé",
       "source": "France Info Santé",
@@ -1570,118 +1682,6 @@
       "resume": "&#x201C;On passera peut-&#xEA;tre encore plein d'autres No&#xEB;ls ensemble&#x201D;. Pour Val&#xE9;rie Paecht, l'arriv&#xE9;e du Rasonque en France est un miracle. Apr&#xE8;s l'intervention d'Emmanuel Macron, ce traitement capable de…",
       "lien": "https://www.franceinfo.fr/sante/rasonque-un-traitement-qui-redonne-espoir-aux-personnes-atteintes-du-cancer-du-pancreas_8344214.html#xtor=RSS-3-%5Bsante%5D",
       "pubDate": "2026-12-25T11:12:25.000Z"
-    },
-    {
-      "id": "sante-open the window afterwards how f-1",
-      "topicKey": "sante",
-      "topicLabel": "Santé",
-      "source": "The Guardian Health",
-      "perspective": "UK / Santé",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "‘Open the window afterwards’: how festive candles and incense could be a health risk",
-      "resume": "Study of London homes finds everyday use of scented products – while cosy – can significantly affect air quality Had the three wise men been shopping for gifts today, they might have plumped for a frankincense reed diffuser or a…",
-      "lien": "https://www.theguardian.com/lifeandstyle/2026/dec/25/christmas-candles-incense-oil-diffusers-air-pollution-health-risk",
-      "pubDate": "2026-12-25T11:00:51.000Z"
-    },
-    {
-      "id": "tech-my smoke alarm expired like a ca-0",
-      "topicKey": "tech",
-      "topicLabel": "Tech & sciences",
-      "source": "Ars Technica",
-      "perspective": "US / Tech",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
-      "resume": "This holiday season, give the gift of repairability.",
-      "lien": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/",
-      "pubDate": "2026-12-25T11:00:28.000Z"
-    },
-    {
-      "id": "sante-je n arrive pas xe0 r xe9 aliser-5",
-      "topicKey": "sante",
-      "topicLabel": "Santé",
-      "source": "France Info Santé",
-      "perspective": "France / UE",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "\"Je n'arrive pas &#xE0; r&#xE9;aliser\" : la joie d'une patiente atteinte d'un cancer du pancr&#xE9;as apr&#xE8;s l'autorisation du Rasonque",
-      "resume": "\"Je n'arrive pas &#xE0; r&#xE9;aliser\" : Val&#xE9;rie Paecht, atteinte d'un cancer du pancr&#xE9;as, va recevoir un acc&#xE8;s acc&#xE9;l&#xE9;r&#xE9; au Rasonque. C'est Emmanuel Macron qui annonc&#xE9; la nouvelle, le 24 d&#xE9;cembre. Ce…",
-      "lien": "https://www.franceinfo.fr/sante/je-n-arrive-pas-a-realiser-la-joie-d-une-patiente-atteinte-d-un-cancer-du-pancreas-apres-l-autorisation-du-rasonque_8344163.html#xtor=RSS-3-%5Bsante%5D",
-      "pubDate": "2026-12-25T11:00:02.000Z"
-    },
-    {
-      "id": "tech-bytedance s former ai chief wu y-3",
-      "topicKey": "tech",
-      "topicLabel": "Tech & sciences",
-      "source": "SCMP Tech",
-      "perspective": "Asie / Tech",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "ByteDance’s former AI chief Wu Yonghui has left the company, now in the US: source",
-      "resume": "Former ByteDance AI chief Wu Yonghui has left the company and is now in the United States, a person familiar with the matter told the South China Morning Post. The departure came after Wu lost much of his decision-making authority before…",
-      "lien": "https://www.scmp.com/tech/big-tech/article/3379354/bytedances-former-ai-chief-wu-yonghui-has-left-company-now-us-source",
-      "pubDate": "2026-12-25T10:07:21.000Z"
-    },
-    {
-      "id": "tech-c est aussi emouvant que les mai-2",
-      "topicKey": "tech",
-      "topicLabel": "Tech & sciences",
-      "source": "Le Monde Pixels",
-      "perspective": "France / UE",
-      "kind": "independent",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "« C’est aussi émouvant que les mains de la grotte de Lascaux » : les vieilles photos de famille, une gageure à conserver et à transmettre",
-      "resume": "Les amoureux des clichés de leurs aïeux y trouvent des preuves d’amour qui ont traversé le temps et un témoignage de leurs racines. Préserver ces photos représente un défi, celui de les léguer à son tour à ses descendants.",
-      "lien": "https://www.lemonde.fr/pixels/article/2026/12/25/c-est-aussi-emouvant-que-les-mains-de-la-grotte-de-lascaux-les-vieilles-photos-de-famille-une-gageure-a-conserver-et-a-transmettre_6825249_4408996.html",
-      "pubDate": "2026-12-25T10:00:03.000Z"
-    },
-    {
-      "id": "russie_eurasie-traffic stopped on crimean bridg-4",
-      "topicKey": "russie_eurasie",
-      "topicLabel": "Russie & Eurasie",
-      "source": "The Moscow Times",
-      "perspective": "Russie / Indépendant",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Traffic Stopped on Crimean Bridge Hours After Resuming",
-      "resume": "Cars were using the railway tracks to bypass the damaged portion of the bridge until ongoing maintenance ground the traffic to a halt.",
-      "lien": "https://www.themoscowtimes.com/2026/12/25/traffic-stopped-on-crimean-bridge-hours-after-resuming-a812614",
-      "pubDate": "2026-12-25T09:43:06.000Z"
-    },
-    {
-      "id": "russie_eurasie-russia accuses ukraine of 3 210 -5",
-      "topicKey": "russie_eurasie",
-      "topicLabel": "Russie & Eurasie",
-      "source": "The Moscow Times",
-      "perspective": "Russie / Indépendant",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Russia Accuses Ukraine of 3,210 Ceasefire Violations",
-      "resume": "The Kremlin claimed that Russian troops were strictly observing the temporary truce despite Ukrainian President Zelensky reporting civilian deaths near the front lines.",
-      "lien": "https://www.themoscowtimes.com/2026/12/25/russia-accuses-ukraine-of-3-210-ceasefire-violations-a812613",
-      "pubDate": "2026-12-25T09:19:35.000Z"
-    },
-    {
-      "id": "sante-time and a great healer italy s -2",
-      "topicKey": "sante",
-      "topicLabel": "Santé",
-      "source": "The Guardian Health",
-      "perspective": "UK / Santé",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Time and a great healer: Italy’s oldest doctor still practising aged 102",
-      "resume": "Dr Antonio Castracane says he has patients that have been with him for more than 50 years and one, who is in her 70s, points out that he delivered her Entering Dr Antonio Castracane’s surgery is like stepping back in time. The spacious…",
-      "lien": "https://www.theguardian.com/society/2026/dec/25/italy-oldest-doctor-antonio-castracane",
-      "pubDate": "2026-12-25T09:00:48.000Z"
     }
   ]
 }
