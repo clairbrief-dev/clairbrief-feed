@@ -1,10 +1,234 @@
 {
-  "generatedAt": "2026-12-26T04:40:21.084Z",
+  "generatedAt": "2026-12-26T05:33:55.270Z",
   "count": 120,
-  "sourcesCount": 29,
+  "sourcesCount": 30,
   "items": [
     {
-      "id": "declarations-ukraine s public debt reaches 24-0",
+      "id": "sante-at least 14 elderly killed in re-0",
+      "topicKey": "sante",
+      "topicLabel": "Santé",
+      "source": "BBC Health",
+      "perspective": "UK / Santé",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "At least 14 elderly killed in retirement home fire in southern Brazil",
+      "resume": "A number of other people were rescued from the facility in the southern Santa Catarina state, officials say.",
+      "lien": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
+      "pubDate": "2026-12-26T05:23:39.000Z"
+    },
+    {
+      "id": "culture-chanson fran xe7 aise six jeunes-0",
+      "topicKey": "culture",
+      "topicLabel": "Culture",
+      "source": "France Info Culture",
+      "perspective": "France / UE",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Chanson fran&#xE7;aise : six jeunes talents &#xE0; suivre ou &#xE0; d&#xE9;couvrir en&#xA0;2027",
+      "resume": "Des chansons exigeantes d'Alma Rechtman ou TeddyBear &#xE0; la pop-rock de Sam Sauvage, du voyage musical de Luiza aux chroniques amoureuses d'Alexis Muratti et Noor, notre s&#xE9;lection des nouvelles voix qui devraient faire…",
+      "lien": "https://www.franceinfo.fr/culture/musique/chanson-francaise/chanson-francaise-six-jeunes-talents-a-suivre-ou-a-decouvrir-en-2027_8319783.html#xtor=RSS-3-%5Bculture%5D",
+      "pubDate": "2026-12-26T05:05:02.000Z"
+    },
+    {
+      "id": "monde-al jazeera exclusive palestinian-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Al Jazeera Exclusive: Palestinian woman speaks out over Israeli army abuse",
+      "resume": "Siham Tantash recounts how Israeli soldiers assaulted her during a raid on her home before posing for a selfie.",
+      "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/26/al-jazeera-exclusive-palestinian-woman-speaks-out-over-israeli-army-abuse?traffic_source=rss",
+      "pubDate": "2026-12-26T05:01:44.000Z"
+    },
+    {
+      "id": "economie-etf les fonds internationaux eli-0",
+      "topicKey": "economie",
+      "topicLabel": "Économie",
+      "source": "Le Monde Éco",
+      "perspective": "France / UE",
+      "kind": "independent",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "ETF : les fonds internationaux éligibles au PEA tiennent leurs promesses",
+      "resume": "Grâce aux ETF synthétiques, les épargnants peuvent investir dans les grandes valeurs américaines ou mondiales tout en profitant de la fiscalité du PEA. Leurs frais et performances sont proches de ceux des fonds classiques.",
+      "lien": "https://www.lemonde.fr/argent/article/2026/12/26/etf-les-fonds-internationaux-eligibles-au-pea-tiennent-leurs-promesses_6825473_1657007.html",
+      "pubDate": "2026-12-26T05:01:00.000Z"
+    },
+    {
+      "id": "tech-valentina tanni historienne de l-0",
+      "topicKey": "tech",
+      "topicLabel": "Tech & sciences",
+      "source": "Le Monde Pixels",
+      "perspective": "France / UE",
+      "kind": "independent",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Valentina Tanni, historienne de l’art : « Cet aller-retour constant entre l’espace physique et le numérique est devenu notre façon ordinaire d’être au monde »",
+      "resume": "Internet prend désormais une telle place dans nos vies que même les personnes qui ont choisi de rester hors ligne finissent par dépendre du numérique, souligne l’universitaire italienne dans un entretien au « Monde ».",
+      "lien": "https://www.lemonde.fr/idees/article/2026/12/26/valentina-tanni-historienne-de-l-art-cet-aller-retour-constant-entre-l-espace-physique-et-le-numerique-est-devenu-notre-facon-ordinaire-d-etre-au-monde_6825469_3232.html",
+      "pubDate": "2026-12-26T05:00:35.000Z"
+    },
+    {
+      "id": "culture-stephen king comment guy astic e-0",
+      "topicKey": "culture",
+      "topicLabel": "Culture",
+      "source": "Le Monde Culture",
+      "perspective": "France / UE",
+      "kind": "independent",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "« Stephen King » : comment Guy Astic et Frank Lafond ont passé au crible tous les mondes du maître de l’horreur",
+      "resume": "Spécialistes de la littérature de genre et du cinéma, les auteurs dressent une cartographie monumentale de l’œuvre littéraire de l’écrivain états-unien – et de ses adaptations – dans la collection « La Totale » des Editions E/P/A.",
+      "lien": "https://www.lemonde.fr/livres/article/2026/12/26/stephen-king-comment-guy-astic-et-frank-lafond-ont-passe-au-crible-tous-les-mondes-du-maitre-de-l-horreur_6825468_3260.html",
+      "pubDate": "2026-12-26T05:00:28.000Z"
+    },
+    {
+      "id": "economie-quand le cout de l essence impos-1",
+      "topicKey": "economie",
+      "topicLabel": "Économie",
+      "source": "Le Monde Éco",
+      "perspective": "France / UE",
+      "kind": "independent",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Quand le coût de l’essence impose de changer de travail ou d’en refuser : « On ne peut pas faire des kilomètres et des kilomètres pour ne rien gagner »",
+      "resume": "Avec des tarifs à la pompe qui se sont envolés depuis la guerre en Iran, la distance pour se rendre au travail vient rogner les fiches de paie et freine l’accès à l’emploi.",
+      "lien": "https://www.lemonde.fr/economie/article/2026/12/26/quand-le-cout-de-l-essence-impose-de-changer-de-travail-ou-d-en-refuser-on-ne-peut-pas-faire-des-kilometres-et-des-kilometres-pour-ne-rien-gagner_6825466_3234.html",
+      "pubDate": "2026-12-26T05:00:22.000Z"
+    },
+    {
+      "id": "chine_asie-residents sue developer glp japa-0",
+      "topicKey": "chine_asie",
+      "topicLabel": "Chine & Asie",
+      "source": "SCMP Asia",
+      "perspective": "Asie-Pacifique",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Residents sue developer GLP Japan to halt data centre project",
+      "resume": "Residents of Tokyo’s Akishima suburb have sued developer GLP to halt construction of ‌a data centre and logistics complex they contend would threaten their well-being, with their lawyers saying it is the first lawsuit in Japan filed…",
+      "lien": "https://www.scmp.com/news/asia/east-asia/article/3379380/residents-sue-developer-glp-japan-halt-data-centre-project",
+      "pubDate": "2026-12-26T05:00:13.000Z"
+    },
+    {
+      "id": "economie-global competition for share of -0",
+      "topicKey": "economie",
+      "topicLabel": "Économie",
+      "source": "SCMP Business",
+      "perspective": "Asie / Économie",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Global competition for share of China’s GLP-1 market set to heat up in 2027, report says",
+      "resume": "Global pharmaceutical giants are doubling down on their efforts to grab a bigger share of China’s diabetes and obesity drug market, with fiercer competition expected among Eli Lilly, Novo Nordisk and leading Chinese drug makers. The…",
+      "lien": "https://www.scmp.com/business/companies/article/3379301/global-competition-share-chinas-glp-1-market-set-heat-2027-report-says",
+      "pubDate": "2026-12-26T05:00:09.000Z"
+    },
+    {
+      "id": "environnement-en ukraine les crimes de guerre -0",
+      "topicKey": "environnement",
+      "topicLabel": "Environnement",
+      "source": "Le Monde Planète",
+      "perspective": "France / UE",
+      "kind": "independent",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "En Ukraine, les crimes de guerre contre l’environnement, terrain d’une bataille judiciaire sans précédent",
+      "resume": "Depuis 2023 et la destruction d’un barrage sur le Dniepr, l’Ukraine a systématisé les poursuites pour écocide contre l’envahisseur russe. Grâce aux efforts de la justice et de la société civile pour surmonter le pénible travail de…",
+      "lien": "https://www.lemonde.fr/planete/article/2026/12/26/en-ukraine-les-crimes-de-guerre-contre-l-environnement-terrain-d-une-bataille-judiciaire-sans-precedent_6825465_3244.html",
+      "pubDate": "2026-12-26T05:00:08.000Z"
+    },
+    {
+      "id": "monde-estonie des cours de drone dans -0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "France Info Monde",
+      "perspective": "France / UE",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Estonie : des cours de drone dans les lyc&#xE9;es",
+      "resume": "En Estonie, &#xE0; cause de la guerre entre la Russie et l'Ukraine, les lyc&#xE9;ens suivent des cours pour apprendre &#xE0; faire voler des drones. Une fa&#xE7;on, aussi, de mettre en avant l'apprentissage des nouvelles technologies.",
+      "lien": "https://www.franceinfo.fr/monde/estonie-des-cours-de-drone-dans-les-lycees_8343254.html#xtor=RSS-3-%5Bmonde%5D",
+      "pubDate": "2026-12-26T05:00:01.000Z"
+    },
+    {
+      "id": "monde-russia strikes leave much of kyi-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "BBC World",
+      "perspective": "UK / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Russia strikes leave much of Kyiv without water after Christmas ceasefire ends, says city mayor",
+      "resume": "At least 11 people were reported injured, and water supply cut to the entire eastern part of Ukraine's capital.",
+      "lien": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+      "pubDate": "2026-12-26T04:59:12.000Z"
+    },
+    {
+      "id": "declarations-finland says object it shot down-1",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "Google News · Dirigeants",
+      "perspective": "Interviews & propos",
+      "kind": "aggregator",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Finland says object it shot down was 'highly likely' Russian cruise missile, reports new airspace violation - Reuters",
+      "resume": "Finland says object it shot down was 'highly likely' Russian cruise missile, reports new airspace violation &nbsp;&nbsp; Reuters",
+      "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ?oc=5",
+      "pubDate": "2026-12-26T04:58:59.000Z"
+    },
+    {
+      "id": "monde-eisenkot to restore regular brie-1",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Eisenkot to restore regular briefings for opposition head Netanyahu",
+      "resume": "The Israeli PM says he will revive a practice that lapsed under Netanyahu, who calls for more anti-government protests.",
+      "lien": "https://www.aljazeera.com/news/2026/12/26/eisenkot-to-restore-regular-briefings-for-opposition-head-netanyahu?traffic_source=rss",
+      "pubDate": "2026-12-26T04:53:51.000Z"
+    },
+    {
+      "id": "declarations-peruvian mudslide death toll rea-0",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Peruvian mudslide death toll reaches 72",
+      "resume": "57 people were injured, and 31 remain missing",
+      "lien": "https://tass.com/emergencies/2241461",
+      "pubDate": "2026-12-26T04:52:59.000Z"
+    },
+    {
+      "id": "culture-marion cotillard a l affiche dan-1",
+      "topicKey": "culture",
+      "topicLabel": "Culture",
+      "source": "Le Monde Culture",
+      "perspective": "France / UE",
+      "kind": "independent",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Marion Cotillard à l’affiche dans « Roma Elastica » : « Jouer dans un film de Bertrand Mandico, c’est entrer dans une œuvre d’art »",
+      "resume": "L’actrice française, qui incarne une star sur le déclin dans le dernier long-métrage du cinéaste, évoque, dans un entretien au « Monde », l’univers singulier du réalisateur et le vieillissement au cinéma.",
+      "lien": "https://www.lemonde.fr/culture/article/2026/12/26/marion-cotillard-a-l-affiche-dans-roma-elastica-jouer-dans-un-film-de-bertrand-mandico-c-est-entrer-dans-une-uvre-d-art_6825463_3246.html",
+      "pubDate": "2026-12-26T04:45:02.000Z"
+    },
+    {
+      "id": "declarations-ukraine s public debt reaches 24-1",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -88,7 +312,7 @@
       "pubDate": "2026-12-26T04:30:31.000Z"
     },
     {
-      "id": "tech-le succes de l escapisme ou comm-0",
+      "id": "tech-le succes de l escapisme ou comm-1",
       "topicKey": "tech",
       "topicLabel": "Tech & sciences",
       "source": "Le Monde Pixels",
@@ -116,6 +340,20 @@
       "pubDate": "2026-12-26T04:22:04.000Z"
     },
     {
+      "id": "monde-new zealand wildfire destroys 16-2",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "New Zealand wildfire destroys 16 homes, forces hundreds to evacuate",
+      "resume": "More than 600 people forced to evacuate on Christmas Day, while almost 100 firefighters deployed to contain blaze.",
+      "lien": "https://www.aljazeera.com/news/2026/12/26/new-zealand-wildfire-destroys-16-homes-forces-hundreds-to-evacuate?traffic_source=rss",
+      "pubDate": "2026-12-26T04:19:01.000Z"
+    },
+    {
       "id": "monde-at least 17 dead in ecuador land-0",
       "topicKey": "monde",
       "topicLabel": "Monde",
@@ -130,21 +368,7 @@
       "pubDate": "2026-12-26T04:15:07.000Z"
     },
     {
-      "id": "monde-russia strikes leave much of kyi-0",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "BBC World",
-      "perspective": "UK / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Russia strikes leave much of Kyiv without water after Christmas ceasefire ends, says city mayor",
-      "resume": "At least 11 people were reported injured, and water supply cut to the entire eastern part of Ukraine's capital.",
-      "lien": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-      "pubDate": "2026-12-26T04:14:53.000Z"
-    },
-    {
-      "id": "declarations-russia iran relations remain at -1",
+      "id": "declarations-russia iran relations remain at -2",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -158,7 +382,7 @@
       "pubDate": "2026-12-26T04:13:43.000Z"
     },
     {
-      "id": "declarations-at least 13 killed in fire in br-2",
+      "id": "declarations-at least 13 killed in fire in br-3",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -214,7 +438,7 @@
       "pubDate": "2026-12-26T04:00:06.000Z"
     },
     {
-      "id": "declarations-over 60 brazilian cities hit by -3",
+      "id": "declarations-over 60 brazilian cities hit by -4",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -228,7 +452,7 @@
       "pubDate": "2026-12-26T03:58:53.000Z"
     },
     {
-      "id": "monde-mahamacares after us aid cuts gh-0",
+      "id": "monde-mahamacares after us aid cuts gh-3",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -242,7 +466,7 @@
       "pubDate": "2026-12-26T03:54:11.000Z"
     },
     {
-      "id": "monde-how ron desantis is using florid-1",
+      "id": "monde-how ron desantis is using florid-4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -256,7 +480,7 @@
       "pubDate": "2026-12-26T03:39:42.000Z"
     },
     {
-      "id": "declarations-rostec ceo sees no silver bullet-4",
+      "id": "declarations-rostec ceo sees no silver bullet-5",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -270,7 +494,7 @@
       "pubDate": "2026-12-26T03:36:58.000Z"
     },
     {
-      "id": "monde-17 dead in ecuador after el nino-2",
+      "id": "monde-17 dead in ecuador after el nino-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -284,21 +508,7 @@
       "pubDate": "2026-12-26T03:31:11.000Z"
     },
     {
-      "id": "monde-fire engulfs commercial stores i-3",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Fire engulfs commercial stores in the Philippines as fireworks explode",
-      "resume": "A fire engulfed several commercial establishments in Sogod, Southern Leyte, in the Philippines on Christmas Day.",
-      "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-clip-philippines-sogod-market-fire?traffic_source=rss",
-      "pubDate": "2026-12-26T03:30:33.000Z"
-    },
-    {
-      "id": "culture-le top 5 des films preferes des -1",
+      "id": "culture-le top 5 des films preferes des -3",
       "topicKey": "culture",
       "topicLabel": "Culture",
       "source": "Le Monde Culture",
@@ -310,20 +520,6 @@
       "resume": "En cette fin d’année, nos sept critiques de cinéma révèlent les cinq longs-métrages sortis en salle qui les ont respectivement le plus enthousiasmés.",
       "lien": "https://www.lemonde.fr/culture/article/2026/12/26/le-top-5-des-films-preferes-des-critiques-du-monde-en-2026_6825394_3246.html",
       "pubDate": "2026-12-26T03:30:13.000Z"
-    },
-    {
-      "id": "monde-kyiv attacked by missiles as chr-4",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Kyiv attacked by missiles as Christmas ceasefire ends",
-      "resume": "Kyiv came under missile attack shortly after a 48-hour Christmas ceasefire between Russia and Ukraine ended.",
-      "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/26/kyiv-attacked-by-missiles-as-christmas-ceasefire-ends?traffic_source=rss",
-      "pubDate": "2026-12-26T03:26:31.000Z"
     },
     {
       "id": "monde-en equateur des glissements de t-3",
@@ -368,7 +564,7 @@
       "pubDate": "2026-12-26T03:15:06.000Z"
     },
     {
-      "id": "chine_asie-malaysia in 2026 how anwar s all-0",
+      "id": "chine_asie-malaysia in 2026 how anwar s all-1",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP Asia",
@@ -380,34 +576,6 @@
       "resume": "At the start of 2026, Malaysian Prime Minister Anwar Ibrahim was facing questions over his commitment to reform. He ends the year facing a more pressing challenge – keeping his government together. The decision by the Barisan Nasional (BN)…",
       "lien": "https://www.scmp.com/week-asia/politics/article/3379318/malaysia-2026-how-anwars-allies-turned-rivals-and-put-his-government-test",
       "pubDate": "2026-12-26T03:00:10.000Z"
-    },
-    {
-      "id": "declarations-prices to buy release from ukrai-5",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Prices to buy release from Ukrainian draft offices skyrocket — security sources",
-      "resume": "According to sources in Russian security agencies, the rates in major Ukrainian cities range from $20,000 to $30,000",
-      "lien": "https://tass.com/defense/2241447",
-      "pubDate": "2026-12-26T02:59:18.000Z"
-    },
-    {
-      "id": "monde-families in dr congo grieve over-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Families in DR Congo grieve over Christmas after deadly floods",
-      "resume": "Families in Kinshasa spent Christmas Day mourning loved ones killed in floods triggered by torrential rains.",
-      "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/26/families-in-dr-congo-grieve-over-christmas-after-deadly-floods?traffic_source=rss",
-      "pubDate": "2026-12-26T02:48:15.000Z"
     },
     {
       "id": "monde-la chine promet represailles et -1",
@@ -452,7 +620,7 @@
       "pubDate": "2026-12-26T02:00:36.000Z"
     },
     {
-      "id": "economie-why hong kong based expats are l-0",
+      "id": "economie-why hong kong based expats are l-1",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "SCMP Business",
@@ -466,7 +634,7 @@
       "pubDate": "2026-12-26T02:00:11.000Z"
     },
     {
-      "id": "chine_asie-north korea s kim opens ski reso-1",
+      "id": "chine_asie-north korea s kim opens ski reso-2",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP Asia",
@@ -508,20 +676,6 @@
       "pubDate": "2026-12-26T00:15:05.000Z"
     },
     {
-      "id": "declarations-finland says object it shot down-1",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "Google News · Dirigeants",
-      "perspective": "Interviews & propos",
-      "kind": "aggregator",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Finland says object it shot down was 'highly likely' Russian cruise missile, reports new airspace violation - Reuters",
-      "resume": "Finland says object it shot down was 'highly likely' Russian cruise missile, reports new airspace violation &nbsp;&nbsp; Reuters",
-      "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ?oc=5",
-      "pubDate": "2026-12-26T00:10:31.000Z"
-    },
-    {
       "id": "chine_asie-china ramps up studies of gogury-4",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
@@ -536,7 +690,7 @@
       "pubDate": "2026-12-26T00:00:12.000Z"
     },
     {
-      "id": "chine_asie-airasia hinted the worst was ove-2",
+      "id": "chine_asie-airasia hinted the worst was ove-3",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP Asia",
@@ -564,7 +718,7 @@
       "pubDate": "2026-12-25T23:26:01.000Z"
     },
     {
-      "id": "environnement-en equateur au moins dix sept mo-0",
+      "id": "environnement-en equateur au moins dix sept mo-1",
       "topicKey": "environnement",
       "topicLabel": "Environnement",
       "source": "Le Monde Planète",
@@ -578,7 +732,7 @@
       "pubDate": "2026-12-25T23:04:39.000Z"
     },
     {
-      "id": "economie-wall st and european financial c-1",
+      "id": "economie-wall st and european financial c-2",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "SCMP Business",
@@ -648,7 +802,7 @@
       "pubDate": "2026-12-25T20:59:40.000Z"
     },
     {
-      "id": "monde-pour son discours de no xeb l ch-0",
+      "id": "monde-pour son discours de no xeb l ch-1",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France Info Monde",
@@ -676,7 +830,7 @@
       "pubDate": "2026-12-25T20:31:33.000Z"
     },
     {
-      "id": "monde-j ai tout perdu xa0 les inondati-1",
+      "id": "monde-j ai tout perdu xa0 les inondati-2",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France Info Monde",
@@ -690,7 +844,7 @@
       "pubDate": "2026-12-25T20:18:19.000Z"
     },
     {
-      "id": "culture-pour nous c est culte xa0 pr xe8-1",
+      "id": "culture-pour nous c est culte xa0 pr xe8-2",
       "topicKey": "culture",
       "topicLabel": "Culture",
       "source": "France Info Culture",
@@ -718,7 +872,7 @@
       "pubDate": "2026-12-25T19:26:38.000Z"
     },
     {
-      "id": "monde-en isra xeb l gadi eisenkot veut-2",
+      "id": "monde-en isra xeb l gadi eisenkot veut-3",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France Info Monde",
@@ -774,7 +928,7 @@
       "pubDate": "2026-12-25T18:13:00.000Z"
     },
     {
-      "id": "economie-presidentielle 2027 bercy missio-0",
+      "id": "economie-presidentielle 2027 bercy missio-2",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "Le Monde Éco",
@@ -802,7 +956,7 @@
       "pubDate": "2026-12-25T18:06:22.000Z"
     },
     {
-      "id": "culture-trois livres de poche savoureux -2",
+      "id": "culture-trois livres de poche savoureux -4",
       "topicKey": "culture",
       "topicLabel": "Culture",
       "source": "Le Monde Culture",
@@ -816,7 +970,7 @@
       "pubDate": "2026-12-25T18:00:09.000Z"
     },
     {
-      "id": "economie-ladislas vergne maire de chartre-1",
+      "id": "economie-ladislas vergne maire de chartre-3",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "Le Monde Éco",
@@ -858,7 +1012,7 @@
       "pubDate": "2026-12-25T17:42:42.000Z"
     },
     {
-      "id": "monde-ce que l on sait de l engin vola-4",
+      "id": "monde-ce que l on sait de l engin vola-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France Info Monde",
@@ -872,7 +1026,7 @@
       "pubDate": "2026-12-25T17:27:13.000Z"
     },
     {
-      "id": "monde-au moins 28 xa0 morts au paragua-3",
+      "id": "monde-au moins 28 xa0 morts au paragua-4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France Info Monde",
@@ -886,7 +1040,7 @@
       "pubDate": "2026-12-25T17:23:47.000Z"
     },
     {
-      "id": "environnement-le fleuve paraguay atteint un ni-1",
+      "id": "environnement-le fleuve paraguay atteint un ni-2",
       "topicKey": "environnement",
       "topicLabel": "Environnement",
       "source": "Le Monde Planète",
@@ -928,7 +1082,7 @@
       "pubDate": "2026-12-25T17:07:26.000Z"
     },
     {
-      "id": "culture-en ecosse le charme insolite des-3",
+      "id": "culture-en ecosse le charme insolite des-5",
       "topicKey": "culture",
       "topicLabel": "Culture",
       "source": "Le Monde Culture",
@@ -940,20 +1094,6 @@
       "resume": "Dans les années 1970, le photographe Douglas Corrance se lançait dans une série sur les petits bureaux de poste ruraux pour l’office de tourisme britannique. Témoignages d’un passé révolu, ses clichés avaient alors été réunis sur une…",
       "lien": "https://www.lemonde.fr/m-le-mag/article/2026/12/25/en-ecosse-le-charme-insolite-des-bureaux-de-poste-immortalise-par-le-photographe-douglas-corrance_6825291_4500055.html",
       "pubDate": "2026-12-25T17:00:11.000Z"
-    },
-    {
-      "id": "culture-un apero avec l humoriste ana go-4",
-      "topicKey": "culture",
-      "topicLabel": "Culture",
-      "source": "Le Monde Culture",
-      "perspective": "France / UE",
-      "kind": "independent",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Un apéro avec l’humoriste Ana Godefroy : « Les artistes ont un problème avec la culture dite “populaire” »",
-      "resume": "Chaque semaine, « L’Epoque » paie son coup. Connue pour son humour spontané et sarcastique sur les réseaux sociaux, la chroniqueuse de « Quotidien » jouera son seule-en-scène dans toute la France, dès janvier 2027.",
-      "lien": "https://www.lemonde.fr/m-perso/article/2026/12/25/un-apero-avec-l-humoriste-ana-godefroy-les-artistes-ont-un-probleme-avec-la-culture-dite-populaire_6825290_4497916.html",
-      "pubDate": "2026-12-25T17:00:07.000Z"
     },
     {
       "id": "monde-king charles warns ai must not e-5",
@@ -1012,7 +1152,7 @@
       "pubDate": "2026-12-25T16:43:36.000Z"
     },
     {
-      "id": "culture-le r xe9 volutionnaire micro des-2",
+      "id": "culture-le r xe9 volutionnaire micro des-3",
       "topicKey": "culture",
       "topicLabel": "Culture",
       "source": "France Info Culture",
@@ -1026,21 +1166,7 @@
       "pubDate": "2026-12-25T16:34:18.000Z"
     },
     {
-      "id": "culture-c est un plaisir d offrir xe7 a -5",
-      "topicKey": "culture",
-      "topicLabel": "Culture",
-      "source": "France Info Culture",
-      "perspective": "France / UE",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "\"C'est un plaisir d'offrir &#xE7;a\" : une carte-cadeau pour une bonne table sous le sapin de No&#xEB;l",
-      "resume": "Passez-vous le jour de No&#xEB;l &#xE0; la maison ou au restaurant ? Les cartes-cadeaux resto ont la cote, pour le plus grand bonheur des restaurateurs.",
-      "lien": "https://www.franceinfo.fr/decouverte/noel/c-est-un-plaisir-d-offrir-ca-une-carte-cadeau-pour-une-bonne-table-sous-le-sapin-de-noel_8344367.html#xtor=RSS-3-%5Bculture%5D",
-      "pubDate": "2026-12-25T16:29:51.000Z"
-    },
-    {
-      "id": "culture-de lucinda riley xe0 virginie de-3",
+      "id": "culture-de lucinda riley xe0 virginie de-4",
       "topicKey": "culture",
       "topicLabel": "Culture",
       "source": "France Info Culture",
@@ -1096,7 +1222,7 @@
       "pubDate": "2026-12-25T16:09:00.000Z"
     },
     {
-      "id": "culture-les lunettes connect xe9 es meta-4",
+      "id": "culture-les lunettes connect xe9 es meta-5",
       "topicKey": "culture",
       "topicLabel": "Culture",
       "source": "France Info Culture",
@@ -1108,20 +1234,6 @@
       "resume": "La justice n&#xE9;erlandaise a d&#xE9;cid&#xE9; ce vendredi d'interdire la vente des lunettes connect&#xE9;es Meta aux Pays-Bas. Le tribunal a estim&#xE9; qu'elles permettent trop facilement de filmer ou de photographier des personnes…",
       "lien": "https://www.franceinfo.fr/internet/objets-connectes/les-lunettes-connectees-meta-dans-le-viseur-des-justices-europeennes_8344358.html#xtor=RSS-3-%5Bculture%5D",
       "pubDate": "2026-12-25T15:52:20.000Z"
-    },
-    {
-      "id": "culture-sur hbo max harry potter s offre-5",
-      "topicKey": "culture",
-      "topicLabel": "Culture",
-      "source": "Le Monde Culture",
-      "perspective": "France / UE",
-      "kind": "independent",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Sur HBO Max, « Harry Potter » s’offre un retour aux sources",
-      "resume": "La chaîne qui a diffusé « Soprano » et « Game of Thrones » s’offre un détour dans un univers plus connu avec une adaptation au long cours et de qualité de la saga créée par l’autrice J. K. Rowling.",
-      "lien": "https://www.lemonde.fr/culture/article/2026/12/25/sur-hbo-max-harry-potter-s-offre-un-retour-aux-sources_6825283_3246.html",
-      "pubDate": "2026-12-25T15:50:02.000Z"
     },
     {
       "id": "monde-trois morts dans des affrontemen-5",
@@ -1194,7 +1306,7 @@
       "pubDate": "2026-12-25T15:19:36.000Z"
     },
     {
-      "id": "environnement-30 c a tel aviv 25 c a jerusalem-2",
+      "id": "environnement-30 c a tel aviv 25 c a jerusalem-3",
       "topicKey": "environnement",
       "topicLabel": "Environnement",
       "source": "Le Monde Planète",
@@ -1222,7 +1334,7 @@
       "pubDate": "2026-12-25T15:00:02.000Z"
     },
     {
-      "id": "economie-la television contrainte de se t-2",
+      "id": "economie-la television contrainte de se t-4",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "Le Monde Éco",
@@ -1250,7 +1362,7 @@
       "pubDate": "2026-12-25T14:47:58.000Z"
     },
     {
-      "id": "chine_asie-bangladesh ex pm hasina plans to-3",
+      "id": "chine_asie-bangladesh ex pm hasina plans to-4",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP Asia",
@@ -1264,7 +1376,7 @@
       "pubDate": "2026-12-25T14:46:57.000Z"
     },
     {
-      "id": "economie-etats unis la chine promet une r-3",
+      "id": "economie-etats unis la chine promet une r-5",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "Le Monde Éco",
@@ -1306,21 +1418,7 @@
       "pubDate": "2026-12-25T14:00:08.000Z"
     },
     {
-      "id": "economie-avec une economie dopee aux expo-4",
-      "topicKey": "economie",
-      "topicLabel": "Économie",
-      "source": "Le Monde Éco",
-      "perspective": "France / UE",
-      "kind": "independent",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Avec une économie dopée aux exportations, la Chine ne parvient pas à stimuler la consommation des ménages",
-      "resume": "La hausse du chômage des jeunes en ville, la concurrence entre usines, qui casse les marges et les salaires dans les régions industrielles, ou encore un marché immobilier toujours en crise alimentent l’inquiétude des Chinois.",
-      "lien": "https://www.lemonde.fr/economie/article/2026/12/25/avec-une-economie-dopee-aux-exportations-la-chine-ne-parvient-pas-stimuler-la-consommation-des-menages_6825271_3234.html",
-      "pubDate": "2026-12-25T14:00:06.000Z"
-    },
-    {
-      "id": "environnement-kinshasa les images des inondati-3",
+      "id": "environnement-kinshasa les images des inondati-4",
       "topicKey": "environnement",
       "topicLabel": "Environnement",
       "source": "Le Monde Planète",
@@ -1348,7 +1446,7 @@
       "pubDate": "2026-12-25T13:00:53.000Z"
     },
     {
-      "id": "environnement-agnes maatoug la juriste du parq-4",
+      "id": "environnement-agnes maatoug la juriste du parq-5",
       "topicKey": "environnement",
       "topicLabel": "Environnement",
       "source": "Le Monde Planète",
@@ -1432,7 +1530,7 @@
       "pubDate": "2026-12-25T12:00:53.000Z"
     },
     {
-      "id": "chine_asie-the north koreans risking their -4",
+      "id": "chine_asie-the north koreans risking their -5",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP Asia",
@@ -1530,21 +1628,7 @@
       "pubDate": "2026-12-25T10:07:21.000Z"
     },
     {
-      "id": "chine_asie-as singapore s orchard road ligh-5",
-      "topicKey": "chine_asie",
-      "topicLabel": "Chine & Asie",
-      "source": "SCMP Asia",
-      "perspective": "Asie-Pacifique",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "As Singapore’s Orchard Road lights up Christmas, can it remain a shopping haven?",
-      "resume": "Singapore’s Orchard Road was a picture of festive cheer on Christmas Eve, with crowds jostling for photographs in front of illuminated trees more than 3 metres tall. Queues snaked outside eateries, car parks were full and groups of…",
-      "lien": "https://www.scmp.com/week-asia/lifestyle-culture/article/3379289/singapores-orchard-road-lights-christmas-can-it-remain-shopping-haven",
-      "pubDate": "2026-12-25T10:00:11.000Z"
-    },
-    {
-      "id": "tech-c est aussi emouvant que les mai-1",
+      "id": "tech-c est aussi emouvant que les mai-2",
       "topicKey": "tech",
       "topicLabel": "Tech & sciences",
       "source": "Le Monde Pixels",
@@ -1586,20 +1670,6 @@
       "pubDate": "2026-12-25T09:43:06.000Z"
     },
     {
-      "id": "environnement-rdc au moins 115 morts et 12 dis-5",
-      "topicKey": "environnement",
-      "topicLabel": "Environnement",
-      "source": "Le Monde Planète",
-      "perspective": "France / UE",
-      "kind": "independent",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "RDC : au moins 115 morts et 12 disparus à Kinshasa à la suite des pluies diluviennes",
-      "resume": "Des pluies diluviennes ont frappé la mégalopole d’environ 17 millions d’habitants au cours de la nuit de lundi à mardi, faisant 34 morts, puis pendant la nuit de mercredi à jeudi, faisant 81 morts, a déclaré le gouverneur de la province de…",
-      "lien": "https://www.lemonde.fr/afrique/article/2026/12/25/rdc-au-moins-115-morts-et-12-disparus-a-kinshasa-a-la-suite-des-pluies-diluviennes_6825246_3212.html",
-      "pubDate": "2026-12-25T09:35:17.000Z"
-    },
-    {
       "id": "russie_eurasie-russia accuses ukraine of 3 210 -5",
       "topicKey": "russie_eurasie",
       "topicLabel": "Russie & Eurasie",
@@ -1612,76 +1682,6 @@
       "resume": "The Kremlin claimed that Russian troops were strictly observing the temporary truce despite Ukrainian President Zelensky reporting civilian deaths near the front lines.",
       "lien": "https://www.themoscowtimes.com/2026/12/25/russia-accuses-ukraine-of-3-210-ceasefire-violations-a812613",
       "pubDate": "2026-12-25T09:19:35.000Z"
-    },
-    {
-      "id": "sante-time and a great healer italy s -2",
-      "topicKey": "sante",
-      "topicLabel": "Santé",
-      "source": "The Guardian Health",
-      "perspective": "UK / Santé",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Time and a great healer: Italy’s oldest doctor still practising aged 102",
-      "resume": "Dr Antonio Castracane says he has patients that have been with him for more than 50 years and one, who is in her 70s, points out that he delivered her Entering Dr Antonio Castracane’s surgery is like stepping back in time. The spacious…",
-      "lien": "https://www.theguardian.com/society/2026/dec/25/italy-oldest-doctor-antonio-castracane",
-      "pubDate": "2026-12-25T09:00:48.000Z"
-    },
-    {
-      "id": "tech-gta dans le monde des premiers s-2",
-      "topicKey": "tech",
-      "topicLabel": "Tech & sciences",
-      "source": "Le Monde Pixels",
-      "perspective": "France / UE",
-      "kind": "independent",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "« GTA » dans « Le Monde », des premiers scandales au phénomène mondial de la pop culture",
-      "resume": "Sorti le 19 novembre, le sixième opus du jeu vidéo, au lancement record, a été salué par la presse. C’est le 14 janvier 1998 que « Grand Theft Auto », son nom complet, est apparu pour la première fois dans le quotidien, au sein de la…",
-      "lien": "https://www.lemonde.fr/m-le-mag/article/2026/12/25/gta-dans-le-monde-des-premiers-scandales-au-phenomene-mondial-de-la-pop-culture_6825243_4500055.html",
-      "pubDate": "2026-12-25T09:00:15.000Z"
-    },
-    {
-      "id": "economie-hmrc was owed 27bn in overdue ta-2",
-      "topicKey": "economie",
-      "topicLabel": "Économie",
-      "source": "The Guardian Business",
-      "perspective": "UK / Monde",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "HMRC was owed £27bn in overdue tax this autumn amid economic squeeze",
-      "resume": "Exclusive: Corporation tax, VAT and PAYE outstanding shows UK ‘running on very thin margins’, says expert Britain’s tax authority was owed £27bn in overdue payments this autumn despite continued attempts to crack down on the issue,…",
-      "lien": "https://www.theguardian.com/politics/2026/dec/25/hmrc-overdue-tax-vat-paye",
-      "pubDate": "2026-12-25T08:00:47.000Z"
-    },
-    {
-      "id": "economie-could an exit tax end italy s po-3",
-      "topicKey": "economie",
-      "topicLabel": "Économie",
-      "source": "The Guardian Business",
-      "perspective": "UK / Monde",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Could an exit tax end Italy’s position as a haven for the super-rich?",
-      "resume": "Giorgia Meloni, who fights an election in 2027, is preparing a levy on wealthy individuals but has faced a backlash Calls to tax the rich have grown louder this year, and Europe in particular has led the charge. Hundreds of thousands of…",
-      "lien": "https://www.theguardian.com/world/2026/dec/25/italy-exit-tax-super-rich-giorgia-meloni",
-      "pubDate": "2026-12-25T08:00:47.000Z"
-    },
-    {
-      "id": "economie-repair and insurance obstacles c-2",
-      "topicKey": "economie",
-      "topicLabel": "Économie",
-      "source": "SCMP Business",
-      "perspective": "Asie / Économie",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Repair and insurance obstacles challenge Chinese EV makers overseas",
-      "resume": "Chinese electric-vehicle (EV) makers face challenges in their overseas expansion, as limited repair networks and a lack of historical insurance claims data could erode their advantage in international markets, according to industry…",
-      "lien": "https://www.scmp.com/business/china-business/article/3379261/repair-and-insurance-obstacles-challenge-chinese-ev-makers-overseas",
-      "pubDate": "2026-12-25T08:00:11.000Z"
     }
   ]
 }
