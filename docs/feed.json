@@ -1,10 +1,206 @@
 {
-  "generatedAt": "2026-12-26T21:26:55.385Z",
+  "generatedAt": "2026-12-26T22:26:22.887Z",
   "count": 120,
   "sourcesCount": 33,
   "items": [
     {
-      "id": "monde-pourquoi le pont de crim xe9 e e-0",
+      "id": "culture-j en ai regard xe9 40 xa0 commen-0",
+      "topicKey": "culture",
+      "topicLabel": "Culture",
+      "source": "France Info Culture",
+      "perspective": "France / UE",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "\"J'en ai regard&#xE9; 40\"&#xA0;: comment les films de No&#xEB;l sont devenus incontournables pendant les f&#xEA;tes",
+      "resume": "C'est presque devenu une tradition en p&#xE9;riode de f&#xEA;tes&#xA0;: les films de No&#xEB;l rencontrent chaque ann&#xE9;e un succ&#xE8;s grandissant. La recette est connue mais c'est justement ce qui pla&#xEE;t tant. R&#xE9;confort…",
+      "lien": "https://www.franceinfo.fr/culture/j-en-ai-regarde-40-comment-les-films-de-noel-sont-devenus-incontournables-pendant-les-fetes_8345525.html#xtor=RSS-3-%5Bculture%5D",
+      "pubDate": "2026-12-26T22:18:34.000Z"
+    },
+    {
+      "id": "monde-poland says russian drone crashe-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "SCMP World",
+      "perspective": "Asie / International",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Poland says Russian drone crashed on its territory",
+      "resume": "A Russian drone breached Polish airspace on Saturday, the Polish army said, amid rising tensions on Nato’s eastern flank after a series of similar incidents. Airspace incursions from Finland to Romania have stoked fears that Russia’s war…",
+      "lien": "https://www.scmp.com/news/world/russia-central-asia/article/3379423/poland-says-russian-drone-crashed-its-territory",
+      "pubDate": "2026-12-26T22:15:27.000Z"
+    },
+    {
+      "id": "monde-plusieurs milliers de manifestan-5",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "France Info Monde",
+      "perspective": "France / UE",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Plusieurs milliers de manifestants &#xE0; Tel-Aviv pour une nouvelle mobilisation antigouvernementale &#xE0; l'appel de Benyamin N&#xE9;tanyahou",
+      "resume": "L'ancien Premier ministre isra&#xE9;lien proteste contre la coalition conduite par son successeur Gadi Eisenkot et soutenu par des d&#xE9;put&#xE9;s arabes isra&#xE9;liens.",
+      "lien": "https://www.franceinfo.fr/monde/israel/plusieurs-milliers-de-manifestants-a-tel-aviv-pour-une-nouvelle-mobilisation-antigouvernementale-a-l-appel-de-benyamin-netanyahou_8345474.html#xtor=RSS-3-%5Bmonde%5D",
+      "pubDate": "2026-12-26T22:07:30.000Z"
+    },
+    {
+      "id": "economie-125 hectares de b xe2 timents en-0",
+      "topicKey": "economie",
+      "topicLabel": "Économie",
+      "source": "France Info Éco",
+      "perspective": "France / UE",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "125 hectares de b&#xE2;timents en glace&#xA0;: en Chine, le festival de Harbin dresse un village enchant&#xE9; aux airs de conte de f&#xE9;es",
+      "resume": "Imaginez des toboggans g&#xE9;ants, des palais ou encore des sculptures enti&#xE8;rement compos&#xE9;s de glace&#x2026; En Chine, le festival de sculptures sur glace et de neige de Harbin vient d'ouvrir ses portes. D&#xE9;couvrez le…",
+      "lien": "https://www.franceinfo.fr/monde/chine/125-hectares-de-batiments-en-glace-en-chine-le-festival-de-harbin-dresse-un-village-enchante-aux-airs-de-conte-de-fees_8345522.html#xtor=RSS-3-%5Beconomie%5D",
+      "pubDate": "2026-12-26T21:55:27.000Z"
+    },
+    {
+      "id": "monde-halal butchery in france faces o-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Halal butchery in France faces online Islamophobic attacks",
+      "resume": "A halal butchery in Bordeaux, France, has been the target of online anti-Muslim attacks.",
+      "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/26/halal-butchery-in-france-faces-online-islamophobic-attacks?traffic_source=rss",
+      "pubDate": "2026-12-26T21:44:53.000Z"
+    },
+    {
+      "id": "monde-israel s new pm warns against in-1",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "SCMP World",
+      "perspective": "Asie / International",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Israel’s new PM warns against incitement as anti-government protest turns violent",
+      "resume": "Thousands of Israelis gathered for the latest anti-government protests on Saturday night, some lighting fires and throwing bottles, while the new prime minister warned against “dangerous incitement” and said several people had been…",
+      "lien": "https://www.scmp.com/news/world/middle-east/article/3379422/israels-new-pm-warns-against-incitement-anti-government-protest-turns-violent",
+      "pubDate": "2026-12-26T21:43:38.000Z"
+    },
+    {
+      "id": "monde-xc0 mossoul fran xe7 ais et irak-1",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "France Info Monde",
+      "perspective": "France / UE",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "&#xC0; Mossoul, Fran&#xE7;ais et Irakiens s'entraident pour faire revivre le patrimoine d&#xE9;truit par Daesh",
+      "resume": "En 2015, des djihadistes de Daesh saccageaient le mus&#xE9;e de Mossoul, en Irak. Des tr&#xE9;sors du patrimoine m&#xE9;sopotamien avaient &#xE9;t&#xE9; pulv&#xE9;ris&#xE9;s &#xE0; coups de masse. Pr&#xE8;s de 12 ans plus tard, le…",
+      "lien": "https://www.franceinfo.fr/monde/proche-orient/irak/a-mossoul-francais-et-irakiens-s-entraident-pour-faire-revivre-le-patrimoine-detruit-par-daesh_8345510.html#xtor=RSS-3-%5Bmonde%5D",
+      "pubDate": "2026-12-26T21:41:04.000Z"
+    },
+    {
+      "id": "monde-hezbollah s top military command-2",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "BBC World",
+      "perspective": "UK / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Hezbollah's top military commander targeted in air strike, Israel says",
+      "resume": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+      "lien": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+      "pubDate": "2026-12-26T21:38:10.000Z"
+    },
+    {
+      "id": "monde-israel says it targeted hezbolla-1",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Israel says it targeted Hezbollah’s chief of staff ‌in Lebanon",
+      "resume": "Israel says it targeted Hezbollah’s chief of staff ‌in Lebanon",
+      "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/26/israel-says-it-targeted-hezbollahs-chief-of-staff-in-lebanon?traffic_source=rss",
+      "pubDate": "2026-12-26T21:37:24.000Z"
+    },
+    {
+      "id": "monde-rdc l epidemie d ebola fait plus-4",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "RFI",
+      "perspective": "Francophonie / Monde",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "RDC: l'épidémie d'Ebola fait plus de 7000 morts, la plus meurtrière du pays",
+      "resume": "En République démocratique du Congo, l'épidémie d’Ebola vient de franchir les 7000 morts sur près de 14 000 cas confirmés, soit un taux de létalité d'environ 50 %, selon les dernières données des autorités de santé congolaises. Déclarée…",
+      "lien": "https://www.rfi.fr/fr/afrique/20261226-rdc-l-%C3%A9pid%C3%A9mie-d-ebola-fait-plus-de-7000-morts-la-plus-meutri%C3%A8re-du-pays",
+      "pubDate": "2026-12-26T21:33:03.000Z"
+    },
+    {
+      "id": "declarations-putin congratulated ministry of -0",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Putin congratulated Ministry of Emergencies staff on Rescuer’s Day",
+      "resume": "The Russian leader expressed special gratitude to Emergencies Ministry personnel for saving lives, restoring infrastructure, and delivering humanitarian aid in Donbass, Novorossiya, and the border regions",
+      "lien": "https://tass.com/politics/2241547",
+      "pubDate": "2026-12-26T21:31:01.000Z"
+    },
+    {
+      "id": "monde-poland and finland report new ru-2",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Poland and Finland report new Russian military airspace violations",
+      "resume": "The latest incidents raise more concerns that Russia’s war in Ukraine could spread to NATO countries",
+      "lien": "https://www.aljazeera.com/news/2026/12/26/poland-and-finland-report-new-russian-military-airspace-violations?traffic_source=rss",
+      "pubDate": "2026-12-26T21:25:48.000Z"
+    },
+    {
+      "id": "monde-hand signal saves pregnant domes-3",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Hand signal saves pregnant domestic abuse victim in the UK",
+      "resume": "A pregnant domestic abuse victim in Slough, UK, escaped her abuser after discreetly flashing a hand signal to a stranger",
+      "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/26/aje-onl-nf_hand-signal-saves-domestic-abuse-victim-in-the-uk-261226?traffic_source=rss",
+      "pubDate": "2026-12-26T21:21:51.000Z"
+    },
+    {
+      "id": "monde-israel des milliers de manifesta-2",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "RFI",
+      "perspective": "Francophonie / Monde",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Israël: des milliers de manifestants à Tel-Aviv lors d'une nouvelle mobilisation antigouvernementale",
+      "resume": "Des milliers de personnes ont manifesté pour protester contre le nouveau gouvernement dans la soirée du samedi 26 décembre. Tel-Aviv a été le théâtre de heurts entre les forces de l'ordre et les manifestants : 13 policiers ont été blessés,…",
+      "lien": "https://www.rfi.fr/fr/moyen-orient/20261226-isra%C3%ABl-des-milliers-de-manifestants-%C3%A0-tel-aviv-lors-d-une-nouvelle-mobilisation-antigouvernementale",
+      "pubDate": "2026-12-26T21:12:54.000Z"
+    },
+    {
+      "id": "monde-pourquoi le pont de crim xe9 e e-2",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France Info Monde",
@@ -16,6 +212,20 @@
       "resume": "Cette installation est devenue l'un des principaux enjeux strat&#xE9;giques de la guerre en Ukraine&#xA0;: le pont qui relie la Russie &#xE0; la Crim&#xE9;e, territoire ukrainien annex&#xE9; en 2014. Pourquoi Kiev semble en avoir fait une…",
       "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/pourquoi-le-pont-de-crimee-est-devenu-un-des-enjeux-strategiques-de-la-guerre-en-ukraine_8345501.html#xtor=RSS-3-%5Bmonde%5D",
       "pubDate": "2026-12-26T21:07:12.000Z"
+    },
+    {
+      "id": "declarations-group of us lawmakers cautions t-1",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Group of US lawmakers cautions Trump against military action targeting Cuba",
+      "resume": "Senator Ruben Gallego stressed that Cuba poses no threat to the US",
+      "lien": "https://tass.com/world/2241543",
+      "pubDate": "2026-12-26T21:02:01.000Z"
     },
     {
       "id": "russie_eurasie-polish army says airspace breach-0",
@@ -32,7 +242,7 @@
       "pubDate": "2026-12-26T20:55:51.000Z"
     },
     {
-      "id": "monde-mexico announces seizure of 1 2 -0",
+      "id": "monde-mexico announces seizure of 1 2 -4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -60,7 +270,7 @@
       "pubDate": "2026-12-26T20:45:41.000Z"
     },
     {
-      "id": "monde-crowd crush kills 21 people wait-4",
+      "id": "monde-crowd crush kills 21 people wait-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "BBC World",
@@ -74,7 +284,7 @@
       "pubDate": "2026-12-26T20:45:16.000Z"
     },
     {
-      "id": "monde-notre pr xe9 paration a xe9 t xe-1",
+      "id": "monde-notre pr xe9 paration a xe9 t xe-3",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France Info Monde",
@@ -88,7 +298,7 @@
       "pubDate": "2026-12-26T20:43:37.000Z"
     },
     {
-      "id": "declarations-israeli army strikes high profil-0",
+      "id": "declarations-israeli army strikes high profil-2",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -102,7 +312,7 @@
       "pubDate": "2026-12-26T20:31:25.000Z"
     },
     {
-      "id": "monde-man kills 4 including 3 children-0",
+      "id": "monde-man kills 4 including 3 children-2",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "SCMP World",
@@ -116,7 +326,7 @@
       "pubDate": "2026-12-26T20:24:59.000Z"
     },
     {
-      "id": "monde-iraq on high alert after kataib -1",
+      "id": "monde-iraq on high alert after kataib -5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -144,7 +354,7 @@
       "pubDate": "2026-12-26T20:17:24.000Z"
     },
     {
-      "id": "economie-champagne foie gras chocolat x20-0",
+      "id": "economie-champagne foie gras chocolat x20-1",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "France Info Éco",
@@ -158,7 +368,7 @@
       "pubDate": "2026-12-26T20:09:44.000Z"
     },
     {
-      "id": "economie-ils n auront jamais le go xfb t -1",
+      "id": "economie-ils n auront jamais le go xfb t -2",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "France Info Éco",
@@ -170,20 +380,6 @@
       "resume": "La nouvelle offensive commerciale de l'administration Trump vise directement l'un des tr&#xE9;sors de la gastronomie fran&#xE7;aise&#xA0;: le fromage. Les fermiers am&#xE9;ricains vont-ils bient&#xF4;t exporter du brie ou du camembert made…",
       "lien": "https://www.franceinfo.fr/economie/commerce/ils-n-auront-jamais-le-gout-qu-on-a-ici-les-fromages-americains-porteront-ils-bientot-les-appellations-francaises_8345459.html#xtor=RSS-3-%5Beconomie%5D",
       "pubDate": "2026-12-26T20:07:34.000Z"
-    },
-    {
-      "id": "monde-plusieurs milliers de manifestan-3",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "France Info Monde",
-      "perspective": "France / UE",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Plusieurs milliers de manifestants &#xE0; Tel-Aviv pour une nouvelle mobilisation antigouvernementale &#xE0; l'appel de Benyamin N&#xE9;tanyahou",
-      "resume": "L'ancien Premier ministre isra&#xE9;lien proteste contre la coalition conduite par son successeur Gadi Eisenkot et soutenu par des d&#xE9;put&#xE9;s arabes isra&#xE9;liens.",
-      "lien": "https://www.franceinfo.fr/monde/israel/plusieurs-milliers-de-manifestants-a-tel-aviv-pour-une-nouvelle-mobilisation-antigouvernementale-a-l-appel-de-benyamin-netanyahou_8345474.html#xtor=RSS-3-%5Bmonde%5D",
-      "pubDate": "2026-12-26T20:07:12.000Z"
     },
     {
       "id": "monde-gaza neuf morts dans des frappes-0",
@@ -200,7 +396,7 @@
       "pubDate": "2026-12-26T20:04:02.000Z"
     },
     {
-      "id": "declarations-top diplomat reaffirms armenia s-1",
+      "id": "declarations-top diplomat reaffirms armenia s-3",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -214,7 +410,7 @@
       "pubDate": "2026-12-26T20:02:17.000Z"
     },
     {
-      "id": "monde-20 women killed in second nigeri-1",
+      "id": "monde-20 women killed in second nigeri-3",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "SCMP World",
@@ -228,63 +424,21 @@
       "pubDate": "2026-12-26T19:56:06.000Z"
     },
     {
-      "id": "monde-apr xe8 s une tr xea ve xe0 no x-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "France Info Monde",
-      "perspective": "France / UE",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Apr&#xE8;s une tr&#xEA;ve &#xE0; No&#xEB;l, le Hezbollah bloque les acc&#xE8;s &#xE0; l'a&#xE9;roport de Beyrouth pour protester contre une d&#xE9;cision du gouvernement libanais",
-      "resume": "L'organisation libanaise proche du r&#xE9;gime iranien r&#xE9;agit &#xE0; la confiscation d'une demi-tonne d'explosifs lui appartenant.",
-      "lien": "https://www.franceinfo.fr/monde/proche-orient/liban/le-hezbollah-bloque-les-acces-a-l-aeroport-de-beyrouth-apres-une-treve-a-noel-pour-protester-contre-une-decision-du-gouvernement-libanais_8345276.html#xtor=RSS-3-%5Bmonde%5D",
-      "pubDate": "2026-12-26T19:39:38.000Z"
-    },
-    {
-      "id": "monde-paraguay announces evacuation of-2",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Paraguay announces evacuation of town before anticipated El Nino flooding",
-      "resume": "Voluntary evacuation comes as powerful El Nino continues to fuel extreme weather and flooding across Latin America.",
-      "lien": "https://www.aljazeera.com/news/2026/12/26/paraguay-announces-evacuation-of-town-before-anticipated-el-nino-flooding?traffic_source=rss",
-      "pubDate": "2026-12-26T19:31:34.000Z"
-    },
-    {
-      "id": "monde-maroc le rappeur franco marocain-4",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "RFI",
-      "perspective": "Francophonie / Monde",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Maroc: le rappeur franco-marocain Maes interpellé, suspecté d'avoir commandité des assassinats en France",
-      "resume": "Le rappeur Maes, qui compte plus de 2,3 millions d'abonnés sur sa chaîne YouTube et plus d'un million et demi sur Instagram, est à nouveau interpellé ce jeudi 24 décembre à Marrakech au Maroc, a-t-on appris ce samedi 26 décembre. L'artiste…",
-      "lien": "https://www.rfi.fr/fr/afrique/20261226-maroc-le-rappeur-franco-marocain-maes-interpell%C3%A9-suspect%C3%A9-d-avoir-commandit%C3%A9-des-assassinats-en-france",
-      "pubDate": "2026-12-26T19:29:29.000Z"
-    },
-    {
-      "id": "monde-l xe9 pid xe9 mie d ebola a fait-4",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "France Info Monde",
+      "id": "sante-l xe9 pid xe9 mie d ebola a fait-1",
+      "topicKey": "sante",
+      "topicLabel": "Santé",
+      "source": "France Info Santé",
       "perspective": "France / UE",
       "kind": "public",
       "lang": "fr-FR",
       "isDeclaration": false,
       "titre": "L'&#xE9;pid&#xE9;mie d'Ebola a fait plus de 7 000 morts en Republique d&#xE9;mocratique du Congo",
       "resume": "La flamb&#xE9;e de l'&#xE9;pid&#xE9;mie a d&#xE9;marr&#xE9; &#xE0; la mi-mai avec un taux de l&#xE9;talit&#xE9; de 50%.",
-      "lien": "https://www.franceinfo.fr/sante/maladie/ebola/l-epidemie-d-ebola-a-fait-plus-de-7-000-morts-en-republique-democratique-du-congo_8345450.html#xtor=RSS-3-%5Bmonde%5D",
+      "lien": "https://www.franceinfo.fr/sante/maladie/ebola/l-epidemie-d-ebola-a-fait-plus-de-7-000-morts-en-republique-democratique-du-congo_8345450.html#xtor=RSS-3-%5Bsante%5D",
       "pubDate": "2026-12-26T19:18:49.000Z"
     },
     {
-      "id": "declarations-three killed two others injured -2",
+      "id": "declarations-three killed two others injured -4",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -298,7 +452,7 @@
       "pubDate": "2026-12-26T19:18:11.000Z"
     },
     {
-      "id": "declarations-mercedes benz ceo says the compa-4",
+      "id": "declarations-mercedes benz ceo says the compa-3",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "Google News · Dirigeants",
@@ -312,7 +466,7 @@
       "pubDate": "2026-12-26T19:15:00.000Z"
     },
     {
-      "id": "monde-us military tight lipped after w-2",
+      "id": "monde-us military tight lipped after w-4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "SCMP World",
@@ -326,21 +480,7 @@
       "pubDate": "2026-12-26T19:13:34.000Z"
     },
     {
-      "id": "monde-can the us block china s access -3",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Can the US block China’s access to AI chips?",
-      "resume": "Trump says he will sign a bill tightening export controls.",
-      "lien": "https://www.aljazeera.com/video/inside-story/2026/12/26/can-the-us-block-chinas-access-to-ai-chips?traffic_source=rss",
-      "pubDate": "2026-12-26T19:04:00.000Z"
-    },
-    {
-      "id": "monde-turkey put hamas chief under pro-2",
+      "id": "monde-turkey put hamas chief under pro-3",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "BBC World",
@@ -352,34 +492,6 @@
       "resume": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.",
       "lien": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
       "pubDate": "2026-12-26T19:03:59.000Z"
-    },
-    {
-      "id": "monde-tchad des hommages aux soldats t-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "RFI",
-      "perspective": "Francophonie / Monde",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Tchad: des hommages aux soldats tchadiens après les affrontements meurtriers contre Boko Haram",
-      "resume": "Au Tchad, l’émotion est vive au lendemain de l’annonce par l’armée du lourd bilan humain à l’issue de l’attaque du groupe jihadiste Boko Haram. Survenus le 24 décembre dans la région du lac Tchad, les affrontements ont, selon l’état-major,…",
-      "lien": "https://www.rfi.fr/fr/afrique/20261226-tchad-des-hommages-aux-soldats-tchadiens-apr%C3%A8s-les-affrontements-meurtriers-contre-boko-haram",
-      "pubDate": "2026-12-26T18:53:04.000Z"
-    },
-    {
-      "id": "monde-ukraine accuses russia of firing-4",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Ukraine accuses Russia of firing North Korean missiles at Kyiv power plant",
-      "resume": "Zelenskyy warns that Moscow is stockpiling missiles for a new &#039;massive&#039; strike before the end of the year.",
-      "lien": "https://www.aljazeera.com/news/2026/12/26/ukraine-accuses-russia-of-firing-north-korean-missiles-at-kyiv-power-plant?traffic_source=rss",
-      "pubDate": "2026-12-26T18:44:12.000Z"
     },
     {
       "id": "economie-la reprise du trafic du rer b in-0",
@@ -396,7 +508,7 @@
       "pubDate": "2026-12-26T18:40:51.000Z"
     },
     {
-      "id": "monde-brazil s lula to return to davos-3",
+      "id": "monde-brazil s lula to return to davos-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "SCMP World",
@@ -410,7 +522,7 @@
       "pubDate": "2026-12-26T18:40:20.000Z"
     },
     {
-      "id": "declarations-cuban ambassador says no result -3",
+      "id": "declarations-cuban ambassador says no result -5",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -424,7 +536,7 @@
       "pubDate": "2026-12-26T18:29:56.000Z"
     },
     {
-      "id": "monde-hezbollah protests hit airport a-3",
+      "id": "monde-hezbollah protests hit airport a-4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "BBC World",
@@ -452,34 +564,6 @@
       "pubDate": "2026-12-26T18:08:04.000Z"
     },
     {
-      "id": "monde-missile debris kills two women i-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Missile debris kills two women in Riyadh as Yemen fighting intensifies",
-      "resume": "First conflict-related deaths in Riyadh since October come as renewed fighting deepens Yemen’s humanitarian crisis.",
-      "lien": "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies?traffic_source=rss",
-      "pubDate": "2026-12-26T17:54:47.000Z"
-    },
-    {
-      "id": "monde-judge formally charges man accus-4",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "SCMP World",
-      "perspective": "Asie / International",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Judge formally charges man accused of throwing baby twins out of window in a Paris suburb",
-      "resume": "An investigating judge on Saturday formally charged a man accused of throwing baby twins out of a third-floor window in a Paris suburb, killing one and critically injuring the other, the Bobigny prosecutor’s office told Agence…",
-      "lien": "https://www.scmp.com/news/world/europe/article/3379417/judge-formally-charges-man-accused-throwing-baby-twins-out-window-paris-suburb",
-      "pubDate": "2026-12-26T17:46:58.000Z"
-    },
-    {
       "id": "monde-la chanson de noel la plus vendu-1",
       "topicKey": "monde",
       "topicLabel": "Monde",
@@ -492,34 +576,6 @@
       "resume": "Quelle est la chanson de Noël la plus vendue au monde ? Si vous pensez que la réponse à cette question est évidente, et qu'il s'agit bien sûr de Mariah Carey et de son \"All I Want For Christmas Is You\"... Vous vous trompez !",
       "lien": "https://www.france24.com/fr/vid%C3%A9o/20261226-chanson-de-no%C3%ABl-la-plus-vendue-au-monde-white-christmas-bing-crosby-irving-berlin-white-christmas-musique-culture-prime",
       "pubDate": "2026-12-26T17:38:57.000Z"
-    },
-    {
-      "id": "monde-hezbollah stages longest sit in -5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "SCMP World",
-      "perspective": "Asie / International",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Hezbollah stages longest sit-in yet outside Beirut airport, disrupting traveller access",
-      "resume": "Hezbollah on ⁠Saturday ⁠staged its longest sit-in ⁠yet outside Lebanon’s main airport, blocking travellers’ access for hours. The Iran-backed group has been protesting for ‌weeks in a bid to reverse government decisions banning its…",
-      "lien": "https://www.scmp.com/news/world/middle-east/article/3379416/hezbollah-stages-longest-sit-yet-outside-beirut-airport-disrupting-traveller-access",
-      "pubDate": "2026-12-26T17:21:52.000Z"
-    },
-    {
-      "id": "declarations-zelensky confirms power faciliti-4",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Zelensky confirms power facilities sustained damage in Ukraine",
-      "resume": "According to him, Kiev where at least 3,000 households were left without heating was hit hardest, now facing the biggest repair backlog",
-      "lien": "https://tass.com/world/2241527",
-      "pubDate": "2026-12-26T17:14:51.000Z"
     },
     {
       "id": "monde-le sommeil est il meilleur quand-0",
@@ -536,7 +592,7 @@
       "pubDate": "2026-12-26T17:02:12.000Z"
     },
     {
-      "id": "culture-ces chansons qui font les f xea -0",
+      "id": "culture-ces chansons qui font les f xea -3",
       "topicKey": "culture",
       "topicLabel": "Culture",
       "source": "France Info Culture",
@@ -548,20 +604,6 @@
       "resume": "Pendant ces vacances, nous explorons les r&#xE9;volutions technologiques qui ont transform&#xE9; les musiques populaires. Aujourd'hui, la victoire des artistes sur les ing&#xE9;nieurs du son dans les ann&#xE9;es&#xA0;1960, avec un groupe…",
       "lien": "https://www.franceinfo.fr/replay-radio/ces-chansons-qui-font-l-actu/ces-chansons-qui-font-les-fetes-comment-les-beatles-ont-pris-le-pouvoir-dans-le-studio_8314314.html#xtor=RSS-3-%5Bculture%5D",
       "pubDate": "2026-12-26T17:00:02.000Z"
-    },
-    {
-      "id": "declarations-senior russian diplomat sees eur-5",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Senior Russian diplomat sees Europeans seeking to derail Ukraine negotiation process",
-      "resume": "The two top US negotiators, Steve Witkoff and Jared Kushner, have given a certain impetus to the diplomatic track, Russian Deputy Foreign Minister Sergey Ryabkov maintained as he added that Moscow is developing relations with Washington…",
-      "lien": "https://tass.com/politics/2241525",
-      "pubDate": "2026-12-26T16:51:14.000Z"
     },
     {
       "id": "monde-finland accuses russia of new ai-1",
@@ -576,20 +618,6 @@
       "resume": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
       "lien": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
       "pubDate": "2026-12-26T16:48:08.000Z"
-    },
-    {
-      "id": "declarations-chad president deby says boko ha-2",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "Google News · Dirigeants",
-      "perspective": "Interviews & propos",
-      "kind": "aggregator",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Chad President Deby says Boko Haram militants who killed 56 fled to Niger - Reuters",
-      "resume": "Chad President Deby says Boko Haram militants who killed 56 fled to Niger &nbsp;&nbsp; Reuters",
-      "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPckxPTkJlUkJHSGwydXhWODJuSlI4ZmtZYVlPU0NEYml6RGgzcFpGWkNMRTdiTXh2dHNIaExLNUQtZGVNRzVWNDV1S1dQc2xnWDl0M1VkLXBicmdvOEdZaGVFVXVxSWJZTXl4cXlBQ2xMUHJ2THNIWXJNTGRxQjdPRFVDalVqNk5SNjNXVlhWUWVHT2pZRzVwTml6M2N3d3lrQlo0eG1ZYlRPdTBTMEJDUFJn?oc=5",
-      "pubDate": "2026-12-26T16:47:30.000Z"
     },
     {
       "id": "culture-harry potter hbo show streamed b-0",
@@ -662,11 +690,11 @@
       "pubDate": "2026-12-26T16:16:15.000Z"
     },
     {
-      "id": "monde-unrest grows in bangladesh borde-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "BBC World",
-      "perspective": "UK / Monde",
+      "id": "chine_asie-unrest grows in bangladesh borde-0",
+      "topicKey": "chine_asie",
+      "topicLabel": "Chine & Asie",
+      "source": "BBC Asia",
+      "perspective": "UK / Asie",
       "kind": "public",
       "lang": "en-US",
       "isDeclaration": false,
@@ -704,7 +732,7 @@
       "pubDate": "2026-12-26T16:00:12.000Z"
     },
     {
-      "id": "economie-est ce que l intelligence artifi-2",
+      "id": "economie-est ce que l intelligence artifi-3",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "France Info Éco",
@@ -718,7 +746,7 @@
       "pubDate": "2026-12-26T16:00:04.000Z"
     },
     {
-      "id": "economie-immobilier xa0 quel bilan pour l-3",
+      "id": "economie-immobilier xa0 quel bilan pour l-4",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "France Info Éco",
@@ -732,7 +760,7 @@
       "pubDate": "2026-12-26T16:00:03.000Z"
     },
     {
-      "id": "culture-quand la couleur or inonde les p-1",
+      "id": "culture-quand la couleur or inonde les p-4",
       "topicKey": "culture",
       "topicLabel": "Culture",
       "source": "France Info Culture",
@@ -746,7 +774,7 @@
       "pubDate": "2026-12-26T16:00:02.000Z"
     },
     {
-      "id": "culture-dominic mclaughlin le nouveau ha-2",
+      "id": "culture-dominic mclaughlin le nouveau ha-5",
       "topicKey": "culture",
       "topicLabel": "Culture",
       "source": "France Info Culture",
@@ -788,20 +816,6 @@
       "pubDate": "2026-12-26T15:54:47.000Z"
     },
     {
-      "id": "culture-la voix du diable xa0 le roman g-3",
-      "topicKey": "culture",
-      "topicLabel": "Culture",
-      "source": "France Info Culture",
-      "perspective": "France / UE",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "\"La voix du diable\"&#xA0;: le roman graphique qui raconte la gen&#xE8;se et la fabrication de \"L'Exorciste\", un film qui a \"terroris&#xE9; le monde\"",
-      "resume": "C&#xE9;line Graf, Yann Graf et Yuri Alessandro Di Curzio illustrent la mani&#xE8;re dont la dynamique d'un duo d'artistes a r&#xE9;ussi &#xE0; produire \"un ph&#xE9;nom&#xE8;ne culturel\".",
-      "lien": "https://www.franceinfo.fr/culture/bd/la-voix-du-diable-le-roman-graphique-qui-raconte-la-genese-et-la-fabrication-de-l-exorciste-un-film-qui-a-terrorise-le-monde_8342090.html#xtor=RSS-3-%5Bculture%5D",
-      "pubDate": "2026-12-26T15:52:42.000Z"
-    },
-    {
       "id": "monde-tchad deby promet de poursuivre -4",
       "topicKey": "monde",
       "topicLabel": "Monde",
@@ -830,7 +844,7 @@
       "pubDate": "2026-12-26T15:42:40.000Z"
     },
     {
-      "id": "monde-liban le hezbollah bloque a nouv-2",
+      "id": "monde-liban le hezbollah bloque a nouv-3",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "RFI",
@@ -844,21 +858,7 @@
       "pubDate": "2026-12-26T15:36:22.000Z"
     },
     {
-      "id": "economie-quand le p xe8 re no xeb l se tr-5",
-      "topicKey": "economie",
-      "topicLabel": "Économie",
-      "source": "France Info Éco",
-      "perspective": "France / UE",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Quand le p&#xE8;re No&#xEB;l se trompe, les d&#xE9;&#xE7;us rapportent leurs cadeaux en magasin",
-      "resume": "La magie de No&#xEB;l op&#xE8;re toujours, mais parfois, le d&#xE9;ballage des cadeaux peut faire grincer des dents. Le P&#xE8;re No&#xEB;l peut se tromper. Les d&#xE9;&#xE7;us se ruent d&#xE9;j&#xE0; dans les magasins pour proc&#xE9;der…",
-      "lien": "https://www.franceinfo.fr/decouverte/noel/quand-le-pere-noel-se-trompe-les-decus-rapportent-leurs-cadeaux-en-magasin_8345219.html#xtor=RSS-3-%5Beconomie%5D",
-      "pubDate": "2026-12-26T15:30:40.000Z"
-    },
-    {
-      "id": "monde-irak les autorites mettent en ga-3",
+      "id": "monde-irak les autorites mettent en ga-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "RFI",
@@ -886,7 +886,7 @@
       "pubDate": "2026-12-26T15:15:50.000Z"
     },
     {
-      "id": "economie-c est la plus belle r xe9 compen-4",
+      "id": "economie-c est la plus belle r xe9 compen-5",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "France Info Éco",
@@ -900,7 +900,7 @@
       "pubDate": "2026-12-26T15:09:15.000Z"
     },
     {
-      "id": "declarations-finland investigates suspected r-3",
+      "id": "declarations-finland investigates suspected r-4",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "Google News · Dirigeants",
@@ -925,20 +925,6 @@
       "titre": "Ces carpes ont plus de 140 ans&#x2026; et sont en pleine forme",
       "resume": "Elles sont n&#xE9;es au XIXe si&#xE8;cle et nagent toujours dans les rivi&#xE8;res am&#xE9;ricaines ! Des chercheurs ont d&#xE9;couvert des poissons &#xE2;g&#xE9;s de plus de 140 ans&#x2026; qui semblent m&#xEA;me &#xEA;tre en meilleure…",
       "lien": "https://www.franceinfo.fr/environnement/biodiversite/animaux/ces-carpes-ont-plus-de-140-ans-et-sont-en-pleine-forme_8344394.html#xtor=RSS-3-%5Bsciences%5D",
-      "pubDate": "2026-12-26T15:00:02.000Z"
-    },
-    {
-      "id": "culture-j ai test xe9 pour vous le sabra-5",
-      "topicKey": "culture",
-      "topicLabel": "Culture",
-      "source": "France Info Culture",
-      "perspective": "France / UE",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "J'ai test&#xE9; pour vous le sabrage du champagne",
-      "resume": "Ingrid Pohu a v&#xE9;cu un moment unique m&#xEA;lant savoir-faire, &#xE9;l&#xE9;gance, gastronomie et convivialit&#xE9;.",
-      "lien": "https://www.franceinfo.fr/replay-radio/j-ai-teste-pour-vous/j-ai-teste-pour-vous-le-sabrage-du-champagne_8314260.html#xtor=RSS-3-%5Bculture%5D",
       "pubDate": "2026-12-26T15:00:02.000Z"
     },
     {
@@ -1024,6 +1010,20 @@
       "resume": "Le président Donald Trump a promulgué, la veille de Noël, le “Farm Bill”, une nouvelle loi agricole qui défend l’utilisation par les producteurs américains de dizaines de dénominations de produits alimentaires, notamment de fromages,…",
       "lien": "https://www.courrierinternational.com/article/commerce-les-etats-unis-veulent-ils-voler-le-brie-francais-et-le-parmesan-italien_298092",
       "pubDate": "2026-12-26T13:56:59.000Z"
+    },
+    {
+      "id": "declarations-finland says object it shot down-0",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "Google News · Dirigeants",
+      "perspective": "Interviews & propos",
+      "kind": "aggregator",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Finland says object it shot down was 'highly likely' Russian cruise missile, reports new airspace violation - Reuters",
+      "resume": "Finland says object it shot down was 'highly likely' Russian cruise missile, reports new airspace violation &nbsp;&nbsp; Reuters",
+      "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ?oc=5",
+      "pubDate": "2026-12-26T13:31:27.000Z"
     },
     {
       "id": "monde-zelensky warns of potential mass-0",
@@ -1146,8 +1146,8 @@
       "kind": "public",
       "lang": "fr-FR",
       "isDeclaration": false,
-      "titre": "DIRECT - Guerre en Ukraine: de possibles frappes russes «massives» avant le Nouvel an, prévient Zelensky",
-      "resume": "La Russie a frappé Kiev avec des missiles balistiques dans la nuit du vendredi 25 au samedi 26 décembre, faisant au moins deux morts, dans la capitale, ainsi qu'à Zaporijjia. Les frappes visent « le chauffage, l'électricité et l'eau »…",
+      "titre": "DIRECT - Guerre en Ukraine: de possibles frappes russes «massives» avant le Nouvel An, prévient Zelensky",
+      "resume": "La Russie a repris ses frappes sur Kiev avec des missiles balistiques dans la nuit du vendredi 25 au samedi 26 décembre, faisant au moins deux morts, dans la capitale, ainsi qu'à Zaporijjia. Les frappes visent « le chauffage, l'électricité…",
       "lien": "https://www.rfi.fr/fr/europe/20261226-direct-guerre-en-ukraine-les-frappes-russes-sur-kiev-font-au-moins-un-mort",
       "pubDate": "2026-12-26T11:09:25.000Z"
     },
