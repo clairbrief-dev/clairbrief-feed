@@ -1,10 +1,122 @@
 {
-  "generatedAt": "2026-12-26T17:25:12.727Z",
+  "generatedAt": "2026-12-26T18:30:31.946Z",
   "count": 120,
-  "sourcesCount": 33,
+  "sourcesCount": 34,
   "items": [
     {
-      "id": "monde-hezbollah stages longest sit in -0",
+      "id": "russie_eurasie-cuban ambassador says no result -0",
+      "topicKey": "russie_eurasie",
+      "topicLabel": "Russie & Eurasie",
+      "source": "TASS",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Cuban ambassador says no result yet from contacts with Washington",
+      "resume": "Cuba will defend its sovereignty, independence and territorial integrity in the event of aggression, Cuban Ambassador to Paris Yurielkys Sarduy-Martinez said",
+      "lien": "https://tass.com/world/2241533",
+      "pubDate": "2026-12-26T18:29:56.000Z"
+    },
+    {
+      "id": "monde-crowd crush kills 21 people wait-2",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "BBC World",
+      "perspective": "UK / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
+      "resume": "The incident comes a day after at least 19 people died in a similar crush in southern Nigeria.",
+      "lien": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
+      "pubDate": "2026-12-26T18:18:43.000Z"
+    },
+    {
+      "id": "monde-ukraine la demission de zaloujny-4",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "RFI",
+      "perspective": "Francophonie / Monde",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Ukraine: la démission de Zaloujny au poste d'ambassadeur au Royaume-Uni inquiète l’entourage de Zelensky",
+      "resume": "En Ukraine, l'annonce de Valery Zaloujny inquiète l'entourage du président Volodymyr Zelensky. Cet ancien commandant en chef de l'armée a présenté sa démission il y a quelques jours de son poste d'ambassadeur au Royaume-Uni, et pourrait…",
+      "lien": "https://www.rfi.fr/fr/europe/20261226-ukraine-la-d%C3%A9mission-de-zaloujny-au-poste-d-ambassadeur-au-royaume-uni-inqui%C3%A8te-l-entourage-de-zelensky",
+      "pubDate": "2026-12-26T18:12:43.000Z"
+    },
+    {
+      "id": "economie-boxing day sales footfall down 1-0",
+      "topicKey": "economie",
+      "topicLabel": "Économie",
+      "source": "BBC Business",
+      "perspective": "UK / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Boxing Day sales footfall down 11% year on year",
+      "resume": "Figures from MRI Software show footfall across all UK retail destinations was 11% below last year's level.",
+      "lien": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss",
+      "pubDate": "2026-12-26T18:08:04.000Z"
+    },
+    {
+      "id": "monde-missile debris kills two women i-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Missile debris kills two women in Riyadh as Yemen fighting intensifies",
+      "resume": "First conflict-related deaths in Riyadh since October come as renewed fighting deepens Yemen’s humanitarian crisis.",
+      "lien": "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies?traffic_source=rss",
+      "pubDate": "2026-12-26T17:54:47.000Z"
+    },
+    {
+      "id": "monde-judge formally charges man accus-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "SCMP World",
+      "perspective": "Asie / International",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Judge formally charges man accused of throwing baby twins out of window in a Paris suburb",
+      "resume": "An investigating judge on Saturday formally charged a man accused of throwing baby twins out of a third-floor window in a Paris suburb, killing one and critically injuring the other, the Bobigny prosecutor’s office told Agence…",
+      "lien": "https://www.scmp.com/news/world/europe/article/3379417/judge-formally-charges-man-accused-throwing-baby-twins-out-window-paris-suburb",
+      "pubDate": "2026-12-26T17:46:58.000Z"
+    },
+    {
+      "id": "monde-la chanson de noel la plus vendu-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "France 24",
+      "perspective": "France / Int.",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "La chanson de Noël la plus vendue au monde est... \"White Christmas\" !",
+      "resume": "Quelle est la chanson de Noël la plus vendue au monde ? Si vous pensez que la réponse à cette question est évidente, et qu'il s'agit bien sûr de Mariah Carey et de son \"All I Want For Christmas Is You\"... Vous vous trompez !",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261226-chanson-de-no%C3%ABl-la-plus-vendue-au-monde-white-christmas-bing-crosby-irving-berlin-white-christmas-musique-culture-prime",
+      "pubDate": "2026-12-26T17:38:57.000Z"
+    },
+    {
+      "id": "monde-peruvians fight on christmas day-1",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Peruvians fight on Christmas Day to settle disputes",
+      "resume": "Members of Peru’s Chumbivilcas community celebrated Takanakuy on Christmas Day with voluntary fights to settle disputes.",
+      "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/26/aje-onl-nf_peruvians-fight-on-christmas-day-to-settle-disputes-261226?traffic_source=rss",
+      "pubDate": "2026-12-26T17:24:30.000Z"
+    },
+    {
+      "id": "monde-hezbollah stages longest sit in -1",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "SCMP World",
@@ -32,7 +144,7 @@
       "pubDate": "2026-12-26T17:14:51.000Z"
     },
     {
-      "id": "monde-moment landslide crashes down an-0",
+      "id": "monde-moment landslide crashes down an-2",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -74,7 +186,7 @@
       "pubDate": "2026-12-26T17:00:02.000Z"
     },
     {
-      "id": "monde-days may be numbered for britain-1",
+      "id": "monde-days may be numbered for britain-2",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "SCMP World",
@@ -88,7 +200,7 @@
       "pubDate": "2026-12-26T16:59:03.000Z"
     },
     {
-      "id": "monde-iran says oil tanker ablaze afte-1",
+      "id": "monde-iran says oil tanker ablaze afte-3",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -100,20 +212,6 @@
       "resume": "An oil tanker caught fire after hitting a naval mine in the Strait of Hormuz, Iran’s navy said.",
       "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iran-says-oil-tanker-ablaze-after-sea-mine-collision-in-hormuz?traffic_source=rss",
       "pubDate": "2026-12-26T16:55:29.000Z"
-    },
-    {
-      "id": "economie-boxing day sales off to steady s-0",
-      "topicKey": "economie",
-      "topicLabel": "Économie",
-      "source": "BBC Business",
-      "perspective": "UK / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Boxing Day sales off to steady start, early data suggests",
-      "resume": "Figures from MRI Software show footfall across all UK retail destinations was 0.2% below last year's level.",
-      "lien": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss",
-      "pubDate": "2026-12-26T16:51:44.000Z"
     },
     {
       "id": "declarations-senior russian diplomat sees eur-1",
@@ -144,21 +242,7 @@
       "pubDate": "2026-12-26T16:48:08.000Z"
     },
     {
-      "id": "monde-le phenomene climatique el nino -5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "RFI",
-      "perspective": "Francophonie / Monde",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Le phénomène climatique El Niño accable de nombreux pays d'Amérique latine",
-      "resume": "Ce phénomène naturel, qui survient de manière particulièrement forte aux alentours de Noël, accable une partie du continent depuis plusieurs semaines. Cette année, il est extrêmement intense et atteint des records selon les météorologues.…",
-      "lien": "https://www.rfi.fr/fr/environnement/20261226-le-ph%C3%A9nom%C3%A8ne-climatique-el-ni%C3%B1o-accable-de-nombreux-pays-d-am%C3%A9rique-latine",
-      "pubDate": "2026-12-26T16:42:09.000Z"
-    },
-    {
-      "id": "monde-us lawmakers increasingly warn t-2",
+      "id": "monde-us lawmakers increasingly warn t-4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -212,6 +296,20 @@
       "resume": "En vingt minutes, Xavier Mauduit propose un éclairage synthétique d’un épisode de l’histoire. Réussi et particulièrement bienvenu à l’heure des blocages lycéens et de l’intelligence artificielle.",
       "lien": "https://www.lemonde.fr/culture/article/2026/12/26/le-cours-de-l-histoire-l-essentiel-sur-france-culture-de-petits-abreges-pour-reviser_6825512_3246.html",
       "pubDate": "2026-12-26T16:30:07.000Z"
+    },
+    {
+      "id": "monde-danemark le hygge l art de vivre-1",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "France 24",
+      "perspective": "France / Int.",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Danemark : le hygge, l'art de vivre au cœur du bonheur scandinave",
+      "resume": "Découvrez le hygge, ou l'art de vivre fondé sur le bien‑être des danois.",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261226-danemark-le-hygge-un-art-de-vivre-et-un-sentiment-de-confort",
+      "pubDate": "2026-12-26T16:22:35.000Z"
     },
     {
       "id": "monde-au paraguay vers l evacuation to-2",
@@ -368,7 +466,7 @@
       "pubDate": "2026-12-26T16:00:02.000Z"
     },
     {
-      "id": "monde-chine vers une collecte d impot -4",
+      "id": "monde-chine vers une collecte d impot -5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "RFI",
@@ -382,7 +480,7 @@
       "pubDate": "2026-12-26T15:55:33.000Z"
     },
     {
-      "id": "monde-tchad 56 militaires tues et 145 -0",
+      "id": "monde-tchad 56 militaires tues et 145 -2",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France 24",
@@ -424,7 +522,7 @@
       "pubDate": "2026-12-26T15:52:42.000Z"
     },
     {
-      "id": "monde-tchad deby promet de poursuivre -1",
+      "id": "monde-tchad deby promet de poursuivre -3",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France 24",
@@ -438,7 +536,7 @@
       "pubDate": "2026-12-26T15:50:08.000Z"
     },
     {
-      "id": "monde-al jazeera responds to pakistan -3",
+      "id": "monde-al jazeera responds to pakistan -5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -452,21 +550,7 @@
       "pubDate": "2026-12-26T15:46:05.000Z"
     },
     {
-      "id": "monde-at least 20 dead as nigeria suff-4",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "At least 20 dead as Nigeria suffers second Christmas crush in two days",
-      "resume": "A crowd surged through a gate at an event in Bauchi state, a day after 19 people are killed in a crush in Calabar.",
-      "lien": "https://www.aljazeera.com/news/2026/12/26/at-least-20-dead-as-nigeria-suffers-second-christmas-crush-in-two-days?traffic_source=rss",
-      "pubDate": "2026-12-26T15:43:43.000Z"
-    },
-    {
-      "id": "monde-serbie une presidentielle sous l-2",
+      "id": "monde-serbie une presidentielle sous l-4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France 24",
@@ -478,20 +562,6 @@
       "resume": "Les Serbes élisent dimanche leur président lors d'un scrutin qui doit confirmer la Liste étudiante, majoritaire au Parlement depuis octobre, malgré les explosions encore inexpliquées du 12 décembre dans une usine d'armement ayant fait au…",
       "lien": "https://www.france24.com/fr/vid%C3%A9o/20261226-serbie-une-pr%C3%A9sidentielle-sous-le-choc-des-explosions-meurtri%C3%A8res",
       "pubDate": "2026-12-26T15:42:40.000Z"
-    },
-    {
-      "id": "monde-hezbollah supporters block beiru-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Hezbollah supporters block Beirut airport road as protests resume",
-      "resume": "Travellers were forced to haul their luggage on foot as Hezbollah supporters blocked roads leading to Beirut’s airport.",
-      "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/26/hezbollah-supporters-block-beirut-airport-road-as-protests-resume?traffic_source=rss",
-      "pubDate": "2026-12-26T15:42:01.000Z"
     },
     {
       "id": "monde-danemark xa0 le hygge ou l art d-3",
@@ -536,7 +606,7 @@
       "pubDate": "2026-12-26T15:32:54.000Z"
     },
     {
-      "id": "monde-houthi drone strike on yemen sch-2",
+      "id": "monde-houthi drone strike on yemen sch-3",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "SCMP World",
@@ -564,7 +634,7 @@
       "pubDate": "2026-12-26T15:30:40.000Z"
     },
     {
-      "id": "monde-fire at brazil retirement home k-3",
+      "id": "monde-fire at brazil retirement home k-4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "SCMP World",
@@ -578,7 +648,7 @@
       "pubDate": "2026-12-26T15:25:56.000Z"
     },
     {
-      "id": "monde-boko haram kills 56 chad soldier-2",
+      "id": "monde-boko haram kills 56 chad soldier-4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "BBC World",
@@ -606,7 +676,7 @@
       "pubDate": "2026-12-26T15:15:52.000Z"
     },
     {
-      "id": "economie-water upgrade delays holding up -1",
+      "id": "economie-water upgrade delays holding up -0",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "The Guardian Business",
@@ -648,7 +718,7 @@
       "pubDate": "2026-12-26T15:06:33.000Z"
     },
     {
-      "id": "declarations-finland investigates suspected r-2",
+      "id": "declarations-finland investigates suspected r-3",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "Google News · Dirigeants",
@@ -690,7 +760,7 @@
       "pubDate": "2026-12-26T15:00:02.000Z"
     },
     {
-      "id": "monde-equateur au moins 17 morts dans -3",
+      "id": "monde-equateur au moins 17 morts dans -5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France 24",
@@ -716,34 +786,6 @@
       "resume": "Abreuvées de millions de dollars, des cliniques prétendument de pointe promettent d’améliorer l’accès aux soins en Afrique. Mais, derrière la vitrine de l’aide au développement international, la réalité est tout autre. “The Continent” a…",
       "lien": "https://www.courrierinternational.com/article/enquete-en-ouganda-les-derives-des-hopitaux-prives-soutenus-par-l-europe_293360",
       "pubDate": "2026-12-26T14:40:14.000Z"
-    },
-    {
-      "id": "monde-fin de la treve de noel de 48 he-4",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "France 24",
-      "perspective": "France / Int.",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Fin de la trêve de Noël de 48 heures entre la Russie et l'Ukraine",
-      "resume": "Claude Blanchemaison, ancien ambassadeur de France en Russie, est notre invité.",
-      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261226-fin-de-la-tr%C3%AAve-de-no%C3%ABl-de-48-heures-entre-la-russie-et-l-ukraine",
-      "pubDate": "2026-12-26T14:38:46.000Z"
-    },
-    {
-      "id": "monde-kiev frappee par des missiles ru-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "France 24",
-      "perspective": "France / Int.",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Kiev frappée par des missiles russes dès la fin de la trêve de Noël",
-      "resume": "La Russie a frappé Kiev avec des missiles balistiques dans la nuit de vendredi à samedi, faisant au moins un mort et ignorant les appels à prolonger le cessez-le-feu de Noël, selon les autorités ukrainiennes.",
-      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261226-kiev-frapp%C3%A9e-par-des-missiles-russes-d%C3%A8s-la-fin-de-la-tr%C3%AAve-de-no%C3%ABl",
-      "pubDate": "2026-12-26T14:33:44.000Z"
     },
     {
       "id": "chine_asie-japan boy 3 found dead in ditch -0",
@@ -844,20 +886,6 @@
       "pubDate": "2026-12-26T13:56:59.000Z"
     },
     {
-      "id": "declarations-chad president deby says boko ha-3",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "Google News · Dirigeants",
-      "perspective": "Interviews & propos",
-      "kind": "aggregator",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Chad President Deby says Boko Haram militants who killed 56 fled to Niger - Reuters",
-      "resume": "Chad President Deby says Boko Haram militants who killed 56 fled to Niger &nbsp;&nbsp; Reuters",
-      "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPckxPTkJlUkJHSGwydXhWODJuSlI4ZmtZYVlPU0NEYml6RGgzcFpGWkNMRTdiTXh2dHNIaExLNUQtZGVNRzVWNDV1S1dQc2xnWDl0M1VkLXBicmdvOEdZaGVFVXVxSWJZTXl4cXlBQ2xMUHJ2THNIWXJNTGRxQjdPRFVDalVqNk5SNjNXVlhWUWVHT2pZRzVwTml6M2N3d3lrQlo0eG1ZYlRPdTBTMEJDUFJn?oc=5",
-      "pubDate": "2026-12-26T13:46:20.000Z"
-    },
-    {
       "id": "declarations-two tankers supported by us figh-5",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
@@ -900,7 +928,21 @@
       "pubDate": "2026-12-26T13:37:30.000Z"
     },
     {
-      "id": "monde-russia resumes strikes across uk-0",
+      "id": "declarations-finland says object it shot down-0",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "Google News · Dirigeants",
+      "perspective": "Interviews & propos",
+      "kind": "aggregator",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Finland says object it shot down was 'highly likely' Russian cruise missile, reports new airspace violation - Reuters",
+      "resume": "Finland says object it shot down was 'highly likely' Russian cruise missile, reports new airspace violation &nbsp;&nbsp; Reuters",
+      "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ?oc=5",
+      "pubDate": "2026-12-26T13:31:27.000Z"
+    },
+    {
+      "id": "monde-zelensky warns of potential mass-0",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "BBC World",
@@ -908,8 +950,8 @@
       "kind": "public",
       "lang": "en-US",
       "isDeclaration": false,
-      "titre": "Russia resumes strikes across Ukraine after ceasefire ends",
-      "resume": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
+      "titre": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
+      "resume": "His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
       "lien": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
       "pubDate": "2026-12-26T13:05:14.000Z"
     },
@@ -956,7 +998,7 @@
       "pubDate": "2026-12-26T12:53:10.000Z"
     },
     {
-      "id": "monde-at least 14 elderly people kille-4",
+      "id": "monde-at least 14 elderly people kille-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "BBC World",
@@ -1152,7 +1194,7 @@
       "pubDate": "2026-12-26T09:30:04.000Z"
     },
     {
-      "id": "economie-unregulated gambling firms to be-0",
+      "id": "economie-unregulated gambling firms to be-1",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "The Guardian Business",
@@ -1264,7 +1306,7 @@
       "pubDate": "2026-12-26T07:40:28.000Z"
     },
     {
-      "id": "monde-how a ground robot helps ukraine-4",
+      "id": "monde-how a ground robot helps ukraine-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "SCMP World",
@@ -1376,25 +1418,11 @@
       "pubDate": "2026-12-26T06:25:25.000Z"
     },
     {
-      "id": "monde-pope leo urges awakening of the -5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "SCMP World",
-      "perspective": "Asie / International",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Pope Leo urges awakening of the world’s conscience in Christmas message",
-      "resume": "Pope Leo called for an awakening of the world’s conscience in his traditional Christmas Day message, lamenting “the darkness and cold” suffered by children in Ukraine, Gaza and Sudan. “Let us wake up, let us rise and let us recover our…",
-      "lien": "https://www.scmp.com/news/world/europe/article/3379382/pope-leo-urges-awakening-worlds-conscience-christmas-message",
-      "pubDate": "2026-12-26T06:00:07.000Z"
-    },
-    {
-      "id": "monde-japan s defence minister admits -5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "BBC World",
-      "perspective": "UK / Monde",
+      "id": "chine_asie-japan s defence minister admits -1",
+      "topicKey": "chine_asie",
+      "topicLabel": "Chine & Asie",
+      "source": "BBC Asia",
+      "perspective": "UK / Asie",
       "kind": "public",
       "lang": "en-US",
       "isDeclaration": false,
@@ -1654,34 +1682,6 @@
       "resume": "Les précipitations, commencées jeudi, ont provoqué des glissements de terrain qui ont détruit des maisons et enseveli leurs habitants dans la zone côtière d’Esmeraldas, dans le nord-ouest du pays.",
       "lien": "https://www.lemonde.fr/climat/article/2026/12/26/en-equateur-au-moins-huit-morts-apres-des-inondations-et-des-glissements-de-terrain-lies-a-el-nino_6825328_1652612.html",
       "pubDate": "2026-12-25T23:04:39.000Z"
-    },
-    {
-      "id": "economie-wall st and european financial c-3",
-      "topicKey": "economie",
-      "topicLabel": "Économie",
-      "source": "SCMP Business",
-      "perspective": "Asie / Économie",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Wall St and European financial CEOs adopt Chinese names to build trust with Beijing",
-      "resume": "As Wall Street and European financial giants knock on the door of China’s vast capital markets, many executives use Chinese names – and fluency in the language, in some cases – to draw closer personal ties with Beijing’s regulatory…",
-      "lien": "https://www.scmp.com/business/banking-finance/article/3374004/wall-st-and-european-financial-ceos-adopt-chinese-names-build-trust-beijing",
-      "pubDate": "2026-12-25T23:00:09.000Z"
-    },
-    {
-      "id": "culture-bruce willis wife calls for us d-4",
-      "topicKey": "culture",
-      "topicLabel": "Culture",
-      "source": "BBC Culture",
-      "perspective": "UK / Culture",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Bruce Willis' wife calls for US dementia registry",
-      "resume": "Emma Heming Willis says it would increase research into the condition that has taken her husband's ability to say his famous movie line.",
-      "lien": "https://www.bbc.co.uk/news/articles/cm4ggpd407ljo?at_medium=RSS&at_campaign=rss",
-      "pubDate": "2026-12-25T21:01:04.000Z"
     }
   ]
 }
