@@ -1,10 +1,234 @@
 {
-  "generatedAt": "2026-12-27T17:26:22.061Z",
+  "generatedAt": "2026-12-27T18:31:08.013Z",
   "count": 120,
-  "sourcesCount": 31,
+  "sourcesCount": 30,
   "items": [
     {
-      "id": "monde-uk mobile giant vodafone says it-0",
+      "id": "declarations-london s initiative to seize rus-0",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "London’s initiative to seize Russian assets to backfire on entire West — politician",
+      "resume": "Investors will lose confidence in financial institutions across Europe and move their capital elsewhere, noted Armando Mema, a member of Finland’s conservative Freedom Alliance party",
+      "lien": "https://tass.com/world/2241719",
+      "pubDate": "2026-12-27T18:28:01.000Z"
+    },
+    {
+      "id": "monde-hezbollah warns commander s kill-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "SCMP World",
+      "perspective": "Asie / International",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Hezbollah warns commander’s killing will have ‘dangerous consequences’",
+      "resume": "Hezbollah warned on Sunday that Israel’s killing of the group’s military commander would have “dangerous consequences”, while also vowing to keep up long-running protests against government efforts to disarm it. Hezbollah’s backer Iran…",
+      "lien": "https://www.scmp.com/news/world/middle-east/article/3379468/hezbollah-warns-commanders-killing-will-have-dangerous-consequences",
+      "pubDate": "2026-12-27T18:26:19.000Z"
+    },
+    {
+      "id": "monde-record himalayan snow and rain r-3",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "BBC World",
+      "perspective": "UK / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Record Himalayan snow and rain raises threat of avalanches and landslides",
+      "resume": "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.",
+      "lien": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
+      "pubDate": "2026-12-27T18:18:37.000Z"
+    },
+    {
+      "id": "declarations-over 20 people killed in concert-1",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Over 20 people killed in concert stampede in Cameroon — authorities",
+      "resume": "Another 31 people were injured",
+      "lien": "https://tass.com/world/2241717",
+      "pubDate": "2026-12-27T18:15:29.000Z"
+    },
+    {
+      "id": "monde-bangladesh a la frontiere des so-4",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "RFI",
+      "perspective": "Francophonie / Monde",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Bangladesh: à la frontière, des soutiens en nombre pour le retour de Sheikh Hasina et la sécurité renforcée",
+      "resume": "En Inde, les préparatifs s'accélèrent au poste-frontière de Petrapole, où l'ex-Première ministre prévoit de rentrer lundi 28 décembre. La femme politique veut revenir après plus de deux ans d'exil en Inde, où elle s'était réfugiée depuis…",
+      "lien": "https://www.rfi.fr/fr/asie-pacifique/20261227-bangladesh-%C3%A0-la-fronti%C3%A8re-des-soutiens-en-nombre-pour-le-retour-de-sheikh-hasina-et-la-s%C3%A9curit%C3%A9-renforc%C3%A9e",
+      "pubDate": "2026-12-27T18:09:51.000Z"
+    },
+    {
+      "id": "economie-le bhv emblematique grand magasi-0",
+      "topicKey": "economie",
+      "topicLabel": "Économie",
+      "source": "Le Monde Éco",
+      "perspective": "France / UE",
+      "kind": "independent",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Le BHV, emblématique grand magasin parisien, a fermé ses portes après 170 ans d’histoire",
+      "resume": "L’établissement parisien, héritier du Bazar de l’Hôtel de Ville, fondé en 1856 au 52 rue de Rivoli, à Paris, et le BHV Parly 2, situé dans les Yvelines, ont fermé définitivement leurs portes dimanche à 19 heures.",
+      "lien": "https://www.lemonde.fr/economie/article/2026/12/27/le-bhv-emblematique-grand-magasin-parisien-a-ferme-ses-portes-apres-170-ans-d-histoire_6825863_3235.html",
+      "pubDate": "2026-12-27T18:09:48.000Z"
+    },
+    {
+      "id": "monde-ethiopia insists rsf didn t laun-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Ethiopia insists ‘RSF didn’t launch an attack from Ethiopia’s territory’",
+      "resume": "Ethiopia’s Minister Advisor for East African Affairs, denies RSF forces launched attacks from Ethiopian territory.",
+      "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/27/ethiopia-insists-rsf-didnt-launch-an-attack-from-ethiopias?traffic_source=rss",
+      "pubDate": "2026-12-27T18:04:36.000Z"
+    },
+    {
+      "id": "monde-ebola cases soar to 14 000 in dr-1",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Ebola cases soar to 14,000 in DR Congo",
+      "resume": "A sharp surge from the previous day&#039;s numbers and the latest in the country&#039;s fastest-growing Ebola outbreak.",
+      "lien": "https://www.aljazeera.com/news/2026/12/27/ebola-cases-soar-to-14000-in-dr-congo?traffic_source=rss",
+      "pubDate": "2026-12-27T18:01:45.000Z"
+    },
+    {
+      "id": "economie-emmanuel macron et la promesse p-1",
+      "topicKey": "economie",
+      "topicLabel": "Économie",
+      "source": "Le Monde Éco",
+      "perspective": "France / UE",
+      "kind": "independent",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Emmanuel Macron et la promesse perdue de lutter contre le déterminisme social",
+      "resume": "« Macron, histoire d’une révolution manquée » (6/6). Parvenu au pouvoir en 2017 en promettant de mettre fin à « l’assignation à résidence », le chef de l’Etat, qui a souvent opposé la « réussite » et la « rente », s’est retrouvé à gérer…",
+      "lien": "https://www.lemonde.fr/politique/article/2026/12/27/emmanuel-macron-et-la-promesse-perdue-de-lutter-contre-le-determinisme-social_6825900_823448.html",
+      "pubDate": "2026-12-27T18:00:05.000Z"
+    },
+    {
+      "id": "monde-helicopter crash in nepal kills -2",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Helicopter crash in Nepal kills all four on board",
+      "resume": "The aircraft was carrying workers and construction supplies to a hydroelectric power project.",
+      "lien": "https://www.aljazeera.com/news/2026/12/27/helicopter-crash-in-nepal-kills-all-four-on-board?traffic_source=rss",
+      "pubDate": "2026-12-27T17:59:10.000Z"
+    },
+    {
+      "id": "monde-wartime budget leaves iranian wo-3",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Wartime budget leaves Iranian workers facing runaway inflation",
+      "resume": "Salaries are getting big increases, but still fail to keep up with one of the highest inflation rates in the world.",
+      "lien": "https://www.aljazeera.com/economy/2026/12/27/wartime-budget-leaves-iranian-workers-facing-runaway-inflation?traffic_source=rss",
+      "pubDate": "2026-12-27T17:54:48.000Z"
+    },
+    {
+      "id": "monde-funeral held for hezbollah comma-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "BBC World",
+      "perspective": "UK / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Funeral held for Hezbollah commander killed in Israeli strike",
+      "resume": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+      "lien": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+      "pubDate": "2026-12-27T17:51:10.000Z"
+    },
+    {
+      "id": "monde-group of caribbean nations offer-1",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "SCMP World",
+      "perspective": "Asie / International",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Group of Caribbean nations offers to mediate as tensions between the US and Cuba escalate",
+      "resume": "A group of Caribbean nations offered on Sunday to mediate between Cuba and the United States as the Trump administration steps up a pressure campaign on the island’s leadership that has raised questions about a possible military…",
+      "lien": "https://www.scmp.com/news/world/americas/article/3379467/group-caribbean-nations-offers-mediate-tensions-between-us-and-cuba-escalate",
+      "pubDate": "2026-12-27T17:42:39.000Z"
+    },
+    {
+      "id": "monde-gaza les secours palestiniens ac-5",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "RFI",
+      "perspective": "Francophonie / Monde",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Gaza: les secours palestiniens accusent l'armée israélienne d'avoir tué quatre personnes, dont une enfant de 11 ans",
+      "resume": "L'armée israélienne a bombardé dimanche 27 décembre la bande de Gaza, faisant plusieurs morts dont une petite fille, selon la Défense civile, organisation de premiers secours sur le territoire. L'armée israélienne affirme avoir visé des «…",
+      "lien": "https://www.rfi.fr/fr/moyen-orient/20261227-gaza-les-secours-palestiniens-accusent-isra%C3%ABl-d-avoir-tu%C3%A9-quatre-personnes-dont-une-enfant-de-11-ans",
+      "pubDate": "2026-12-27T17:39:46.000Z"
+    },
+    {
+      "id": "declarations-slovak government s special flig-2",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Slovak government’s special flight lands in Moscow — portal",
+      "resume": "The plane flew over the Czech Republic, Germany and the Baltic Sea",
+      "lien": "https://tass.com/world/2241713",
+      "pubDate": "2026-12-27T17:35:02.000Z"
+    },
+    {
+      "id": "declarations-houthis attack power substation -3",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Houthis attack power substation in Saudi Arabia’s Jeddah — coalition",
+      "resume": "Saudi-backed government forces and Houthi rebels have been engaged in an armed conflict in Yemen since August 2014",
+      "lien": "https://tass.com/world/2241711",
+      "pubDate": "2026-12-27T17:17:38.000Z"
+    },
+    {
+      "id": "monde-uk mobile giant vodafone says it-2",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "SCMP World",
@@ -16,6 +240,20 @@
       "resume": "Britain’s biggest mobile phone company, Vodafone, said on Sunday that some parts of its digital activities were hit by a cyberattack last week but that its communications services were not affected. The company said “limited information”…",
       "lien": "https://www.scmp.com/news/world/europe/article/3379466/uk-mobile-giant-vodafone-says-its-digital-business-was-hit-cyberattack",
       "pubDate": "2026-12-27T17:10:11.000Z"
+    },
+    {
+      "id": "declarations-three wounded in ukrainian drone-4",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Three wounded in Ukrainian drone attack on house in Kursk Region",
+      "resume": "Three people were wounded, Governor Alexander Khinshtein reported",
+      "lien": "https://tass.com/defense/2241709",
+      "pubDate": "2026-12-27T17:00:10.000Z"
     },
     {
       "id": "culture-ces chansons qui font les f xea -0",
@@ -30,6 +268,20 @@
       "resume": "Pendant ces vacances, nous explorons les r&#xE9;volutions technologiques qui ont transform&#xE9; les musiques populaires. Aujourd'hui, le r&#xEA;ve d'ajouter encore du Mozart &#xE0; Mozart ou du Bach &#xE0; Bach, du pastiche &#xE0; l'IA.",
       "lien": "https://www.franceinfo.fr/replay-radio/ces-chansons-qui-font-l-actu/ces-chansons-qui-font-les-fetes-comment-faire-composer-les-morts_8305254.html#xtor=RSS-3-%5Bculture%5D",
       "pubDate": "2026-12-27T17:00:02.000Z"
+    },
+    {
+      "id": "monde-estonian fm tsahkna putin is boi-4",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Estonian FM Tsahkna: ‘Putin is boiling Europe like a frog’",
+      "resume": "Estonian Foreign Minister Margus Tsahkna says Europe ‘can’t crack now’ on full support for Ukraine against Russia.",
+      "lien": "https://www.aljazeera.com/video/the-bottom-line/2026/12/27/estonian-fm-tsahkna-putin-is-boiling-europe-like-a?traffic_source=rss",
+      "pubDate": "2026-12-27T17:00:00.000Z"
     },
     {
       "id": "monde-rapha xeb l glucksmann met en ga-2",
@@ -102,7 +354,7 @@
       "pubDate": "2026-12-27T16:52:59.000Z"
     },
     {
-      "id": "monde-russian attacks kill 12 in ukrai-1",
+      "id": "monde-russian attacks kill 12 in ukrai-3",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "SCMP World",
@@ -116,7 +368,7 @@
       "pubDate": "2026-12-27T16:50:39.000Z"
     },
     {
-      "id": "monde-at least 21 killed in stadium cr-0",
+      "id": "monde-at least 21 die in cameroon stad-0",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "The Guardian World",
@@ -124,13 +376,27 @@
       "kind": "independent",
       "lang": "en-US",
       "isDeclaration": false,
-      "titre": "At least 21 killed in stadium crush before French rapper’s Cameroon show",
-      "resume": "Thousands tried to pass through small entrances at venue for Tiakola concert At ⁠least 21 people have been killed and ⁠31 ⁠others injured in ​a crush at a ⁠stadium in Cameroon as fans ‌queued ‌for a concert ‌by the French-Congolese rapper…",
+      "titre": "At least 21 die in Cameroon stadium crush before show by French rapper Tiakola",
+      "resume": "Thousands tried to pass through small entrances at venue in Yaoundé At ⁠least 21 people have been killed and ⁠31 ⁠others injured in ​a crush at a ⁠stadium in Cameroon as fans ‌queued ‌for a concert ‌by the French-Congolese rapper Tiakola.…",
       "lien": "https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon",
       "pubDate": "2026-12-27T16:48:23.000Z"
     },
     {
-      "id": "monde-anti drone netting installed on -0",
+      "id": "declarations-israeli warplanes deliver at lea-5",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Israeli warplanes deliver at least 10 strikes on Lebanon’s eastern regions",
+      "resume": "During one of the attacks, a car was destroyed and two civil defense personnel were wounded",
+      "lien": "https://tass.com/world/2241707",
+      "pubDate": "2026-12-27T16:40:55.000Z"
+    },
+    {
+      "id": "monde-anti drone netting installed on -5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -158,34 +424,6 @@
       "pubDate": "2026-12-27T16:32:04.000Z"
     },
     {
-      "id": "monde-gaza s displaced children share -1",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Gaza’s displaced children share their wishes for 2027",
-      "resume": "Displaced Palestinian children in Gaza have written their wishes for 2027, hoping for an end to Israel’s genocidal war.",
-      "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/27/gazas-displaced-children-share-their-wishes-for-2027?traffic_source=rss",
-      "pubDate": "2026-12-27T16:31:03.000Z"
-    },
-    {
-      "id": "monde-russian attacks kill at least 12-2",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Russian attacks kill at least 12 across Ukraine",
-      "resume": "Russia continues drone and aerial bomb attacks as Ukraine says it has struck a Russian missile components factory.",
-      "lien": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine?traffic_source=rss",
-      "pubDate": "2026-12-27T16:30:35.000Z"
-    },
-    {
       "id": "culture-marcello mastroianni irresistibl-1",
       "topicKey": "culture",
       "topicLabel": "Culture",
@@ -200,25 +438,11 @@
       "pubDate": "2026-12-27T16:30:19.000Z"
     },
     {
-      "id": "monde-funeral taking place for hezboll-0",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "BBC World",
+      "id": "economie-how snacks are attempting a heal-5",
+      "topicKey": "economie",
+      "topicLabel": "Économie",
+      "source": "The Guardian Business",
       "perspective": "UK / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Funeral taking place for Hezbollah commander killed in Israeli strike",
-      "resume": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
-      "lien": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-      "pubDate": "2026-12-27T16:28:24.000Z"
-    },
-    {
-      "id": "sante-how snacks are attempting a heal-0",
-      "topicKey": "sante",
-      "topicLabel": "Santé",
-      "source": "The Guardian Health",
-      "perspective": "UK / Santé",
       "kind": "independent",
       "lang": "en-US",
       "isDeclaration": false,
@@ -226,20 +450,6 @@
       "resume": "Some experts worry consumers are paying a heavy premium to meet a need many don’t have There are days you want to eat healthily – and there are days when you want to sit on the sofa, open a packet of something unnaturally coloured whose…",
       "lien": "https://www.theguardian.com/food/2026/dec/27/how-snacks-are-attempting-a-healthy-makeover-with-a-protein-injection",
       "pubDate": "2026-12-27T16:20:42.000Z"
-    },
-    {
-      "id": "monde-hezbollah holds funeral for comm-3",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Hezbollah holds funeral for commander killed in Israeli strike",
-      "resume": "Hezbollah supporters gathered for the funeral of the military chief of staff killed in an Israeli strike.",
-      "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/27/hezbollah-holds-funeral-for-commander-killed-in-israeli-strike?traffic_source=rss",
-      "pubDate": "2026-12-27T16:17:30.000Z"
     },
     {
       "id": "monde-die hard est il un film de noel-0",
@@ -284,6 +494,20 @@
       "pubDate": "2026-12-27T16:12:18.000Z"
     },
     {
+      "id": "economie-historic paris bhv department st-3",
+      "topicKey": "economie",
+      "topicLabel": "Économie",
+      "source": "BBC Business",
+      "perspective": "UK / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Historic Paris BHV department store closes after 170 years",
+      "resume": "The closure of the famous store, which opened in 1856, follows years of difficulties and recent failed takeover bids.",
+      "lien": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss",
+      "pubDate": "2026-12-27T16:09:39.000Z"
+    },
+    {
       "id": "monde-rdc a beni les attaques contre l-3",
       "topicKey": "monde",
       "topicLabel": "Monde",
@@ -312,20 +536,6 @@
       "pubDate": "2026-12-27T16:01:05.000Z"
     },
     {
-      "id": "monde-record himalayan snow and rain r-3",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "BBC World",
-      "perspective": "UK / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Record Himalayan snow and rain raises threat of avalanches and landslides",
-      "resume": "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.",
-      "lien": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
-      "pubDate": "2026-12-27T16:00:48.000Z"
-    },
-    {
       "id": "economie-dario amodei personnalit xe9 de -0",
       "topicKey": "economie",
       "topicLabel": "Économie",
@@ -340,7 +550,7 @@
       "pubDate": "2026-12-27T16:00:02.000Z"
     },
     {
-      "id": "monde-at least 21 killed in cameroon c-2",
+      "id": "monde-at least 21 killed in cameroon c-4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "SCMP World",
@@ -368,7 +578,7 @@
       "pubDate": "2026-12-27T15:46:49.000Z"
     },
     {
-      "id": "culture-ruth jones rules out return of g-2",
+      "id": "culture-ruth jones rules out return of g-0",
       "topicKey": "culture",
       "topicLabel": "Culture",
       "source": "BBC Culture",
@@ -466,34 +676,6 @@
       "pubDate": "2026-12-27T15:24:25.000Z"
     },
     {
-      "id": "monde-el nino floods cause destruction-4",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "El Nino floods cause destruction across Paraguay, Brazil and Ecuador",
-      "resume": "Families in Paraguay, Brazil and Ecuador have been evacuating their towns due to severe El Nino-linked floods.",
-      "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/27/el-nino-floods-cause-destruction-across-paraguay-brazil-and-ecuador?traffic_source=rss",
-      "pubDate": "2026-12-27T15:23:21.000Z"
-    },
-    {
-      "id": "monde-us pressure on cuba is causing e-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "‘US pressure on Cuba is causing enormous mental health crisis’",
-      "resume": "A correspondent for The Guardian says increasing US pressure is taking a toll on ordinary people in Havana.",
-      "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/27/us-pressure-on-cuba-is-causing-enormous-mental-health?traffic_source=rss",
-      "pubDate": "2026-12-27T15:23:16.000Z"
-    },
-    {
       "id": "monde-d xe9 but des soldes plongeon en-1",
       "topicKey": "monde",
       "topicLabel": "Monde",
@@ -576,20 +758,6 @@
       "resume": "2026 touche &#xE0; sa fin. Au cr&#xE9;puscule de cette ann&#xE9;e, les &#xE9;quipes de France T&#xE9;l&#xE9;visions vous ont donn&#xE9; la parole. Vous nous avez confi&#xE9; les moments qui ont marqu&#xE9; votre vie cette ann&#xE9;e.",
       "lien": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/amour-voyages-famille-les-francais-racontent-leurs-meilleurs-souvenirs-de-2026_8346089.html#xtor=RSS-3-%5Bculture%5D",
       "pubDate": "2026-12-27T14:51:56.000Z"
-    },
-    {
-      "id": "monde-stocks de gaz dans l ue l allema-4",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "RFI",
-      "perspective": "Francophonie / Monde",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Stocks de gaz dans l'UE: «L'Allemagne est le cancre énergétique de l'Europe»",
-      "resume": "Les prix du gaz européen continuent d'être orientés à la baisse, tout en restant deux fois plus élevés qu'il y a un an. Le marché se détend grâce à l'état des stocks, meilleur que prévu en décembre. Mais certains sont toujours à la traîne,…",
-      "lien": "https://www.rfi.fr/fr/%C3%A9conomie/20261227-stocks-de-gaz-dans-l-ue-l-allemagne-est-le-cancre-%C3%A9nerg%C3%A9tique-de-l-europe",
-      "pubDate": "2026-12-27T14:47:11.000Z"
     },
     {
       "id": "monde-les chauves souris de kiev les j-3",
@@ -718,20 +886,6 @@
       "pubDate": "2026-12-27T14:00:02.000Z"
     },
     {
-      "id": "monde-presidentielle 2027 teddy riner -5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "RFI",
-      "perspective": "Francophonie / Monde",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Présidentielle 2027: Teddy Riner tente de relancer sa candidature avec un premier meeting en Guadeloupe",
-      "resume": "Le nouveau candidat à la présidentielle française Teddy Riner a organisé son premier meeting à Bouliqui, aux Abymes, en Guadeloupe, son île natale. Le champion olympique de judo veut profiter de la période des fêtes pour relancer sa…",
-      "lien": "https://www.rfi.fr/fr/france/20261227-pr%C3%A9sidentielle-2027-teddy-riner-tente-de-relancer-sa-candidature-avec-un-premier-meeting-en-guadeloupe",
-      "pubDate": "2026-12-27T13:52:27.000Z"
-    },
-    {
       "id": "monde-en russie les internautes compar-4",
       "topicKey": "monde",
       "topicLabel": "Monde",
@@ -816,7 +970,7 @@
       "pubDate": "2026-12-27T13:00:11.000Z"
     },
     {
-      "id": "economie-derriere la croissance de korean-0",
+      "id": "economie-derriere la croissance de korean-2",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "Le Monde Éco",
@@ -872,7 +1026,7 @@
       "pubDate": "2026-12-27T12:41:58.000Z"
     },
     {
-      "id": "declarations-afghan foreign minister says pak-4",
+      "id": "declarations-afghan foreign minister says pak-1",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "Google News · Dirigeants",
@@ -926,20 +1080,6 @@
       "resume": "Le cabinet du premier ministre a précisé les différentes rencontres prévues avec des régiments mobilisés dans le cadre de l’opération « Harpie », ainsi qu’un déplacement à Cayenne auprès des pompiers et soignants le soir du réveillon.",
       "lien": "https://www.lemonde.fr/politique/article/2026/12/27/sebastien-lecornu-se-rendra-en-guyane-le-31-decembre-aupres-des-militaires-qui-luttent-contre-l-orpaillage-illegal_6825875_823448.html",
       "pubDate": "2026-12-27T12:04:39.000Z"
-    },
-    {
-      "id": "economie-five reasons to be cheerful abou-4",
-      "topicKey": "economie",
-      "topicLabel": "Économie",
-      "source": "The Guardian Business",
-      "perspective": "UK / Monde",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Five reasons to be cheerful about a UK economy defying the pessimists | Heather Stewart",
-      "resume": "Faster growth, stronger rights, lower energy prices, better productivity and poverty alleviation have offset harsh global forces The UK economy was battered by harsh global forces in 2026, from Donald Trump’s war against Iran to yo-yoing…",
-      "lien": "https://www.theguardian.com/business/2026/dec/27/five-reasons-cheerful-about-uk-economy-defying-pessimists",
-      "pubDate": "2026-12-27T12:00:52.000Z"
     },
     {
       "id": "sante-nostalgia is in but constantly h-1",
@@ -1068,7 +1208,7 @@
       "pubDate": "2026-12-27T10:48:12.000Z"
     },
     {
-      "id": "economie-plan d epargne retraite les pare-1",
+      "id": "economie-plan d epargne retraite les pare-3",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "Le Monde Éco",
@@ -1094,20 +1234,6 @@
       "resume": "Hackers using artificial intelligence tools have targeted corporate payment systems that link businesses directly with Chinese banks, with at least one company losing millions of yuan, raising fresh security concerns over the connections…",
       "lien": "https://www.scmp.com/tech/tech-trends/article/3379453/ai-hacks-target-chinese-corporate-payment-links-banks-causing-millions-losses-report",
       "pubDate": "2026-12-27T10:39:55.000Z"
-    },
-    {
-      "id": "declarations-drone that crashed in southeaste-2",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "Google News · Dirigeants",
-      "perspective": "Interviews & propos",
-      "kind": "aggregator",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Drone that crashed in southeastern Poland was likely Russian, Polish minister says - ABC News - Breaking News, Latest News and Videos",
-      "resume": "Drone that crashed in southeastern Poland was likely Russian, Polish minister says &nbsp;&nbsp; ABC News - Breaking News, Latest News and Videos",
-      "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPLW1VYmVTc0RSVGk1TEx1UVB1UlJpWFFnZ2t6Y0lISnZXblI4b0RCc3Z6a19HOWp5WDN2d01xclB0Tld6OHFPT0pKUkIwU2xRM3o1dHpoNE1XbW1nTGp4LU9kOGRjd0UweVA5VzktUDZzTGF0bHR5VVI1My1NTzMyODVfa2RaeVYtaThuaGZQdXAzVnF0Y2ZsYzJJRXJiNGsxdFpsRThVdXE2RUxBZjllNNIBtgFBVV95cUxPRnVteFlXeU5ZS2cwbmZWRXdwaVFRbFlXTXMwQWlrMGc2REh4YkstUTBrRjZxT1VIVFludndFQVFXMElSN09KekEtNHlMeS1mM2Z0SzBXUDFfM21MZFkxQzZEaE5fWEp2VkZwR2ItcHY4Q2xyZDF4QjJJdHJlSTVzaVloQVg5aEpUTVF6TktNa3NFeE1BUUx0RlF2RlFOVW8wRkpRaTRDUWpjdkdLNWYwMk9RTjkzUQ?oc=5",
-      "pubDate": "2026-12-27T10:38:13.000Z"
     },
     {
       "id": "sante-xc7 a reste tr xe8 s tendu dans -2",
@@ -1150,20 +1276,6 @@
       "resume": "Hu Lewen, a second-year student majoring in world history at Nankai University in northern China’s Tianjin municipality, spent a recent class with shears in hand, trimming branches and leaves instead of jotting down notes on ancient…",
       "lien": "https://www.scmp.com/news/china/politics/article/3378785/chinas-students-flock-gardening-baking-classes-escape-academic-burnout",
       "pubDate": "2026-12-27T10:00:06.000Z"
-    },
-    {
-      "id": "economie-le bhv emblematique grand magasi-2",
-      "topicKey": "economie",
-      "topicLabel": "Économie",
-      "source": "Le Monde Éco",
-      "perspective": "France / UE",
-      "kind": "independent",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Le BHV, emblématique grand magasin parisien, vit ses dernières heures, après 170 ans d’histoire",
-      "resume": "L’établissement parisien, héritier du Bazar de l’Hôtel de Ville, fondé en 1856 au 52 rue de Rivoli, à Paris, et le BHV Parly 2, situé dans les Yvelines, fermeront définitivement leurs portes dimanche à 19 heures.",
-      "lien": "https://www.lemonde.fr/economie/article/2026/12/27/le-bhv-emblematique-grand-magasin-parisien-vit-ses-dernieres-heures-apres-170-ans-d-histoire_6825863_3234.html",
-      "pubDate": "2026-12-27T09:56:13.000Z"
     },
     {
       "id": "economie-les parents d un enfant handicap-2",
@@ -1250,7 +1362,7 @@
       "pubDate": "2026-12-27T08:33:11.000Z"
     },
     {
-      "id": "monde-how europe s 2027 elections coul-3",
+      "id": "monde-how europe s 2027 elections coul-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "SCMP World",
@@ -1290,6 +1402,20 @@
       "resume": "Ouvert en 1856 &#xE0; Paris, le Bazar de l'H&#xF4;tel de Ville ferme d&#xE9;finitivement ses portes dimanche. Ce grand magasin embl&#xE9;matique de la capitale laisse ses clients et ses salari&#xE9;s faire leurs adieux avec beaucoup de…",
       "lien": "https://www.franceinfo.fr/economie/commerce/reportage-c-est-la-chute-totale-on-est-tous-tristes-apres-170-ans-d-existence-le-bhv-vit-ses-dernieres-heures_8345768.html#xtor=RSS-3-%5Beconomie%5D",
       "pubDate": "2026-12-27T08:07:04.000Z"
+    },
+    {
+      "id": "economie-record rush to court before no f-4",
+      "topicKey": "economie",
+      "topicLabel": "Économie",
+      "source": "BBC Business",
+      "perspective": "UK / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Record rush to court before no-fault evictions ended",
+      "resume": "No-fault evictions were abolished in May but landlords who had served notice had until 31 July to start court proceedings.",
+      "lien": "https://www.bbc.co.uk/news/articles/cqvg2y8lz9pdo?at_medium=RSS&at_campaign=rss",
+      "pubDate": "2026-12-27T08:03:38.000Z"
     },
     {
       "id": "economie-fast track eurostar gears up for-3",
@@ -1348,20 +1474,6 @@
       "pubDate": "2026-12-27T08:00:02.000Z"
     },
     {
-      "id": "declarations-ni reddition ni surprise le pres-0",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "Google News · France/UE",
-      "perspective": "Déclarations FR/UE",
-      "kind": "aggregator",
-      "lang": "fr-FR",
-      "isDeclaration": true,
-      "titre": "« Ni reddition ni surprise » : le président de Cuba Miguel Díaz-Canel affirme qu’il ne se rendra pas en cas d’invasion américaine - Le Parisien",
-      "resume": "« Ni reddition ni surprise » : le président de Cuba Miguel Díaz-Canel affirme qu’il ne se rendra pas en cas d’invasion américaine &nbsp;&nbsp; Le Parisien",
-      "lien": "https://news.google.com/rss/articles/CBMiugJBVV95cUxPb3VyTHR1b21XNGs2a2NZcG51REZzUjZULTlGTnRrZmNROXBSSmxqVElwLWYwb0N0bHhfcEw4Y25BUW5pbUYxQ0VMdUJJMVNyU1lqTnd1dFgyY3J6OTA4Ym9YNkktU3l1OC16UTUzLV90RFpsd000MmFQaTZKRFRISXNCN2VncC1ZVGRLR3BPWVRtaklVX0dodk93MTBSdXdNcG16S2ktTWNFQmFJczdvZDFlTVljQllrNlRXWUVoV2Z6NWNLcWstb2ZzSm84Y3FxZ0xZelc4RDk4NmdxcGpGVW4zcTF6Q0lSUWRJOHBoSXgzbU0wQ09GWm5XV0tPR1VfRmFQSktRbHc0LTBqR2tPMENUNnFaSmpkM1Mtb3BXTlFSVGZhRnV4Z3Zvc3BSZXp5Z2ViaHR2NkFfZw?oc=5",
-      "pubDate": "2026-12-27T07:45:38.000Z"
-    },
-    {
       "id": "culture-deluxe albums are keeping us hoo-1",
       "topicKey": "culture",
       "topicLabel": "Culture",
@@ -1376,7 +1488,7 @@
       "pubDate": "2026-12-27T07:36:04.000Z"
     },
     {
-      "id": "economie-uk air traffic control boss 99 9-5",
+      "id": "economie-uk air traffic control boss 99 9-4",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "The Guardian Business",
@@ -1460,7 +1572,7 @@
       "pubDate": "2026-12-27T05:28:32.000Z"
     },
     {
-      "id": "economie-la rapide montee en puissance de-3",
+      "id": "economie-la rapide montee en puissance de-4",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "Le Monde Éco",
@@ -1558,20 +1670,6 @@
       "pubDate": "2026-12-27T03:39:22.000Z"
     },
     {
-      "id": "monde-from beijing to miami 10 key rea-4",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "SCMP World",
-      "perspective": "Asie / International",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "From Beijing to Miami: 10 key reads on Xi Jinping and Donald Trump’s 4 summits in 2026",
-      "resume": "Catch up on some of SCMP’s biggest stories about Xi Jinping and Donald Trump’s meetings this year. If you would like to see more of our reporting, please consider subscribing. 1. The longest day – how the Xi-Trump summit reset China-US…",
-      "lien": "https://www.scmp.com/news/china/article/3378545/beijing-miami-10-key-reads-xi-jinping-and-donald-trumps-4-summits-2026",
-      "pubDate": "2026-12-27T03:20:06.000Z"
-    },
-    {
       "id": "chine_asie-singapore in 2026 political shak-4",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
@@ -1584,104 +1682,6 @@
       "resume": "Singapore had an eventful 2026, marked by an opposition leader’s political setback, mounting trade friction with Washington and an unwelcome return of transboundary haze. The year opened with the removal of Workers’ Party chief Pritam…",
       "lien": "https://www.scmp.com/week-asia/politics/article/3379333/singapore-2026-political-shake-ups-dialect-debate-and-worst-haze-11-years",
       "pubDate": "2026-12-27T03:00:10.000Z"
-    },
-    {
-      "id": "economie-luxury complexes leverage shangh-3",
-      "topicKey": "economie",
-      "topicLabel": "Économie",
-      "source": "SCMP Business",
-      "perspective": "Asie / Économie",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Luxury complexes leverage Shanghai’s history, heritage as affluent buyers flock",
-      "resume": "While property markets across many Chinese cities are still searching for a floor, affluent buyers nationwide are hunting for luxury homes in Shanghai, with a new cohort of sophisticated younger homebuyers today seeking the new within the…",
-      "lien": "https://www.scmp.com/business/article/3378949/luxury-complexes-leverage-shanghais-history-heritage-affluent-buyers-flock",
-      "pubDate": "2026-12-27T03:00:07.000Z"
-    },
-    {
-      "id": "declarations-cuba ne se rendra pas face a une-1",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "Google News · France/UE",
-      "perspective": "Déclarations FR/UE",
-      "kind": "aggregator",
-      "lang": "fr-FR",
-      "isDeclaration": true,
-      "titre": "Cuba ne se rendra pas face à une agression américaine, affirme son président - Le Figaro",
-      "resume": "Cuba ne se rendra pas face à une agression américaine, affirme son président &nbsp;&nbsp; Le Figaro",
-      "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNamhTb01lb2Z0dV9LZ19ZSHJKMFdVVWhCd3Z6MFAyQXYzcGNCTFZibVhKTUhJekstZU0tOEZxeFVfVnZDSldyQVBJNFRKOFFTdU1JOHRfcXJkc05MZFpTY2hMZGpSekZhSTVzM0J1N2VjNGRwbko2azV3eUdaclJuT2V1d2FEc0dkcFBGeGNuSzR3SEJ2MG9MTUdVNVU1ZFRqeTVZYk1HMlM3VUNRMVBjdjd5ZjM0VnJpOHBfb2l4RQ?oc=5",
-      "pubDate": "2026-12-27T02:54:48.000Z"
-    },
-    {
-      "id": "chine_asie-too much trouble why japan is wa-5",
-      "topicKey": "chine_asie",
-      "topicLabel": "Chine & Asie",
-      "source": "SCMP Asia",
-      "perspective": "Asie-Pacifique",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "‘Too much trouble’: why Japan is walking away from its new year traditions",
-      "resume": "For generations, sending new year cards was considered a matter of good manners in Japan. These days, Sumie Kawakami worries that sending one might be downright rude. “Anyone who receives a card then feels obliged to send one back and I…",
-      "lien": "https://www.scmp.com/week-asia/people/article/3379337/too-much-trouble-why-japan-walking-away-its-new-year-traditions",
-      "pubDate": "2026-12-27T00:00:09.000Z"
-    },
-    {
-      "id": "chine_asie-korean food is having a global m-1",
-      "topicKey": "chine_asie",
-      "topicLabel": "Chine & Asie",
-      "source": "BBC Asia",
-      "perspective": "UK / Asie",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Korean food is having a global moment - but is struggling at home",
-      "resume": "The unique culinary traditions that have long defined Korean food are becoming harder to keep alive.",
-      "lien": "https://www.bbc.co.uk/news/articles/ck987736p3v4o?at_medium=RSS&at_campaign=rss",
-      "pubDate": "2026-12-26T23:05:52.000Z"
-    },
-    {
-      "id": "economie-125 hectares de b xe2 timents en-5",
-      "topicKey": "economie",
-      "topicLabel": "Économie",
-      "source": "France Info Éco",
-      "perspective": "France / UE",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "125 hectares de b&#xE2;timents en glace&#xA0;: en Chine, le festival de Harbin dresse un village enchant&#xE9; aux airs de conte de f&#xE9;es",
-      "resume": "Imaginez des toboggans g&#xE9;ants, des palais ou encore des sculptures enti&#xE8;rement compos&#xE9;s de glace&#x2026; En Chine, le festival de sculptures sur glace et de neige de Harbin vient d'ouvrir ses portes. D&#xE9;couvrez le…",
-      "lien": "https://www.franceinfo.fr/monde/chine/125-hectares-de-batiments-en-glace-en-chine-le-festival-de-harbin-dresse-un-village-enchante-aux-airs-de-conte-de-fees_8345522.html#xtor=RSS-3-%5Beconomie%5D",
-      "pubDate": "2026-12-26T22:48:02.000Z"
-    },
-    {
-      "id": "monde-israel says it killed hezbollah -5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "SCMP World",
-      "perspective": "Asie / International",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Israel says it killed Hezbollah chief of staff in Lebanon",
-      "resume": "The Israeli army said on Saturday it had killed Hezbollah’s chief of staff, Bilal Abu Issa, in an air strike in Lebanon. Lebanese security sources reported that at least one person was killed in the strike, with the possibility of further…",
-      "lien": "https://www.scmp.com/news/world/middle-east/article/3379424/israel-says-it-killed-hezbollah-chief-staff-lebanon",
-      "pubDate": "2026-12-26T22:40:34.000Z"
-    },
-    {
-      "id": "russie_eurasie-polish army says airspace breach-2",
-      "topicKey": "russie_eurasie",
-      "topicLabel": "Russie & Eurasie",
-      "source": "The Moscow Times",
-      "perspective": "Russie / Indépendant",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Polish Army Says Airspace Breached by Russian Drone",
-      "resume": "The army said that a search team had been sent out to look for the object, which they believed had fallen around 12 km south of Hrubieszow in southeastern Poland.",
-      "lien": "https://www.themoscowtimes.com/2026/12/26/polish-army-says-airspace-breached-by-russian-drone-a812621",
-      "pubDate": "2026-12-26T20:55:51.000Z"
     }
   ]
 }
