@@ -1,52 +1,24 @@
 {
-  "generatedAt": "2026-12-27T10:27:58.705Z",
+  "generatedAt": "2026-12-27T11:32:51.692Z",
   "count": 120,
-  "sourcesCount": 33,
+  "sourcesCount": 31,
   "items": [
     {
-      "id": "monde-presidentielles en serbie 6 4 mi-0",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "France 24",
-      "perspective": "France / Int.",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Présidentielles en Serbie : 6.4 millions de serbes appelés aux urnes",
-      "resume": "Jean-Arnault Derens, rédacteur en chef du Courrier des Balkans et historien, est notre invité.",
-      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261227-pr%C3%A9sidentielles-en-serbie-6-4-millions-de-serbes-appel%C3%A9s-aux-urnes",
-      "pubDate": "2026-12-27T10:18:19.000Z"
+      "id": "declarations-putin reveals he and trump have -0",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Putin reveals he and Trump have ‘certain chemistry’",
+      "resume": "Russian President declined to publicly reveal what Trump whispered in his ear at the start of their bilateral meeting in China’s Shenzhen",
+      "lien": "https://tass.com/politics/2241665",
+      "pubDate": "2026-12-27T11:28:54.000Z"
     },
     {
-      "id": "monde-israel frappe un village de l es-1",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "France 24",
-      "perspective": "France / Int.",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Israël frappe un village de l'est du Liban après un ordre d'évacuation",
-      "resume": "L'armée israélienne a frappé dimanche un secteur dans l'est du Liban, selon l'Agence nationale d'information (ANI), après avoir appelé les habitants à évacuer la zone dans son premier avertissement de ce type depuis septembre. Serge…",
-      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261227-isra%C3%ABl-frappe-un-village-de-l-est-du-liban-apr%C3%A8s-un-ordre-d-%C3%A9vacuation",
-      "pubDate": "2026-12-27T10:11:49.000Z"
-    },
-    {
-      "id": "monde-le hezbollah annonce la levee du-2",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "France 24",
-      "perspective": "France / Int.",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Le Hezbollah annonce la levée du blocage de l'aéroport de Beyrouth",
-      "resume": "Le Hezbollah, mobilisé depuis plusieurs semaines contre le gouvernement libanais, a suspendu son blocage des axes menant à l'aéroport de Beyrouth, pour les funérailles dimanche de son chef militaire tué dans une frappe israélienne.",
-      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261227-le-hezbollah-annonce-la-lev%C3%A9e-du-blocage-de-l-a%C3%A9roport-de-beyrouth",
-      "pubDate": "2026-12-27T10:09:11.000Z"
-    },
-    {
-      "id": "monde-direct frappes isra xe9 liennes -0",
+      "id": "monde-direct frappes isra xe9 liennes -2",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France Info Monde",
@@ -57,7 +29,385 @@
       "titre": "DIRECT. Frappes isra&#xE9;liennes au Liban : le pr&#xE9;sident libanais d&#xE9;nonce une \"dangereuse escalade\"",
       "resume": "L'Etat h&#xE9;breu a frapp&#xE9; dimanche un secteur dans l'est du Liban, apr&#xE8;s avoir appel&#xE9; les habitants &#xE0; &#xE9;vacuer la zone. Le Liban fait cependant &#xE9;tat d'une \"s&#xE9;rie de frappes\" hors de la zone vis&#xE9;e…",
       "lien": "https://www.franceinfo.fr/monde/proche-orient/liban/direct-frappes-israeliennes-au-liban-le-president-libanais-denonce-une-dangereuse-escalade_8345849.html#xtor=RSS-3-%5Bmonde%5D",
-      "pubDate": "2026-12-27T10:05:43.000Z"
+      "pubDate": "2026-12-27T11:27:19.000Z"
+    },
+    {
+      "id": "monde-israel pounds lebanon s bekaa af-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Israel pounds Lebanon’s Bekaa after killing top Hezbollah commander",
+      "resume": "President Joseph Aoun condemns attacks as a &#039;dangerous escalation and a flagrant violation of Lebanon&#039;s sovereignty&#039;.",
+      "lien": "https://www.aljazeera.com/news/2026/12/27/israel-pounds-lebanons-bekaa-after-killing-top-hezbollah-commander?traffic_source=rss",
+      "pubDate": "2026-12-27T11:24:35.000Z"
+    },
+    {
+      "id": "monde-israel launches wave of attacks -1",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Israel launches wave of attacks on eastern Lebanon’s Bekaa Valley",
+      "resume": "Video captured the moment Israeli air strikes hit a building in the village of Nabi Chit in eastern Lebanon.",
+      "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israel-launches-wave-of-attacks-on-eastern-lebanons-bekaa-valley?traffic_source=rss",
+      "pubDate": "2026-12-27T11:16:44.000Z"
+    },
+    {
+      "id": "declarations-russia not giving up dialogue wi-1",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Russia not giving up dialogue with West, yet no prospects for rapprochement now — Lavrov",
+      "resume": "The top Russian diplomat noted that although Moscow is always ready to hear the Europeans&#039; position, \"nothing changes in the actions of our Western neighbors as a result of these conversations\"",
+      "lien": "https://tass.com/politics/2241661",
+      "pubDate": "2026-12-27T11:16:29.000Z"
+    },
+    {
+      "id": "monde-en 2027 les etats unis vont ouvr-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Courrier Int.",
+      "perspective": "Presse internationale",
+      "kind": "independent",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "En 2027, les États-Unis vont ouvrir davantage leurs portes aux travailleurs étrangers temporaires",
+      "resume": "Bonne nouvelle pour les travailleurs étrangers temporaires : l’administration Trump va presque doubler, l’an prochain, le nombre de visas temporaires H-2B. Cela pourrait permettre aux employeurs américains d’embaucher plus d’étrangers.",
+      "lien": "https://www.courrierinternational.com/article/visas-en-2027-les-etats-unis-vont-ouvrir-davantage-leurs-portes-aux-travailleurs-etrangers-temporaires_296020",
+      "pubDate": "2026-12-27T11:14:09.000Z"
+    },
+    {
+      "id": "monde-you think things can t get worse-2",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "‘You think things can’t get worse’: Iran’s civilians endure tumultuous year",
+      "resume": "Iranians from all walks of life fear difficult year ahead after 2026 is defined by protests, war and internet shutdowns.",
+      "lien": "https://www.aljazeera.com/news/2026/12/27/you-think-things-cant-get-worse-irans-civilians-endure-tumultuous-year?traffic_source=rss",
+      "pubDate": "2026-12-27T11:11:06.000Z"
+    },
+    {
+      "id": "monde-gaza doctor abu safia completes -3",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Gaza doctor Abu Safia completes two years in Israeli detention: All to know",
+      "resume": "The 53-year-old doctor has been held without charge and subjected to torture despite repeated calls for release.",
+      "lien": "https://www.aljazeera.com/news/2026/12/27/gaza-doctor-abu-safia-completes-two-years-in-israeli-detention-all-to-know?traffic_source=rss",
+      "pubDate": "2026-12-27T11:09:07.000Z"
+    },
+    {
+      "id": "monde-trois drones d xe9 tect xe9 s en-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "France Info Monde",
+      "perspective": "France / UE",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Trois drones d&#xE9;tect&#xE9;s en Moldavie, une partie de l'espace a&#xE9;rien bri&#xE8;vement ferm&#xE9;",
+      "resume": "Selon les autorit&#xE9;s, certains fragments retrouv&#xE9;s dimanche \"ressemblent\" &#xE0; ceux d'un drone de type Geran, un drone d'attaque russe d&#xE9;riv&#xE9; du Shahed iranien.",
+      "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/trois-drones-detectes-en-moldavie-une-partie-de-l-espace-aerien-brievement-ferme_8345939.html#xtor=RSS-3-%5Bmonde%5D",
+      "pubDate": "2026-12-27T11:02:36.000Z"
+    },
+    {
+      "id": "monde-mobilisation antigouvernementale-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "France 24",
+      "perspective": "France / Int.",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Mobilisation antigouvernementale à Tel-Aviv : 31 policiers blessés",
+      "resume": "Les précisions de notre correspondant Stéphane Amar.",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261227-mobilisation-antigouvernementale-%C3%A0-tel-aviv-31-policiers-bless%C3%A9s",
+      "pubDate": "2026-12-27T11:02:11.000Z"
+    },
+    {
+      "id": "environnement-le consommateur croit acquerir u-0",
+      "topicKey": "environnement",
+      "topicLabel": "Environnement",
+      "source": "Le Monde Planète",
+      "perspective": "France / UE",
+      "kind": "independent",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "« Le consommateur croit acquérir un pain de meilleure qualité, alors qu’en réalité il est trompé »",
+      "resume": "Dans une tribune au « Monde », un collectif d’artisans et de chercheurs défend la fabrication du pain à base de levain 100 % naturel. Ils regrettent que le décret de 1993 autorise à désigner pareillement des produits fabriqués à grand…",
+      "lien": "https://www.lemonde.fr/idees/article/2026/12/27/le-consommateur-croit-acquerir-un-pain-de-meilleure-qualite-alors-qu-en-realite-il-est-trompe_6825870_3232.html",
+      "pubDate": "2026-12-27T11:00:17.000Z"
+    },
+    {
+      "id": "tech-l xe9 pop xe9 e du poulet-0",
+      "topicKey": "tech",
+      "topicLabel": "Tech & sciences",
+      "source": "France Info Sciences",
+      "perspective": "France / UE",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "L'&#xE9;pop&#xE9;e du poulet",
+      "resume": "Plus de 30 milliards de poulets vivent actuellement sur notre plan&#xE8;te, soit quatre fois plus que le nombre d'&#xEA;tres humains. Mais comment cet animal est-il pass&#xE9; d'un oiseau rare cach&#xE9; dans la jungle au…",
+      "lien": "https://www.franceinfo.fr/sciences/l-epopee-du-poulet_8343029.html#xtor=RSS-3-%5Bsciences%5D",
+      "pubDate": "2026-12-27T11:00:02.000Z"
+    },
+    {
+      "id": "monde-cuba un navire de guerre america-1",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "France 24",
+      "perspective": "France / Int.",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Cuba : un navire de guerre américain repéré au large de l'île",
+      "resume": "Les passagers d'un bateau de croisière naviguant dans les Caraïbes ont repéré vendredi un navire de guerre américain au large de Cuba, à 12 km d'une plage située à dix heures de route de La Havane. Les exercices militaires américains se…",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261227-cuba-un-navire-de-guerre-am%C3%A9ricain-rep%C3%A9r%C3%A9-au-large-de-l-%C3%AEle",
+      "pubDate": "2026-12-27T10:53:44.000Z"
+    },
+    {
+      "id": "monde-mort du chef militaire du hezbol-1",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Courrier Int.",
+      "perspective": "Presse internationale",
+      "kind": "independent",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Mort du chef militaire du Hezbollah : “Six mois qu’Israël n’avait pas frappé la région”",
+      "resume": "Le mouvement chiite libanais a confirmé dimanche 27 décembre la mort de Bilal Abou Issa, après une frappe israélienne survenue la veille dans la banlieue sud de Beyrouth. De nombreux commentateurs estiment que l’événement pourrait rompre…",
+      "lien": "https://www.courrierinternational.com/article/liban-mort-du-chef-militaire-du-hezbollah-six-mois-qu-israel-n-avait-pas-frappe-la-region_298191",
+      "pubDate": "2026-12-27T10:48:22.000Z"
+    },
+    {
+      "id": "chine_asie-fire in japan s hokkaido leaves -0",
+      "topicKey": "chine_asie",
+      "topicLabel": "Chine & Asie",
+      "source": "SCMP Asia",
+      "perspective": "Asie-Pacifique",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Fire in Japan’s Hokkaido leaves 3 dead, others missing",
+      "resume": "Three bodies were found, and a man was taken to a hospital after a fire broke out at a Hokkaido residence in Japan on Sunday, local authorities said, adding they are still trying to locate other people. Firefighters said they received an…",
+      "lien": "https://www.scmp.com/news/asia/east-asia/article/3379454/fire-japans-hokkaido-leaves-3-dead-others-missing",
+      "pubDate": "2026-12-27T10:48:12.000Z"
+    },
+    {
+      "id": "monde-a mossoul francais et irakiens s-2",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "France 24",
+      "perspective": "France / Int.",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "À Mossoul, Français et Irakiens s'entraident pour faire revivre le patrimoine",
+      "resume": "En 2015, les djihadistes de Daesh saccageaient le musée de Mossoul, en Irak, détruisant de précieux vestiges mésopotamiens. Près de douze ans plus tard, le musée s'apprête à rouvrir grâce, notamment, au travail de restauration d'experts…",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261227-%C3%A0-mossoul-fran%C3%A7ais-et-irakiens-s-entraident-pour-faire-revivre-le-patrimoine",
+      "pubDate": "2026-12-27T10:46:03.000Z"
+    },
+    {
+      "id": "monde-bolivie la vague de chaleur liee-5",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "RFI",
+      "perspective": "Francophonie / Monde",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Bolivie: la vague de chaleur liée au phénomène El Niño fait au moins 13 morts en trois jours",
+      "resume": "Les températures extrêmes associées à la vague de chaleur qui sévit dans le sud de la Bolivie ont fait 13 morts ces trois derniers jours, a déploré samedi 26 décembre le président Rodrigo Paz, qui a mis en cause l'intensité du phénomène…",
+      "lien": "https://www.rfi.fr/fr/am%C3%A9riques/20261227-bolivie-la-vague-de-chaleur-li%C3%A9e-au-ph%C3%A9nom%C3%A8ne-el-ni%C3%B1o-fait-au-moins-13-morts-en-trois-jours",
+      "pubDate": "2026-12-27T10:45:43.000Z"
+    },
+    {
+      "id": "monde-premier league pour le retour du-3",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "France 24",
+      "perspective": "France / Int.",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Premier League : pour le retour du Boxing Day, City met la pression sur Arsenal",
+      "resume": "Pour le grand retour de la mythique journée anglaise du 26 décembre, le spectacle était au rendez-vous en Premier League et Manchester City a mis la pression sur le leader Arsenal en dominant Newcastle (2-1).",
+      "lien": "https://www.france24.com/fr/%C3%A9missions/sports/20261227-premier-league-pour-le-retour-du-boxing-day-city-met-la-pression-sur-arsenal",
+      "pubDate": "2026-12-27T10:44:42.000Z"
+    },
+    {
+      "id": "economie-plan d epargne retraite les pare-0",
+      "topicKey": "economie",
+      "topicLabel": "Économie",
+      "source": "Le Monde Éco",
+      "perspective": "France / UE",
+      "kind": "independent",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Plan d’épargne-retraite : les parents d’un enfant handicapé vont être autorisés à débloquer leur épargne",
+      "resume": "Le nouveau motif de déblocage anticipé du PER, introduit par une loi votée en juin, entrera en vigueur dès lundi.",
+      "lien": "https://www.lemonde.fr/economie/article/2026/12/27/plan-d-epargne-retraite-les-parents-d-un-enfant-handicape-vont-etre-autorises-a-debloquer-leur-epargne_6825867_3234.html",
+      "pubDate": "2026-12-27T10:42:57.000Z"
+    },
+    {
+      "id": "tech-ai hacks target chinese corporat-0",
+      "topicKey": "tech",
+      "topicLabel": "Tech & sciences",
+      "source": "SCMP Tech",
+      "perspective": "Asie / Tech",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "AI hacks target Chinese corporate payment links to banks, causing millions in losses: report",
+      "resume": "Hackers using artificial intelligence tools have targeted corporate payment systems that link businesses directly with Chinese banks, with at least one company losing millions of yuan, raising fresh security concerns over the connections…",
+      "lien": "https://www.scmp.com/tech/tech-trends/article/3379453/ai-hacks-target-chinese-corporate-payment-links-banks-causing-millions-losses-report",
+      "pubDate": "2026-12-27T10:39:55.000Z"
+    },
+    {
+      "id": "declarations-russian forces liberate three se-2",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Russian forces liberate three settlements in past 24 hours — top brass",
+      "resume": "These include Svyatogorovka and Liman in the Donetsk People’s Republic, as well as Novokasyanovka in the Zaporozhye Region",
+      "lien": "https://tass.com/defense/2241659",
+      "pubDate": "2026-12-27T10:39:15.000Z"
+    },
+    {
+      "id": "declarations-drone that crashed in southeaste-1",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "Google News · Dirigeants",
+      "perspective": "Interviews & propos",
+      "kind": "aggregator",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Drone that crashed in southeastern Poland was likely Russian, Polish minister says - ABC News - Breaking News, Latest News and Videos",
+      "resume": "Drone that crashed in southeastern Poland was likely Russian, Polish minister says &nbsp;&nbsp; ABC News - Breaking News, Latest News and Videos",
+      "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPLW1VYmVTc0RSVGk1TEx1UVB1UlJpWFFnZ2t6Y0lISnZXblI4b0RCc3Z6a19HOWp5WDN2d01xclB0Tld6OHFPT0pKUkIwU2xRM3o1dHpoNE1XbW1nTGp4LU9kOGRjd0UweVA5VzktUDZzTGF0bHR5VVI1My1NTzMyODVfa2RaeVYtaThuaGZQdXAzVnF0Y2ZsYzJJRXJiNGsxdFpsRThVdXE2RUxBZjllNNIBtgFBVV95cUxPRnVteFlXeU5ZS2cwbmZWRXdwaVFRbFlXTXMwQWlrMGc2REh4YkstUTBrRjZxT1VIVFludndFQVFXMElSN09KekEtNHlMeS1mM2Z0SzBXUDFfM21MZFkxQzZEaE5fWEp2VkZwR2ItcHY4Q2xyZDF4QjJJdHJlSTVzaVloQVg5aEpUTVF6TktNa3NFeE1BUUx0RlF2RlFOVW8wRkpRaTRDUWpjdkdLNWYwMk9RTjkzUQ?oc=5",
+      "pubDate": "2026-12-27T10:36:01.000Z"
+    },
+    {
+      "id": "monde-guerre en ukraine le pont de cri-4",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "France 24",
+      "perspective": "France / Int.",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Guerre en Ukraine : le pont de Crimée, ou enjeu stratégique de la guerre",
+      "resume": "Pourquoi le pont de Crimée est devenu un des enjeux stratégiques de la guerre en Ukraine ?",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261227-guerre-en-ukraine-le-pont-de-crim%C3%A9e-ou-enjeu-strat%C3%A9gique-de-la-guerre",
+      "pubDate": "2026-12-27T10:35:34.000Z"
+    },
+    {
+      "id": "monde-fire engulfs retirement home in -4",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Fire engulfs retirement home in Brazil, killing more than a dozen residents",
+      "resume": "A fire broke out at a retirement home in southern Brazil on Christmas Day, killing at least 14 people.",
+      "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/27/fire-engulfs-retirement-home-in-brazil-killing-more-than-a-dozen-residents?traffic_source=rss",
+      "pubDate": "2026-12-27T10:33:45.000Z"
+    },
+    {
+      "id": "monde-en guadeloupe teddy riner tente -5",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "France 24",
+      "perspective": "France / Int.",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "En Guadeloupe, Teddy Riner tente de relancer sa campagne lors d'un premier meeting",
+      "resume": "Teddy Riner a tenu samedi son premier meeting de campagne devant plus de 400 personnes, aux Abymes, en Guadeloupe, son île natale. Le candidat à la présidentielle, à la peine dans les sondages, a dénoncé les critiques à son égard et…",
+      "lien": "https://www.france24.com/fr/france/20261227-en-guadeloupe-teddy-riner-tente-de-relancer-sa-campagne-lors-d-un-premier-meeting",
+      "pubDate": "2026-12-27T10:30:57.000Z"
+    },
+    {
+      "id": "monde-des ong accusent l ue de contrib-2",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "RFI",
+      "perspective": "Francophonie / Monde",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Des ONG accusent l’UE de contribuer à une exposition excessive aux polluants dans les aliments",
+      "resume": "Et si des aliments conformes aux normes contribuaient malgré tout à une exposition excessive aux polluants toxiques comme le cadmium, les PFAS ou encore le mercure ? C'est ce que dénoncent trois responsables d'ONG dans une tribune publiée…",
+      "lien": "https://www.rfi.fr/fr/europe/20261227-des-ong-accusent-l-ue-de-contribuer-%C3%A0-une-exposition-excessive-aux-polluants-dans-les-aliments",
+      "pubDate": "2026-12-27T10:29:45.000Z"
+    },
+    {
+      "id": "monde-tel aviv des milliers de manifes-1",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "France Info Monde",
+      "perspective": "France / UE",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Tel-Aviv : des milliers de manifestants antigouvernement &#xE0; l'appel de Benjamin N&#xE9;tanyahou",
+      "resume": "Une nouvelle manifestation r&#xE9;unissant des milliers de personnes &#xE0; l&#x2019;appel de l&#x2019;ancien Premier ministre Benyamin N&#xE9;tanyahou contre le nouveau gouvernement de Gadi Eisenkot a tourn&#xE9; &#xE0;…",
+      "lien": "https://www.franceinfo.fr/monde/israel/tel-aviv-des-milliers-de-manifestants-antigouvernement-a-l-appel-de-benjamin-netanyahou_8345918.html#xtor=RSS-3-%5Bmonde%5D",
+      "pubDate": "2026-12-27T10:28:37.000Z"
+    },
+    {
+      "id": "monde-ce sont les plantes qui pesent l-2",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Courrier Int.",
+      "perspective": "Presse internationale",
+      "kind": "independent",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Ce sont les plantes qui pèsent le plus lourd",
+      "resume": "Sur la Terre, les mammifères sauvages ne représentent qu’une infime partie de la biomasse de l’ensemble du vivant.",
+      "lien": "https://www.courrierinternational.com/grand-format/infographie-ce-sont-les-plantes-qui-pesent-le-plus-lourd_293572",
+      "pubDate": "2026-12-27T10:28:27.000Z"
+    },
+    {
+      "id": "monde-cuba approves homegrown alzheime-5",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Cuba approves homegrown Alzheimer’s drug",
+      "resume": "NeuralCIM is approved as health system struggles under US fuel blockade.",
+      "lien": "https://www.aljazeera.com/news/2026/12/27/cuba-approves-homegrown-alzheimers-drug?traffic_source=rss",
+      "pubDate": "2026-12-27T10:14:17.000Z"
     },
     {
       "id": "sante-xc7 a reste tr xe8 s tendu dans -0",
@@ -74,7 +424,7 @@
       "pubDate": "2026-12-27T10:03:43.000Z"
     },
     {
-      "id": "chine_asie-india s airlines keep failing ev-0",
+      "id": "chine_asie-india s airlines keep failing ev-1",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP Asia",
@@ -102,7 +452,7 @@
       "pubDate": "2026-12-27T10:00:06.000Z"
     },
     {
-      "id": "culture-rare the hobbit book found in ox-2",
+      "id": "culture-rare the hobbit book found in ox-1",
       "topicKey": "culture",
       "topicLabel": "Culture",
       "source": "BBC Culture",
@@ -116,7 +466,7 @@
       "pubDate": "2026-12-27T09:59:54.000Z"
     },
     {
-      "id": "economie-le bhv emblematique grand magasi-0",
+      "id": "economie-le bhv emblematique grand magasi-1",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "Le Monde Éco",
@@ -127,35 +477,7 @@
       "titre": "Le BHV, emblématique grand magasin parisien, vit ses dernières heures, après 170 ans d’histoire",
       "resume": "L’établissement parisien, héritier du Bazar de l’Hôtel de Ville, fondé en 1856 au 52 rue de Rivoli, à Paris, et le BHV Parly 2, situé dans les Yvelines, fermeront définitivement leurs portes dimanche à 19 heures.",
       "lien": "https://www.lemonde.fr/economie/article/2026/12/27/le-bhv-emblematique-grand-magasin-parisien-vit-ses-dernieres-heures-apres-170-ans-d-histoire_6825863_3234.html",
-      "pubDate": "2026-12-27T09:56:14.000Z"
-    },
-    {
-      "id": "monde-israel manifestations contre le -3",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "France 24",
-      "perspective": "France / Int.",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Israël : manifestations contre le gouvernement, violents heurts avec la police",
-      "resume": "Une nouvelle manifestation réunissant des milliers de personnes à l'appel de l'ancien Premier ministre Benjamin Netanyahu contre le nouveau gouvernement de Gadi Eisenkot a tourné à l'affrontement samedi soir à Tel-Aviv, faisant 31 blessés…",
-      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261227-isra%C3%ABl-manifestations-contre-le-gouvernement-violents-heurts-avec-la-police",
-      "pubDate": "2026-12-27T09:54:29.000Z"
-    },
-    {
-      "id": "monde-le traditionnel bain de noel gla-4",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "France 24",
-      "perspective": "France / Int.",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Le traditionnel bain de Noël glacé à Prague, pour les plus courageux",
-      "resume": "À Prague, des nageurs courageux ont participé à la traditionnelle baignade hivernale de Noël dans les eaux glacées de la Vltava.",
-      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261227-le-traditionnel-bain-de-no%C3%ABl-glac%C3%A9-%C3%A0-prague-pour-les-plus-courageux",
-      "pubDate": "2026-12-27T09:47:37.000Z"
+      "pubDate": "2026-12-27T09:56:13.000Z"
     },
     {
       "id": "economie-les parents d un enfant handicap-0",
@@ -172,35 +494,7 @@
       "pubDate": "2026-12-27T09:41:51.000Z"
     },
     {
-      "id": "monde-yemen gov t forces launch air ra-0",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Yemen gov’t forces launch air raids on Houthi targets in several provinces",
-      "resume": "Yemeni forces, backed by the Saudi coalition, claim a series of attacks on Houthi targets.",
-      "lien": "https://www.aljazeera.com/news/2026/12/27/yemen-govt-forces-launch-air-raids-on-houthi-targets-in-several-provinces?traffic_source=rss",
-      "pubDate": "2026-12-27T09:41:08.000Z"
-    },
-    {
-      "id": "monde-cameroun une bousculade fait au -5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "France 24",
-      "perspective": "France / Int.",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Cameroun : une bousculade fait au moins neuf morts avant un concert du rappeur Tiakola à Yaoundé",
-      "resume": "Neuf personnes, majoritairement des jeunes filles selon les autorités sanitaires, sont mortes à la suite d'une bousculade à l'entrée d'un concert du rappeur Tiakola à Yaoundé, au Cameroun, alors que des milliers de spectateurs tentaient…",
-      "lien": "https://www.france24.com/fr/afrique/20261227-cameroun-une-bousculade-fait-au-moins-9-morts-avant-un-concert-du-rappeur-tiakola-%C3%A0-yaound%C3%A9",
-      "pubDate": "2026-12-27T09:32:06.000Z"
-    },
-    {
-      "id": "declarations-new european central bank chief -0",
+      "id": "declarations-new european central bank chief -3",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -228,20 +522,6 @@
       "pubDate": "2026-12-27T09:18:03.000Z"
     },
     {
-      "id": "monde-israel kills hezbollah commander-1",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Israel kills Hezbollah commander, Lebanon protests suspended: What we know",
-      "resume": "The killing of Bilal Abu Issa comes amid the group&#039;s widespread protests against the Lebanese government.",
-      "lien": "https://www.aljazeera.com/news/2026/12/27/israel-kills-hezbollah-commander-lebanon-protests-suspended-what-we-know?traffic_source=rss",
-      "pubDate": "2026-12-27T09:15:20.000Z"
-    },
-    {
       "id": "monde-scores injured as pro netanyahu -1",
       "topicKey": "monde",
       "topicLabel": "Monde",
@@ -254,20 +534,6 @@
       "resume": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
       "lien": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
       "pubDate": "2026-12-27T09:13:58.000Z"
-    },
-    {
-      "id": "monde-photos chaos lingers at beirut a-2",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Photos: Chaos lingers at Beirut airport despite road reopening efforts",
-      "resume": "Travellers navigate dusty roadsides while volunteers offer help during chaos near Beirut airport after road closures.",
-      "lien": "https://www.aljazeera.com/gallery/2026/12/27/photos-chaos-lingers-at-beirut-airport-despite-road-reopening-efforts?traffic_source=rss",
-      "pubDate": "2026-12-27T09:00:30.000Z"
     },
     {
       "id": "economie-as new property taxes roll out i-0",
@@ -284,7 +550,7 @@
       "pubDate": "2026-12-27T09:00:06.000Z"
     },
     {
-      "id": "declarations-baycare s ceo says launching tra-3",
+      "id": "declarations-baycare s ceo says launching tra-2",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "Google News · Dirigeants",
@@ -298,7 +564,7 @@
       "pubDate": "2026-12-27T09:00:00.000Z"
     },
     {
-      "id": "tech-some chinese developers adopt no-0",
+      "id": "tech-some chinese developers adopt no-1",
       "topicKey": "tech",
       "topicLabel": "Tech & sciences",
       "source": "SCMP Tech",
@@ -326,20 +592,6 @@
       "pubDate": "2026-12-27T08:59:14.000Z"
     },
     {
-      "id": "monde-city boss maresca concedes error-3",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "City boss Maresca concedes error-prone keeper Donnarumma may need ‘rest’",
-      "resume": "Italian goalkeeper&#039;s mistake against Newcastle is his sixth error to lead directly to a goal this season.",
-      "lien": "https://www.aljazeera.com/sports/2026/12/27/city-boss-maresca-concedes-error-prone-keeper-donnarumma-may-need-rest?traffic_source=rss",
-      "pubDate": "2026-12-27T08:56:23.000Z"
-    },
-    {
       "id": "monde-france le bhv emblematique grand-4",
       "topicKey": "monde",
       "topicLabel": "Monde",
@@ -354,21 +606,7 @@
       "pubDate": "2026-12-27T08:54:58.000Z"
     },
     {
-      "id": "monde-las vegas continues sporting tra-4",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Las Vegas continues sporting transformation with NBA expansion franchise",
-      "resume": "NBA heading to Las Vegas in first league expansion for more than 20 years, as city set to complete Major League lineup.",
-      "lien": "https://www.aljazeera.com/sports/2026/12/27/las-vegas-nba-expansion-franchise-basketball?traffic_source=rss",
-      "pubDate": "2026-12-27T08:54:58.000Z"
-    },
-    {
-      "id": "monde-l arm xe9 e isra xe9 lienne frap-2",
+      "id": "monde-l arm xe9 e isra xe9 lienne frap-4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France Info Monde",
@@ -382,7 +620,7 @@
       "pubDate": "2026-12-27T08:42:17.000Z"
     },
     {
-      "id": "declarations-ukmto reports new attack on tank-1",
+      "id": "declarations-ukmto reports new attack on tank-4",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -396,7 +634,7 @@
       "pubDate": "2026-12-27T08:40:47.000Z"
     },
     {
-      "id": "monde-un drone tr xe8 s probablement r-1",
+      "id": "monde-un drone tr xe8 s probablement r-3",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France Info Monde",
@@ -408,20 +646,6 @@
       "resume": "Le drone est tomb&#xE9; dans un champ, loin de toute habitation, pr&#xE8;s du village de Mietkie-Kolonia, situ&#xE9; &#xE0; environ 20 kilom&#xE8;tres de la fronti&#xE8;re entre la Pologne et l'Ukraine.",
       "lien": "https://www.franceinfo.fr/monde/russie/un-drone-tres-probablement-russe-s-est-ecrase-en-pologne_8345831.html#xtor=RSS-3-%5Bmonde%5D",
       "pubDate": "2026-12-27T08:38:12.000Z"
-    },
-    {
-      "id": "monde-crowd crushes at christmas chari-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Crowd crushes at Christmas charity events kill dozens in Nigeria",
-      "resume": "Crowd crushes at Christmas charity events in Nigeria have killed at least 39 people in two days.",
-      "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/27/crowd-crushes-at-christmas-charity-events-kill-dozens-in-nigeria?traffic_source=rss",
-      "pubDate": "2026-12-27T08:36:45.000Z"
     },
     {
       "id": "monde-us ambassador says cuba s regime-2",
@@ -452,7 +676,7 @@
       "pubDate": "2026-12-27T08:30:09.000Z"
     },
     {
-      "id": "declarations-kiev four ukraine s regions expe-2",
+      "id": "declarations-kiev four ukraine s regions expe-5",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -464,20 +688,6 @@
       "resume": "Consumers in the Vinnitsa, Dnepropetrovsk, Zhitomir, and Khmelnitsky regions are experiencing partial power outages",
       "lien": "https://tass.com/emergencies/2241629",
       "pubDate": "2026-12-27T08:23:45.000Z"
-    },
-    {
-      "id": "declarations-three people injured in ukrainia-3",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Three people injured in Ukrainian missile strike on Russia’s Bryansk Region — governor",
-      "resume": "According to Yegor Kovalchuk, civilian infrastructure was also damaged in the attack",
-      "lien": "https://tass.com/emergencies/2241627",
-      "pubDate": "2026-12-27T08:20:45.000Z"
     },
     {
       "id": "monde-direct liban israel reprend ses -0",
@@ -606,7 +816,7 @@
       "pubDate": "2026-12-27T08:00:03.000Z"
     },
     {
-      "id": "tech-glisser sur une xe9 tendue gel x-0",
+      "id": "tech-glisser sur une xe9 tendue gel x-1",
       "topicKey": "tech",
       "topicLabel": "Tech & sciences",
       "source": "France Info Sciences",
@@ -618,34 +828,6 @@
       "resume": "Des chercheurs de Su&#xE8;de, d&#x2019;Allemagne et de Chine ont collabor&#xE9; pour &#xE9;lucider un des plus grands myst&#xE8;res de l&#x2019;hiver&#xA0;: pourquoi la glace est-elle si glissante&#xA0;? C&#x2019;est bien plus complexe…",
       "lien": "https://www.franceinfo.fr/replay-radio/le-billet-sciences-du-week-end/glisser-sur-une-etendue-gelee-s-explique-par-des-molecules-prefondues_8305227.html#xtor=RSS-3-%5Bsciences%5D",
       "pubDate": "2026-12-27T08:00:02.000Z"
-    },
-    {
-      "id": "declarations-us deploys 22 refueling aircraft-4",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "US deploys 22 refueling aircraft to bases near Cuba — news agency",
-      "resume": "According to AFP, the American KC-135 Stratotanker and KC-46A refueling aircraft landed at MacDill Air Force Base in Tampa and at Cecil Airport in the western part of Jacksonville in the southeastern US",
-      "lien": "https://tass.com/world/2241625",
-      "pubDate": "2026-12-27T07:48:12.000Z"
-    },
-    {
-      "id": "declarations-hezbollah confirmes death of its-5",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Hezbollah confirmes death of its commander in Israeli airstrike",
-      "resume": "According to the Shia group, the assassinated commander Bilal Abu Issa laid the foundation \"for the restoration, development, and strengthening of the resistance’s capabilities following the two recent wars\"",
-      "lien": "https://tass.com/world/2241623",
-      "pubDate": "2026-12-27T07:46:13.000Z"
     },
     {
       "id": "declarations-ni reddition ni surprise le pres-0",
@@ -662,7 +844,7 @@
       "pubDate": "2026-12-27T07:45:38.000Z"
     },
     {
-      "id": "monde-en serbie le mouvement xe9 tudia-3",
+      "id": "monde-en serbie le mouvement xe9 tudia-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France Info Monde",
@@ -676,7 +858,7 @@
       "pubDate": "2026-12-27T07:43:53.000Z"
     },
     {
-      "id": "monde-les 10 articles les plus lus de -0",
+      "id": "monde-les 10 articles les plus lus de -3",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Courrier Int.",
@@ -690,31 +872,17 @@
       "pubDate": "2026-12-27T07:32:10.000Z"
     },
     {
-      "id": "monde-guerre en ukraine xa0 les bombar-4",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "France Info Monde",
-      "perspective": "France / UE",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Guerre en Ukraine&#xA0;: les bombardements russes reprennent quelques heures apr&#xE8;s la tr&#xEA;ve",
-      "resume": "La guerre en Ukraine reprend avec intensit&#xE9; apr&#xE8;s une courte tr&#xEA;ve de No&#xEB;l. &#xC0; Zaporijia et Kiev, des frappes russes massives ont vis&#xE9; des immeubles r&#xE9;sidentiels ce 26&#xA0;d&#xE9;cembre, faisant plusieurs…",
-      "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-les-bombardements-russes-reprennent-quelques-heures-apres-la-treve_8345804.html#xtor=RSS-3-%5Bmonde%5D",
-      "pubDate": "2026-12-27T07:29:17.000Z"
-    },
-    {
-      "id": "monde-au moins neuf morts au cameroun -5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "France Info Monde",
+      "id": "culture-au moins neuf morts au cameroun -2",
+      "topicKey": "culture",
+      "topicLabel": "Culture",
+      "source": "France Info Culture",
       "perspective": "France / UE",
       "kind": "public",
       "lang": "fr-FR",
       "isDeclaration": false,
       "titre": "Au moins neuf morts au Cameroun dans une bousculade avant un concert du rappeur Tiakola",
       "resume": "Le ministre de l'Administration territoriale du Cameroun a confirm&#xE9; lors d'un point presse organis&#xE9; en pleine nuit \"des bousculades &#xE0; l'entr&#xE9;e\" du concert de l'artiste fran&#xE7;ais, &#xE9;voquant \"des…",
-      "lien": "https://www.franceinfo.fr/culture/musique/rap/au-moins-neuf-morts-au-cameroun-dans-une-bousculade-avant-un-concert-du-rappeur-tiakola_8345810.html#xtor=RSS-3-%5Bmonde%5D",
+      "lien": "https://www.franceinfo.fr/culture/musique/rap/au-moins-neuf-morts-au-cameroun-dans-une-bousculade-avant-un-concert-du-rappeur-tiakola_8345810.html#xtor=RSS-3-%5Bculture%5D",
       "pubDate": "2026-12-27T07:23:29.000Z"
     },
     {
@@ -816,7 +984,7 @@
       "pubDate": "2026-12-27T06:00:12.000Z"
     },
     {
-      "id": "environnement-pierre rigaux un naturaliste en -0",
+      "id": "environnement-pierre rigaux un naturaliste en -1",
       "topicKey": "environnement",
       "topicLabel": "Environnement",
       "source": "Le Monde Planète",
@@ -844,7 +1012,7 @@
       "pubDate": "2026-12-27T05:28:32.000Z"
     },
     {
-      "id": "economie-la rapide montee en puissance de-1",
+      "id": "economie-la rapide montee en puissance de-2",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "Le Monde Éco",
@@ -858,7 +1026,7 @@
       "pubDate": "2026-12-27T05:27:48.000Z"
     },
     {
-      "id": "monde-cuba ne capitulera pas en cas d -1",
+      "id": "monde-cuba ne capitulera pas en cas d -4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Courrier Int.",
@@ -914,20 +1082,6 @@
       "pubDate": "2026-12-27T05:00:20.000Z"
     },
     {
-      "id": "monde-l ecole ou l on se glisse dans l-3",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Courrier Int.",
-      "perspective": "Presse internationale",
-      "kind": "independent",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "L’école où l’on se glisse dans la peau des seniors : “Tu veux quelle maladie aujourd’hui ?”",
-      "resume": "À Amsterdam, de futurs soignants enfilent des combinaisons reproduisant les contraintes physiques du grand âge, et des casques de réalité virtuelle les plongeant dans le monde d’une personne frappée de démence. L’objectif, explique le…",
-      "lien": "https://www.courrierinternational.com/article/reportage-l-ecole-ou-l-on-se-glisse-dans-la-peau-des-seniors-tu-veux-quelle-maladie-aujourd-hui_275445",
-      "pubDate": "2026-12-27T04:52:07.000Z"
-    },
-    {
       "id": "tech-on ne remplacera jamais les main-0",
       "topicKey": "tech",
       "topicLabel": "Tech & sciences",
@@ -942,35 +1096,7 @@
       "pubDate": "2026-12-27T04:45:08.000Z"
     },
     {
-      "id": "monde-en serbie une election president-4",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Courrier Int.",
-      "perspective": "Presse internationale",
-      "kind": "independent",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "En Serbie, une élection présidentielle jouée d’avance",
-      "resume": "Radomir Saicic, candidat de la Liste étudiante, fait figure de grand favori de l’élection présidentielle serbe du 27 décembre. Peu importe que le scrutin s’apparente à une simple formalité : il constitue une nouvelle étape dans la prise en…",
-      "lien": "https://www.courrierinternational.com/article/politique-en-serbie-une-election-presidentielle-jouee-d-avance_294858",
-      "pubDate": "2026-12-27T04:41:13.000Z"
-    },
-    {
-      "id": "monde-chez les jeunes haitiens la diff-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Courrier Int.",
-      "perspective": "Presse internationale",
-      "kind": "independent",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Chez les jeunes Haïtiens, la difficulté de sortir des gangs",
-      "resume": "Après avoir quitté les groupes armés, des jeunes tentent de reconstruire leur vie dans un pays dévasté par une violence extrême. Le recrutement d’enfants par les gangs explose et les possibilités de réinsertion restent limitées. Un…",
-      "lien": "https://www.courrierinternational.com/article/reportage-chez-les-jeunes-haitiens-la-difficulte-de-sortir-des-gangs_281625",
-      "pubDate": "2026-12-27T04:30:10.000Z"
-    },
-    {
-      "id": "chine_asie-japan defence chief koizumi in a-1",
+      "id": "chine_asie-japan defence chief koizumi in a-2",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP Asia",
@@ -998,7 +1124,7 @@
       "pubDate": "2026-12-27T04:00:07.000Z"
     },
     {
-      "id": "environnement-el nino le paraguay evacue des h-1",
+      "id": "environnement-el nino le paraguay evacue des h-2",
       "topicKey": "environnement",
       "topicLabel": "Environnement",
       "source": "Le Monde Planète",
@@ -1026,7 +1152,7 @@
       "pubDate": "2026-12-27T03:20:06.000Z"
     },
     {
-      "id": "monde-cameroun plusieurs morts dans un-2",
+      "id": "monde-cameroun plusieurs morts dans un-3",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "RFI",
@@ -1040,7 +1166,7 @@
       "pubDate": "2026-12-27T03:08:03.000Z"
     },
     {
-      "id": "chine_asie-singapore in 2026 political shak-2",
+      "id": "chine_asie-singapore in 2026 political shak-3",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP Asia",
@@ -1082,21 +1208,7 @@
       "pubDate": "2026-12-27T02:54:48.000Z"
     },
     {
-      "id": "declarations-cuban president says will not su-4",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "Google News · Dirigeants",
-      "perspective": "Interviews & propos",
-      "kind": "aggregator",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Cuban president says will not surrender in face of US aggression - France 24",
-      "resume": "Cuban president says will not surrender in face of US aggression &nbsp;&nbsp; France 24",
-      "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNU2xHRWwyM2tEZmFVRF83cld4bERRYnJZODd3NHctcU9PZGlsaWRCd1hKSjVPRlB3ZjRmSk1nekZicEozeE04LW1uTDhmcUNlRW9ENERuaWpQaUIyc21DZGJtemRzX3p0d0dVN2JpdkwybUVBeC1vYmRWc1BodFM5dk1FM1NzTjBCenowbWhWWU10TFRCd0hSRTJTZjN2YzJSenhXWmVEOFVVSjdQajUydg?oc=5",
-      "pubDate": "2026-12-27T01:41:39.000Z"
-    },
-    {
-      "id": "chine_asie-too much trouble why japan is wa-3",
+      "id": "chine_asie-too much trouble why japan is wa-4",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP Asia",
@@ -1236,20 +1348,6 @@
       "pubDate": "2026-12-26T21:43:38.000Z"
     },
     {
-      "id": "monde-israel la manifestation antigouv-3",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "RFI",
-      "perspective": "Francophonie / Monde",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Israël: la manifestation antigouvernementale à Tel-Aviv dégénère en violents heurts, sous fond de slogans racistes",
-      "resume": "Des milliers de personnes ont manifesté pour protester contre le nouveau gouvernement dans la soirée du samedi 26 décembre. Tel-Aviv a été le théâtre de heurts violents entre les forces de l'ordre et les manifestants : 31 policiers ont été…",
-      "lien": "https://www.rfi.fr/fr/moyen-orient/20261226-isra%C3%ABl-des-milliers-de-manifestants-%C3%A0-tel-aviv-lors-d-une-nouvelle-mobilisation-antigouvernementale",
-      "pubDate": "2026-12-26T21:12:54.000Z"
-    },
-    {
       "id": "russie_eurasie-polish army says airspace breach-0",
       "topicKey": "russie_eurasie",
       "topicLabel": "Russie & Eurasie",
@@ -1334,7 +1432,7 @@
       "pubDate": "2026-12-26T19:15:00.000Z"
     },
     {
-      "id": "economie-la reprise du trafic du rer b in-2",
+      "id": "economie-la reprise du trafic du rer b in-3",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "Le Monde Éco",
@@ -1346,20 +1444,6 @@
       "resume": "La RATP avait prévenu, mercredi, que le trafic pourrait reprendre au plus tôt le 28 décembre sur cette portion qui compte sept gares actuellement non desservies en train, dans les Hauts-de-Seine et en Essonne.",
       "lien": "https://www.lemonde.fr/economie/article/2026/12/26/la-reprise-du-trafic-du-rer-b-interrompu-au-sud-de-paris-apres-un-incendie-repoussee-a-une-date-indeterminee_6825521_3234.html",
       "pubDate": "2026-12-26T18:40:51.000Z"
-    },
-    {
-      "id": "monde-ukraine la demission de zaloujny-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "RFI",
-      "perspective": "Francophonie / Monde",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Ukraine: la démission de Zaloujny au poste d'ambassadeur au Royaume-Uni inquiète l’entourage de Zelensky",
-      "resume": "En Ukraine, l'annonce de Valery Zaloujny inquiète l'entourage du président Volodymyr Zelensky. Cet ancien commandant en chef de l'armée a présenté sa démission il y a quelques jours de son poste d'ambassadeur au Royaume-Uni, et pourrait…",
-      "lien": "https://www.rfi.fr/fr/europe/20261226-ukraine-la-d%C3%A9mission-de-zaloujny-au-poste-d-ambassadeur-au-royaume-uni-inqui%C3%A8te-l-entourage-de-zelensky",
-      "pubDate": "2026-12-26T18:12:43.000Z"
     },
     {
       "id": "economie-boxing day sales footfall down 1-0",
@@ -1460,7 +1544,7 @@
       "pubDate": "2026-12-26T16:00:26.000Z"
     },
     {
-      "id": "tech-est ce que l intelligence artifi-1",
+      "id": "tech-est ce que l intelligence artifi-2",
       "topicKey": "tech",
       "topicLabel": "Tech & sciences",
       "source": "France Info Sciences",
@@ -1502,7 +1586,7 @@
       "pubDate": "2026-12-26T15:15:50.000Z"
     },
     {
-      "id": "tech-ces carpes ont plus de 140 ans x-2",
+      "id": "tech-ces carpes ont plus de 140 ans x-3",
       "topicKey": "tech",
       "topicLabel": "Tech & sciences",
       "source": "France Info Sciences",
@@ -1516,7 +1600,7 @@
       "pubDate": "2026-12-26T15:00:02.000Z"
     },
     {
-      "id": "chine_asie-japan boy 3 found dead in ditch -4",
+      "id": "chine_asie-japan boy 3 found dead in ditch -5",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP Asia",
@@ -1530,7 +1614,7 @@
       "pubDate": "2026-12-26T14:11:37.000Z"
     },
     {
-      "id": "tech-deux astronautes vont xe0 nouvea-3",
+      "id": "tech-deux astronautes vont xe0 nouvea-4",
       "topicKey": "tech",
       "topicLabel": "Tech & sciences",
       "source": "France Info Sciences",
@@ -1586,7 +1670,7 @@
       "pubDate": "2026-12-26T12:10:29.000Z"
     },
     {
-      "id": "economie-renault immobilise plus de 1 100-3",
+      "id": "economie-renault immobilise plus de 1 100-4",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "Le Monde Éco",
@@ -1598,90 +1682,6 @@
       "resume": "Les propriétaires de ces voitures électriques à quatre roues motrices ont été prévenus jeudi et vendredi. « Nous sommes conscients du désagrément, en cette période de fêtes, et nous tâchons de trouver des solutions pour les personnes…",
       "lien": "https://www.lemonde.fr/economie/article/2026/12/26/renault-immobilise-plus-de-1-100-alpine-a390-un-defaut-faisant-courir-un-risque-d-incendie-du-moteur_6825497_3234.html",
       "pubDate": "2026-12-26T12:06:21.000Z"
-    },
-    {
-      "id": "monde-economic hardship bites as niger-0",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "The Guardian World",
-      "perspective": "UK / Monde",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Economic hardship bites as Nigeria’s president ‘T-Pain’ seeks re-election",
-      "resume": "Cost of living, deteriorating security and power cuts among voters’ frustrations under Bola Tinubu’s administration On a recent Tuesday morning, Sgt Sunday flagged down a private car on the border of the Nigerian states of Rivers and…",
-      "lien": "https://www.theguardian.com/world/2026/dec/26/nigera-election-economic-hardship-bola-tinubu",
-      "pubDate": "2026-12-26T12:00:22.000Z"
-    },
-    {
-      "id": "economie-pass the brine pickle juice drin-5",
-      "topicKey": "economie",
-      "topicLabel": "Économie",
-      "source": "The Guardian Business",
-      "perspective": "UK / Monde",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Pass the brine! Pickle juice drinks prove popular this Christmas",
-      "resume": "Drinks incorporating ‘complex flavours’ take off as people opt for alcohol-free alternatives to sweet soft drinks Pickles on a burger: classic. In a deli sandwich: essential. But as a soft drink flavour? Surely not. Yet pickle-flavoured…",
-      "lien": "https://www.theguardian.com/business/2026/dec/26/pickle-juice-brine-soft-drinks-christmas",
-      "pubDate": "2026-12-26T12:00:20.000Z"
-    },
-    {
-      "id": "environnement-effects of godzilla el nino coul-0",
-      "topicKey": "environnement",
-      "topicLabel": "Environnement",
-      "source": "The Guardian Env.",
-      "perspective": "UK / Monde",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Effects of ‘Godzilla’ El Niño could revive US interest in climate crisis, experts say",
-      "resume": "Series of extraordinary storms and temperature changes could sharpen minds in country where political will has been lacking One of the strongest El Niño events ever recorded has already brought extraordinary flooding and pounding waves to…",
-      "lien": "https://www.theguardian.com/environment/2026/dec/26/el-nino-climate-crisis",
-      "pubDate": "2026-12-26T11:00:21.000Z"
-    },
-    {
-      "id": "monde-miami s cuban exiles pin hopes o-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "The Guardian World",
-      "perspective": "UK / Monde",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Miami’s Cuban exiles pin hopes on Marco Rubio as speculation grows over 2028 run",
-      "resume": "Supporters hope secretary of state can help topple Cuban government but intervention would present risks for presidential ambitions Outside Versailles, the Miami restaurant where Cuban exiles have long gathered to denounce Havana’s…",
-      "lien": "https://www.theguardian.com/us-news/2026/dec/26/miami-cuban-exiles-marco-rubio",
-      "pubDate": "2026-12-26T11:00:21.000Z"
-    },
-    {
-      "id": "culture-jay duplass cineaste de la debro-4",
-      "topicKey": "culture",
-      "topicLabel": "Culture",
-      "source": "Le Monde Culture",
-      "perspective": "France / UE",
-      "kind": "independent",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Jay Duplass, cinéaste de la débrouille, signe son grand retour avec « The Baltimorons. Noël à Baltimore »",
-      "resume": "Le réalisateur américain de 53 ans, révélé au mitan des années 2000 pour les films bricolés à quatre mains avec son frère Mark, reprend la caméra en solo pour son 7ᵉ long-métrage, le premier à sortir en France.",
-      "lien": "https://www.lemonde.fr/culture/article/2026/12/26/jay-duplass-cineaste-de-la-debrouille-signe-son-grand-retour-avec-the-baltimorons-noel-a-baltimore_6825493_3246.html",
-      "pubDate": "2026-12-26T11:00:12.000Z"
-    },
-    {
-      "id": "environnement-les gens hurlaient en appelant l-2",
-      "topicKey": "environnement",
-      "topicLabel": "Environnement",
-      "source": "Le Monde Planète",
-      "perspective": "France / UE",
-      "kind": "independent",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "« Les gens hurlaient en appelant leurs enfants emportés par l’eau » : en RDC, la désolation à Kinshasa, balayée par des pluies meurtrières",
-      "resume": "Des pluies torrentielles se sont abattues sur la capitale dans la soirée de mercredi 23 décembre. Elles ont provoqué inondations et éboulements, et ont fait au moins 115 morts. Le gouvernement appelle à la vigilance. De nouveaux épisodes…",
-      "lien": "https://www.lemonde.fr/international/article/2026/12/26/les-gens-hurlaient-en-appelant-leurs-enfants-emportes-par-l-eau-en-rdc-la-desolation-dans-la-capitale-balayee-par-des-pluies-meurtrieres_6825491_3210.html",
-      "pubDate": "2026-12-26T10:56:45.000Z"
     }
   ]
 }
