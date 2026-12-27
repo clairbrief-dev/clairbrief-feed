@@ -1,10 +1,66 @@
 {
-  "generatedAt": "2026-12-27T01:49:45.238Z",
+  "generatedAt": "2026-12-27T02:41:13.270Z",
   "count": 120,
   "sourcesCount": 32,
   "items": [
     {
-      "id": "declarations-cuban president says will not su-5",
+      "id": "monde-could sudan s eastern front trig-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Could Sudan’s eastern front trigger a wider regional conflict?",
+      "resume": "Border clashes raise fears that Sudan’s war could draw Ethiopia and other regional powers into a wider confrontation.",
+      "lien": "https://www.aljazeera.com/news/2026/12/27/could-sudans-eastern-front-trigger-a-wider-regional-conflict?traffic_source=rss",
+      "pubDate": "2026-12-27T02:30:37.000Z"
+    },
+    {
+      "id": "monde-nouvelle sortie spatiale pour le-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Courrier Int.",
+      "perspective": "Presse internationale",
+      "kind": "independent",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Nouvelle sortie spatiale pour les astronautes (et réparateurs) de l’ISS",
+      "resume": "Les astronautes de la Station spatiale internationale (ISS) vont sortir leur boîte à outils dans l’espace pour la deuxième fois en trois jours, ce dimanche, afin de poursuivre la réparation de l’un des systèmes de refroidissement de la…",
+      "lien": "https://www.courrierinternational.com/article/espace-nouvelle-sortie-spatiale-pour-les-astronautes-et-reparateurs-de-l-iss_298160",
+      "pubDate": "2026-12-27T02:08:32.000Z"
+    },
+    {
+      "id": "monde-beirut airport to suspend flight-1",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Beirut airport to suspend flights as Hezbollah stages longest sit-in yet",
+      "resume": "Lebanon’s national carrier cancels 36 flights as Hezbollah supporters block access to Beirut airport.",
+      "lien": "https://www.aljazeera.com/news/2026/12/27/beirut-airport-to-suspend-flights-as-hezbollah-stages-longest-sit-in-yet?traffic_source=rss",
+      "pubDate": "2026-12-27T01:53:44.000Z"
+    },
+    {
+      "id": "declarations-police detained 29 protesters in-0",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Police detained 29 protesters in Tel Aviv — press service",
+      "resume": "Rioters used \"severe violence\" against police personnel, leaving 31 law enforcement officers injured during the clashes",
+      "lien": "https://tass.com/world/2241577",
+      "pubDate": "2026-12-27T01:52:01.000Z"
+    },
+    {
+      "id": "declarations-cuban president says will not su-4",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "Google News · Dirigeants",
@@ -18,7 +74,7 @@
       "pubDate": "2026-12-27T01:39:26.000Z"
     },
     {
-      "id": "monde-clashes erupt at anti government-0",
+      "id": "monde-clashes erupt at anti government-2",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -46,7 +102,7 @@
       "pubDate": "2026-12-27T01:30:07.000Z"
     },
     {
-      "id": "declarations-london eyeing extension of secon-0",
+      "id": "declarations-london eyeing extension of secon-1",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -60,7 +116,7 @@
       "pubDate": "2026-12-27T01:22:00.000Z"
     },
     {
-      "id": "declarations-poland s rzeszow airport resumes-1",
+      "id": "declarations-poland s rzeszow airport resumes-2",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -74,7 +130,7 @@
       "pubDate": "2026-12-27T01:00:01.000Z"
     },
     {
-      "id": "declarations-lebanese armed forces demanded h-2",
+      "id": "declarations-lebanese armed forces demanded h-3",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -116,7 +172,7 @@
       "pubDate": "2026-12-27T00:38:41.000Z"
     },
     {
-      "id": "monde-arab bus driver attacked by grou-1",
+      "id": "monde-arab bus driver attacked by grou-3",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -130,7 +186,7 @@
       "pubDate": "2026-12-27T00:12:17.000Z"
     },
     {
-      "id": "declarations-sixty seven people injured after-3",
+      "id": "declarations-sixty seven people injured after-4",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -144,7 +200,7 @@
       "pubDate": "2026-12-27T00:10:01.000Z"
     },
     {
-      "id": "declarations-dialogue with russia needed to a-4",
+      "id": "declarations-dialogue with russia needed to a-5",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -172,7 +228,7 @@
       "pubDate": "2026-12-27T00:00:09.000Z"
     },
     {
-      "id": "monde-dominican republic seizes cuba b-2",
+      "id": "monde-dominican republic seizes cuba b-4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -186,7 +242,7 @@
       "pubDate": "2026-12-27T00:00:02.000Z"
     },
     {
-      "id": "monde-iran war live israel claims kill-3",
+      "id": "monde-iran war live israel claims kill-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -198,48 +254,6 @@
       "resume": "Israel&#039;s military claims killing Hezbollah chief of staff as the group&#039;s supporters resume protests in Beirut.",
       "lien": "https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert?traffic_source=rss",
       "pubDate": "2026-12-27T00:00:00.000Z"
-    },
-    {
-      "id": "monde-iraq deploys forces kataib hezbo-4",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Iraq deploys forces, Kataib Hezbollah issues US embassy alert: What we know",
-      "resume": "Iraq deploys security forces as Kataib Hezbollah warns residents to avoid the US Embassy and banks linked to the PM.",
-      "lien": "https://www.aljazeera.com/news/2026/12/26/iraq-deploys-forces-kataib-hezbollah-issues-us-embassy-alert-what-we-know?traffic_source=rss",
-      "pubDate": "2026-12-26T23:53:03.000Z"
-    },
-    {
-      "id": "declarations-switzerland confirms preliminary-5",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Switzerland confirms preliminary approval of OSCE presidencies by 2030",
-      "resume": "\"A major step towards ensuring the OSCE’s continuity and ability to act over the next four years,\" Swiss Foreign Minister Ignazio Cassis said",
-      "lien": "https://tass.com/world/2241563",
-      "pubDate": "2026-12-26T23:47:00.000Z"
-    },
-    {
-      "id": "monde-netanyahu rallies thousands agai-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Netanyahu rallies thousands against Israel’s new government in Tel Aviv",
-      "resume": "Police say 31 officers were injured and 29 people arrested after protesters clashed with security forces.",
-      "lien": "https://www.aljazeera.com/news/2026/12/26/netanyahu-rallies-thousands-against-israels-new-government-in-tel-aviv?traffic_source=rss",
-      "pubDate": "2026-12-26T23:26:07.000Z"
     },
     {
       "id": "monde-liban frappe de l armee israelie-1",
@@ -564,7 +578,7 @@
       "pubDate": "2026-12-26T19:18:49.000Z"
     },
     {
-      "id": "declarations-mercedes benz ceo says the compa-3",
+      "id": "declarations-mercedes benz ceo says the compa-2",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "Google News · Dirigeants",
@@ -578,7 +592,7 @@
       "pubDate": "2026-12-26T19:15:00.000Z"
     },
     {
-      "id": "monde-us military tight lipped after w-5",
+      "id": "monde-cuba vows no surrender as us mil-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "SCMP World",
@@ -586,8 +600,8 @@
       "kind": "independent",
       "lang": "en-US",
       "isDeclaration": false,
-      "titre": "US military tight-lipped after warship spotted off Cuba’s coast",
-      "resume": "The US military shared little information when asked about a US warship spotted off the coast of Cuba, according to a US media report on Saturday. “US Southern Command is conducting a series of maritime and amphibious training events in…",
+      "titre": "Cuba vows no surrender as US military planes, warship close in",
+      "resume": "Cuban President Miguel Diaz-Canel declared on Saturday that his country will not surrender in the face of aggression from the United States amid growing speculation about a possible US military operation on the island, the state-run Granma…",
       "lien": "https://www.scmp.com/news/world/americas/article/3379419/us-military-tight-lipped-after-warship-spotted-cubas-coast",
       "pubDate": "2026-12-26T19:13:34.000Z"
     },
@@ -662,7 +676,7 @@
       "pubDate": "2026-12-26T17:38:57.000Z"
     },
     {
-      "id": "monde-le sommeil est il meilleur quand-0",
+      "id": "monde-le sommeil est il meilleur quand-1",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Courrier Int.",
@@ -704,7 +718,7 @@
       "pubDate": "2026-12-26T16:48:08.000Z"
     },
     {
-      "id": "declarations-chad president deby says boko ha-2",
+      "id": "declarations-chad president deby says boko ha-3",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "Google News · Dirigeants",
@@ -732,7 +746,7 @@
       "pubDate": "2026-12-26T16:34:51.000Z"
     },
     {
-      "id": "monde-ces medias qui nous poussent a s-1",
+      "id": "monde-ces medias qui nous poussent a s-2",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Courrier Int.",
@@ -774,7 +788,7 @@
       "pubDate": "2026-12-26T16:22:35.000Z"
     },
     {
-      "id": "monde-au paraguay vers l evacuation to-2",
+      "id": "monde-au paraguay vers l evacuation to-3",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Courrier Int.",
@@ -900,7 +914,7 @@
       "pubDate": "2026-12-26T15:54:50.000Z"
     },
     {
-      "id": "monde-harry potter sur hbo le dilemme -3",
+      "id": "monde-harry potter sur hbo le dilemme -4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Courrier Int.",
@@ -984,7 +998,7 @@
       "pubDate": "2026-12-26T15:09:15.000Z"
     },
     {
-      "id": "declarations-finland investigates suspected r-4",
+      "id": "declarations-finland investigates suspected r-5",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "Google News · Dirigeants",
@@ -1026,7 +1040,7 @@
       "pubDate": "2026-12-26T15:00:02.000Z"
     },
     {
-      "id": "monde-en ouganda les derives des hopit-4",
+      "id": "monde-en ouganda les derives des hopit-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Courrier Int.",
@@ -1094,20 +1108,6 @@
       "resume": "The year 2026 opened with cautious optimism for US-China relations. After more than a decade of tensions, Washington and Beijing anticipated a series of leader-level meetings. By year’s end, Donald Trump and Xi Jinping had met four times,…",
       "lien": "https://www.scmp.com/news/china/diplomacy/article/3379392/final-two-years-xi-trump-what-can-they-do-each-other",
       "pubDate": "2026-12-26T14:00:08.000Z"
-    },
-    {
-      "id": "monde-les etats unis veulent ils voler-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Courrier Int.",
-      "perspective": "Presse internationale",
-      "kind": "independent",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Les États-Unis veulent-ils voler le brie français et le parmesan italien ?",
-      "resume": "Le président Donald Trump a promulgué, la veille de Noël, le “Farm Bill”, une nouvelle loi agricole qui défend l’utilisation par les producteurs américains de dizaines de dénominations de produits alimentaires, notamment de fromages,…",
-      "lien": "https://www.courrierinternational.com/article/commerce-les-etats-unis-veulent-ils-voler-le-brie-francais-et-le-parmesan-italien_298092",
-      "pubDate": "2026-12-26T13:56:59.000Z"
     },
     {
       "id": "monde-zelensky warns of potential mass-2",
