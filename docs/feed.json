@@ -1,8 +1,204 @@
 {
-  "generatedAt": "2026-12-27T22:28:23.536Z",
+  "generatedAt": "2026-12-27T23:27:05.624Z",
   "count": 120,
-  "sourcesCount": 30,
+  "sourcesCount": 29,
   "items": [
+    {
+      "id": "monde-trump refuse de signer la loi de-3",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "RFI",
+      "perspective": "Francophonie / Monde",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Trump refuse de signer la loi de restriction des exportations de puces, mais la laissera entrer en vigueur",
+      "resume": "Le président américain ne prévoit pas d'apposer sa signature au texte de loi voté à la majorité par le Congrès, a-t-il déclaré dimanche 27 décembre. Cela n'empêchera pas le texte d'entrer en vigueur. Donald Trump a également fait part de…",
+      "lien": "https://www.rfi.fr/fr/am%C3%A9riques/20261227-trump-refuse-de-signer-la-loi-de-restriction-des-exportations-de-puces-mais-la-laissera-entrer-en-vigueur",
+      "pubDate": "2026-12-27T23:17:07.000Z"
+    },
+    {
+      "id": "monde-restriction a l exportation de p-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "France 24",
+      "perspective": "France / Int.",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Restriction à l'exportation de puces : Trump ne signera pas la loi mais la laissera entrer en vigueur",
+      "resume": "Donald Trump a annoncé dimanche qu'il ne signerait pas le projet de loi, voté à la quasi-unanimité par le Congrès, qui durcit les restrictions sur les exportations de puces destinées à l'intelligence artificielle, mais qu'il le laisserait…",
+      "lien": "https://www.france24.com/fr/%C3%A9co-tech/20261227-ia-restriction-exportation-puces-trump-ne-signera-pas-loi-mais-laissera-entrer-en-vigueur-chine",
+      "pubDate": "2026-12-27T23:16:02.000Z"
+    },
+    {
+      "id": "monde-us family killed in crash drivin-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "SCMP World",
+      "perspective": "Asie / International",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "US family killed in crash driving son home from jail after rape charges dropped",
+      "resume": "Four members of a New York City family were killed in a car crash while driving their son home from an upstate jail after his rape charges were dropped, according to police and family members. Jordy Lopez, 26, and his father, mother and…",
+      "lien": "https://www.scmp.com/news/world/united-states-canada/article/3379475/us-family-killed-crash-driving-son-home-jail-after-rape-charges-dropped",
+      "pubDate": "2026-12-27T23:14:36.000Z"
+    },
+    {
+      "id": "monde-rdc apres les inondations meurtr-4",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "RFI",
+      "perspective": "Francophonie / Monde",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "RDC: après les inondations meurtrières, les familles des disparus kinois dénoncent l'inaction des autorités",
+      "resume": "En République démocratique du Congo (RDC), cinq jours après les pluies diluviennes qui ont fait au moins 115 morts et une douzaine de disparus à Kinshasa, les familles des personnes portées disparues dénoncent l'inaction des autorités,…",
+      "lien": "https://www.rfi.fr/fr/afrique/20261227-rdc-apr%C3%A8s-les-inondations-meurtri%C3%A8res-les-familles-des-disparus-kinois-d%C3%A9noncent-l-inaction-des-autorit%C3%A9s",
+      "pubDate": "2026-12-27T23:04:00.000Z"
+    },
+    {
+      "id": "monde-arsenal draw at relegation threa-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Arsenal draw at relegation-threated Crystal Palace as Disasi levels late",
+      "resume": "Kai Havertz opener cancelled out by Axel Disasi&#039;s dramatic equaliser as Premier League leaders and holders frustrated.",
+      "lien": "https://www.aljazeera.com/sports/2026/12/27/arsenal-draw-at-relegation-threated-crystal-palace-as-disasi-levels-late?traffic_source=rss",
+      "pubDate": "2026-12-27T23:03:37.000Z"
+    },
+    {
+      "id": "culture-15 xa0 millions de photos xa0 br-0",
+      "topicKey": "culture",
+      "topicLabel": "Culture",
+      "source": "France Info Culture",
+      "perspective": "France / UE",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "\"15&#xA0;millions de photos\"&#xA0;: Brigitte Bardot, Lady Diana&#x2026; D&#xE9;couvrez les tr&#xE9;sors des archives de Paris Match",
+      "resume": "Brigitte Bardot a &#xE9;t&#xE9; l'une des femmes les plus photographi&#xE9;es de la plan&#xE8;te. &#xC0; la veille du premier anniversaire de sa disparition, ressurgissent les clich&#xE9;s qui ont forg&#xE9; sa l&#xE9;gende. France…",
+      "lien": "https://www.franceinfo.fr/culture/15-millions-de-photos-brigitte-bardot-lady-diana-decouvrez-les-tresors-des-archives-de-paris-match_8346374.html#xtor=RSS-3-%5Bculture%5D",
+      "pubDate": "2026-12-27T23:02:31.000Z"
+    },
+    {
+      "id": "economie-mainland chinese firms fundraisi-0",
+      "topicKey": "economie",
+      "topicLabel": "Économie",
+      "source": "SCMP Business",
+      "perspective": "Asie / Économie",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Mainland Chinese firms fundraising in US sinks to multi-year low amid bilateral uncertainty",
+      "resume": "The number of mainland Chinese firms seeking initial public offerings (IPOs) in the United States has dropped to a multi-year low, as bilateral uncertainties constrain fundraising activities and Hong Kong provides a clearer alternative.…",
+      "lien": "https://www.scmp.com/business/markets/article/3379344/mainland-chinese-firms-fundraising-us-sinks-multi-year-low-amid-bilateral-uncertainty",
+      "pubDate": "2026-12-27T23:00:11.000Z"
+    },
+    {
+      "id": "economie-trump says he will not sign bill-0",
+      "topicKey": "economie",
+      "topicLabel": "Économie",
+      "source": "BBC Business",
+      "perspective": "UK / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+      "resume": "Donald Trump said the bill will damage the US relationship with China, but that he will still allow it to move forward without his signature.",
+      "lien": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+      "pubDate": "2026-12-27T22:57:46.000Z"
+    },
+    {
+      "id": "monde-manifestations de partisans de b-1",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "France Info Monde",
+      "perspective": "France / UE",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Manifestations de partisans de Benyamin Netanyahou&#xA0;: de nouvelles sc&#xE8;nes de chaos &#xE0; Tel-Aviv",
+      "resume": "En Isra&#xEB;l, de nouvelles manifestations ont tourn&#xE9; &#xE0; l'&#xE9;meute, samedi 26&#xA0;d&#xE9;cembre. Les partisans les plus radicaux de Benyamin Netanyahou s'en sont pris aux policiers, mais aussi &#xE0; des journalistes. Des…",
+      "lien": "https://www.franceinfo.fr/monde/israel/manifestations-de-partisans-de-benyamin-netanyahou-de-nouvelles-scenes-de-chaos-a-tel-aviv_8346365.html#xtor=RSS-3-%5Bmonde%5D",
+      "pubDate": "2026-12-27T22:57:35.000Z"
+    },
+    {
+      "id": "culture-mortiers d x2019 artifice xa0 le-1",
+      "topicKey": "culture",
+      "topicLabel": "Culture",
+      "source": "France Info Culture",
+      "perspective": "France / UE",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Mortiers d&#x2019;artifice&#xA0;: les contr&#xF4;les et les saisies se multiplient &#xE0; l&#x2019;approche du Nouvel An",
+      "resume": "Les mortiers d'artifice sont sous haute surveillance &#xE0; l'approche du 31&#xA0;d&#xE9;cembre. Comme chaque ann&#xE9;e, de nombreux arr&#xEA;t&#xE9;s sont pris pour interdire leur utilisation. Ces derniers jours, les contr&#xF4;les et…",
+      "lien": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/mortiers-d-artifice-les-controles-et-les-saisies-se-multiplient-a-l-approche-du-nouvel-an_8346305.html#xtor=RSS-3-%5Bculture%5D",
+      "pubDate": "2026-12-27T22:43:24.000Z"
+    },
+    {
+      "id": "monde-gaza doctor hussam abu safia ent-1",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Gaza doctor Hussam Abu Safia enters third year in Israeli detention",
+      "resume": "Dr Hussam Abu Safia enters his third year in Israeli detention without charge or trial.",
+      "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/27/gaza-doctor-hussam-abu-safia-enters-third-year-in-israeli-detention?traffic_source=rss",
+      "pubDate": "2026-12-27T22:41:07.000Z"
+    },
+    {
+      "id": "monde-est de la rdc a uvira les combat-5",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "RFI",
+      "perspective": "Francophonie / Monde",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Est de la RDC: à Uvira, les combats perturbent l'approvisionnement des marchés et font flamber les prix",
+      "resume": "En République démocratique du Congo (RDC), la situation sécuritaire reste préoccupante dans le territoire d'Uvira, au Sud-Kivu, à la suite de l'offensive des rebelles du Front pour la refondation de la Nation (FRN), appuyés par le Rwanda,…",
+      "lien": "https://www.rfi.fr/fr/afrique/20261227-est-de-la-rdc-%C3%A0-uvira-les-combats-perturbent-l-approvisionnement-des-march%C3%A9s-et-font-flamber-les-prix",
+      "pubDate": "2026-12-27T22:40:42.000Z"
+    },
+    {
+      "id": "monde-record himalayan snow and rain r-4",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "BBC World",
+      "perspective": "UK / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Record Himalayan snow and rain raises threat of avalanches and landslides",
+      "resume": "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.",
+      "lien": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
+      "pubDate": "2026-12-27T22:37:54.000Z"
+    },
+    {
+      "id": "monde-pologne moldavie allemagne ou no-4",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "France Info Monde",
+      "perspective": "France / UE",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Pologne, Moldavie, Allemagne ou Norv&#xE8;ge&#xA0;: les incursions russes se multiplient au-dessus des pays europ&#xE9;ens",
+      "resume": "Un missile charg&#xE9; d&#x2019;explosifs a survol&#xE9; la Finlande, mercredi 23&#xA0;d&#xE9;cembre. Trois jours plus tard, un drone s&#x2019;est &#xE9;cras&#xE9; en Pologne, et un autre, dimanche 27&#xA0;d&#xE9;cembre, en Moldavie. Les…",
+      "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/pologne-moldavie-allemagne-ou-norvege-les-incursions-russes-se-multiplient-au-dessus-des-pays-europeens_8346302.html#xtor=RSS-3-%5Bmonde%5D",
+      "pubDate": "2026-12-27T22:37:01.000Z"
+    },
     {
       "id": "monde-liban l armee israelienne bombar-1",
       "topicKey": "monde",
@@ -18,18 +214,32 @@
       "pubDate": "2026-12-27T22:27:26.000Z"
     },
     {
-      "id": "economie-trump says he will not sign bill-0",
-      "topicKey": "economie",
-      "topicLabel": "Économie",
-      "source": "BBC Business",
-      "perspective": "UK / Monde",
-      "kind": "public",
+      "id": "declarations-trump says he won t sign ai chip-2",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "Google News · Dirigeants",
+      "perspective": "Interviews & propos",
+      "kind": "aggregator",
       "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-      "resume": "In a Truth Social post, Donald Trump said the bill - passed unanimously by Congress - will damage the US relationship with China and is \"not necessary\".",
-      "lien": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
-      "pubDate": "2026-12-27T22:12:03.000Z"
+      "isDeclaration": true,
+      "titre": "Trump says he won’t sign AI chips export control bill but it can become law without him - PBS",
+      "resume": "Trump says he won’t sign AI chips export control bill but it can become law without him &nbsp;&nbsp; PBS",
+      "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZFIxNjR0U0syT2w3UFlmVUxEenBnR0w5dnVIUWs1MU9GX2p5M0RTcUo4SF9LalFfR1ZiSDNwNDNwRFhDeEwwTnMxZXlwcVdYWGJ4SlBLTHZveG9NVW1ZVzFSMEk2dHk4a2doYzQtc0o1eWFvcFEzRVdtU1pycm9GN2JlaVAwUnlhMjFmNVEwZUtzQ2hOVWM0T3NfUFF1Ym5MUVFCaXVWVk5fMmNBYjFZbmZSVThtMlpxS0twMURkTHh3QQ?oc=5",
+      "pubDate": "2026-12-27T22:11:32.000Z"
+    },
+    {
+      "id": "declarations-ukrainian armed forces attack dp-0",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Ukrainian armed forces attack DPR settlements three times in 24 hours",
+      "resume": "One civilian was wounded",
+      "lien": "https://tass.com/politics/2241749",
+      "pubDate": "2026-12-27T22:08:00.000Z"
     },
     {
       "id": "chine_asie-trump says he won t sign misguid-0",
@@ -41,7 +251,7 @@
       "lang": "en-US",
       "isDeclaration": false,
       "titre": "Trump says he won’t sign ‘misguided’ China chip bill but will let it become law",
-      "resume": "US President Donald Trump said on Sunday he will not sign the China-focused chip control legislation, but will allow the “misguided legislation” to move forward, reversing his earlier commitment to sign it. In a lengthy statement on social…",
+      "resume": "US President Donald Trump said on Sunday he would not sign the China-focused chip control legislation but would allow the “misguided legislation” to move forward, reversing his earlier commitment to sign it. In a lengthy statement on…",
       "lien": "https://www.scmp.com/news/us/politics/article/3379474/trump-says-he-wont-sign-misguided-china-chip-bill-will-let-it-become-law",
       "pubDate": "2026-12-27T22:04:26.000Z"
     },
@@ -74,21 +284,7 @@
       "pubDate": "2026-12-27T22:00:16.000Z"
     },
     {
-      "id": "monde-manifestations de partisans de b-1",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "France Info Monde",
-      "perspective": "France / UE",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Manifestations de partisans de Benyamin Netanyahou&#xA0;: de nouvelles sc&#xE8;nes de chaos &#xE0; Tel-Aviv",
-      "resume": "En Isra&#xEB;l, de nouvelles manifestations ont tourn&#xE9; &#xE0; l'&#xE9;meute, samedi 26&#xA0;d&#xE9;cembre. Les partisans les plus radicaux de Benyamin Netanyahou s'en sont pris aux policiers, mais aussi &#xE0; des journalistes. Des…",
-      "lien": "https://www.franceinfo.fr/monde/israel/manifestations-de-partisans-de-benyamin-netanyahou-de-nouvelles-scenes-de-chaos-a-tel-aviv_8346365.html#xtor=RSS-3-%5Bmonde%5D",
-      "pubDate": "2026-12-27T21:59:24.000Z"
-    },
-    {
-      "id": "declarations-cuba s president says any u s at-1",
+      "id": "declarations-cuba s president says any u s at-0",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "Google News · Dirigeants",
@@ -99,7 +295,7 @@
       "titre": "Cuba’s president says any U.S. attack ‘would be unjustifiable’ - The Washington Post",
       "resume": "Cuba’s president says any U.S. attack ‘would be unjustifiable’ &nbsp;&nbsp; The Washington Post",
       "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSEJ6SFlPTkFMUmJFZUcwTmtWQ0FybTIyRklQMUxXQ1JJNXpIVm5vN0pyMTktaU5wQmJHYmUzem5McjNRZzRfRDhvSlJrbEJUU09VN1FkVlQycXg4YV8zYWF6MWEyc2NkQkxhQUhoUUtYQi02Y2tXM0gwTEt1Sy1Gc3ZvYURGMUl5Wk45YjAzNFc4Sk5BdkdhWnFtc3FmWFJxTHVzRWhmV3VwQQ?oc=5",
-      "pubDate": "2026-12-27T21:56:15.000Z"
+      "pubDate": "2026-12-27T21:59:09.000Z"
     },
     {
       "id": "monde-more than 20 killed in crush at -5",
@@ -130,7 +326,7 @@
       "pubDate": "2026-12-27T21:47:29.000Z"
     },
     {
-      "id": "monde-tiakola annule sa tournee africa-0",
+      "id": "monde-tiakola annule sa tournee africa-1",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France 24",
@@ -144,7 +340,7 @@
       "pubDate": "2026-12-27T21:36:21.000Z"
     },
     {
-      "id": "monde-iran war exposes the fragility o-0",
+      "id": "monde-iran war exposes the fragility o-1",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "SCMP World",
@@ -172,7 +368,7 @@
       "pubDate": "2026-12-27T21:16:59.000Z"
     },
     {
-      "id": "monde-guerre en ukraine la russie frap-1",
+      "id": "monde-guerre en ukraine la russie frap-2",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France 24",
@@ -186,7 +382,7 @@
       "pubDate": "2026-12-27T21:16:33.000Z"
     },
     {
-      "id": "monde-iss astronauts partially repair -1",
+      "id": "monde-iss astronauts partially repair -2",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "SCMP World",
@@ -214,7 +410,7 @@
       "pubDate": "2026-12-27T21:08:48.000Z"
     },
     {
-      "id": "declarations-vance sends letter to iran calli-0",
+      "id": "declarations-vance sends letter to iran calli-1",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -228,7 +424,7 @@
       "pubDate": "2026-12-27T21:02:57.000Z"
     },
     {
-      "id": "declarations-russian premier offers condolenc-1",
+      "id": "declarations-russian premier offers condolenc-2",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -242,7 +438,7 @@
       "pubDate": "2026-12-27T20:52:00.000Z"
     },
     {
-      "id": "monde-serbia s student backed saicic p-0",
+      "id": "monde-serbia s student backed saicic p-2",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -256,7 +452,7 @@
       "pubDate": "2026-12-27T20:50:19.000Z"
     },
     {
-      "id": "monde-trump threatens us remittance ba-1",
+      "id": "monde-trump threatens us remittance ba-3",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -284,7 +480,7 @@
       "pubDate": "2026-12-27T20:38:18.000Z"
     },
     {
-      "id": "monde-serbie la liste etudiante revend-3",
+      "id": "monde-serbie la liste etudiante revend-4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France 24",
@@ -293,12 +489,12 @@
       "lang": "fr-FR",
       "isDeclaration": false,
       "titre": "Serbie : la Liste étudiante revendique la victoire, son candidat Radomir Saicic élu président",
-      "resume": "Le candidat de la Liste étudiante, Radomir Saicic, a remporté dimanche l'élection présidentielle en Serbie, selon le mouvement arrivé au parlement en novembre. Malgré une faible participation (31,8 % ‌à 19 h), Radomir Saicic \"a remporté…",
+      "resume": "Le candidat de la Liste étudiante, Radomir Saicic, a remporté dimanche l'élection présidentielle en Serbie, selon le mouvement arrivé au Parlement en novembre. Malgré une faible participation (31,8 % ‌à 19 h), Radomir Saicic \"a remporté…",
       "lien": "https://www.france24.com/fr/europe/20261227-serbie-la-liste-%C3%A9tudiante-revendique-la-victoire-son-candidat-radomir-saicic-%C3%A9lu-pr%C3%A9sident",
       "pubDate": "2026-12-27T20:38:08.000Z"
     },
     {
-      "id": "monde-houthis launch 14 ballistic miss-2",
+      "id": "monde-houthis launch 14 ballistic miss-4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -312,7 +508,7 @@
       "pubDate": "2026-12-27T20:37:26.000Z"
     },
     {
-      "id": "declarations-houthis deliver strikes on facil-2",
+      "id": "declarations-houthis deliver strikes on facil-3",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -326,7 +522,7 @@
       "pubDate": "2026-12-27T20:37:01.000Z"
     },
     {
-      "id": "monde-student movement declares victor-2",
+      "id": "monde-student movement declares victor-3",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "SCMP World",
@@ -340,7 +536,7 @@
       "pubDate": "2026-12-27T20:36:36.000Z"
     },
     {
-      "id": "monde-presidentielle en serbie le cand-0",
+      "id": "monde-serbie le candidat des etudiants-0",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "RFI",
@@ -348,8 +544,8 @@
       "kind": "public",
       "lang": "fr-FR",
       "isDeclaration": false,
-      "titre": "Présidentielle en Serbie: le candidat des étudiants Radomir Saicic revendique la victoire",
-      "resume": "La Liste étudiante a revendiqué dimanche 27 décembre la victoire à l'élection présidentielle serbe de son candidat, le professeur de chimie Radomir Saicic. Une élection qui confirme la percée du mouvement étudiant aux dernières…",
+      "titre": "Serbie: le candidat des étudiants Radomir Saicic donné vainqueur de l'élection présidentielle",
+      "resume": "La Liste étudiante a revendiqué dimanche 27 décembre la victoire à l'élection présidentielle serbe de son candidat, le professeur de chimie Radomir Saicic. Après le dépouillement de plus de 83% bulletins, le candidat récolte plus de 86 %…",
       "lien": "https://www.rfi.fr/fr/europe/20261227-pr%C3%A9sidentielle-en-serbie-le-candidat-des-%C3%A9tudiants-radomir-saicic-revendique-la-victoire",
       "pubDate": "2026-12-27T20:29:26.000Z"
     },
@@ -368,7 +564,7 @@
       "pubDate": "2026-12-27T20:19:55.000Z"
     },
     {
-      "id": "declarations-belarus threatens no one but won-3",
+      "id": "declarations-belarus threatens no one but won-4",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -382,35 +578,7 @@
       "pubDate": "2026-12-27T20:14:01.000Z"
     },
     {
-      "id": "culture-mortiers d x2019 artifice xa0 le-0",
-      "topicKey": "culture",
-      "topicLabel": "Culture",
-      "source": "France Info Culture",
-      "perspective": "France / UE",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Mortiers d&#x2019;artifice&#xA0;: les contr&#xF4;les et les saisies se multiplient &#xE0; l&#x2019;approche du Nouvel An",
-      "resume": "Les mortiers d'artifice sont sous haute surveillance &#xE0; l'approche du 31&#xA0;d&#xE9;cembre. Comme chaque ann&#xE9;e, de nombreux arr&#xEA;t&#xE9;s sont pris pour interdire leur utilisation. Ces derniers jours, les contr&#xF4;les et…",
-      "lien": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/mortiers-d-artifice-les-controles-et-les-saisies-se-multiplient-a-l-approche-du-nouvel-an_8346305.html#xtor=RSS-3-%5Bculture%5D",
-      "pubDate": "2026-12-27T20:09:14.000Z"
-    },
-    {
-      "id": "monde-pologne moldavie allemagne ou no-4",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "France Info Monde",
-      "perspective": "France / UE",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Pologne, Moldavie, Allemagne ou Norv&#xE8;ge&#xA0;: les incursions russes se multiplient au-dessus des pays europ&#xE9;ens",
-      "resume": "Un missile charg&#xE9; d&#x2019;explosifs a survol&#xE9; la Finlande, mercredi 23&#xA0;d&#xE9;cembre. Trois jours plus tard, un drone s&#x2019;est &#xE9;cras&#xE9; en Pologne, et un autre, dimanche 27&#xA0;d&#xE9;cembre, en Moldavie. Les…",
-      "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/pologne-moldavie-allemagne-ou-norvege-les-incursions-russes-se-multiplient-au-dessus-des-pays-europeens_8346302.html#xtor=RSS-3-%5Bmonde%5D",
-      "pubDate": "2026-12-27T20:06:51.000Z"
-    },
-    {
-      "id": "declarations-kiev may split in two if dnepr b-4",
+      "id": "declarations-kiev may split in two if dnepr b-5",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -424,21 +592,7 @@
       "pubDate": "2026-12-27T20:02:41.000Z"
     },
     {
-      "id": "declarations-only 13 of germans view aid to u-5",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Only 13% of Germans view aid to Ukraine as government’s priority task for 2027",
-      "resume": "According to the newspaper, most of the German residents put social and economic issues first",
-      "lien": "https://tass.com/world/2241727",
-      "pubDate": "2026-12-27T19:57:15.000Z"
-    },
-    {
-      "id": "monde-can iraq s pm bring armed factio-3",
+      "id": "monde-can iraq s pm bring armed factio-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -466,34 +620,6 @@
       "pubDate": "2026-12-27T19:38:57.000Z"
     },
     {
-      "id": "monde-sudan declares ethiopia an aggre-4",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Sudan declares Ethiopia an aggressor state over alleged attacks",
-      "resume": "Sudan’s has declared Ethiopia an aggressor state, accusing it of launching attacks from its territory on December 25.",
-      "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/27/sudan-declares-ethiopia-an-aggressor-state-over-alleged-attacks?traffic_source=rss",
-      "pubDate": "2026-12-27T19:27:35.000Z"
-    },
-    {
-      "id": "monde-caricom offers to mediate betwee-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "CARICOM offers to mediate between Cuba and the US amid rising tensions",
-      "resume": "Caribbean leaders join other governments in calling for restraint as Trump weighs military action against the island.",
-      "lien": "https://www.aljazeera.com/news/2026/12/27/caricom-offers-to-mediate-between-cuba-and-the-us-amid-rising-tensions?traffic_source=rss",
-      "pubDate": "2026-12-27T19:20:39.000Z"
-    },
-    {
       "id": "economie-rail passengers in parts of uk u-1",
       "topicKey": "economie",
       "topicLabel": "Économie",
@@ -508,7 +634,7 @@
       "pubDate": "2026-12-27T19:16:26.000Z"
     },
     {
-      "id": "monde-on passe a table avec frederic a-4",
+      "id": "monde-on passe a table avec frederic a-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France 24",
@@ -522,7 +648,7 @@
       "pubDate": "2026-12-27T19:16:09.000Z"
     },
     {
-      "id": "monde-trump seeks to ban somalis from -3",
+      "id": "monde-trump seeks to ban somalis from -4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "SCMP World",
@@ -536,7 +662,7 @@
       "pubDate": "2026-12-27T18:49:04.000Z"
     },
     {
-      "id": "monde-hezbollah warns commander s kill-4",
+      "id": "monde-hezbollah warns commander s kill-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "SCMP World",
@@ -548,34 +674,6 @@
       "resume": "Hezbollah warned on Sunday that Israel’s killing of the group’s military commander would have “dangerous consequences”, while also vowing to keep up long-running protests against government efforts to disarm it. Hezbollah’s backer Iran…",
       "lien": "https://www.scmp.com/news/world/middle-east/article/3379468/hezbollah-warns-commanders-killing-will-have-dangerous-consequences",
       "pubDate": "2026-12-27T18:26:19.000Z"
-    },
-    {
-      "id": "monde-record himalayan snow and rain r-4",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "BBC World",
-      "perspective": "UK / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Record Himalayan snow and rain raises threat of avalanches and landslides",
-      "resume": "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.",
-      "lien": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
-      "pubDate": "2026-12-27T18:18:37.000Z"
-    },
-    {
-      "id": "monde-bangladesh a la frontiere des so-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "RFI",
-      "perspective": "Francophonie / Monde",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Bangladesh: à la frontière, des soutiens en nombre pour le retour de Sheikh Hasina et la sécurité renforcée",
-      "resume": "En Inde, les préparatifs s'accélèrent au poste-frontière de Petrapole, où l'ex-Première ministre prévoit de rentrer lundi 28 décembre. La femme politique veut revenir après plus de deux ans d'exil en Inde, où elle s'était réfugiée depuis…",
-      "lien": "https://www.rfi.fr/fr/asie-pacifique/20261227-bangladesh-%C3%A0-la-fronti%C3%A8re-des-soutiens-en-nombre-pour-le-retour-de-sheikh-hasina-et-la-s%C3%A9curit%C3%A9-renforc%C3%A9e",
-      "pubDate": "2026-12-27T18:09:51.000Z"
     },
     {
       "id": "economie-le bhv emblematique grand magasi-0",
@@ -620,21 +718,7 @@
       "pubDate": "2026-12-27T17:51:10.000Z"
     },
     {
-      "id": "monde-us democrats some republicans wa-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "SCMP World",
-      "perspective": "Asie / International",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "US Democrats, some Republicans warn against Trump attack on Cuba",
-      "resume": "Democratic lawmakers and some Republicans voiced alarm over the weekend at the possibility that President Donald Trump will take military action against Cuba amid tensions heightened by the presence of a US warship off the island’s coast.…",
-      "lien": "https://www.scmp.com/news/world/americas/article/3379467/group-caribbean-nations-offers-mediate-tensions-between-us-and-cuba-escalate",
-      "pubDate": "2026-12-27T17:42:39.000Z"
-    },
-    {
-      "id": "declarations-russian attacks kill 10 in ukrai-2",
+      "id": "declarations-russian attacks kill 10 in ukrai-3",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "Google News · Dirigeants",
@@ -648,7 +732,7 @@
       "pubDate": "2026-12-27T17:18:26.000Z"
     },
     {
-      "id": "culture-ces chansons qui font les f xea -1",
+      "id": "culture-ces chansons qui font les f xea -2",
       "topicKey": "culture",
       "topicLabel": "Culture",
       "source": "France Info Culture",
@@ -662,7 +746,7 @@
       "pubDate": "2026-12-27T17:00:02.000Z"
     },
     {
-      "id": "monde-cuba l alliance caricom se propo-3",
+      "id": "monde-cuba l alliance caricom se propo-2",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "RFI",
@@ -676,7 +760,7 @@
       "pubDate": "2026-12-27T16:56:30.000Z"
     },
     {
-      "id": "culture-val xe9 rie lemercier pr xe9 par-2",
+      "id": "culture-val xe9 rie lemercier pr xe9 par-3",
       "topicKey": "culture",
       "topicLabel": "Culture",
       "source": "France Info Culture",
@@ -732,7 +816,7 @@
       "pubDate": "2026-12-27T16:48:23.000Z"
     },
     {
-      "id": "culture-tiakola profond xe9 ment bouleve-3",
+      "id": "culture-tiakola profond xe9 ment bouleve-4",
       "topicKey": "culture",
       "topicLabel": "Culture",
       "source": "France Info Culture",
@@ -774,20 +858,6 @@
       "pubDate": "2026-12-27T16:20:42.000Z"
     },
     {
-      "id": "monde-die hard est il un film de noel-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "France 24",
-      "perspective": "France / Int.",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "\"Die Hard\" est-il un film de Noël ?",
-      "resume": "C'est un classique de la saison des fêtes, et pourtant, chaque année, le débat fait rage : \"Die Hard\" (\"Piège de cristal\") est-il un film de Noël ? Les arguments existent des deux côtés, et même Bruce Willis (John McClane) a son mot à dire.",
-      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261227-die-hard-film-de-no%C3%ABl-ou-pas-cin%C3%A9ma-bruce-willis-culture-prime",
-      "pubDate": "2026-12-27T16:17:22.000Z"
-    },
-    {
       "id": "economie-historic paris bhv department st-4",
       "topicKey": "economie",
       "topicLabel": "Économie",
@@ -800,20 +870,6 @@
       "resume": "The closure of the famous store, which opened in 1856, follows years of difficulties and recent failed takeover bids.",
       "lien": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss",
       "pubDate": "2026-12-27T16:09:39.000Z"
-    },
-    {
-      "id": "monde-rdc a beni les attaques contre l-4",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "RFI",
-      "perspective": "Francophonie / Monde",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "RDC: à Beni, les attaques contre les structures de santé fragilisent la riposte contre Ebola",
-      "resume": "Dans l'est de la RDC, sept jeunes ont été interpellés à Beni après l'attaque, samedi 26 décembre, du centre hospitalier Sainte-Joséphine-Bakhita. Selon la police, du matériel a été détruit et un feu allumé à l'intérieur. Des manifestations…",
-      "lien": "https://www.rfi.fr/fr/afrique/20261227-rdc-%C3%A0-beni-les-attaques-contre-les-structures-de-sant%C3%A9-fragilisent-la-riposte-contre-ebola",
-      "pubDate": "2026-12-27T16:07:59.000Z"
     },
     {
       "id": "monde-je suis bordelique en retard et -1",
@@ -914,20 +970,6 @@
       "pubDate": "2026-12-27T15:26:12.000Z"
     },
     {
-      "id": "culture-la raclette va t elle d xe9 tr x-5",
-      "topicKey": "culture",
-      "topicLabel": "Culture",
-      "source": "France Info Culture",
-      "perspective": "France / UE",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "La raclette va-t-elle d&#xE9;tr&#xF4;ner la dinde pour les f&#xEA;tes de fin d&#x2019;ann&#xE9;e&#xA0;?",
-      "resume": "Pr&#xE8;s de 90% des Fran&#xE7;ais ont d&#xE9;gust&#xE9; une raclette l'hiver dernier. L'engouement pour ce plat convivial est tel que le fromage s'invite aussi d&#xE9;sormais &#xE0; la table des f&#xEA;tes de fin d'ann&#xE9;e.",
-      "lien": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/la-raclette-va-t-elle-detroner-la-dinde-pour-les-fetes-de-fin-d-annee_8346080.html#xtor=RSS-3-%5Bculture%5D",
-      "pubDate": "2026-12-27T15:24:25.000Z"
-    },
-    {
       "id": "economie-vodafone says limited informatio-0",
       "topicKey": "economie",
       "topicLabel": "Économie",
@@ -970,7 +1012,7 @@
       "pubDate": "2026-12-27T15:00:01.000Z"
     },
     {
-      "id": "culture-amour voyages famille x2026 les -4",
+      "id": "culture-amour voyages famille x2026 les -5",
       "topicKey": "culture",
       "topicLabel": "Culture",
       "source": "France Info Culture",
@@ -1150,6 +1192,20 @@
       "resume": "Apr&#xE8;s 170 ans d&#x2019;existence, le BHV, magasin embl&#xE9;matique de la capitale, ferme d&#xE9;finitivement ses portes ce dimanche 27&#xA0;d&#xE9;cembre, faute de repreneur. D&#xE9;sert&#xE9; par les clients et plac&#xE9; en…",
       "lien": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/clap-de-fin-pour-le-bhv-de-paris-apres-170-ans-d-existence_8346026.html#xtor=RSS-3-%5Beconomie%5D",
       "pubDate": "2026-12-27T12:41:58.000Z"
+    },
+    {
+      "id": "declarations-afghan foreign minister says pak-5",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "Google News · Dirigeants",
+      "perspective": "Interviews & propos",
+      "kind": "aggregator",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Afghan foreign minister says Pakistan’s demands ‘unacceptable’ - Al Jazeera",
+      "resume": "Afghan foreign minister says Pakistan’s demands ‘unacceptable’ &nbsp;&nbsp; Al Jazeera",
+      "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNaVJwbWVUX2JiMVlEN0hDUTJOWFhYSHE3SWRlbEthblhZRnlyLVprNGI3QUdPNi04MXZtTGlSRWhrUFU2OUJ0OTkycFFTY2pBR2VMcTFFUjJYS0hTLXdOaXNVN1pLeUVoYjdxTU1jUXNaVld4MTJsS09CQlZUM19odGk4MFYyUmloRFNsT2tEOUhSYUpHWm93NG5GM0dPcGZIbjQ00gGoAUFVX3lxTE8yY0lmZU9ZbU9yM0lTSGVBSmU0MDFCTmExbFFQNmJnQVM3TS1jN001VHBaeXBiNVFwVkJRck80RTY0NTctUWpxb3ljWTZ1LVAyaHlrbUE5VG9BUzFLejFzOUt5RWpURHRaRXhZSGpFTnFrdXVMMEM5REt3QzBwcDM3LWcyOTJka2xmdWFFSlQ2anFOVVNURnlEdVNRVUFPQTVHVVJWTkdIMQ?oc=5",
+      "pubDate": "2026-12-27T12:39:22.000Z"
     },
     {
       "id": "chine_asie-nepal helicopter crash kills 4-1",
@@ -1390,7 +1446,7 @@
       "pubDate": "2026-12-27T09:41:51.000Z"
     },
     {
-      "id": "economie-as new property taxes roll out i-0",
+      "id": "economie-as new property taxes roll out i-1",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "SCMP Business",
@@ -1430,20 +1486,6 @@
       "resume": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
       "lien": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
       "pubDate": "2026-12-27T08:33:11.000Z"
-    },
-    {
-      "id": "monde-direct liban le hezbollah promet-2",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "RFI",
-      "perspective": "Francophonie / Monde",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "DIRECT - Liban: le Hezbollah promet de «dangereuses conséquences» après la mort de son commandant",
-      "resume": "L'armée israélienne a procédé dimanche 27 décembre à des frappes dans l'est du Liban. Cet appel intervient après l'annonce par Israël, dans la nuit de samedi à dimanche, de la mort de Bilal Abou Issa, haut responsable militaire du…",
-      "lien": "https://www.rfi.fr/fr/moyen-orient/20261227-direct-liban-isra%C3%ABl-reprend-ses-frappes-et-ordonne-l-%C3%A9vacuation-d-un-secteur-de-l-est",
-      "pubDate": "2026-12-27T08:20:34.000Z"
     },
     {
       "id": "economie-reportage c est la chute totale -4",
@@ -1572,7 +1614,7 @@
       "pubDate": "2026-12-27T07:00:44.000Z"
     },
     {
-      "id": "economie-pop mart plays the long game aft-1",
+      "id": "economie-pop mart plays the long game aft-2",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "SCMP Business",
@@ -1586,7 +1628,7 @@
       "pubDate": "2026-12-27T06:16:50.000Z"
     },
     {
-      "id": "economie-hangzhou wahaha heiress kelly zo-2",
+      "id": "economie-hangzhou wahaha heiress kelly zo-3",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "SCMP Business",
@@ -1640,48 +1682,6 @@
       "resume": "Canons à neige, télésièges et skis… En dix ans, la Chine est devenue une industrie exportatrice capable de fournir des équipements à des prix défiant toute concurrence.",
       "lien": "https://www.lemonde.fr/economie/article/2026/12/27/la-rapide-montee-en-puissance-de-l-industrie-du-ski-chinoise-inquiete-les-acteurs-europeens-du-secteur_6825691_3234.html",
       "pubDate": "2026-12-27T05:27:48.000Z"
-    },
-    {
-      "id": "environnement-apod 2026 december 27 geminid me-0",
-      "topicKey": "environnement",
-      "topicLabel": "Environnement",
-      "source": "NASA Breaking",
-      "perspective": "Espace / Climat",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "APOD: 2026 December 27: Geminid Meteors over the Mangyu Waterfall",
-      "resume": "APOD Science APOD APOD: 2026 December 27:… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating…",
-      "lien": "https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall/",
-      "pubDate": "2026-12-27T05:05:00.000Z"
-    },
-    {
-      "id": "culture-les romans preferes des lecteurs-5",
-      "topicKey": "culture",
-      "topicLabel": "Culture",
-      "source": "Le Monde Culture",
-      "perspective": "France / UE",
-      "kind": "independent",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Les romans préférés des lecteurs du « Monde » en 2026",
-      "resume": "« Nous aussi », « L’Inconnue du quai de Javel », « Les Lieux souterrains »… Voici les romans qui vous ont le plus marqués au cours de l’année.",
-      "lien": "https://www.lemonde.fr/les-decodeurs/article/2026/12/27/les-romans-preferes-des-lecteurs-du-monde-en-2026_6825663_4355770.html",
-      "pubDate": "2026-12-27T05:00:23.000Z"
-    },
-    {
-      "id": "sante-vincent bounes directeur du samu-1",
-      "topicKey": "sante",
-      "topicLabel": "Santé",
-      "source": "Le Monde Santé",
-      "perspective": "France / UE",
-      "kind": "independent",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Vincent Bounes, directeur du SAMU 31 : « Ce qu’on nous demande est impossible, et nous le faisons quand même, tous les jours »",
-      "resume": "Dans une tribune au « Monde », le médecin urgentiste au CHU de Toulouse estime que le 15 est devenu l’endroit où l’on dépose toutes les responsabilités que plus personne ne veut prendre. Il appelle à réorganiser la prise en charge des…",
-      "lien": "https://www.lemonde.fr/idees/article/2026/12/27/vincent-bounes-directeur-du-samu-31-ce-qu-on-nous-demande-est-impossible-et-nous-le-faisons-quand-meme-tous-les-jours_6825662_3232.html",
-      "pubDate": "2026-12-27T05:00:14.000Z"
     }
   ]
 }
