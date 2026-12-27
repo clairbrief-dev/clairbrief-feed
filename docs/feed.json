@@ -1,10 +1,178 @@
 {
-  "generatedAt": "2026-12-27T04:43:24.477Z",
+  "generatedAt": "2026-12-27T05:37:52.867Z",
   "count": 120,
-  "sourcesCount": 33,
+  "sourcesCount": 32,
   "items": [
     {
-      "id": "monde-chez les jeunes haitiens la diff-0",
+      "id": "environnement-pierre rigaux un naturaliste en -0",
+      "topicKey": "environnement",
+      "topicLabel": "Environnement",
+      "source": "Le Monde Planète",
+      "perspective": "France / UE",
+      "kind": "independent",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Pierre Rigaux, un naturaliste en mission contre les chasses à courre",
+      "resume": "Depuis plus de deux ans, le militant écologiste filme les pratiques du rallye de Fontainebleau lors de face-à-face tendus, avant de poster les vidéos sur les réseaux sociaux. Sa pétition appelant à abolir la vénerie, lancée le 3 novembre…",
+      "lien": "https://www.lemonde.fr/planete/article/2026/12/27/pierre-rigaux-un-naturaliste-en-mission-contre-les-chasses-a-courre_6825692_3244.html",
+      "pubDate": "2026-12-27T05:30:08.000Z"
+    },
+    {
+      "id": "monde-serbie la transition democratiqu-2",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "RFI",
+      "perspective": "Francophonie / Monde",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Serbie: la transition démocratique du pays au cœur de l'élection présidentielle",
+      "resume": "Une élection présidentielle se tient dimanche 27 décembre en Serbie. Le scrutin fait suite à la démission de l'ancien président Aleksandar Vucic juste avant les législatives du 25 octobre, largement perdues par son parti. Avec un Parlement…",
+      "lien": "https://www.rfi.fr/fr/europe/20261227-serbie-la-transition-d%C3%A9mocratique-du-pays-au-c%C5%93ur-de-l-%C3%A9lection-pr%C3%A9sidentielle",
+      "pubDate": "2026-12-27T05:28:32.000Z"
+    },
+    {
+      "id": "economie-la rapide montee en puissance de-0",
+      "topicKey": "economie",
+      "topicLabel": "Économie",
+      "source": "Le Monde Éco",
+      "perspective": "France / UE",
+      "kind": "independent",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "La rapide montée en puissance de l’industrie du ski chinoise inquiète les acteurs européens du secteur",
+      "resume": "Canons à neige, télésièges et skis… En dix ans, la Chine est devenue une industrie exportatrice capable de fournir des équipements à des prix défiant toute concurrence.",
+      "lien": "https://www.lemonde.fr/economie/article/2026/12/27/la-rapide-montee-en-puissance-de-l-industrie-du-ski-chinoise-inquiete-les-acteurs-europeens-du-secteur_6825691_3234.html",
+      "pubDate": "2026-12-27T05:27:48.000Z"
+    },
+    {
+      "id": "monde-hezbollah s top military command-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "BBC World",
+      "perspective": "UK / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Hezbollah's top military commander killed in Israeli air strike",
+      "resume": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+      "lien": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+      "pubDate": "2026-12-27T05:17:18.000Z"
+    },
+    {
+      "id": "monde-le president cubain avertit que -0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Courrier Int.",
+      "perspective": "Presse internationale",
+      "kind": "independent",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Le président cubain avertit que son pays ne capitulera pas en cas d’attaque des États-Unis",
+      "resume": "Le président cubain Miguel Díaz-Canel a averti samedi que son pays ne se rendrait pas si les États-Unis venaient à l’attaquer, alors que les spéculations vont bon train sur une éventuelle intervention militaire américaine dans l’île…",
+      "lien": "https://www.courrierinternational.com/article/cuba-le-president-cubain-avertit-que-son-pays-ne-capitulera-pas-en-cas-d-attaque-des-etats-unis_298158",
+      "pubDate": "2026-12-27T05:16:32.000Z"
+    },
+    {
+      "id": "monde-us ambassador says cuba is the m-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "US ambassador says Cuba is the ‘most isolated’ it has ever been",
+      "resume": "US Ambassador to the UN Mike Waltz said Cuba is ‘the most diplomatically isolated it has ever been’.",
+      "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/27/us-ambassador-says-cuba-is-the-most-isolated-it-has-ever-been?traffic_source=rss",
+      "pubDate": "2026-12-27T05:06:12.000Z"
+    },
+    {
+      "id": "culture-les romans preferes des lecteurs-0",
+      "topicKey": "culture",
+      "topicLabel": "Culture",
+      "source": "Le Monde Culture",
+      "perspective": "France / UE",
+      "kind": "independent",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Les romans préférés des lecteurs du « Monde » en 2026",
+      "resume": "« Nous aussi », « L’Inconnue du quai de Javel », « Les Lieux souterrains »… Voici les romans qui vous ont le plus marqués au cours de l’année.",
+      "lien": "https://www.lemonde.fr/les-decodeurs/article/2026/12/27/les-romans-preferes-des-lecteurs-du-monde-en-2026_6825663_4355770.html",
+      "pubDate": "2026-12-27T05:00:23.000Z"
+    },
+    {
+      "id": "sante-vincent bounes directeur du samu-0",
+      "topicKey": "sante",
+      "topicLabel": "Santé",
+      "source": "Le Monde Santé",
+      "perspective": "France / UE",
+      "kind": "independent",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Vincent Bounes, directeur du SAMU 31 : « Ce qu’on nous demande est impossible, et nous le faisons quand même, tous les jours »",
+      "resume": "Dans une tribune au « Monde », le médecin urgentiste au centre hospitalier universitaire de Toulouse estime que le 15 est devenu l’endroit où l’on dépose toutes les responsabilités que plus personne ne veut prendre. Il appelle à…",
+      "lien": "https://www.lemonde.fr/idees/article/2026/12/27/vincent-bounes-directeur-du-samu-31-ce-qu-on-nous-demande-est-impossible-et-nous-le-faisons-quand-meme-tous-les-jours_6825662_3232.html",
+      "pubDate": "2026-12-27T05:00:20.000Z"
+    },
+    {
+      "id": "monde-manifestation en israel ebola en-1",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Courrier Int.",
+      "perspective": "Presse internationale",
+      "kind": "independent",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Manifestation en Israël, Ebola en RDC et El Niño en Bolivie : les informations de la nuit",
+      "resume": "Les principales actualités de ces dernières heures vues par la presse internationale.",
+      "lien": "https://www.courrierinternational.com/article/pendant-que-vous-dormiez-manifestation-en-israel-ebola-en-rdc-et-el-nino-en-bolivie-les-informations-de-la-nuit_298159",
+      "pubDate": "2026-12-27T04:59:32.000Z"
+    },
+    {
+      "id": "monde-l ecole ou l on se glisse dans l-2",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Courrier Int.",
+      "perspective": "Presse internationale",
+      "kind": "independent",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "L’école où l’on se glisse dans la peau des seniors : “Tu veux quelle maladie aujourd’hui ?”",
+      "resume": "À Amsterdam, de futurs soignants enfilent des combinaisons reproduisant les contraintes physiques du grand âge, et des casques de réalité virtuelle les plongeant dans le monde d’une personne frappée de démence. L’objectif, explique le…",
+      "lien": "https://www.courrierinternational.com/article/reportage-l-ecole-ou-l-on-se-glisse-dans-la-peau-des-seniors-tu-veux-quelle-maladie-aujourd-hui_275445",
+      "pubDate": "2026-12-27T04:52:07.000Z"
+    },
+    {
+      "id": "tech-on ne remplacera jamais les main-0",
+      "topicKey": "tech",
+      "topicLabel": "Tech & sciences",
+      "source": "Le Monde Pixels",
+      "perspective": "France / UE",
+      "kind": "independent",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "« On ne remplacera jamais les mains d’une sténotypiste » : à l’Assemblée de Corse, la dernière transcriptrice des débats bientôt remplacée par une IA",
+      "resume": "Depuis la fin des années 1980, une équipe de sténotypistes prend en note l’intégralité des débats de l’institution installée à Ajaccio. La dernière encore en poste, qui a archivé tous les débats politiques de l’île, devrait être remplacée…",
+      "lien": "https://www.lemonde.fr/politique/article/2026/12/27/on-ne-remplacera-jamais-les-mains-d-une-stenotypiste-a-l-assemblee-de-corse-la-derniere-transcriptrice-des-debats-bientot-remplacee-par-une-ia_6825625_823448.html",
+      "pubDate": "2026-12-27T04:45:08.000Z"
+    },
+    {
+      "id": "monde-en serbie une election president-3",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Courrier Int.",
+      "perspective": "Presse internationale",
+      "kind": "independent",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "En Serbie, une élection présidentielle jouée d’avance",
+      "resume": "Radomir Saicic, candidat de la Liste étudiante, fait figure de grand favori de l’élection présidentielle serbe du 27 décembre. Peu importe que le scrutin s’apparente à une simple formalité : il constitue une nouvelle étape dans la prise en…",
+      "lien": "https://www.courrierinternational.com/article/politique-en-serbie-une-election-presidentielle-jouee-d-avance_294858",
+      "pubDate": "2026-12-27T04:41:13.000Z"
+    },
+    {
+      "id": "monde-chez les jeunes haitiens la diff-4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Courrier Int.",
@@ -32,7 +200,7 @@
       "pubDate": "2026-12-27T04:27:06.000Z"
     },
     {
-      "id": "monde-les gueules de bois sont elles d-1",
+      "id": "monde-les gueules de bois sont elles d-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Courrier Int.",
@@ -46,7 +214,7 @@
       "pubDate": "2026-12-27T04:18:10.000Z"
     },
     {
-      "id": "monde-israel releases footage of deadl-0",
+      "id": "monde-israel releases footage of deadl-1",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -58,20 +226,6 @@
       "resume": "Israel’s military released footage on Sunday of an airstrike it says killed an individual in southern Syria.",
       "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israel-releases-footage-of-deadly-airstrike-in-southern-syria?traffic_source=rss",
       "pubDate": "2026-12-27T04:11:01.000Z"
-    },
-    {
-      "id": "monde-cet inconnu du metro que je n ai-2",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Courrier Int.",
-      "perspective": "Presse internationale",
-      "kind": "independent",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Cet inconnu du métro que je n’ai jamais pu oublier",
-      "resume": "Chaque semaine, la chronique phénomène du “New York Times” sur l’amour vous est proposée en exclusivité, traduite en français par “Courrier international”. Ce dimanche, une jeune femme raconte comment elle est tombée éperdument amoureuse…",
-      "lien": "https://www.courrierinternational.com/article/modern-love-cet-inconnu-du-metro-que-je-n-ai-jamais-pu-oublier_295387",
-      "pubDate": "2026-12-27T04:07:10.000Z"
     },
     {
       "id": "chine_asie-how china s navy is teaming mann-0",
@@ -88,7 +242,7 @@
       "pubDate": "2026-12-27T04:00:07.000Z"
     },
     {
-      "id": "monde-serbia heads to presidential pol-1",
+      "id": "monde-serbia heads to presidential pol-2",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -102,7 +256,7 @@
       "pubDate": "2026-12-27T03:55:34.000Z"
     },
     {
-      "id": "monde-protesters tear down posters of -2",
+      "id": "monde-protesters tear down posters of -3",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -116,7 +270,7 @@
       "pubDate": "2026-12-27T03:44:05.000Z"
     },
     {
-      "id": "environnement-el nino le paraguay evacue des h-0",
+      "id": "environnement-el nino le paraguay evacue des h-1",
       "topicKey": "environnement",
       "topicLabel": "Environnement",
       "source": "Le Monde Planète",
@@ -130,7 +284,7 @@
       "pubDate": "2026-12-27T03:39:22.000Z"
     },
     {
-      "id": "monde-israeli strike targeting hezboll-3",
+      "id": "monde-israeli strike targeting hezboll-4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -158,7 +312,7 @@
       "pubDate": "2026-12-27T03:20:06.000Z"
     },
     {
-      "id": "monde-israel says hezbollah s chief of-4",
+      "id": "monde-targeted israeli strike kills he-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -166,8 +320,8 @@
       "kind": "public",
       "lang": "en-US",
       "isDeclaration": false,
-      "titre": "Israel says Hezbollah’s chief of staff targeted in strike near Beirut",
-      "resume": "The attack on Bilal Abu Issa was &#039;to remove an immediate threat&#039;, Israeli military says.",
+      "titre": "Targeted Israeli strike kills Hezbollah’s chief of staff near Beirut",
+      "resume": "The attack on Bilal Abu Issa was &#039;to remove an immediate threat&#039;, Israel&#039;s military says.",
       "lien": "https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut?traffic_source=rss",
       "pubDate": "2026-12-27T03:11:59.000Z"
     },
@@ -228,60 +382,18 @@
       "pubDate": "2026-12-27T02:54:48.000Z"
     },
     {
-      "id": "declarations-brazil argentina to continue dev-0",
+      "id": "declarations-cuban president says will not su-0",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
+      "source": "Google News · Dirigeants",
+      "perspective": "Interviews & propos",
+      "kind": "aggregator",
       "lang": "en-US",
       "isDeclaration": true,
-      "titre": "Brazil, Argentina to continue develop relations despite disagreements between leaders",
-      "resume": "Bilateral relations between Brazil and Argentina are experiencing a crisis after Argentine leader Javier Milei launched sharp attacks against President of Brazil Luiz Inacio Lula da Silva, repeatedly insulting him publicly",
-      "lien": "https://tass.com/economy/2241583",
-      "pubDate": "2026-12-27T02:43:01.000Z"
-    },
-    {
-      "id": "monde-could sudan s eastern front trig-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Could Sudan’s eastern front trigger a wider regional conflict?",
-      "resume": "Border clashes raise fears that Sudan’s war could draw Ethiopia and other regional powers into a wider confrontation.",
-      "lien": "https://www.aljazeera.com/news/2026/12/27/could-sudans-eastern-front-trigger-a-wider-regional-conflict?traffic_source=rss",
-      "pubDate": "2026-12-27T02:30:37.000Z"
-    },
-    {
-      "id": "monde-nouvelle sortie spatiale pour le-3",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Courrier Int.",
-      "perspective": "Presse internationale",
-      "kind": "independent",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Nouvelle sortie spatiale pour les astronautes (et réparateurs) de l’ISS",
-      "resume": "Les astronautes de la Station spatiale internationale (ISS) vont sortir leur boîte à outils dans l’espace pour la deuxième fois en trois jours, ce dimanche, afin de poursuivre la réparation de l’un des systèmes de refroidissement de la…",
-      "lien": "https://www.courrierinternational.com/article/espace-nouvelle-sortie-spatiale-pour-les-astronautes-et-reparateurs-de-l-iss_298160",
-      "pubDate": "2026-12-27T02:08:32.000Z"
-    },
-    {
-      "id": "declarations-police detained 29 protesters in-1",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Police detained 29 protesters in Tel Aviv — press service",
-      "resume": "Rioters used \"severe violence\" against police personnel, leaving 31 law enforcement officers injured during the clashes",
-      "lien": "https://tass.com/world/2241577",
-      "pubDate": "2026-12-27T01:52:01.000Z"
+      "titre": "Cuban president says will not surrender in face of US aggression - AFP.com",
+      "resume": "Cuban president says will not surrender in face of US aggression &nbsp;&nbsp; AFP.com",
+      "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPOUZrc3NyUzhKZWRWRWlKU25UOWhUbzdtd0Q5a0R3TGZ2ZDd5WGozT213NF93Ym50YVNKVnpKQWp3bEJQUUdUY0t5Uk9faGd5TUtEU3RDVlJHbW9KNVlUTTJ2VVk4ZDFhV2FCRi1oeEYtaDhoMkVzM2JxaENnYjNIYjFMYm9KR0Jk?oc=5",
+      "pubDate": "2026-12-27T02:03:06.000Z"
     },
     {
       "id": "chine_asie-escaping to the chinese countrys-2",
@@ -298,48 +410,6 @@
       "pubDate": "2026-12-27T01:30:07.000Z"
     },
     {
-      "id": "declarations-london eyeing extension of secon-2",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "London eyeing extension of second loan to Kiev backed by Russian assets — PM",
-      "resume": "The United Kingdom welcomes the EU’s announcement of options to put these assets to further use, Andy Burnham noted",
-      "lien": "https://tass.com/world/2241575",
-      "pubDate": "2026-12-27T01:22:00.000Z"
-    },
-    {
-      "id": "declarations-poland s rzeszow airport resumes-3",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Poland’s Rzeszow Airport resumes functioning after temporary closure",
-      "resume": "It was closed due to unplanned military activity aimed at ensuring national security, an air traffic control source said",
-      "lien": "https://tass.com/economy/2241573",
-      "pubDate": "2026-12-27T01:00:01.000Z"
-    },
-    {
-      "id": "declarations-lebanese armed forces demanded h-4",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Lebanese Armed Forces demanded Hezbollah reopen highway to Beirut Airport",
-      "resume": "According to the TV channel, otherwise, the military threatened to use force against the Shiite organization",
-      "lien": "https://tass.com/world/2241571",
-      "pubDate": "2026-12-27T00:53:00.000Z"
-    },
-    {
       "id": "monde-scores injured as pro netanyahu -1",
       "topicKey": "monde",
       "topicLabel": "Monde",
@@ -352,34 +422,6 @@
       "resume": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
       "lien": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
       "pubDate": "2026-12-27T00:40:13.000Z"
-    },
-    {
-      "id": "monde-hezbollah s top military command-0",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "BBC World",
-      "perspective": "UK / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Hezbollah's top military commander targeted in air strike, Israel says",
-      "resume": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
-      "lien": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-      "pubDate": "2026-12-27T00:38:41.000Z"
-    },
-    {
-      "id": "declarations-sixty seven people injured after-5",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Sixty-seven people injured after protest action in Tel Aviv",
-      "resume": "The riots in Tel Aviv began after a mass rally in support of former Israeli Prime Minister Benjamin Netanyahu",
-      "lien": "https://tass.com/world/2241567",
-      "pubDate": "2026-12-27T00:10:01.000Z"
     },
     {
       "id": "chine_asie-too much trouble why japan is wa-2",
@@ -396,7 +438,7 @@
       "pubDate": "2026-12-27T00:00:09.000Z"
     },
     {
-      "id": "monde-liban frappe de l armee israelie-2",
+      "id": "monde-liban frappe de l armee israelie-4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "RFI",
@@ -592,7 +634,7 @@
       "pubDate": "2026-12-26T21:43:38.000Z"
     },
     {
-      "id": "monde-israel des milliers de manifesta-3",
+      "id": "monde-israel la manifestation antigouv-1",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "RFI",
@@ -600,8 +642,8 @@
       "kind": "public",
       "lang": "fr-FR",
       "isDeclaration": false,
-      "titre": "Israël: des milliers de manifestants à Tel-Aviv lors d'une nouvelle mobilisation antigouvernementale",
-      "resume": "Des milliers de personnes ont manifesté pour protester contre le nouveau gouvernement dans la soirée du samedi 26 décembre. Tel-Aviv a été le théâtre de heurts entre les forces de l'ordre et les manifestants : 31 policiers ont été blessés,…",
+      "titre": "Israël: la manifestation antigouvernementale à Tel-Aviv dégénère en violents heurts, sous fond de slogans racistes",
+      "resume": "Des milliers de personnes ont manifesté pour protester contre le nouveau gouvernement dans la soirée du samedi 26 décembre. Tel-Aviv a été le théâtre de heurts violents entre les forces de l'ordre et les manifestants : 31 policiers ont été…",
       "lien": "https://www.rfi.fr/fr/moyen-orient/20261226-isra%C3%ABl-des-milliers-de-manifestants-%C3%A0-tel-aviv-lors-d-une-nouvelle-mobilisation-antigouvernementale",
       "pubDate": "2026-12-26T21:12:54.000Z"
     },
@@ -620,7 +662,7 @@
       "pubDate": "2026-12-26T20:55:51.000Z"
     },
     {
-      "id": "monde-cuba l armee americaine repositi-1",
+      "id": "monde-cuba l armee americaine repositi-3",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "RFI",
@@ -718,7 +760,7 @@
       "pubDate": "2026-12-26T19:18:49.000Z"
     },
     {
-      "id": "declarations-mercedes benz ceo says the compa-1",
+      "id": "declarations-mercedes benz ceo says the compa-2",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "Google News · Dirigeants",
@@ -746,7 +788,7 @@
       "pubDate": "2026-12-26T19:03:59.000Z"
     },
     {
-      "id": "economie-la reprise du trafic du rer b in-0",
+      "id": "economie-la reprise du trafic du rer b in-1",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "Le Monde Éco",
@@ -760,7 +802,7 @@
       "pubDate": "2026-12-26T18:40:51.000Z"
     },
     {
-      "id": "monde-ukraine la demission de zaloujny-4",
+      "id": "monde-ukraine la demission de zaloujny-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "RFI",
@@ -802,20 +844,6 @@
       "pubDate": "2026-12-26T17:38:57.000Z"
     },
     {
-      "id": "monde-le sommeil est il meilleur quand-4",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Courrier Int.",
-      "perspective": "Presse internationale",
-      "kind": "independent",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Le sommeil est-il meilleur quand il est partagé ?",
-      "resume": "Si l’on a tendance à associer sommeil et intimité, certains chercheurs battent en brèche ce modèle pour s’intéresser à ce qui se produit dans le cerveau de personnes dormant à proximité, explique le magazine “New Scientist”. De nouvelles…",
-      "lien": "https://www.courrierinternational.com/article/science-le-sommeil-est-il-meilleur-quand-il-est-partage_295650",
-      "pubDate": "2026-12-26T17:02:12.000Z"
-    },
-    {
       "id": "culture-ces chansons qui font les f xea -3",
       "topicKey": "culture",
       "topicLabel": "Culture",
@@ -844,7 +872,7 @@
       "pubDate": "2026-12-26T16:48:08.000Z"
     },
     {
-      "id": "declarations-chad president deby says boko ha-4",
+      "id": "declarations-chad president deby says boko ha-5",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "Google News · Dirigeants",
@@ -872,21 +900,7 @@
       "pubDate": "2026-12-26T16:34:51.000Z"
     },
     {
-      "id": "monde-ces medias qui nous poussent a s-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Courrier Int.",
-      "perspective": "Presse internationale",
-      "kind": "independent",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Ces médias qui nous poussent à sortir de notre bulle",
-      "resume": "En ces temps d’extrême polarisation, plusieurs médias étrangers ont créé des rendez-vous ou rubriques pour faciliter le dialogue entre des personnes qui ne sont pas d’accord entre elles. Une idée à reprendre ?",
-      "lien": "https://www.courrierinternational.com/article/lien-social-ces-medias-qui-nous-poussent-a-sortir-de-notre-bulle_292440",
-      "pubDate": "2026-12-26T16:31:07.000Z"
-    },
-    {
-      "id": "culture-le cours de l histoire l essenti-0",
+      "id": "culture-le cours de l histoire l essenti-1",
       "topicKey": "culture",
       "topicLabel": "Culture",
       "source": "Le Monde Culture",
@@ -900,7 +914,7 @@
       "pubDate": "2026-12-26T16:30:07.000Z"
     },
     {
-      "id": "declarations-south korean president says nucl-0",
+      "id": "declarations-south korean president says nucl-1",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "Google News · Dirigeants",
@@ -970,7 +984,7 @@
       "pubDate": "2026-12-26T16:00:04.000Z"
     },
     {
-      "id": "sante-j entends votre souffrance on va-0",
+      "id": "sante-j entends votre souffrance on va-1",
       "topicKey": "sante",
       "topicLabel": "Santé",
       "source": "Le Monde Santé",
@@ -1096,20 +1110,6 @@
       "pubDate": "2026-12-26T15:09:15.000Z"
     },
     {
-      "id": "declarations-finland investigates suspected r-5",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "Google News · Dirigeants",
-      "perspective": "Interviews & propos",
-      "kind": "aggregator",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Finland investigates suspected Russian airspace violation on Christmas evening, minister says - The Kyiv Independent",
-      "resume": "Finland investigates suspected Russian airspace violation on Christmas evening, minister says &nbsp;&nbsp; The Kyiv Independent",
-      "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQTEVMdEtFUkN0TTEzTmQ1ZERRaTdwYlBwci1tZU9HbGQyT3E4X3FQSXhpRzNCRi05QkMtX0tlajk4aGhHV005V01nQlFucTQzWnQ3RjNxc1NKVWVzNHJfR0xUb2kwQUJZZHpscjZ1SzRPWTV3a3IzSHVHMXdDcXN5b3RqZUNwd0dnTk9UWmF6VmtOT2FuazRlTm5lVElWVmZYRXZqRjFOSTlZVzR0S3Ywak9DNXMtbGhkeV9LMjJB?oc=5",
-      "pubDate": "2026-12-26T15:01:42.000Z"
-    },
-    {
       "id": "economie-the silver dollar why 50 plus in-4",
       "topicKey": "economie",
       "topicLabel": "Économie",
@@ -1166,7 +1166,7 @@
       "pubDate": "2026-12-26T14:00:24.000Z"
     },
     {
-      "id": "culture-tout l amour que portent nos c u-1",
+      "id": "culture-tout l amour que portent nos c u-2",
       "topicKey": "culture",
       "topicLabel": "Culture",
       "source": "Le Monde Culture",
@@ -1264,7 +1264,7 @@
       "pubDate": "2026-12-26T12:10:29.000Z"
     },
     {
-      "id": "economie-renault immobilise plus de 1 100-1",
+      "id": "economie-renault immobilise plus de 1 100-2",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "Le Monde Éco",
@@ -1306,20 +1306,6 @@
       "pubDate": "2026-12-26T12:00:20.000Z"
     },
     {
-      "id": "monde-guerre en ukraine de possibles f-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "RFI",
-      "perspective": "Francophonie / Monde",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Guerre en Ukraine: de possibles frappes russes «massives» avant le Nouvel An, prévient Volodymyr Zelensky",
-      "resume": "La Russie a repris ses frappes sur Kiev avec des missiles balistiques dans la nuit du vendredi 25 au samedi 26 décembre, faisant au moins deux morts, dans la capitale, ainsi qu'à Zaporijjia. Les frappes visent « le chauffage, l'électricité…",
-      "lien": "https://www.rfi.fr/fr/europe/20261226-direct-guerre-en-ukraine-les-frappes-russes-sur-kiev-font-au-moins-un-mort",
-      "pubDate": "2026-12-26T11:09:25.000Z"
-    },
-    {
       "id": "environnement-effects of godzilla el nino coul-0",
       "topicKey": "environnement",
       "topicLabel": "Environnement",
@@ -1348,7 +1334,7 @@
       "pubDate": "2026-12-26T11:00:21.000Z"
     },
     {
-      "id": "culture-jay duplass cineaste de la debro-2",
+      "id": "culture-jay duplass cineaste de la debro-3",
       "topicKey": "culture",
       "topicLabel": "Culture",
       "source": "Le Monde Culture",
@@ -1362,7 +1348,7 @@
       "pubDate": "2026-12-26T11:00:12.000Z"
     },
     {
-      "id": "environnement-les gens hurlaient en appelant l-1",
+      "id": "environnement-les gens hurlaient en appelant l-2",
       "topicKey": "environnement",
       "topicLabel": "Environnement",
       "source": "Le Monde Planète",
@@ -1418,7 +1404,7 @@
       "pubDate": "2026-12-26T09:50:53.000Z"
     },
     {
-      "id": "economie-des aliments conformes aux norme-2",
+      "id": "economie-des aliments conformes aux norme-3",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "Le Monde Éco",
@@ -1432,7 +1418,7 @@
       "pubDate": "2026-12-26T09:30:04.000Z"
     },
     {
-      "id": "economie-mon assistant ia m envoie un rec-3",
+      "id": "economie-mon assistant ia m envoie un rec-4",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "Le Monde Éco",
@@ -1446,7 +1432,7 @@
       "pubDate": "2026-12-26T09:00:16.000Z"
     },
     {
-      "id": "economie-bouscule par chatgpt google inve-4",
+      "id": "economie-bouscule par chatgpt google inve-5",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "Le Monde Éco",
@@ -1614,21 +1600,7 @@
       "pubDate": "2026-12-26T05:05:00.000Z"
     },
     {
-      "id": "economie-etf les fonds internationaux eli-5",
-      "topicKey": "economie",
-      "topicLabel": "Économie",
-      "source": "Le Monde Éco",
-      "perspective": "France / UE",
-      "kind": "independent",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "ETF : les fonds internationaux éligibles au PEA tiennent leurs promesses",
-      "resume": "Grâce aux ETF synthétiques, les épargnants peuvent investir dans les grandes valeurs américaines ou mondiales tout en profitant de la fiscalité du PEA. Leurs frais et performances sont proches de ceux des fonds classiques.",
-      "lien": "https://www.lemonde.fr/argent/article/2026/12/26/etf-les-fonds-internationaux-eligibles-au-pea-tiennent-leurs-promesses_6825473_1657007.html",
-      "pubDate": "2026-12-26T05:01:00.000Z"
-    },
-    {
-      "id": "tech-valentina tanni historienne de l-1",
+      "id": "tech-valentina tanni historienne de l-2",
       "topicKey": "tech",
       "topicLabel": "Tech & sciences",
       "source": "Le Monde Pixels",
@@ -1642,7 +1614,7 @@
       "pubDate": "2026-12-26T05:00:35.000Z"
     },
     {
-      "id": "culture-stephen king comment guy astic e-3",
+      "id": "culture-stephen king comment guy astic e-4",
       "topicKey": "culture",
       "topicLabel": "Culture",
       "source": "Le Monde Culture",
@@ -1670,7 +1642,7 @@
       "pubDate": "2026-12-26T05:00:09.000Z"
     },
     {
-      "id": "environnement-en ukraine les crimes de guerre -3",
+      "id": "environnement-en ukraine les crimes de guerre -4",
       "topicKey": "environnement",
       "topicLabel": "Environnement",
       "source": "Le Monde Planète",
@@ -1682,6 +1654,34 @@
       "resume": "Depuis 2023 et la destruction d’un barrage sur le Dniepr, l’Ukraine a systématisé les poursuites pour écocide contre l’envahisseur russe. Grâce aux efforts de la justice et de la société civile pour surmonter le pénible travail de…",
       "lien": "https://www.lemonde.fr/planete/article/2026/12/26/en-ukraine-les-crimes-de-guerre-contre-l-environnement-terrain-d-une-bataille-judiciaire-sans-precedent_6825465_3244.html",
       "pubDate": "2026-12-26T05:00:08.000Z"
+    },
+    {
+      "id": "culture-marion cotillard a l affiche dan-5",
+      "topicKey": "culture",
+      "topicLabel": "Culture",
+      "source": "Le Monde Culture",
+      "perspective": "France / UE",
+      "kind": "independent",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Marion Cotillard à l’affiche dans « Roma Elastica » : « Jouer dans un film de Bertrand Mandico, c’est entrer dans une œuvre d’art »",
+      "resume": "L’actrice française, qui incarne une star sur le déclin dans le dernier long-métrage du cinéaste, évoque, dans un entretien au « Monde », l’univers singulier du réalisateur et le vieillissement au cinéma.",
+      "lien": "https://www.lemonde.fr/culture/article/2026/12/26/marion-cotillard-a-l-affiche-dans-roma-elastica-jouer-dans-un-film-de-bertrand-mandico-c-est-entrer-dans-une-uvre-d-art_6825463_3246.html",
+      "pubDate": "2026-12-26T04:45:02.000Z"
+    },
+    {
+      "id": "tech-le succes de l escapisme ou comm-3",
+      "topicKey": "tech",
+      "topicLabel": "Tech & sciences",
+      "source": "Le Monde Pixels",
+      "perspective": "France / UE",
+      "kind": "independent",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Le succès de l’escapisme, ou comment la quête de distractions pour échapper au réel est devenue légitime",
+      "resume": "Faire des jeux de rôle, passer des heures à regarder une série, se plonger dans une saga ou encore s’adonner à un sport… Longtemps dévalorisés parce que relevant de la culture de masse, les loisirs qui favorisent l’immersion hors d’un…",
+      "lien": "https://www.lemonde.fr/idees/article/2026/12/26/le-succes-de-l-escapisme-ou-comment-la-quete-de-distractions-pour-echapper-au-reel-est-devenue-legitime_6825460_3232.html",
+      "pubDate": "2026-12-26T04:30:07.000Z"
     }
   ]
 }
