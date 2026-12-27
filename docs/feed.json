@@ -1,10 +1,136 @@
 {
-  "generatedAt": "2026-12-27T03:43:07.141Z",
+  "generatedAt": "2026-12-27T04:43:24.477Z",
   "count": 120,
   "sourcesCount": 33,
   "items": [
     {
-      "id": "monde-israeli strike targeting hezboll-0",
+      "id": "monde-chez les jeunes haitiens la diff-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Courrier Int.",
+      "perspective": "Presse internationale",
+      "kind": "independent",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Chez les jeunes Haïtiens, la difficulté de sortir des gangs",
+      "resume": "Après avoir quitté les groupes armés, des jeunes tentent de reconstruire leur vie dans un pays dévasté par une violence extrême. Le recrutement d’enfants par les gangs explose et les possibilités de réinsertion restent limitées. Un…",
+      "lien": "https://www.courrierinternational.com/article/reportage-chez-les-jeunes-haitiens-la-difficulte-de-sortir-des-gangs_281625",
+      "pubDate": "2026-12-27T04:30:10.000Z"
+    },
+    {
+      "id": "chine_asie-japan defence chief koizumi in a-0",
+      "topicKey": "chine_asie",
+      "topicLabel": "Chine & Asie",
+      "source": "SCMP Asia",
+      "perspective": "Asie-Pacifique",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Japan defence chief Koizumi in a tight spot over soldier’s alleged fatal assault",
+      "resume": "Defence Minister Shinjiro Koizumi, seen by many as a future Japanese prime minister, is facing a test of his credentials as his crisis management has come to the fore over the death of a Ground Self-Defence Force officer allegedly…",
+      "lien": "https://www.scmp.com/news/asia/east-asia/article/3379435/japan-defence-chief-koizumi-tight-spot-over-soldiers-alleged-fatal-assault",
+      "pubDate": "2026-12-27T04:27:06.000Z"
+    },
+    {
+      "id": "monde-les gueules de bois sont elles d-1",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Courrier Int.",
+      "perspective": "Presse internationale",
+      "kind": "independent",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Les gueules de bois sont-elles de plus en plus difficiles en vieillissant ?",
+      "resume": "Dans sa rubrique Est-il vrai que… ? le quotidien britannique “The Guardian” tente de répondre aux questions que l’on s’est toutes et tous déjà posées. Cette semaine, un expert explique pourquoi les effets des soirées arrosées…",
+      "lien": "https://www.courrierinternational.com/article/vrai-ou-faux-les-gueules-de-bois-sont-elles-de-plus-en-plus-difficiles-en-vieillissant_291525",
+      "pubDate": "2026-12-27T04:18:10.000Z"
+    },
+    {
+      "id": "monde-israel releases footage of deadl-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Israel releases footage of deadly airstrike in southern Syria",
+      "resume": "Israel’s military released footage on Sunday of an airstrike it says killed an individual in southern Syria.",
+      "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israel-releases-footage-of-deadly-airstrike-in-southern-syria?traffic_source=rss",
+      "pubDate": "2026-12-27T04:11:01.000Z"
+    },
+    {
+      "id": "monde-cet inconnu du metro que je n ai-2",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Courrier Int.",
+      "perspective": "Presse internationale",
+      "kind": "independent",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Cet inconnu du métro que je n’ai jamais pu oublier",
+      "resume": "Chaque semaine, la chronique phénomène du “New York Times” sur l’amour vous est proposée en exclusivité, traduite en français par “Courrier international”. Ce dimanche, une jeune femme raconte comment elle est tombée éperdument amoureuse…",
+      "lien": "https://www.courrierinternational.com/article/modern-love-cet-inconnu-du-metro-que-je-n-ai-jamais-pu-oublier_295387",
+      "pubDate": "2026-12-27T04:07:10.000Z"
+    },
+    {
+      "id": "chine_asie-how china s navy is teaming mann-0",
+      "topicKey": "chine_asie",
+      "topicLabel": "Chine & Asie",
+      "source": "SCMP China",
+      "perspective": "Chine / Hong Kong",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "How China’s navy is teaming manned patrol planes with drones to hunt submarines",
+      "resume": "China’s growing integration of crewed aircraft and drones is transforming its anti-submarine warfare (ASW) capabilities, a Chinese military magazine has observed, pointing to an exercise earlier this year. The exercise featured a PLA Navy…",
+      "lien": "https://www.scmp.com/news/china/military/article/3379080/how-chinas-navy-teaming-manned-patrol-planes-drones-hunt-submarines",
+      "pubDate": "2026-12-27T04:00:07.000Z"
+    },
+    {
+      "id": "monde-serbia heads to presidential pol-1",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Serbia heads to presidential polls in shadow of deadly factory blasts",
+      "resume": "Student-backed candidate leads Serbia’s presidential race after deadly factory blasts disrupted campaigning.",
+      "lien": "https://www.aljazeera.com/news/2026/12/27/serbia-heads-to-presidential-polls-in-shadow-of-deadly-factory-blasts?traffic_source=rss",
+      "pubDate": "2026-12-27T03:55:34.000Z"
+    },
+    {
+      "id": "monde-protesters tear down posters of -2",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Protesters tear down posters of Shah Rukh Khan’s latest film",
+      "resume": "Protesters tore down posters for Bollywood star Shah Rukh Khan’s latest film ‘King’ over a controversial fight scene.",
+      "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/27/protesters-tear-down-posters-of-shah-rukh-khans-latest-film?traffic_source=rss",
+      "pubDate": "2026-12-27T03:44:05.000Z"
+    },
+    {
+      "id": "environnement-el nino le paraguay evacue des h-0",
+      "topicKey": "environnement",
+      "topicLabel": "Environnement",
+      "source": "Le Monde Planète",
+      "perspective": "France / UE",
+      "kind": "independent",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "El Niño : le Paraguay évacue des habitants cernés par les eaux ; au moins 17 morts dans un éboulement en Equateur",
+      "resume": "Asuncion a décrété mercredi l’état de « catastrophe climatique », autorisant ainsi le déploiement des forces armées et leur participation aux opérations de secours. Les intempéries ont fait au moins 28 morts, dans le pays, depuis le 8…",
+      "lien": "https://www.lemonde.fr/climat/article/2026/12/27/el-nino-le-paraguay-evacue-des-habitants-cernes-par-les-eaux-17-morts-dans-un-eboulement-en-equateur-et-13-victimes-de-la-chaleur-en-bolivie_6825328_1652613.html",
+      "pubDate": "2026-12-27T03:39:22.000Z"
+    },
+    {
+      "id": "monde-israeli strike targeting hezboll-3",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -32,7 +158,7 @@
       "pubDate": "2026-12-27T03:20:06.000Z"
     },
     {
-      "id": "monde-israel says hezbollah s chief of-1",
+      "id": "monde-israel says hezbollah s chief of-4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -46,7 +172,7 @@
       "pubDate": "2026-12-27T03:11:59.000Z"
     },
     {
-      "id": "monde-cameroun plusieurs morts dans un-2",
+      "id": "monde-cameroun plusieurs morts dans un-0",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "RFI",
@@ -55,12 +181,12 @@
       "lang": "fr-FR",
       "isDeclaration": false,
       "titre": "Cameroun: plusieurs morts dans un mouvement de foule avant un concert du rappeur français Tiakola",
-      "resume": "Au Cameroun, le concert du rappeur français Tiakola organisé samedi 26 décembre a pris une tournure tragique. Une bousculade au stade militaire a fait au moins huit morts et plusieurs blessés, selon une source du ministère de la Défense.…",
+      "resume": "Au Cameroun, le concert du rappeur français Tiakola organisé samedi 26 décembre à Yaoundé a pris une tournure tragique. Une bousculade au stade militaire a fait au moins huit morts et plusieurs blessés, selon une source du ministère de la…",
       "lien": "https://www.rfi.fr/fr/musique/20261227-cameroun-plusieurs-morts-dans-un-mouvement-de-foule-avant-un-concert-du-rappeur-fran%C3%A7ais-tiakola",
       "pubDate": "2026-12-27T03:08:03.000Z"
     },
     {
-      "id": "chine_asie-singapore in 2026 political shak-0",
+      "id": "chine_asie-singapore in 2026 political shak-1",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP Asia",
@@ -102,7 +228,21 @@
       "pubDate": "2026-12-27T02:54:48.000Z"
     },
     {
-      "id": "monde-could sudan s eastern front trig-2",
+      "id": "declarations-brazil argentina to continue dev-0",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Brazil, Argentina to continue develop relations despite disagreements between leaders",
+      "resume": "Bilateral relations between Brazil and Argentina are experiencing a crisis after Argentine leader Javier Milei launched sharp attacks against President of Brazil Luiz Inacio Lula da Silva, repeatedly insulting him publicly",
+      "lien": "https://tass.com/economy/2241583",
+      "pubDate": "2026-12-27T02:43:01.000Z"
+    },
+    {
+      "id": "monde-could sudan s eastern front trig-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -116,7 +256,7 @@
       "pubDate": "2026-12-27T02:30:37.000Z"
     },
     {
-      "id": "monde-nouvelle sortie spatiale pour le-0",
+      "id": "monde-nouvelle sortie spatiale pour le-3",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Courrier Int.",
@@ -130,35 +270,7 @@
       "pubDate": "2026-12-27T02:08:32.000Z"
     },
     {
-      "id": "declarations-cuban president says will not su-0",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "Google News · Dirigeants",
-      "perspective": "Interviews & propos",
-      "kind": "aggregator",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Cuban president says will not surrender in face of US aggression - AFP.com",
-      "resume": "Cuban president says will not surrender in face of US aggression &nbsp;&nbsp; AFP.com",
-      "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPOUZrc3NyUzhKZWRWRWlKU25UOWhUbzdtd0Q5a0R3TGZ2ZDd5WGozT213NF93Ym50YVNKVnpKQWp3bEJQUUdUY0t5Uk9faGd5TUtEU3RDVlJHbW9KNVlUTTJ2VVk4ZDFhV2FCRi1oeEYtaDhoMkVzM2JxaENnYjNIYjFMYm9KR0Jk?oc=5",
-      "pubDate": "2026-12-27T02:03:06.000Z"
-    },
-    {
-      "id": "monde-beirut airport to suspend flight-3",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Beirut airport to suspend flights as Hezbollah stages longest sit-in yet",
-      "resume": "Lebanon’s national carrier cancels 36 flights as Hezbollah supporters block access to Beirut airport.",
-      "lien": "https://www.aljazeera.com/news/2026/12/27/beirut-airport-to-suspend-flights-as-hezbollah-stages-longest-sit-in-yet?traffic_source=rss",
-      "pubDate": "2026-12-27T01:53:44.000Z"
-    },
-    {
-      "id": "declarations-police detained 29 protesters in-0",
+      "id": "declarations-police detained 29 protesters in-1",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -172,21 +284,7 @@
       "pubDate": "2026-12-27T01:52:01.000Z"
     },
     {
-      "id": "monde-clashes erupt at anti government-4",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Clashes erupt at anti-government protests in Israel",
-      "resume": "Thousands joined anti-government protests in Tel Aviv on Saturday.",
-      "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/27/clashes-erupt-at-anti-government-protests-in-israel?traffic_source=rss",
-      "pubDate": "2026-12-27T01:37:04.000Z"
-    },
-    {
-      "id": "chine_asie-escaping to the chinese countrys-1",
+      "id": "chine_asie-escaping to the chinese countrys-2",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP China",
@@ -200,7 +298,7 @@
       "pubDate": "2026-12-27T01:30:07.000Z"
     },
     {
-      "id": "declarations-london eyeing extension of secon-1",
+      "id": "declarations-london eyeing extension of secon-2",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -214,7 +312,7 @@
       "pubDate": "2026-12-27T01:22:00.000Z"
     },
     {
-      "id": "declarations-poland s rzeszow airport resumes-2",
+      "id": "declarations-poland s rzeszow airport resumes-3",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -228,7 +326,7 @@
       "pubDate": "2026-12-27T01:00:01.000Z"
     },
     {
-      "id": "declarations-lebanese armed forces demanded h-3",
+      "id": "declarations-lebanese armed forces demanded h-4",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -270,21 +368,7 @@
       "pubDate": "2026-12-27T00:38:41.000Z"
     },
     {
-      "id": "monde-arab bus driver attacked by grou-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Arab bus driver attacked by group of yeshiva Jews",
-      "resume": "An Arab bus driver was injured after being attacked in an illegal Israeli settlement on Saturday.",
-      "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/27/arab-bus-driver-attacked-by-group-of-yeshiva-jews?traffic_source=rss",
-      "pubDate": "2026-12-27T00:12:17.000Z"
-    },
-    {
-      "id": "declarations-sixty seven people injured after-4",
+      "id": "declarations-sixty seven people injured after-5",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -298,21 +382,7 @@
       "pubDate": "2026-12-27T00:10:01.000Z"
     },
     {
-      "id": "declarations-dialogue with russia needed to a-5",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Dialogue with Russia needed to achieve peace in Ukraine — Finland’s President",
-      "resume": "Alexander Stubb emphasized that talks are needed because it is impossible to have the settlement without discussing the conditions of peace with Russia",
-      "lien": "https://tass.com/world/2241565",
-      "pubDate": "2026-12-27T00:06:57.000Z"
-    },
-    {
-      "id": "chine_asie-too much trouble why japan is wa-1",
+      "id": "chine_asie-too much trouble why japan is wa-2",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP Asia",
@@ -326,7 +396,7 @@
       "pubDate": "2026-12-27T00:00:09.000Z"
     },
     {
-      "id": "monde-liban frappe de l armee israelie-1",
+      "id": "monde-liban frappe de l armee israelie-2",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "RFI",
@@ -550,7 +620,7 @@
       "pubDate": "2026-12-26T20:55:51.000Z"
     },
     {
-      "id": "monde-cuba l armee americaine repositi-0",
+      "id": "monde-cuba l armee americaine repositi-1",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "RFI",
@@ -648,7 +718,7 @@
       "pubDate": "2026-12-26T19:18:49.000Z"
     },
     {
-      "id": "declarations-mercedes benz ceo says the compa-2",
+      "id": "declarations-mercedes benz ceo says the compa-1",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "Google News · Dirigeants",
@@ -732,7 +802,7 @@
       "pubDate": "2026-12-26T17:38:57.000Z"
     },
     {
-      "id": "monde-le sommeil est il meilleur quand-1",
+      "id": "monde-le sommeil est il meilleur quand-4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Courrier Int.",
@@ -774,7 +844,7 @@
       "pubDate": "2026-12-26T16:48:08.000Z"
     },
     {
-      "id": "declarations-chad president deby says boko ha-5",
+      "id": "declarations-chad president deby says boko ha-4",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "Google News · Dirigeants",
@@ -802,7 +872,7 @@
       "pubDate": "2026-12-26T16:34:51.000Z"
     },
     {
-      "id": "monde-ces medias qui nous poussent a s-2",
+      "id": "monde-ces medias qui nous poussent a s-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Courrier Int.",
@@ -830,7 +900,7 @@
       "pubDate": "2026-12-26T16:30:07.000Z"
     },
     {
-      "id": "declarations-south korean president says nucl-1",
+      "id": "declarations-south korean president says nucl-0",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "Google News · Dirigeants",
@@ -856,20 +926,6 @@
       "resume": "Découvrez le hygge, ou l'art de vivre fondé sur le bien‑être des danois.",
       "lien": "https://www.france24.com/fr/vid%C3%A9o/20261226-danemark-le-hygge-un-art-de-vivre-et-un-sentiment-de-confort",
       "pubDate": "2026-12-26T16:22:35.000Z"
-    },
-    {
-      "id": "monde-au paraguay vers l evacuation to-3",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Courrier Int.",
-      "perspective": "Presse internationale",
-      "kind": "independent",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Au Paraguay, vers l’évacuation totale de la ville d’Alberdi, cernée par les inondations",
-      "resume": "Le Paraguay fait partie des pays d’Amérique du Sud frappés de plein fouet par le phénomène El Niño ces derniers mois, et a subi des intempéries meurtrières. Ce samedi 26 décembre, les autorités ont ordonné l’évacuation d’Alberdi, ville…",
-      "lien": "https://www.courrierinternational.com/article/el-nino-au-paraguay-vers-l-evacuation-totale-de-la-ville-d-alberdi-cernee-par-les-inondations_298125",
-      "pubDate": "2026-12-26T16:16:15.000Z"
     },
     {
       "id": "chine_asie-unrest grows in bangladesh borde-0",
@@ -984,20 +1040,6 @@
       "pubDate": "2026-12-26T15:54:50.000Z"
     },
     {
-      "id": "monde-harry potter sur hbo le dilemme -4",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Courrier Int.",
-      "perspective": "Presse internationale",
-      "kind": "independent",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "“Harry Potter”, sur HBO : le dilemme moral des fans de la franchise",
-      "resume": "La nouvelle série “Harry Potter” a débarqué sur HBO ce 25 décembre. De nombreux fans se demandent si la regarder est éthique, alors que l’autrice J.K. Rowling, qui participe à la production, est ouvertement transphobe. La presse anglophone…",
-      "lien": "https://www.courrierinternational.com/article/serie-harry-potter-sur-hbo-le-dilemme-moral-des-fans-de-la-franchise_296917",
-      "pubDate": "2026-12-26T15:54:47.000Z"
-    },
-    {
       "id": "monde-tchad deby promet de poursuivre -4",
       "topicKey": "monde",
       "topicLabel": "Monde",
@@ -1054,6 +1096,20 @@
       "pubDate": "2026-12-26T15:09:15.000Z"
     },
     {
+      "id": "declarations-finland investigates suspected r-5",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "Google News · Dirigeants",
+      "perspective": "Interviews & propos",
+      "kind": "aggregator",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Finland investigates suspected Russian airspace violation on Christmas evening, minister says - The Kyiv Independent",
+      "resume": "Finland investigates suspected Russian airspace violation on Christmas evening, minister says &nbsp;&nbsp; The Kyiv Independent",
+      "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQTEVMdEtFUkN0TTEzTmQ1ZERRaTdwYlBwci1tZU9HbGQyT3E4X3FQSXhpRzNCRi05QkMtX0tlajk4aGhHV005V01nQlFucTQzWnQ3RjNxc1NKVWVzNHJfR0xUb2kwQUJZZHpscjZ1SzRPWTV3a3IzSHVHMXdDcXN5b3RqZUNwd0dnTk9UWmF6VmtOT2FuazRlTm5lVElWVmZYRXZqRjFOSTlZVzR0S3Ywak9DNXMtbGhkeV9LMjJB?oc=5",
+      "pubDate": "2026-12-26T15:01:42.000Z"
+    },
+    {
       "id": "economie-the silver dollar why 50 plus in-4",
       "topicKey": "economie",
       "topicLabel": "Économie",
@@ -1082,21 +1138,7 @@
       "pubDate": "2026-12-26T15:00:02.000Z"
     },
     {
-      "id": "monde-en ouganda les derives des hopit-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Courrier Int.",
-      "perspective": "Presse internationale",
-      "kind": "independent",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "En Ouganda, les dérives des hôpitaux privés soutenus par l’Europe",
-      "resume": "Abreuvées de millions de dollars, des cliniques prétendument de pointe promettent d’améliorer l’accès aux soins en Afrique. Mais, derrière la vitrine de l’aide au développement international, la réalité est tout autre. “The Continent” a…",
-      "lien": "https://www.courrierinternational.com/article/enquete-en-ouganda-les-derives-des-hopitaux-prives-soutenus-par-l-europe_293360",
-      "pubDate": "2026-12-26T14:40:14.000Z"
-    },
-    {
-      "id": "chine_asie-japan boy 3 found dead in ditch -2",
+      "id": "chine_asie-japan boy 3 found dead in ditch -3",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP Asia",
@@ -1138,7 +1180,7 @@
       "pubDate": "2026-12-26T14:00:10.000Z"
     },
     {
-      "id": "chine_asie-in the final 2 years of xi trump-2",
+      "id": "chine_asie-in the final 2 years of xi trump-3",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP China",
@@ -1194,7 +1236,7 @@
       "pubDate": "2026-12-26T13:00:22.000Z"
     },
     {
-      "id": "chine_asie-china reportedly buys russian il-3",
+      "id": "chine_asie-china reportedly buys russian il-4",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP China",
@@ -1320,7 +1362,7 @@
       "pubDate": "2026-12-26T11:00:12.000Z"
     },
     {
-      "id": "environnement-les gens hurlaient en appelant l-0",
+      "id": "environnement-les gens hurlaient en appelant l-1",
       "topicKey": "environnement",
       "topicLabel": "Environnement",
       "source": "Le Monde Planète",
@@ -1334,7 +1376,7 @@
       "pubDate": "2026-12-26T10:56:45.000Z"
     },
     {
-      "id": "chine_asie-cousin of slain new york chef ja-4",
+      "id": "chine_asie-cousin of slain new york chef ja-5",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP China",
@@ -1360,20 +1402,6 @@
       "resume": "The first of three planned 48-hour ceasefires ended just over an hour before Kyiv mayor Vitali Klitschko reported the attack.",
       "lien": "https://www.themoscowtimes.com/2026/12/26/one-killed-as-kyiv-hit-by-missiles-after-christmas-ceasefire-a812620",
       "pubDate": "2026-12-26T10:11:22.000Z"
-    },
-    {
-      "id": "chine_asie-chinese robot lab raises hope of-5",
-      "topicKey": "chine_asie",
-      "topicLabel": "Chine & Asie",
-      "source": "SCMP China",
-      "perspective": "Chine / Hong Kong",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Chinese robot lab raises hope of faster cancer drug tests using patients’ own tumour cells",
-      "resume": "A robot lab in China has kept tiny clusters of a patient’s own tumour alive to test and find the most effective cancer drugs in days. The new automated platform designed by Chinese scientists could rapidly accelerate preclinical testing of…",
-      "lien": "https://www.scmp.com/news/china/science/article/3379363/chinese-robot-lab-raises-hope-faster-cancer-drug-tests-using-patients-own-tumour-cells",
-      "pubDate": "2026-12-26T10:00:08.000Z"
     },
     {
       "id": "economie-keep the labels and sell it stra-1",
@@ -1516,7 +1544,7 @@
       "pubDate": "2026-12-26T07:05:51.000Z"
     },
     {
-      "id": "chine_asie-malaysia s sarawak now offers fr-3",
+      "id": "chine_asie-malaysia s sarawak now offers fr-4",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP Asia",
@@ -1544,7 +1572,7 @@
       "pubDate": "2026-12-26T06:38:09.000Z"
     },
     {
-      "id": "chine_asie-japan lawmakers visit execution -4",
+      "id": "chine_asie-japan lawmakers visit execution -5",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP Asia",
@@ -1628,20 +1656,6 @@
       "pubDate": "2026-12-26T05:00:28.000Z"
     },
     {
-      "id": "chine_asie-residents sue developer glp japa-5",
-      "topicKey": "chine_asie",
-      "topicLabel": "Chine & Asie",
-      "source": "SCMP Asia",
-      "perspective": "Asie-Pacifique",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Residents sue developer GLP Japan to halt data centre project",
-      "resume": "Residents of Tokyo’s Akishima suburb have sued developer GLP to halt construction of ‌a data centre and logistics complex they contend would threaten their well-being, with their lawyers saying it is the first lawsuit in Japan filed…",
-      "lien": "https://www.scmp.com/news/asia/east-asia/article/3379380/residents-sue-developer-glp-japan-halt-data-centre-project",
-      "pubDate": "2026-12-26T05:00:13.000Z"
-    },
-    {
       "id": "economie-global competition for share of -2",
       "topicKey": "economie",
       "topicLabel": "Économie",
@@ -1656,7 +1670,7 @@
       "pubDate": "2026-12-26T05:00:09.000Z"
     },
     {
-      "id": "environnement-en ukraine les crimes de guerre -2",
+      "id": "environnement-en ukraine les crimes de guerre -3",
       "topicKey": "environnement",
       "topicLabel": "Environnement",
       "source": "Le Monde Planète",
@@ -1668,20 +1682,6 @@
       "resume": "Depuis 2023 et la destruction d’un barrage sur le Dniepr, l’Ukraine a systématisé les poursuites pour écocide contre l’envahisseur russe. Grâce aux efforts de la justice et de la société civile pour surmonter le pénible travail de…",
       "lien": "https://www.lemonde.fr/planete/article/2026/12/26/en-ukraine-les-crimes-de-guerre-contre-l-environnement-terrain-d-une-bataille-judiciaire-sans-precedent_6825465_3244.html",
       "pubDate": "2026-12-26T05:00:08.000Z"
-    },
-    {
-      "id": "culture-marion cotillard a l affiche dan-4",
-      "topicKey": "culture",
-      "topicLabel": "Culture",
-      "source": "Le Monde Culture",
-      "perspective": "France / UE",
-      "kind": "independent",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Marion Cotillard à l’affiche dans « Roma Elastica » : « Jouer dans un film de Bertrand Mandico, c’est entrer dans une œuvre d’art »",
-      "resume": "L’actrice française, qui incarne une star sur le déclin dans le dernier long-métrage du cinéaste, évoque, dans un entretien au « Monde », l’univers singulier du réalisateur et le vieillissement au cinéma.",
-      "lien": "https://www.lemonde.fr/culture/article/2026/12/26/marion-cotillard-a-l-affiche-dans-roma-elastica-jouer-dans-un-film-de-bertrand-mandico-c-est-entrer-dans-une-uvre-d-art_6825463_3246.html",
-      "pubDate": "2026-12-26T04:45:02.000Z"
     }
   ]
 }
