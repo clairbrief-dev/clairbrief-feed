@@ -1,10 +1,108 @@
 {
-  "generatedAt": "2026-12-27T02:41:13.270Z",
+  "generatedAt": "2026-12-27T03:43:07.141Z",
   "count": 120,
-  "sourcesCount": 32,
+  "sourcesCount": 33,
   "items": [
     {
-      "id": "monde-could sudan s eastern front trig-0",
+      "id": "monde-israeli strike targeting hezboll-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Israeli strike targeting Hezbollah commander threatens “fragile” truce",
+      "resume": "An Israeli strike targeting Hezbollah commander Bilal Abu Issa threatens to break Lebanon’s fragile truce.",
+      "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israeli-strike-targeting-hezbollah-commander-threatens-fragile-truce-2?traffic_source=rss",
+      "pubDate": "2026-12-27T03:21:40.000Z"
+    },
+    {
+      "id": "monde-from beijing to miami 10 key rea-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "SCMP World",
+      "perspective": "Asie / International",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "From Beijing to Miami: 10 key reads on Xi Jinping and Donald Trump’s 4 summits in 2026",
+      "resume": "Catch up on some of SCMP’s biggest stories about Xi Jinping and Donald Trump’s meetings this year. If you would like to see more of our reporting, please consider subscribing. 1. The longest day – how the Xi-Trump summit reset China-US…",
+      "lien": "https://www.scmp.com/news/china/article/3378545/beijing-miami-10-key-reads-xi-jinping-and-donald-trumps-4-summits-2026",
+      "pubDate": "2026-12-27T03:20:06.000Z"
+    },
+    {
+      "id": "monde-israel says hezbollah s chief of-1",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Israel says Hezbollah’s chief of staff targeted in strike near Beirut",
+      "resume": "The attack on Bilal Abu Issa was &#039;to remove an immediate threat&#039;, Israeli military says.",
+      "lien": "https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut?traffic_source=rss",
+      "pubDate": "2026-12-27T03:11:59.000Z"
+    },
+    {
+      "id": "monde-cameroun plusieurs morts dans un-2",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "RFI",
+      "perspective": "Francophonie / Monde",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Cameroun: plusieurs morts dans un mouvement de foule avant un concert du rappeur français Tiakola",
+      "resume": "Au Cameroun, le concert du rappeur français Tiakola organisé samedi 26 décembre a pris une tournure tragique. Une bousculade au stade militaire a fait au moins huit morts et plusieurs blessés, selon une source du ministère de la Défense.…",
+      "lien": "https://www.rfi.fr/fr/musique/20261227-cameroun-plusieurs-morts-dans-un-mouvement-de-foule-avant-un-concert-du-rappeur-fran%C3%A7ais-tiakola",
+      "pubDate": "2026-12-27T03:08:03.000Z"
+    },
+    {
+      "id": "chine_asie-singapore in 2026 political shak-0",
+      "topicKey": "chine_asie",
+      "topicLabel": "Chine & Asie",
+      "source": "SCMP Asia",
+      "perspective": "Asie-Pacifique",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Singapore in 2026: political shake-ups, a dialect debate and the worst haze in 11 years",
+      "resume": "Singapore had an eventful 2026, marked by an opposition leader’s political setback, mounting trade friction with Washington and an unwelcome return of transboundary haze. The year opened with the removal of Workers’ Party chief Pritam…",
+      "lien": "https://www.scmp.com/week-asia/politics/article/3379333/singapore-2026-political-shake-ups-dialect-debate-and-worst-haze-11-years",
+      "pubDate": "2026-12-27T03:00:10.000Z"
+    },
+    {
+      "id": "economie-luxury complexes leverage shangh-0",
+      "topicKey": "economie",
+      "topicLabel": "Économie",
+      "source": "SCMP Business",
+      "perspective": "Asie / Économie",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Luxury complexes leverage Shanghai’s history, heritage as affluent buyers flock",
+      "resume": "While property markets across many Chinese cities are still searching for a floor, affluent buyers nationwide are hunting for luxury homes in Shanghai, with a new cohort of sophisticated younger homebuyers today seeking the new within the…",
+      "lien": "https://www.scmp.com/business/article/3378949/luxury-complexes-leverage-shanghais-history-heritage-affluent-buyers-flock",
+      "pubDate": "2026-12-27T03:00:07.000Z"
+    },
+    {
+      "id": "declarations-cuba ne se rendra pas face a une-0",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "Google News · France/UE",
+      "perspective": "Déclarations FR/UE",
+      "kind": "aggregator",
+      "lang": "fr-FR",
+      "isDeclaration": true,
+      "titre": "Cuba ne se rendra pas face à une agression américaine, affirme son président - Le Figaro",
+      "resume": "Cuba ne se rendra pas face à une agression américaine, affirme son président &nbsp;&nbsp; Le Figaro",
+      "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNamhTb01lb2Z0dV9LZ19ZSHJKMFdVVWhCd3Z6MFAyQXYzcGNCTFZibVhKTUhJekstZU0tOEZxeFVfVnZDSldyQVBJNFRKOFFTdU1JOHRfcXJkc05MZFpTY2hMZGpSekZhSTVzM0J1N2VjNGRwbko2azV3eUdaclJuT2V1d2FEc0dkcFBGeGNuSzR3SEJ2MG9MTUdVNVU1ZFRqeTVZYk1HMlM3VUNRMVBjdjd5ZjM0VnJpOHBfb2l4RQ?oc=5",
+      "pubDate": "2026-12-27T02:54:48.000Z"
+    },
+    {
+      "id": "monde-could sudan s eastern front trig-2",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -32,7 +130,21 @@
       "pubDate": "2026-12-27T02:08:32.000Z"
     },
     {
-      "id": "monde-beirut airport to suspend flight-1",
+      "id": "declarations-cuban president says will not su-0",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "Google News · Dirigeants",
+      "perspective": "Interviews & propos",
+      "kind": "aggregator",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Cuban president says will not surrender in face of US aggression - AFP.com",
+      "resume": "Cuban president says will not surrender in face of US aggression &nbsp;&nbsp; AFP.com",
+      "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPOUZrc3NyUzhKZWRWRWlKU25UOWhUbzdtd0Q5a0R3TGZ2ZDd5WGozT213NF93Ym50YVNKVnpKQWp3bEJQUUdUY0t5Uk9faGd5TUtEU3RDVlJHbW9KNVlUTTJ2VVk4ZDFhV2FCRi1oeEYtaDhoMkVzM2JxaENnYjNIYjFMYm9KR0Jk?oc=5",
+      "pubDate": "2026-12-27T02:03:06.000Z"
+    },
+    {
+      "id": "monde-beirut airport to suspend flight-3",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -60,21 +172,7 @@
       "pubDate": "2026-12-27T01:52:01.000Z"
     },
     {
-      "id": "declarations-cuban president says will not su-4",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "Google News · Dirigeants",
-      "perspective": "Interviews & propos",
-      "kind": "aggregator",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Cuban president says will not surrender in face of US aggression: local media - Arab News",
-      "resume": "Cuban president says will not surrender in face of US aggression: local media &nbsp;&nbsp; Arab News",
-      "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQY0xGbG42Y25EcEN5bENzVzJBNkJHYzNDSXg0aFIyUzVTUTZpNXE1TW13ZDB3NUhhQ1dxcmd1ZWY0MURTc1A1ajVpUUJtOXpQVHM3MGR5R2dSUFZrbFJiYTBMY1Y5Q19Sb2xRenkyTi1CbjVHMDRudmstc2MtNWJNVXJHdkxzZUcyT2EwaDBaMDZZVExpZGlqbGQ3MjAwUUJfWHE1ZG5JM080aDR3Q0F6RmpZWVlFZw?oc=5",
-      "pubDate": "2026-12-27T01:39:26.000Z"
-    },
-    {
-      "id": "monde-clashes erupt at anti government-2",
+      "id": "monde-clashes erupt at anti government-4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -88,7 +186,7 @@
       "pubDate": "2026-12-27T01:37:04.000Z"
     },
     {
-      "id": "chine_asie-escaping to the chinese countrys-0",
+      "id": "chine_asie-escaping to the chinese countrys-1",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP China",
@@ -172,7 +270,7 @@
       "pubDate": "2026-12-27T00:38:41.000Z"
     },
     {
-      "id": "monde-arab bus driver attacked by grou-3",
+      "id": "monde-arab bus driver attacked by grou-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -214,7 +312,7 @@
       "pubDate": "2026-12-27T00:06:57.000Z"
     },
     {
-      "id": "chine_asie-too much trouble why japan is wa-0",
+      "id": "chine_asie-too much trouble why japan is wa-1",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP Asia",
@@ -226,34 +324,6 @@
       "resume": "For generations, sending new year cards was considered a matter of good manners in Japan. These days, Sumie Kawakami worries that sending one might be downright rude. “Anyone who receives a card then feels obliged to send one back and I…",
       "lien": "https://www.scmp.com/week-asia/people/article/3379337/too-much-trouble-why-japan-walking-away-its-new-year-traditions",
       "pubDate": "2026-12-27T00:00:09.000Z"
-    },
-    {
-      "id": "monde-dominican republic seizes cuba b-4",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Dominican Republic seizes Cuba-bound fuel shipment",
-      "resume": "Dominican authorities confiscate diesel from Comoros-flagged vessel with help from two US government agencies.",
-      "lien": "https://www.aljazeera.com/news/2026/12/27/dominican-republic-seizes-cuba-bound-fuel-shipment?traffic_source=rss",
-      "pubDate": "2026-12-27T00:00:02.000Z"
-    },
-    {
-      "id": "monde-iran war live israel claims kill-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Iran war live: Israel claims killing Hezbollah official; Iraq on high alert",
-      "resume": "Israel&#039;s military claims killing Hezbollah chief of staff as the group&#039;s supporters resume protests in Beirut.",
-      "lien": "https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert?traffic_source=rss",
-      "pubDate": "2026-12-27T00:00:00.000Z"
     },
     {
       "id": "monde-liban frappe de l armee israelie-1",
@@ -354,7 +424,7 @@
       "pubDate": "2026-12-26T22:41:01.000Z"
     },
     {
-      "id": "monde-israel says it killed hezbollah -0",
+      "id": "monde-israel says it killed hezbollah -1",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "SCMP World",
@@ -410,7 +480,7 @@
       "pubDate": "2026-12-26T22:31:27.000Z"
     },
     {
-      "id": "monde-poland says russian drone crashe-1",
+      "id": "monde-poland says russian drone crashe-2",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "SCMP World",
@@ -438,7 +508,7 @@
       "pubDate": "2026-12-26T22:07:30.000Z"
     },
     {
-      "id": "monde-israel s new pm warns against in-2",
+      "id": "monde-israel s new pm warns against in-3",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "SCMP World",
@@ -452,7 +522,7 @@
       "pubDate": "2026-12-26T21:43:38.000Z"
     },
     {
-      "id": "monde-israel des milliers de manifesta-2",
+      "id": "monde-israel des milliers de manifesta-3",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "RFI",
@@ -508,7 +578,7 @@
       "pubDate": "2026-12-26T20:33:37.000Z"
     },
     {
-      "id": "monde-man kills 4 including 3 children-3",
+      "id": "monde-man kills 4 including 3 children-4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "SCMP World",
@@ -550,7 +620,7 @@
       "pubDate": "2026-12-26T20:04:02.000Z"
     },
     {
-      "id": "monde-20 women killed in second nigeri-4",
+      "id": "monde-20 women killed in second nigeri-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "SCMP World",
@@ -592,20 +662,6 @@
       "pubDate": "2026-12-26T19:15:00.000Z"
     },
     {
-      "id": "monde-cuba vows no surrender as us mil-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "SCMP World",
-      "perspective": "Asie / International",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Cuba vows no surrender as US military planes, warship close in",
-      "resume": "Cuban President Miguel Diaz-Canel declared on Saturday that his country will not surrender in the face of aggression from the United States amid growing speculation about a possible US military operation on the island, the state-run Granma…",
-      "lien": "https://www.scmp.com/news/world/americas/article/3379419/us-military-tight-lipped-after-warship-spotted-cubas-coast",
-      "pubDate": "2026-12-26T19:13:34.000Z"
-    },
-    {
       "id": "monde-turkey put hamas chief under pro-4",
       "topicKey": "monde",
       "topicLabel": "Monde",
@@ -634,7 +690,7 @@
       "pubDate": "2026-12-26T18:40:51.000Z"
     },
     {
-      "id": "monde-ukraine la demission de zaloujny-3",
+      "id": "monde-ukraine la demission de zaloujny-4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "RFI",
@@ -718,7 +774,7 @@
       "pubDate": "2026-12-26T16:48:08.000Z"
     },
     {
-      "id": "declarations-chad president deby says boko ha-3",
+      "id": "declarations-chad president deby says boko ha-5",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "Google News · Dirigeants",
@@ -772,6 +828,20 @@
       "resume": "En vingt minutes, Xavier Mauduit propose un éclairage synthétique d’un épisode de l’histoire. Réussi et particulièrement bienvenu à l’heure des blocages lycéens et de l’intelligence artificielle.",
       "lien": "https://www.lemonde.fr/culture/article/2026/12/26/le-cours-de-l-histoire-l-essentiel-sur-france-culture-de-petits-abreges-pour-reviser_6825512_3246.html",
       "pubDate": "2026-12-26T16:30:07.000Z"
+    },
+    {
+      "id": "declarations-south korean president says nucl-1",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "Google News · Dirigeants",
+      "perspective": "Interviews & propos",
+      "kind": "aggregator",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "South Korean president says nuclear submarine plan is advancing, but U.S. fuel deal unresolved - PBS",
+      "resume": "South Korean president says nuclear submarine plan is advancing, but U.S. fuel deal unresolved &nbsp;&nbsp; PBS",
+      "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQdm1semxiYWhuRVVWSERCRlhGbkkwWFNnclM5ZlphMGlIVmNwbGloaUtZSVJhM3drTkpEYU1mMXA5b1hSVTZLRXhGbmJPY0lVVzA0blZfM19Cbk85RlVTSUI2WUFkWkNUcHJyb2FkVFZFUE1jUF9vc0NmUVA1VDIzcWhQZm1nR3ZlYml3cmg1R1YyazM5QWswQ0RrVmFqbzg4a1N6ekFzUjFWbFctczNBcjlfb3QxSjlwdDNWOTRRa3VfODZ1N1E?oc=5",
+      "pubDate": "2026-12-26T16:27:07.000Z"
     },
     {
       "id": "monde-danemark le hygge l art de vivre-2",
@@ -956,20 +1026,6 @@
       "pubDate": "2026-12-26T15:42:40.000Z"
     },
     {
-      "id": "monde-liban le hezbollah bloque a nouv-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "RFI",
-      "perspective": "Francophonie / Monde",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Liban: le Hezbollah bloque à nouveau les accès menant à l'aéroport de Beyrouth après une trêve à Noël",
-      "resume": "L'interruption des manifestations a été de courte durée. Samedi 26 décembre, les membres du Hezbollah sont retournés bloquer les routes menant à l'aéroport de la capitale, afin de protester contre la décision du gouvernement de porter…",
-      "lien": "https://www.rfi.fr/fr/moyen-orient/20261226-liban-le-hezbollah-bloque-%C3%A0-nouveau-les-acc%C3%A8s-menant-%C3%A0-l-a%C3%A9roport-de-beyrouth-apr%C3%A8s-une-tr%C3%AAve-%C3%A0-no%C3%ABl",
-      "pubDate": "2026-12-26T15:36:22.000Z"
-    },
-    {
       "id": "economie-water upgrade delays holding up -0",
       "topicKey": "economie",
       "topicLabel": "Économie",
@@ -996,20 +1052,6 @@
       "resume": "Ne manquez pas \"La Grande Soir&#xE9;e du 31 de Paris\", jeudi 31&#xA0;d&#xE9;cembre sur France 2, la soir&#xE9;e exceptionnelle pour le nouvel an organis&#xE9;e par France T&#xE9;l&#xE9;visions. &#xC0; la baguette&#xA0;: St&#xE9;phane Bern.…",
       "lien": "https://www.franceinfo.fr/economie/medias/france-televisions/c-est-la-plus-belle-recompense-avant-d-animer-la-soiree-du-31-decembre-stephane-bern-devoile-son-reveillon-du-nouvel-an-ideal_8345258.html#xtor=RSS-3-%5Beconomie%5D",
       "pubDate": "2026-12-26T15:09:15.000Z"
-    },
-    {
-      "id": "declarations-finland investigates suspected r-5",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "Google News · Dirigeants",
-      "perspective": "Interviews & propos",
-      "kind": "aggregator",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Finland investigates suspected Russian airspace violation on Christmas evening, minister says - The Kyiv Independent",
-      "resume": "Finland investigates suspected Russian airspace violation on Christmas evening, minister says &nbsp;&nbsp; The Kyiv Independent",
-      "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQTEVMdEtFUkN0TTEzTmQ1ZERRaTdwYlBwci1tZU9HbGQyT3E4X3FQSXhpRzNCRi05QkMtX0tlajk4aGhHV005V01nQlFucTQzWnQ3RjNxc1NKVWVzNHJfR0xUb2kwQUJZZHpscjZ1SzRPWTV3a3IzSHVHMXdDcXN5b3RqZUNwd0dnTk9UWmF6VmtOT2FuazRlTm5lVElWVmZYRXZqRjFOSTlZVzR0S3Ywak9DNXMtbGhkeV9LMjJB?oc=5",
-      "pubDate": "2026-12-26T15:01:42.000Z"
     },
     {
       "id": "economie-the silver dollar why 50 plus in-4",
@@ -1054,7 +1096,7 @@
       "pubDate": "2026-12-26T14:40:14.000Z"
     },
     {
-      "id": "chine_asie-japan boy 3 found dead in ditch -1",
+      "id": "chine_asie-japan boy 3 found dead in ditch -2",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP Asia",
@@ -1096,7 +1138,7 @@
       "pubDate": "2026-12-26T14:00:10.000Z"
     },
     {
-      "id": "chine_asie-in the final 2 years of xi trump-1",
+      "id": "chine_asie-in the final 2 years of xi trump-2",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP China",
@@ -1152,7 +1194,7 @@
       "pubDate": "2026-12-26T13:00:22.000Z"
     },
     {
-      "id": "chine_asie-china reportedly buys russian il-2",
+      "id": "chine_asie-china reportedly buys russian il-3",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP China",
@@ -1222,7 +1264,7 @@
       "pubDate": "2026-12-26T12:00:20.000Z"
     },
     {
-      "id": "monde-guerre en ukraine de possibles f-4",
+      "id": "monde-guerre en ukraine de possibles f-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "RFI",
@@ -1292,7 +1334,7 @@
       "pubDate": "2026-12-26T10:56:45.000Z"
     },
     {
-      "id": "chine_asie-cousin of slain new york chef ja-3",
+      "id": "chine_asie-cousin of slain new york chef ja-4",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP China",
@@ -1320,7 +1362,7 @@
       "pubDate": "2026-12-26T10:11:22.000Z"
     },
     {
-      "id": "chine_asie-chinese robot lab raises hope of-4",
+      "id": "chine_asie-chinese robot lab raises hope of-5",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP China",
@@ -1404,7 +1446,7 @@
       "pubDate": "2026-12-26T08:00:16.000Z"
     },
     {
-      "id": "economie-foreign marques are gaining grou-0",
+      "id": "economie-foreign marques are gaining grou-1",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "SCMP Business",
@@ -1474,21 +1516,7 @@
       "pubDate": "2026-12-26T07:05:51.000Z"
     },
     {
-      "id": "chine_asie-xi urges china s politburo to re-5",
-      "topicKey": "chine_asie",
-      "topicLabel": "Chine & Asie",
-      "source": "SCMP China",
-      "perspective": "Chine / Hong Kong",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Xi urges China’s Politburo to resist ‘corrosive influence’ at year-end meeting",
-      "resume": "President Xi Jinping urged Communist Party cadres to “resist predatory luring and corrosive influence” at all times and in all places as he presided over the Politburo’s year-end meeting this week. The session – often called the…",
-      "lien": "https://www.scmp.com/news/china/politics/article/3379388/xi-urges-politburo-resist-corrosive-influence-year-end-meeting",
-      "pubDate": "2026-12-26T07:00:08.000Z"
-    },
-    {
-      "id": "chine_asie-malaysia s sarawak now offers fr-2",
+      "id": "chine_asie-malaysia s sarawak now offers fr-3",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP Asia",
@@ -1516,7 +1544,7 @@
       "pubDate": "2026-12-26T06:38:09.000Z"
     },
     {
-      "id": "chine_asie-japan lawmakers visit execution -3",
+      "id": "chine_asie-japan lawmakers visit execution -4",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP Asia",
@@ -1600,7 +1628,7 @@
       "pubDate": "2026-12-26T05:00:28.000Z"
     },
     {
-      "id": "chine_asie-residents sue developer glp japa-4",
+      "id": "chine_asie-residents sue developer glp japa-5",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP Asia",
@@ -1614,7 +1642,7 @@
       "pubDate": "2026-12-26T05:00:13.000Z"
     },
     {
-      "id": "economie-global competition for share of -1",
+      "id": "economie-global competition for share of -2",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "SCMP Business",
@@ -1654,34 +1682,6 @@
       "resume": "L’actrice française, qui incarne une star sur le déclin dans le dernier long-métrage du cinéaste, évoque, dans un entretien au « Monde », l’univers singulier du réalisateur et le vieillissement au cinéma.",
       "lien": "https://www.lemonde.fr/culture/article/2026/12/26/marion-cotillard-a-l-affiche-dans-roma-elastica-jouer-dans-un-film-de-bertrand-mandico-c-est-entrer-dans-une-uvre-d-art_6825463_3246.html",
       "pubDate": "2026-12-26T04:45:02.000Z"
-    },
-    {
-      "id": "tech-le succes de l escapisme ou comm-2",
-      "topicKey": "tech",
-      "topicLabel": "Tech & sciences",
-      "source": "Le Monde Pixels",
-      "perspective": "France / UE",
-      "kind": "independent",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Le succès de l’escapisme, ou comment la quête de distractions pour échapper au réel est devenue légitime",
-      "resume": "Faire des jeux de rôle, passer des heures à regarder une série, se plonger dans une saga ou encore s’adonner à un sport… Longtemps dévalorisés parce que relevant de la culture de masse, les loisirs qui favorisent l’immersion hors d’un…",
-      "lien": "https://www.lemonde.fr/idees/article/2026/12/26/le-succes-de-l-escapisme-ou-comment-la-quete-de-distractions-pour-echapper-au-reel-est-devenue-legitime_6825460_3232.html",
-      "pubDate": "2026-12-26T04:30:07.000Z"
-    },
-    {
-      "id": "tech-from xi trump putin trilateral t-1",
-      "topicKey": "tech",
-      "topicLabel": "Tech & sciences",
-      "source": "SCMP Tech",
-      "perspective": "Asie / Tech",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "From Xi-Trump-Putin trilateral to AI in maths: top 10 SCMP expert interviews in 2026",
-      "resume": "Catch up on SCMP’s Open Questions and Open Dialogue interviews, featuring leading thinkers, economists and strategists on the biggest geopolitical and economic shifts of 2026. If you would like to see more of our reporting, please consider…",
-      "lien": "https://www.scmp.com/news/china/article/3378469/xi-trump-putin-trilateral-ai-maths-top-10-scmp-expert-interviews-2026",
-      "pubDate": "2026-12-26T03:20:09.000Z"
     }
   ]
 }
