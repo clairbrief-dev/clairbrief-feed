@@ -1,10 +1,24 @@
 {
-  "generatedAt": "2026-12-28T10:47:28.606Z",
+  "generatedAt": "2026-12-28T11:41:34.630Z",
   "count": 120,
-  "sourcesCount": 33,
+  "sourcesCount": 32,
   "items": [
     {
-      "id": "declarations-transneft pumps oil to refinerie-0",
+      "id": "monde-une installation militaire et un-2",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "France Info Monde",
+      "perspective": "France / UE",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Une installation militaire et un chantier naval vis&#xE9;s par des chasseurs F-35&#x2026; Ce que l'on sait des frappes am&#xE9;ricaines men&#xE9;es sur Cuba",
+      "resume": "Le programme de drones de Cuba repr&#xE9;sente \"une menace pour la s&#xE9;curit&#xE9; nationale\" des Etats-Unis, a justifi&#xE9; lundi le chef la diplomatie am&#xE9;ricaine, Marco Rubio, quelques instants apr&#xE8;s l'annonce de cette…",
+      "lien": "https://www.franceinfo.fr/monde/cuba/une-installation-militaire-et-un-chantier-naval-vises-par-des-chasseurs-f-35-ce-que-l-on-sait-des-frappes-americaines-menees-sur-cuba_8346770.html#xtor=RSS-3-%5Bmonde%5D",
+      "pubDate": "2026-12-28T11:38:46.000Z"
+    },
+    {
+      "id": "declarations-us warplanes strike cuban milita-0",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -12,13 +26,27 @@
       "kind": "state",
       "lang": "en-US",
       "isDeclaration": true,
-      "titre": "Transneft pumps oil to refineries, for exports on schedule",
-      "resume": "Coordination with relevant authorities helped to overcome within the shortest possible term the situation evolved in the fuel market several months ago due to Ukrainian attacks against Russian refineries, company CEO Nikolay Tokarev noted",
-      "lien": "https://tass.com/economy/2242137",
-      "pubDate": "2026-12-28T10:41:22.000Z"
+      "titre": "US warplanes strike Cuban military facility, injure one person — president",
+      "resume": "Miguel Diaz-Canel said that it was a limited strike",
+      "lien": "https://tass.com/world/2242205",
+      "pubDate": "2026-12-28T11:35:44.000Z"
     },
     {
-      "id": "declarations-us strike on havana first direct-1",
+      "id": "monde-liban apres les frappes israelie-3",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "RFI",
+      "perspective": "Francophonie / Monde",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Liban: après les frappes israéliennes, le Hezbollah reprend sa mobilisation",
+      "resume": "Après un répit de plusieurs mois, l’aviation israélienne a mené une série de raids dans l’est du Liban et dans le sud de Beyrouth, samedi 26 et dimanche 27 décembre, tuant notamment le chef militaire du Hezbollah, Mohammad Ali Charaf.…",
+      "lien": "https://www.rfi.fr/fr/moyen-orient/20261228-liban-apr%C3%A8s-les-frappes-isra%C3%A9liennes-le-hezbollah-reprend-sa-mobilisation",
+      "pubDate": "2026-12-28T11:34:49.000Z"
+    },
+    {
+      "id": "declarations-ruble s share in russian export -1",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -26,13 +54,363 @@
       "kind": "state",
       "lang": "en-US",
       "isDeclaration": true,
-      "titre": "US strike on Havana first direct confrontation between two countries in Cuba — media",
-      "resume": "Previous incidents did not escalate into full-scale confrontations",
-      "lien": "https://tass.com/world/2242139",
-      "pubDate": "2026-12-28T10:41:09.000Z"
+      "titre": "Ruble’s share in Russian export settlements reaches 64% — Deputy PM Novak",
+      "resume": "Alexander Novak noted that shifting to settlements in national currencies helps maintain foreign trade ties amid Western sanctions",
+      "lien": "https://tass.com/economy/2242203",
+      "pubDate": "2026-12-28T11:31:16.000Z"
     },
     {
-      "id": "chine_asie-thai court suspends 25 senators -0",
+      "id": "environnement-en cote d ivoire premier pays pr-0",
+      "topicKey": "environnement",
+      "topicLabel": "Environnement",
+      "source": "Le Monde Planète",
+      "perspective": "France / UE",
+      "kind": "independent",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "En Côte d’Ivoire, premier pays producteur au monde, l’avenir du cacao menacé par le réchauffement climatique",
+      "resume": "Face à un climat de plus en plus imprévisible et des virus qui déciment une partie des plantations, les planteurs de cacao tentent de s’adapter. Mais sans soutien concret de l’Etat, ils craignent une diminution drastique des récoltes.",
+      "lien": "https://www.lemonde.fr/afrique/article/2026/12/28/en-cote-d-ivoire-premier-pays-producteur-au-monde-l-avenir-du-cacao-menace-par-le-rechauffement-climatique_6826053_3212.html",
+      "pubDate": "2026-12-28T11:30:11.000Z"
+    },
+    {
+      "id": "declarations-russia enters new level of energ-2",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Russia enters new level of energy infrastructure security — Deputy PM Novak",
+      "resume": "The attacks have not stopped, but companies are working very actively and quickly to restore the affected plants and infrastructure, Alexander Novak said",
+      "lien": "https://tass.com/economy/2242201",
+      "pubDate": "2026-12-28T11:29:50.000Z"
+    },
+    {
+      "id": "monde-l ambassadrice de cuba en france-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "France 24",
+      "perspective": "France / Int.",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "L'ambassadrice de Cuba en France dénonce l'agression militaire des États-Unis",
+      "resume": "L’ambassadrice de Cuba en France, Yurielkys Sarduy-Martinez, était l’invitée de France 24 ce 28 décembre 2026, alors que les États-Unis viennent de frapper l’île. Elle dénonce une « agression militaire » illégale contre un État souverain,…",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261228-l-ambassadrice-de-cuba-en-france-d%C3%A9nonce-l-agression-militaire-des-%C3%A9tats-unis",
+      "pubDate": "2026-12-28T11:29:35.000Z"
+    },
+    {
+      "id": "declarations-cuba does not pose threat to us -3",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Cuba does not pose threat to US or any other countries — embassy",
+      "resume": "According to the Cuban Embassy in Moscow, Cuba is a peaceful country that upholds respect for state sovereignty, the peaceful resolution of disputes and coexistence of nations",
+      "lien": "https://tass.com/world/2242199",
+      "pubDate": "2026-12-28T11:27:04.000Z"
+    },
+    {
+      "id": "monde-des d xe9 placements priv xe9 s -0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "France Info Monde",
+      "perspective": "France / UE",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Des d&#xE9;placements priv&#xE9;s de Vladimir Poutine peuvent &#xEA;tre localis&#xE9;s gr&#xE2;ce aux donn&#xE9;es sportives de ses gardes du corps sur l'application Strava, selon \"Le Monde\"",
+      "resume": "Ces informations renforcent les soup&#xE7;ons autour de la nature de villas de luxes qui appartiendraient au pr&#xE9;sident russe. Elles interrogent aussi sur des failles dans sa s&#xE9;curit&#xE9; lors de ses d&#xE9;placements.",
+      "lien": "https://www.franceinfo.fr/monde/russie/vladimir-poutine/des-deplacements-prives-de-vladimir-poutine-peuvent-etre-localises-grace-aux-donnees-sportives-de-ses-gardes-du-corps-sur-l-application-strava-selon-le-monde_8346869.html#xtor=RSS-3-%5Bmonde%5D",
+      "pubDate": "2026-12-28T11:27:04.000Z"
+    },
+    {
+      "id": "monde-cuba etats unis jusqu ou donald -1",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "France 24",
+      "perspective": "France / Int.",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Cuba–États-Unis : jusqu'où Donald Trump peut-il aller ?",
+      "resume": "Thomas Posado, maître de conférences en civilisation latino-américaine à l’Université de Rouen, estime que la marge de manœuvre de Cuba face aux États-Unis est très limitée. Des négociations sont engagées depuis plusieurs mois, mais elles…",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261228-cuba%E2%80%93%C3%A9tats-unis-jusqu-o%C3%B9-donald-trump-peut-il-aller",
+      "pubDate": "2026-12-28T11:26:19.000Z"
+    },
+    {
+      "id": "declarations-kiev conducts troop rotation rec-4",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Kiev conducts troop rotation, recovers dead soldiers during ceasefire — expert",
+      "resume": "Andrey Marochko added that during the ceasefire, Ukrainian and Western media outlets were operating along the entire line of contact, accompanied by staff from Ukraine’s special operations forces’ Psychological and Information Warfare…",
+      "lien": "https://tass.com/politics/2242197",
+      "pubDate": "2026-12-28T11:23:25.000Z"
+    },
+    {
+      "id": "declarations-russia categorically condemns un-5",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Russia categorically condemns unlawful use of force by US against Cuba — Foreign Ministry",
+      "resume": "Moscow calls for an immediate return to political and diplomatic efforts to avoid further escalation",
+      "lien": "https://tass.com/politics/2242185",
+      "pubDate": "2026-12-28T11:20:48.000Z"
+    },
+    {
+      "id": "culture-un rocher pr xe9 historique clas-0",
+      "topicKey": "culture",
+      "topicLabel": "Culture",
+      "source": "France Info Culture",
+      "perspective": "France / UE",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Un rocher pr&#xE9;historique class&#xE9; monument historique partiellement d&#xE9;truit en Dordogne, une enqu&#xEA;te ouverte",
+      "resume": "Un promeneur a d&#xE9;couvert les d&#xE9;g&#xE2;ts vendredi sur la Peyre Dermale, un monolithe datant de la Pr&#xE9;histoire et inscrit au titre des monuments historiques depuis 1960.",
+      "lien": "https://www.franceinfo.fr/culture/patrimoine/un-rocher-prehistorique-classe-monument-historique-partiellement-detruit-en-dordogne-une-enquete-ouverte_8347040.html#xtor=RSS-3-%5Bculture%5D",
+      "pubDate": "2026-12-28T11:18:20.000Z"
+    },
+    {
+      "id": "monde-en nouvelle caledonie des centai-3",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "France 24",
+      "perspective": "France / Int.",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "En Nouvelle-Calédonie, des centaines de convives réunis pour un réveillon solidaire",
+      "resume": "En Nouvelle-Calédonie, près de 300 convives ont participé au réveillon solidaire de Noël. Depuis huit ans, le \"bougna du cœur\" rassemble des familles de toute l'agglomération de la Vallée-du-Tir. Au menu : des dizaines de bougnas,…",
+      "lien": "https://www.france24.com/fr/%C3%A9missions/outre-mer/20261228-nouvelle-cal%C3%A9donie-centaines-convives-r%C3%A9unis-r%C3%A9veillon-solidaire",
+      "pubDate": "2026-12-28T11:14:11.000Z"
+    },
+    {
+      "id": "economie-parac xe9 tamol made in france i-0",
+      "topicKey": "economie",
+      "topicLabel": "Économie",
+      "source": "France Info Éco",
+      "perspective": "France / UE",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Parac&#xE9;tamol \"made in France\" : \"Il en va de notre souverainet&#xE9; et de notre autonomie en termes sanitaires.\"",
+      "resume": "\"Il en va de notre souverainet&#xE9; et de notre autonomie en termes sanitaires, ce ne sont pas que des symboles\", r&#xE9;agit ce lundi sur franceinfo Prisca Thevenot, d&#xE9;put&#xE9;e Ensemble pour la R&#xE9;publique des Hauts-de-Seine…",
+      "lien": "https://www.franceinfo.fr/sante/medicament/paracetamol-made-in-france-il-en-va-de-notre-souverainete-et-de-notre-autonomie-en-termes-sanitaires_8347043.html#xtor=RSS-3-%5Beconomie%5D",
+      "pubDate": "2026-12-28T11:12:51.000Z"
+    },
+    {
+      "id": "monde-trump doubles down on aggressive-5",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "The Guardian World",
+      "perspective": "UK / Monde",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Trump doubles down on aggressive foreign policy with strikes that dare Cuba to respond",
+      "resume": "Havana has signalled it will defy the US as Trump’s language lays the groundwork for a broader intervention US attacks Cuba – latest updates Donald Trump is ready for a war with Cuba, saying the US is “locked and loaded” after strikes on…",
+      "lien": "https://www.theguardian.com/world/2026/dec/28/donald-trump-aggressive-foreign-policy-strikes-dare-cuba-respond",
+      "pubDate": "2026-12-28T11:09:04.000Z"
+    },
+    {
+      "id": "russie_eurasie-slovak pm fico putin discuss ukr-0",
+      "topicKey": "russie_eurasie",
+      "topicLabel": "Russie & Eurasie",
+      "source": "The Moscow Times",
+      "perspective": "Russie / Indépendant",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Slovak PM Fico, Putin Discuss Ukraine and Energy Supplies in Moscow",
+      "resume": "Slovakia has sought to ​maintain ⁠political ties with Russia and has argued it would be too costly to wean ⁠itself ​off Russian energy supplies after ​building its infrastructure around them.",
+      "lien": "https://www.themoscowtimes.com/2026/12/28/slovak-pm-fico-putin-discuss-ukraine-and-energy-supplies-in-moscow-a812627",
+      "pubDate": "2026-12-28T11:06:02.000Z"
+    },
+    {
+      "id": "monde-cuba une population prise entre -4",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "France 24",
+      "perspective": "France / Int.",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Cuba : une population prise entre crise économique et menace américaine",
+      "resume": "Pénuries alimentaires, coupures d'électricité, inflation : le quotidien des Cubains s'est encore dégradé depuis le durcissement du blocus américain après la capture de Nicolás Maduro. La menace d'une intervention de Washington, qui plane…",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261228-cuba-une-population-prise-entre-crise-%C3%A9conomique-et-menace-am%C3%A9ricaine",
+      "pubDate": "2026-12-28T11:00:22.000Z"
+    },
+    {
+      "id": "sante-weight loss drugs could slow age-0",
+      "topicKey": "sante",
+      "topicLabel": "Santé",
+      "source": "The Guardian Health",
+      "perspective": "UK / Santé",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Weight-loss drugs could slow ageing process, say scientists",
+      "resume": "Studies in animals show GLP-1s have effect on life expectancy independent of their ability to cut body mass Weight-loss drugs have revolutionised health, from type 2 diabetes to obesity and cardiovascular disease. Now researchers say they…",
+      "lien": "https://www.theguardian.com/science/2026/dec/28/weight-loss-drugs-could-slow-ageing-process-say-scientists",
+      "pubDate": "2026-12-28T11:00:18.000Z"
+    },
+    {
+      "id": "monde-kremlin condemns us strike on cu-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Kremlin condemns US strike on Cuba, calling it ‘unprovoked’",
+      "resume": "Kremlin aide Yuri Ushakov has called the US strikes on Cuba ‘unprecedented’.",
+      "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/28/kremlin-condemns-us-strike-on-cuba-calling-it?traffic_source=rss",
+      "pubDate": "2026-12-28T11:00:17.000Z"
+    },
+    {
+      "id": "chine_asie-taiwan expands arsenal of less l-0",
+      "topicKey": "chine_asie",
+      "topicLabel": "Chine & Asie",
+      "source": "SCMP China",
+      "perspective": "Chine / Hong Kong",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Taiwan expands arsenal of less-lethal weapons to counter Beijing’s maritime militia",
+      "resume": "Taiwan’s coastguard is expanding its arsenal of less-lethal weapons to counter mainland Chinese maritime militia vessels as Beijing steps up efforts to assert jurisdiction in waters around the island. The move comes amid growing concern in…",
+      "lien": "https://www.scmp.com/news/china/military/article/3379543/taiwan-expands-arsenal-less-lethal-weapons-counter-beijings-maritime-militia",
+      "pubDate": "2026-12-28T11:00:09.000Z"
+    },
+    {
+      "id": "chine_asie-built locally powered abroad the-0",
+      "topicKey": "chine_asie",
+      "topicLabel": "Chine & Asie",
+      "source": "SCMP Asia",
+      "perspective": "Asie-Pacifique",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Built locally, powered abroad? The catch in India’s submarine ambition",
+      "resume": "India is trying to reduce its reliance on foreign suppliers for its submarine programme by finding domestic suppliers of key equipment, but analysts say technological gaps may still leave New Delhi dependent on overseas expertise for its…",
+      "lien": "https://www.scmp.com/week-asia/politics/article/3379537/built-locally-powered-abroad-catch-indias-submarine-ambition",
+      "pubDate": "2026-12-28T11:00:06.000Z"
+    },
+    {
+      "id": "culture-les c x153 urs affam xe9 s xa0 n-1",
+      "topicKey": "culture",
+      "topicLabel": "Culture",
+      "source": "France Info Culture",
+      "perspective": "France / UE",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "\"Les C&#x153;urs affam&#xE9;s\"&#xA0;: Nanni Moretti de retour avec une com&#xE9;die romantique enflamm&#xE9;e port&#xE9;e par Louis Garrel",
+      "resume": "Le r&#xE9;alisateur italien revient &#xE0; la fiction pure pour nous raconter une histoire d'amour faite de rendez-vous manqu&#xE9;s.",
+      "lien": "https://www.franceinfo.fr/culture/cinema/sorties-de-films/les-c-urs-affames-nanni-moretti-de-retour-avec-une-comedie-romantique-enflammee-portee-par-louis-garrel_8312853.html#xtor=RSS-3-%5Bculture%5D",
+      "pubDate": "2026-12-28T10:59:17.000Z"
+    },
+    {
+      "id": "monde-ousted pm sheikh hasina vows to -0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "BBC World",
+      "perspective": "UK / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
+      "resume": "Despite facing a death sentence, the 79-year-old leader has said she wants to return from exile.",
+      "lien": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss",
+      "pubDate": "2026-12-28T10:58:53.000Z"
+    },
+    {
+      "id": "monde-cuba a miami la diaspora celebre-5",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "France 24",
+      "perspective": "France / Int.",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Cuba : à Miami, la diaspora célèbre les frappes américaines contre La Havane",
+      "resume": "À Miami, une partie de la diaspora cubaine a célébré les frappes américaines contre La Havane. Un soutien qui s'explique par le rejet historique du communisme et du régime cubain, et qui se traduit aussi par un ancrage républicain d'une…",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261228-cuba-%C3%A0-miami-la-diaspora-c%C3%A9l%C3%A8bre-les-frappes-am%C3%A9ricaines-contre-la-havane",
+      "pubDate": "2026-12-28T10:58:31.000Z"
+    },
+    {
+      "id": "monde-en immersion xe0 cuba une xee le-1",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "France Info Monde",
+      "perspective": "France / UE",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "En immersion &#xE0; Cuba, une &#xEE;le en survie",
+      "resume": "Ce reportage au plus pr&#xE8;s de la population cubaine, qui offre un regard rare sur l'&#xEE;le, a &#xE9;t&#xE9; r&#xE9;alis&#xE9; par une &#xE9;quipe de France T&#xE9;l&#xE9;visions en septembre dernier, quelques mois avant les frappes…",
+      "lien": "https://www.franceinfo.fr/monde/cuba/immersion-rare-a-cuba-une-ile-en-survie_8346944.html#xtor=RSS-3-%5Bmonde%5D",
+      "pubDate": "2026-12-28T10:57:21.000Z"
+    },
+    {
+      "id": "sante-un nouveau foyer de grippe aviai-1",
+      "topicKey": "sante",
+      "topicLabel": "Santé",
+      "source": "France Info Santé",
+      "perspective": "France / UE",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Un nouveau foyer de grippe aviaire d&#xE9;tect&#xE9; dans les Deux-S&#xE8;vres, la France perd son \"statut indemne\"",
+      "resume": "Le nouveau foyer a &#xE9;t&#xE9; confirm&#xE9; par des analyses, alors que la ministre de l'Agriculture venait d'annoncer que la France ne comptait \"plus aucun foyer de grippe aviaire dans ses &#xE9;levages de volailles\".",
+      "lien": "https://www.franceinfo.fr/sante/maladie/grippe-aviaire/un-nouveau-foyer-de-grippe-aviaire-detecte-dans-les-deux-sevres-la-france-perd-son-statut-indemne_8347010.html#xtor=RSS-3-%5Bsante%5D",
+      "pubDate": "2026-12-28T10:56:55.000Z"
+    },
+    {
+      "id": "chine_asie-china s military condemns naked -1",
+      "topicKey": "chine_asie",
+      "topicLabel": "Chine & Asie",
+      "source": "SCMP China",
+      "perspective": "Chine / Hong Kong",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "China’s military condemns ‘naked imperial ambitions’ after US strikes on Cuba",
+      "resume": "China’s military has condemned the latest US military strike against Cuba, calling the move another display of Washington’s “imperial ambitions”. US President Donald Trump announced on Monday that the US had carried out the strikes to…",
+      "lien": "https://www.scmp.com/news/china/diplomacy/article/3379571/chinas-military-condemns-naked-imperial-ambitions-after-us-strikes-cuba",
+      "pubDate": "2026-12-28T10:47:43.000Z"
+    },
+    {
+      "id": "monde-from the bay of pigs to havana a-1",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "From the Bay of Pigs to Havana air strikes: A timeline of US-Cuba tensions",
+      "resume": "US-Cuba ties were snapped after Fidel Castro led Cuba&#039;s 1959 Communist revolution that toppled US-backed dictator.",
+      "lien": "https://www.aljazeera.com/news/2026/12/28/from-the-bay-of-pigs-to-havana-air-strikes-a-timeline-of-us-cuba-tensions?traffic_source=rss",
+      "pubDate": "2026-12-28T10:44:34.000Z"
+    },
+    {
+      "id": "chine_asie-thai court suspends 25 senators -1",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP Asia",
@@ -46,7 +424,7 @@
       "pubDate": "2026-12-28T10:33:50.000Z"
     },
     {
-      "id": "chine_asie-indian administered kashmir sees-0",
+      "id": "chine_asie-indian administered kashmir sees-1",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "BBC Asia",
@@ -58,48 +436,6 @@
       "resume": "Snowfall in Indian-administered Kashmir has exceeded the total recorded in any winter over the past decade, the weather department says.",
       "lien": "https://www.bbc.co.uk/news/videos/cqj9914kk88ko?at_medium=RSS&at_campaign=rss",
       "pubDate": "2026-12-28T10:32:44.000Z"
-    },
-    {
-      "id": "monde-liban explosions au sud de beyro-1",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "France 24",
-      "perspective": "France / Int.",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Liban : explosions au sud de Beyrouth, le Hezbollah invoque un accident industriel",
-      "resume": "Trois explosions ont secoué lundi matin la banlieue sud de Beyrouth, bastion du Hezbollah. Le mouvement pro-iranien évoque un accident industriel dans une usine de chaussures, tandis qu'Israël dément toute frappe dans le secteur. Ces…",
-      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261228-liban-explosions-au-sud-de-beyrouth-le-hezbollah-invoque-un-accident-industriel",
-      "pubDate": "2026-12-28T10:31:36.000Z"
-    },
-    {
-      "id": "declarations-us seeks to change cuba s ruling-2",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "US seeks to change Cuba’s ruling regime to pro-American — Russian lawmaker",
-      "resume": "The United States is hardly concealing its main goal, Leonid Slutsky said",
-      "lien": "https://tass.com/politics/2242133",
-      "pubDate": "2026-12-28T10:30:28.000Z"
-    },
-    {
-      "id": "monde-en serbie le candidat des etudia-2",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "France 24",
-      "perspective": "France / Int.",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "En Serbie, le candidat des étudiants Radomir Saicic élu président",
-      "resume": "En Serbie, Radomir Saicic, candidat soutenu par la Liste étudiante, a remporté dimanche l'élection présidentielle anticipée dès le premier tour avec 86,6 % des voix. Un scrutin marqué par une très faible participation, autour de 33 %,…",
-      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261228-en-serbie-le-candidat-des-%C3%A9tudiants-radomir-saicic-%C3%A9lu-pr%C3%A9sident",
-      "pubDate": "2026-12-28T10:30:17.000Z"
     },
     {
       "id": "culture-ce que dit l irritabilite du reg-0",
@@ -116,7 +452,21 @@
       "pubDate": "2026-12-28T10:30:14.000Z"
     },
     {
-      "id": "monde-cuba s ambassador to qatar stron-0",
+      "id": "monde-patrick mahomes inspires kansas -2",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Patrick Mahomes inspires Kansas City Chiefs’ win over San Francisco 49ers",
+      "resume": "For the first time in NFL history, the league has games on five consecutive days over the Christmas period.",
+      "lien": "https://www.aljazeera.com/sports/2026/12/28/patrick-mahomes-inspires-kansas-city-chiefs-win-over-san-francisco-49ers?traffic_source=rss",
+      "pubDate": "2026-12-28T10:29:51.000Z"
+    },
+    {
+      "id": "monde-cuba s ambassador to qatar stron-3",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -130,77 +480,7 @@
       "pubDate": "2026-12-28T10:29:32.000Z"
     },
     {
-      "id": "monde-cameroun le concert de tiakola t-3",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "France 24",
-      "perspective": "France / Int.",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Cameroun : le concert de Tiakola tourne au drame, sa tournée africaine annulée",
-      "resume": "Un concert du rappeur français Tiakola a viré au drame samedi soir à Yaoundé, au Cameroun. Des mouvements de foule à l'entrée du stade ont fait plus d'une vingtaine de morts et une trentaine de blessés. Une enquête est en cours pour…",
-      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261228-cameroun-le-concert-de-tiakola-tourne-au-drame-sa-tourn%C3%A9e-africaine-annul%C3%A9e",
-      "pubDate": "2026-12-28T10:29:05.000Z"
-    },
-    {
-      "id": "declarations-russia india ties progressing de-3",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Russia-India ties progressing, despite Western pressure — ambassador",
-      "resume": "According to Denis Alipov, Russia and India \"have been consistently expanding industrial and technological cooperation\"",
-      "lien": "https://tass.com/politics/2242123",
-      "pubDate": "2026-12-28T10:21:39.000Z"
-    },
-    {
-      "id": "monde-immersion rare xc0 cuba une xee -0",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "France Info Monde",
-      "perspective": "France / UE",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "IMMERSION RARE &#xC0; CUBA : une &#xEE;le en survie",
-      "resume": "Le pr&#xE9;sident am&#xE9;ricain a annonc&#xE9; lundi que les forces arm&#xE9;es des &#xC9;tats-Unis avaient men&#xE9; une frappe de pr&#xE9;cision contre une installation militaire et un chantier naval &#xE0; La Havane. Ce reportage au…",
-      "lien": "https://www.franceinfo.fr/monde/cuba/immersion-rare-a-cuba-une-ile-en-survie_8346944.html#xtor=RSS-3-%5Bmonde%5D",
-      "pubDate": "2026-12-28T10:21:21.000Z"
-    },
-    {
-      "id": "declarations-american airlines canceled all m-4",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "American Airlines canceled all Monday flights to Cuba — TV",
-      "resume": "Six direct flights from Miami to Havana have been canceled",
-      "lien": "https://tass.com/economy/2242125",
-      "pubDate": "2026-12-28T10:20:45.000Z"
-    },
-    {
-      "id": "monde-une installation militaire et un-1",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "France Info Monde",
-      "perspective": "France / UE",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Une installation militaire et un chantier naval vis&#xE9;s par des chasseurs F-35&#x2026; Ce que l'on sait des frappes am&#xE9;ricaines men&#xE9;es sur Cuba",
-      "resume": "Le programme de drones de Cuba repr&#xE9;sente \"une menace pour la s&#xE9;curit&#xE9; nationale\" des Etats-Unis, a justifi&#xE9; lundi le chef la diplomatie am&#xE9;ricaine, Marco Rubio, quelques instants apr&#xE8;s l'annonce de cette…",
-      "lien": "https://www.franceinfo.fr/monde/cuba/une-installation-militaire-et-un-chantier-naval-vises-par-des-chasseurs-f-35-ce-que-l-on-sait-des-frappes-americaines-menees-sur-cuba_8346770.html#xtor=RSS-3-%5Bmonde%5D",
-      "pubDate": "2026-12-28T10:16:26.000Z"
-    },
-    {
-      "id": "monde-as yemen s war escalates consume-1",
+      "id": "monde-as yemen s war escalates consume-4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -214,21 +494,7 @@
       "pubDate": "2026-12-28T10:15:52.000Z"
     },
     {
-      "id": "declarations-poland romania as germany s shie-5",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Poland, Romania as Germany’s shield, Russia’s possible response to NATO: SVR’s remarks",
-      "resume": "According to the SVR, Russia will launch its first retaliatory strikes against radar stations planned for deployment in Poland and Romania if NATO launches direct aggression against Moscow",
-      "lien": "https://tass.com/politics/2242113",
-      "pubDate": "2026-12-28T10:07:08.000Z"
-    },
-    {
-      "id": "sante-le royaume uni interdit xe0 vie -0",
+      "id": "sante-le royaume uni interdit xe0 vie -2",
       "topicKey": "sante",
       "topicLabel": "Santé",
       "source": "France Info Santé",
@@ -256,7 +522,7 @@
       "pubDate": "2026-12-28T10:02:37.000Z"
     },
     {
-      "id": "chine_asie-resurgent hardliners inside indo-1",
+      "id": "chine_asie-resurgent hardliners inside indo-2",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP Asia",
@@ -284,7 +550,7 @@
       "pubDate": "2026-12-28T10:00:11.000Z"
     },
     {
-      "id": "culture-entre m xe9 moire nationale et q-0",
+      "id": "culture-entre m xe9 moire nationale et q-2",
       "topicKey": "culture",
       "topicLabel": "Culture",
       "source": "France Info Culture",
@@ -298,7 +564,7 @@
       "pubDate": "2026-12-28T10:00:04.000Z"
     },
     {
-      "id": "sante-vrai ou faux une nouvelle xe9 pi-2",
+      "id": "sante-vrai ou faux une nouvelle xe9 pi-4",
       "topicKey": "sante",
       "topicLabel": "Santé",
       "source": "France Info Santé",
@@ -312,21 +578,7 @@
       "pubDate": "2026-12-28T09:59:11.000Z"
     },
     {
-      "id": "monde-bangladesh le retour impossible -4",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "France 24",
-      "perspective": "France / Int.",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Bangladesh : le retour impossible de l'ex-dirigeante Sheikh Hasina",
-      "resume": "Plus de deux ans après avoir fui le Bangladesh pour l'Inde, l'ancienne Première ministre Sheikh Hasina a tenté de rentrer dans son pays ce lundi 28 décembre. Mais les autorités bangladaises lui ont barré l'accès au territoire. Elle promet…",
-      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261228-bangladesh-le-retour-impossible-de-l-ex-dirigeante-sheikh-hasina",
-      "pubDate": "2026-12-28T09:58:27.000Z"
-    },
-    {
-      "id": "russie_eurasie-kremlin calls u s strike on cuba-0",
+      "id": "russie_eurasie-kremlin calls u s strike on cuba-1",
       "topicKey": "russie_eurasie",
       "topicLabel": "Russie & Eurasie",
       "source": "The Moscow Times",
@@ -354,21 +606,7 @@
       "pubDate": "2026-12-28T09:56:43.000Z"
     },
     {
-      "id": "monde-choking fires deadly heat and de-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "The Guardian World",
-      "perspective": "UK / Monde",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Choking fires, deadly heat and devastating floods: 2026 in extreme weather",
-      "resume": "People around the world have contended with unprecedented weather events and their fatal effects caused by the climate catastrophe After the world’s hottest summer since records began in 1850, the death toll from extreme weather in 2026 is…",
-      "lien": "https://www.theguardian.com/world/2026/nov/14/fires-heat-floods-extreme-weather-2026",
-      "pubDate": "2026-12-28T09:56:40.000Z"
-    },
-    {
-      "id": "chine_asie-china s top legislature begins r-0",
+      "id": "chine_asie-china s top legislature begins r-2",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP China",
@@ -382,21 +620,7 @@
       "pubDate": "2026-12-28T09:55:47.000Z"
     },
     {
-      "id": "sante-reportage au royaume uni la cr x-4",
-      "topicKey": "sante",
-      "topicLabel": "Santé",
-      "source": "France Info Santé",
-      "perspective": "France / UE",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "REPORTAGE. Au Royaume-Uni, la cr&#xE9;ation d'une premi&#xE8;re g&#xE9;n&#xE9;ration sans tabac en 2027 suscite des critiques",
-      "resume": "A partir du 1er&#xA0;janvier 2027, toutes les personnes n&#xE9;es &#xE0; partir de 2009 ne pourront jamais l&#xE9;galement acheter de cigarettes, m&#xEA;me &#xE0; 30 ou 50 ans. Concr&#xE8;tement, l'&#xE2;ge l&#xE9;gal pour acheter du tabac…",
-      "lien": "https://www.franceinfo.fr/sante/drogue-addictions/lutte-contre-le-tabagisme/reportage-au-royaume-uni-la-creation-d-une-premiere-generation-sans-tabac-en-2027-suscite-des-critiques_8346623.html#xtor=RSS-3-%5Bsante%5D",
-      "pubDate": "2026-12-28T09:55:44.000Z"
-    },
-    {
-      "id": "chine_asie-who s in who s out malaysia s an-2",
+      "id": "chine_asie-who s in who s out malaysia s an-3",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP Asia",
@@ -410,7 +634,7 @@
       "pubDate": "2026-12-28T09:55:18.000Z"
     },
     {
-      "id": "monde-frappes isra xe9 liennes au liba-2",
+      "id": "monde-frappes isra xe9 liennes au liba-3",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France Info Monde",
@@ -424,21 +648,7 @@
       "pubDate": "2026-12-28T09:54:34.000Z"
     },
     {
-      "id": "monde-cuba donald trump veut il affaib-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "France 24",
-      "perspective": "France / Int.",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Cuba : Donald Trump veut-il affaiblir le régime pour imposer un changement politique ?",
-      "resume": "Les frappes américaines contre Cuba s'inscrivent dans une longue histoire de tensions entre Washington et La Havane. Pour Pascal Drouhaud, spécialiste de l'Amérique latine, Donald Trump cherche à affaiblir le régime cubain afin de…",
-      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261228-cuba-donald-trump-veut-il-affaiblir-le-r%C3%A9gime-pour-imposer-un-changement-politique",
-      "pubDate": "2026-12-28T09:53:42.000Z"
-    },
-    {
-      "id": "monde-us strikes cuba the caribbean is-2",
+      "id": "monde-us strikes cuba the caribbean is-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -452,7 +662,7 @@
       "pubDate": "2026-12-28T09:50:18.000Z"
     },
     {
-      "id": "russie_eurasie-finland confirms downed object w-1",
+      "id": "russie_eurasie-finland confirms downed object w-2",
       "topicKey": "russie_eurasie",
       "topicLabel": "Russie & Eurasie",
       "source": "The Moscow Times",
@@ -460,13 +670,13 @@
       "kind": "independent",
       "lang": "en-US",
       "isDeclaration": false,
-      "titre": "Finland Confirms Downed Object Was Russian Cruise Missile",
+      "titre": "Finland Confirms Downed Object Was Russian Cruise Missile, Briefs Ukraine",
       "resume": "Authorities said it would take time to analyze the components, and final results were not expected immediately.",
-      "lien": "https://www.themoscowtimes.com/2026/12/28/finland-confirms-downed-object-was-russian-cruise-missile-a812625",
+      "lien": "https://www.themoscowtimes.com/2026/12/28/finland-confirms-downed-object-was-russian-cruise-missile-briefs-ukraine-a812625",
       "pubDate": "2026-12-28T09:45:21.000Z"
     },
     {
-      "id": "monde-les images de la frappe am xe9 r-3",
+      "id": "monde-les images de la frappe am xe9 r-4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France Info Monde",
@@ -480,21 +690,7 @@
       "pubDate": "2026-12-28T09:42:07.000Z"
     },
     {
-      "id": "monde-basketball court set on fire by -3",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Basketball court set on fire by flares during Turkish women’s cup final",
-      "resume": "Women’s basketball cup final in Kocaeli province descended into chaos on Sunday after flares were thrown onto the court.",
-      "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/28/basketball-court-set-on-fire-by-flares-during-turkish-womens-cup-final?traffic_source=rss",
-      "pubDate": "2026-12-28T09:41:47.000Z"
-    },
-    {
-      "id": "monde-dire que la france pourrait cont-4",
+      "id": "monde-dire que la france pourrait cont-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France Info Monde",
@@ -522,7 +718,7 @@
       "pubDate": "2026-12-28T09:30:03.000Z"
     },
     {
-      "id": "culture-le film de super h xe9 ros aveng-1",
+      "id": "culture-le film de super h xe9 ros aveng-3",
       "topicKey": "culture",
       "topicLabel": "Culture",
       "source": "France Info Culture",
@@ -530,8 +726,8 @@
       "kind": "public",
       "lang": "fr-FR",
       "isDeclaration": false,
-      "titre": "Le film de super-h&#xE9;ros \"Avengers&#xA0;: Doomsday\" &#xE9;crase la concurrence au box-office nord-am&#xE9;ricain",
-      "resume": "Depuis sa sortie, le film a r&#xE9;colt&#xE9; 1,54 milliard de dollars au box-office mondial malgr&#xE9; des critiques peu &#xE9;logieuses.",
+      "titre": "Le film de super-h&#xE9;ros \"Avengers:&#xA0;Doomsday\" &#xE9;crase la concurrence au box-office nord-am&#xE9;ricain",
+      "resume": "Depuis sa sortie, le film a r&#xE9;colt&#xE9; 1,54&#xA0;milliard de dollars au box-office mondial malgr&#xE9; des critiques peu &#xE9;logieuses.",
       "lien": "https://www.franceinfo.fr/culture/cinema/le-film-de-super-heros-avengers-doomsday-ecrase-la-concurrence-au-box-office-nord-americain_8346827.html#xtor=RSS-3-%5Bculture%5D",
       "pubDate": "2026-12-28T09:26:34.000Z"
     },
@@ -550,7 +746,7 @@
       "pubDate": "2026-12-28T09:25:52.000Z"
     },
     {
-      "id": "culture-du sang de la sueur et des larme-2",
+      "id": "culture-du sang de la sueur et des larme-4",
       "topicKey": "culture",
       "topicLabel": "Culture",
       "source": "France Info Culture",
@@ -578,7 +774,7 @@
       "pubDate": "2026-12-28T09:14:31.000Z"
     },
     {
-      "id": "monde-trump annonce une attaque ciblee-0",
+      "id": "monde-trump annonce une attaque ciblee-1",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Courrier Int.",
@@ -592,21 +788,7 @@
       "pubDate": "2026-12-28T09:12:26.000Z"
     },
     {
-      "id": "monde-nous devons tout faire pour xe9 -5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "France Info Monde",
-      "perspective": "France / UE",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "\"Nous devons tout faire pour &#xE9;viter toute escalade\", r&#xE9;agit la d&#xE9;put&#xE9;e Prisca Thevenot apr&#xE8;s une frappe am&#xE9;ricaine sur Cuba",
-      "resume": "L'ancienne porte-parole du gouvernement d&#xE9;nonce lundi sur franceinfo \"les grandes puissances qui affirment leurs int&#xE9;r&#xEA;ts de fa&#xE7;on extr&#xEA;mement forte\". Les &#xC9;tats-Unis ont r&#xE9;v&#xE9;l&#xE9; dans la…",
-      "lien": "https://www.franceinfo.fr/monde/cuba/nous-devons-tout-faire-pour-eviter-toute-escalade-reagit-la-deputee-prisca-thevenot-apres-une-frappe-americaine-sur-cuba_8346830.html#xtor=RSS-3-%5Bmonde%5D",
-      "pubDate": "2026-12-28T09:11:31.000Z"
-    },
-    {
-      "id": "sante-ils sont compl xe8 tement submer-1",
+      "id": "sante-ils sont compl xe8 tement submer-3",
       "topicKey": "sante",
       "topicLabel": "Santé",
       "source": "France Info Santé",
@@ -634,7 +816,7 @@
       "pubDate": "2026-12-28T09:09:15.000Z"
     },
     {
-      "id": "russie_eurasie-russia won t agree to permanent -2",
+      "id": "russie_eurasie-russia won t agree to permanent -3",
       "topicKey": "russie_eurasie",
       "topicLabel": "Russie & Eurasie",
       "source": "The Moscow Times",
@@ -646,20 +828,6 @@
       "resume": "Lavrov told TASS he believed Ukraine was calling for the permanent truce “to regroup and restore” its military.",
       "lien": "https://www.themoscowtimes.com/2026/12/28/russia-wont-agree-to-permanent-ceasefire-lavrov-tells-tass-a812624",
       "pubDate": "2026-12-28T09:06:49.000Z"
-    },
-    {
-      "id": "monde-taiwan rejects erroneous remarks-4",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Taiwan rejects ‘erroneous remarks’ after Trump calls it part of China",
-      "resume": "Foreign Ministry insists Taiwan&#039;s identity is separate to China, emphasising &#039;made in Taiwan means made in Taiwan.&#039;",
-      "lien": "https://www.aljazeera.com/news/2026/12/28/taiwan-rejects-erroneous-remarks-after-trump-post-calls-it-part-of-china?traffic_source=rss",
-      "pubDate": "2026-12-28T09:06:26.000Z"
     },
     {
       "id": "economie-unplug the internet chinese firm-1",
@@ -704,7 +872,7 @@
       "pubDate": "2026-12-28T09:00:06.000Z"
     },
     {
-      "id": "declarations-trump says cuba is ready to talk-2",
+      "id": "declarations-trump says cuba is ready to talk-3",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "Google News · Dirigeants",
@@ -718,21 +886,7 @@
       "pubDate": "2026-12-28T08:57:00.000Z"
     },
     {
-      "id": "monde-sudan recalls ambassador to ethi-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Sudan recalls ambassador to Ethiopia as border tensions escalate",
-      "resume": "Sudan’s foreign minister has announced plans to shut the Gallabat-Metema border crossing over security concerns.",
-      "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/28/sudan-recalls-ambassador-to-ethiopia-as-border-tensions-escalate?traffic_source=rss",
-      "pubDate": "2026-12-28T08:55:21.000Z"
-    },
-    {
-      "id": "chine_asie-can us 300 billion in gulf oil a-3",
+      "id": "chine_asie-can us 300 billion in gulf oil a-4",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP Asia",
@@ -758,6 +912,20 @@
       "resume": "Alors que le président des États-Unis, Donald Trump, multiplie les menaces à l'encontre de Cuba et annonce avoir lancé des frappes « de précision », retour sur plus d'un demi-siècle de tentatives de Washington pour déloger le pouvoir…",
       "lien": "https://www.rfi.fr/fr/podcasts/la-fabrique-du-monde/20261228-cuba-presque-70-ans-de-tentatives-am%C3%A9ricaines-pour-faire-tomber-le-r%C3%A9gime",
       "pubDate": "2026-12-28T08:30:11.000Z"
+    },
+    {
+      "id": "declarations-trump says he will not sign bill-5",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "Google News · Dirigeants",
+      "perspective": "Interviews & propos",
+      "kind": "aggregator",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Trump says he will not sign bill that puts tight limits on AI chip exports - BBC",
+      "resume": "Trump says he will not sign bill that puts tight limits on AI chip exports &nbsp;&nbsp; BBC",
+      "lien": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBWUzdCd2ZGSlhhOUhpOFB2ZGNTWnlEWmwtalZUcEdVU0xlb0xoT2NFcVR1Uy1wUEZuUHBVX1lldDFvdUFtbl9LX01SRUtHWnItVXhmNEV3Qnhjd2s?oc=5",
+      "pubDate": "2026-12-28T08:29:23.000Z"
     },
     {
       "id": "economie-trump says he will not sign bill-1",
@@ -788,7 +956,7 @@
       "pubDate": "2026-12-28T08:24:36.000Z"
     },
     {
-      "id": "economie-une cellule de r xe9 gularisatio-0",
+      "id": "economie-une cellule de r xe9 gularisatio-1",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "France Info Éco",
@@ -802,7 +970,7 @@
       "pubDate": "2026-12-28T08:23:15.000Z"
     },
     {
-      "id": "declarations-trump says u s launched precisio-4",
+      "id": "declarations-trump says u s launched precisio-2",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "Google News · Dirigeants",
@@ -830,7 +998,7 @@
       "pubDate": "2026-12-28T08:15:08.000Z"
     },
     {
-      "id": "sante-on d xe9 verse sur le 15 l ensem-3",
+      "id": "sante-on d xe9 verse sur le 15 l ensem-5",
       "topicKey": "sante",
       "topicLabel": "Santé",
       "source": "France Info Santé",
@@ -886,20 +1054,6 @@
       "pubDate": "2026-12-28T08:00:04.000Z"
     },
     {
-      "id": "sante-c est une bonne nouvelle qu on r-5",
-      "topicKey": "sante",
-      "topicLabel": "Santé",
-      "source": "France Info Santé",
-      "perspective": "France / UE",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "\"C'est une bonne nouvelle qu'on reproduise en France le parac&#xE9;tamol\", r&#xE9;agit le ministre d&#xE9;l&#xE9;gu&#xE9; charg&#xE9; de l'Industrie apr&#xE8;s un accord entre les laboratoires et un fabricant fran&#xE7;ais",
-      "resume": "\"Tout &#xE7;a est assez logique et participe &#xE0; notre ind&#xE9;pendance\", salue S&#xE9;bastien Martin, lundi sur franceinfo. D'ici &#xE0; 2028, 80% du parac&#xE9;tamol vendu en France contiendra un principe actif produit sur le…",
-      "lien": "https://www.franceinfo.fr/sante/medicament/c-est-une-bonne-nouvelle-qu-on-reproduise-en-france-le-paracetamol-reagit-le-ministre-delegue-charge-de-l-industrie-apres-un-accord-entre-les-laboratoires-et-un-fabricant-francais_8346761.html#xtor=RSS-3-%5Bsante%5D",
-      "pubDate": "2026-12-28T07:45:14.000Z"
-    },
-    {
       "id": "declarations-etats unis donald trump affirme -3",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
@@ -914,7 +1068,7 @@
       "pubDate": "2026-12-28T07:38:00.000Z"
     },
     {
-      "id": "economie-les opposants xe0 l autoroute a1-1",
+      "id": "economie-les opposants xe0 l autoroute a1-2",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "France Info Éco",
@@ -936,7 +1090,7 @@
       "kind": "public",
       "lang": "fr-FR",
       "isDeclaration": false,
-      "titre": "DIRECT - Frappes américaines sur Cuba: Donald Trump assure ne pas prévoir d'autres frappes, ni d'envoi de troupes au sol",
+      "titre": "DIRECT - Frappes américaines sur Cuba: le président cubain dénonce un prétexte «calomnieux et mensonger» utilisé par les États-Unis pour attaquer son pays",
       "resume": "Le président ⁠états-unien Donald Trump a annoncé lundi que l'armée ⁠américaine ​a mené ​une frappe « de précision » contre Cuba, détruisant toutes ​les ‌armes offensives ⁠de l'île. Alors que le chef de l'État américain a dit ne pas prévoir…",
       "lien": "https://www.rfi.fr/fr/am%C3%A9riques/20261228-les-%C3%A9tats-unis-ont-lanc%C3%A9-une-frappe-de-pr%C3%A9cision-contre-cuba-selon-le-pr%C3%A9sident-donald-trump",
       "pubDate": "2026-12-28T07:27:36.000Z"
@@ -956,7 +1110,7 @@
       "pubDate": "2026-12-28T07:24:55.000Z"
     },
     {
-      "id": "chine_asie-trump says cuba ready to talk af-2",
+      "id": "chine_asie-trump says cuba ready to talk af-4",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP China",
@@ -970,7 +1124,7 @@
       "pubDate": "2026-12-28T07:24:35.000Z"
     },
     {
-      "id": "economie-face xe0 la concurrence chinoise-2",
+      "id": "economie-face xe0 la concurrence chinoise-3",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "France Info Éco",
@@ -998,7 +1152,7 @@
       "pubDate": "2026-12-28T07:16:12.000Z"
     },
     {
-      "id": "monde-langues d origine ce que l ecole-1",
+      "id": "monde-langues d origine ce que l ecole-2",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Courrier Int.",
@@ -1012,7 +1166,7 @@
       "pubDate": "2026-12-28T07:16:04.000Z"
     },
     {
-      "id": "economie-info franceinfo d ici xe0 2028 8-3",
+      "id": "economie-info franceinfo d ici xe0 2028 8-4",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "France Info Éco",
@@ -1026,7 +1180,7 @@
       "pubDate": "2026-12-28T07:10:18.000Z"
     },
     {
-      "id": "culture-faux billets argent r xe9 clam x-3",
+      "id": "culture-faux billets argent r xe9 clam x-5",
       "topicKey": "culture",
       "topicLabel": "Culture",
       "source": "France Info Culture",
@@ -1068,7 +1222,7 @@
       "pubDate": "2026-12-28T06:58:06.000Z"
     },
     {
-      "id": "economie-si on ne peut donner que 5 xa0 e-4",
+      "id": "economie-si on ne peut donner que 5 xa0 e-5",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "France Info Éco",
@@ -1110,7 +1264,7 @@
       "pubDate": "2026-12-28T06:00:14.000Z"
     },
     {
-      "id": "chine_asie-bangladesh s ousted pm hasina he-4",
+      "id": "chine_asie-has bangladesh handed sheikh has-5",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP Asia",
@@ -1118,8 +1272,8 @@
       "kind": "independent",
       "lang": "en-US",
       "isDeclaration": false,
-      "titre": "Bangladesh’s ousted PM Hasina heads home as clashes kill 1, injure 20",
-      "resume": "Bangladesh’s ousted Prime Minister Sheikh Hasina made her first public appearance since 2024 at the Indian border on Monday, ahead of a planned return home from self-imposed exile, as violence flared in her nation, leaving at least one…",
+      "titre": "Has Bangladesh handed Sheikh Hasina a political lifeline by blocking her return?",
+      "resume": "Bangladesh’s refusal to allow ousted prime minister Sheikh Hasina to re-enter the country could breathe new life into her sidelined Awami League and fuel further political unrest, analysts have said, even as she faces the prospect of more…",
       "lien": "https://www.scmp.com/week-asia/people/article/3379506/bangladeshs-ousted-pm-hasina-heads-home-clashes-kill-1-injure-20",
       "pubDate": "2026-12-28T05:44:18.000Z"
     },
@@ -1136,20 +1290,6 @@
       "resume": "Cuba’s president says any U.S. attack ‘would be unjustifiable’ &nbsp;&nbsp; The Washington Post",
       "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSEJ6SFlPTkFMUmJFZUcwTmtWQ0FybTIyRklQMUxXQ1JJNXpIVm5vN0pyMTktaU5wQmJHYmUzem5McjNRZzRfRDhvSlJrbEJUU09VN1FkVlQycXg4YV8zYWF6MWEyc2NkQkxhQUhoUUtYQi02Y2tXM0gwTEt1Sy1Gc3ZvYURGMUl5Wk45YjAzNFc4Sk5BdkdhWnFtc3FmWFJxTHVzRWhmV3VwQQ?oc=5",
       "pubDate": "2026-12-28T05:30:00.000Z"
-    },
-    {
-      "id": "monde-liban des explosions retentissen-3",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "RFI",
-      "perspective": "Francophonie / Monde",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Liban: des explosions retentissent au sud de Beyrouth, le Hezbollah invoque un accident industriel",
-      "resume": "Trois puissantes explosions ont secoué tôt lundi 28 décembre au matin la banlieue sud de Beyrouth, fief du Hezbollah. Le mouvement pro-iranien a invoqué un accident industriel après avoir de nouveau bloqué d'importantes routes de la…",
-      "lien": "https://www.rfi.fr/fr/moyen-orient/20261228-liban-des-explosions-retentissent-au-sud-de-beyrouth-le-hezbollah-invoque-un-accident-industriel",
-      "pubDate": "2026-12-28T05:27:25.000Z"
     },
     {
       "id": "economie-l ue s apprete a bannir le gnl r-4",
@@ -1236,7 +1376,7 @@
       "pubDate": "2026-12-28T05:00:10.000Z"
     },
     {
-      "id": "environnement-dix ans apres l onde de choc des-2",
+      "id": "environnement-dix ans apres l onde de choc des-3",
       "topicKey": "environnement",
       "topicLabel": "Environnement",
       "source": "Le Monde Planète",
@@ -1264,21 +1404,7 @@
       "pubDate": "2026-12-28T05:00:07.000Z"
     },
     {
-      "id": "culture-en italie le 31 d xe9 cembre on -4",
-      "topicKey": "culture",
-      "topicLabel": "Culture",
-      "source": "France Info Culture",
-      "perspective": "France / UE",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "\"En Italie, le 31 d&#xE9;cembre, on commence &#xE0; manger &#xE0; 19h et on termine le lendemain apr&#xE8;s-midi\"",
-      "resume": "Pour le r&#xE9;veillon du 31 d&#xE9;cembre, partons d&#xE9;couvrir les traditions culinaires en Italie. Dans son &#xE9;picerie-restaurant Grazie Mille (@graziemille.be), en plein c&#x153;ur du quartier europ&#xE9;en &#xE0; Bruxelles,…",
-      "lien": "https://www.franceinfo.fr/culture/cuisine-et-gastronomie/en-italie-le-31-decembre-on-commence-a-manger-a-19h-et-on-termine-le-lendemain-apres-midi_8344481.html#xtor=RSS-3-%5Bculture%5D",
-      "pubDate": "2026-12-28T05:00:01.000Z"
-    },
-    {
-      "id": "monde-drame au cameroun president en s-2",
+      "id": "monde-drame au cameroun president en s-3",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Courrier Int.",
@@ -1292,7 +1418,7 @@
       "pubDate": "2026-12-28T04:55:05.000Z"
     },
     {
-      "id": "monde-les etats unis frappent cuba tru-3",
+      "id": "monde-les etats unis frappent cuba tru-4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Courrier Int.",
@@ -1320,7 +1446,7 @@
       "pubDate": "2026-12-28T04:54:48.000Z"
     },
     {
-      "id": "environnement-totalenergies continue de miser -3",
+      "id": "environnement-totalenergies continue de miser -4",
       "topicKey": "environnement",
       "topicLabel": "Environnement",
       "source": "Le Monde Planète",
@@ -1334,7 +1460,7 @@
       "pubDate": "2026-12-28T04:45:04.000Z"
     },
     {
-      "id": "monde-que diraient les extraterrestres-4",
+      "id": "monde-que diraient les extraterrestres-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Courrier Int.",
@@ -1346,20 +1472,6 @@
       "resume": "Alors qu’une conférence sur le sujet s’est récemment tenue à Prague et qu’un Tchèque fera partie des trois astronautes européens qui séjourneront à bord de la Station spatiale internationale en 2027, un chroniqueur de l’hebdomadaire…",
       "lien": "https://www.courrierinternational.com/article/technologie-que-diraient-les-extraterrestres-du-retard-spatial-europeen_288479",
       "pubDate": "2026-12-28T04:41:05.000Z"
-    },
-    {
-      "id": "monde-armee de gentils diner de la pai-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Courrier Int.",
-      "perspective": "Presse internationale",
-      "kind": "independent",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "“Armée de gentils”, “dîner de la paix”, “bancs de l’amitié” : notre tour du monde du vivre-ensemble",
-      "resume": "Devant la polarisation accrue de nos sociétés, la presse internationale porte une attention particulière aux initiatives qui tordent le cou à l’idée d’un repli sur soi inévitable. Des États-Unis à l’Inde, du Portugal au Zimbabwe, petit…",
-      "lien": "https://www.courrierinternational.com/article/humanite-armee-de-gentils-diner-de-la-paix-bancs-de-l-amitie-notre-tour-du-monde-du-vivre-ensemble_292106",
-      "pubDate": "2026-12-28T04:31:04.000Z"
     },
     {
       "id": "tech-les jeux video preferes du monde-1",
@@ -1404,20 +1516,6 @@
       "pubDate": "2026-12-28T04:12:37.000Z"
     },
     {
-      "id": "chine_asie-in the humanoid robot arms race -4",
-      "topicKey": "chine_asie",
-      "topicLabel": "Chine & Asie",
-      "source": "SCMP China",
-      "perspective": "Chine / Hong Kong",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "In the humanoid robot arms race, China and the US hustle for a battlefield edge",
-      "resume": "The US military is stepping up development and testing of humanoid robots as China races to harness its rapidly expanding commercial robotics industry for defence. The widespread adoption of humanoids could reshape military operations and…",
-      "lien": "https://www.scmp.com/news/china/military/article/3379495/humanoid-robot-arms-race-china-and-us-hustle-battlefield-edge",
-      "pubDate": "2026-12-28T04:00:07.000Z"
-    },
-    {
       "id": "culture-trump le debut de la fin 5 7 don-3",
       "topicKey": "culture",
       "topicLabel": "Culture",
@@ -1430,20 +1528,6 @@
       "resume": "Huit journalistes du « Monde » décryptent l’ère Trump en podcast. Dans ce cinquième épisode, Michel Guerrin, rédacteur en chef au « Monde », s’intéresse à la politique culturelle de Donald Trump.",
       "lien": "https://www.lemonde.fr/podcasts/article/2026/12/28/trump-le-debut-de-la-fin-5-7-donald-trump-main-basse-sur-la-culture_6825989_5463015.html",
       "pubDate": "2026-12-28T04:00:04.000Z"
-    },
-    {
-      "id": "chine_asie-anger in laos over rare earth mi-5",
-      "topicKey": "chine_asie",
-      "topicLabel": "Chine & Asie",
-      "source": "SCMP Asia",
-      "perspective": "Asie-Pacifique",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Anger in Laos over rare earth mine pollution: ‘why are the fish dying?’",
-      "resume": "Few dare to voice dissent in one-party Laos, but residents of a remote province are decrying rare earth mining they say has contaminated drinking water, caused skin conditions and killed fish. Villagers in Zone 4 of northern Houaphanh…",
-      "lien": "https://www.scmp.com/news/asia/southeast-asia/article/3379496/anger-laos-over-rare-earth-mine-pollution-why-are-fish-dying",
-      "pubDate": "2026-12-28T03:49:23.000Z"
     },
     {
       "id": "monde-iran il y a un an debut de la gr-5",
@@ -1502,7 +1586,7 @@
       "pubDate": "2026-12-28T03:20:08.000Z"
     },
     {
-      "id": "monde-serbia s student led movement de-3",
+      "id": "monde-serbia s student led movement de-4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "BBC World",
@@ -1530,7 +1614,7 @@
       "pubDate": "2026-12-28T02:00:05.000Z"
     },
     {
-      "id": "monde-organisers detained after 21 die-4",
+      "id": "monde-organisers detained after 21 die-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "BBC World",
@@ -1558,7 +1642,7 @@
       "pubDate": "2026-12-28T01:00:12.000Z"
     },
     {
-      "id": "declarations-cuban president diaz canel says -5",
+      "id": "declarations-cuban president diaz canel says -4",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "Google News · Dirigeants",
@@ -1598,90 +1682,6 @@
       "resume": "Andy Burnham must end wage stagnation and ensure workers benefit from economic growth in 2027, union’s general secretary warns Andy Burnham must ensure Britain’s workers benefit from economic growth in 2027, after two lost decades for…",
       "lien": "https://www.theguardian.com/politics/2026/dec/28/tuc-government-cannot-solve-cost-of-living-crisis-by-giving-workers-real-terms-pay-cuts",
       "pubDate": "2026-12-28T00:01:05.000Z"
-    },
-    {
-      "id": "sante-obesity crisis fuelled by food f-0",
-      "topicKey": "sante",
-      "topicLabel": "Santé",
-      "source": "The Guardian Health",
-      "perspective": "UK / Santé",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Obesity crisis fuelled by food firms’ ‘addictive’ products, UK’s top children’s doctor says",
-      "resume": "Prof Steve Turner likens industry to tobacco companies and criticises successive governments’ failure to regulate junk food The food industry is fuelling the obesity epidemic by making “addictive” products that harm health, as tobacco…",
-      "lien": "https://www.theguardian.com/society/2026/dec/28/obesity-crisis-fuelled-addictive-products-childrens-doctor",
-      "pubDate": "2026-12-28T00:01:04.000Z"
-    },
-    {
-      "id": "monde-us family of 4 killed driving so-4",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "SCMP World",
-      "perspective": "Asie / International",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "US family of 4 killed driving son home from jail after rape charges dropped",
-      "resume": "Four members of a New York City family were killed in a car crash while driving their son home from an upstate jail after his rape charges were dropped, according to police and family members. Jordy Lopez, 26, and his father, mother and…",
-      "lien": "https://www.scmp.com/news/world/united-states-canada/article/3379475/us-family-killed-crash-driving-son-home-jail-after-rape-charges-dropped",
-      "pubDate": "2026-12-27T23:14:36.000Z"
-    },
-    {
-      "id": "monde-zelensky hails strike on russia -2",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "BBC World",
-      "perspective": "UK / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
-      "resume": "Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year.",
-      "lien": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
-      "pubDate": "2026-12-27T23:05:52.000Z"
-    },
-    {
-      "id": "culture-more than 20 killed in crush at -2",
-      "topicKey": "culture",
-      "topicLabel": "Culture",
-      "source": "BBC Culture",
-      "perspective": "UK / Culture",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
-      "resume": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on, witnesses say.",
-      "lien": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
-      "pubDate": "2026-12-27T21:55:31.000Z"
-    },
-    {
-      "id": "monde-iran war exposes the fragility o-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "SCMP World",
-      "perspective": "Asie / International",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Iran war exposes the fragility of America’s encirclement of China",
-      "resume": "Early this month, Abbas Araghchi, Iran’s foreign minister, sat down with the US right-wing broadcaster Tucker Carlson – of all people – and delivered a message that deserves attention in every defence ministry from Tokyo to Manila.…",
-      "lien": "https://www.scmp.com/opinion/world-opinion/article/3379001/iran-war-exposes-fragility-americas-encirclement-china",
-      "pubDate": "2026-12-27T21:30:08.000Z"
-    },
-    {
-      "id": "monde-serbie le candidat des etudiants-4",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "RFI",
-      "perspective": "Francophonie / Monde",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Serbie: le candidat des étudiants Radomir Saicic donné vainqueur de l'élection présidentielle",
-      "resume": "La Liste étudiante a revendiqué dimanche 27 décembre la victoire à l'élection présidentielle serbe de son candidat, le professeur de chimie Radomir Saicic. Le candidat récolte 84,75 % des suffrages. Une élection qui confirme la percée du…",
-      "lien": "https://www.rfi.fr/fr/europe/20261227-pr%C3%A9sidentielle-en-serbie-le-candidat-des-%C3%A9tudiants-radomir-saicic-revendique-la-victoire",
-      "pubDate": "2026-12-27T20:29:26.000Z"
     }
   ]
 }
