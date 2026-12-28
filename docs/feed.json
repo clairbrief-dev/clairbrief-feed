@@ -1,21 +1,217 @@
 {
-  "generatedAt": "2026-12-28T02:50:44.722Z",
+  "generatedAt": "2026-12-28T03:51:16.519Z",
   "count": 120,
   "sourcesCount": 31,
   "items": [
     {
-      "id": "tech-singapore becomes first country -0",
-      "topicKey": "tech",
-      "topicLabel": "Tech & sciences",
-      "source": "BBC Tech",
-      "perspective": "UK / Tech",
+      "id": "chine_asie-anger in laos over rare earth mi-0",
+      "topicKey": "chine_asie",
+      "topicLabel": "Chine & Asie",
+      "source": "SCMP Asia",
+      "perspective": "Asie-Pacifique",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Anger in Laos over rare earth mine pollution: ‘why are the fish dying?’",
+      "resume": "Few dare to voice dissent in one-party Laos, but residents of a remote province are decrying rare earth mining they say has contaminated drinking water, caused skin conditions and killed fish. Villagers in Zone 4 of northern Houaphanh…",
+      "lien": "https://www.scmp.com/news/asia/southeast-asia/article/3379496/anger-laos-over-rare-earth-mine-pollution-why-are-fish-dying",
+      "pubDate": "2026-12-28T03:49:23.000Z"
+    },
+    {
+      "id": "monde-iran il y a un an debut de la gr-2",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "RFI",
+      "perspective": "Francophonie / Monde",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Iran: il y a un an, début de la grève du bazar de Téhéran, prélude des manifestations lourdement réprimées",
+      "resume": "Il y a un an avait commencé la grève des commerçants du bazar de Téhéran et des vendeurs de téléphones portables pour protester contre la dévaluation de la monnaie iranienne. Mouvement qui avait abouti aux manifestations du 8 et 9 janvier,…",
+      "lien": "https://www.rfi.fr/fr/moyen-orient/20261228-iran-il-y-a-un-an-d%C3%A9but-de-la-gr%C3%A8ve-du-bazar-de-t%C3%A9h%C3%A9ran-pr%C3%A9lude-des-manifestations-lourdement-r%C3%A9prim%C3%A9es",
+      "pubDate": "2026-12-28T03:46:27.000Z"
+    },
+    {
+      "id": "monde-en direct explosions au sud de b-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "France 24",
+      "perspective": "France / Int.",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "En direct : explosions au sud de Beyrouth, le Hezbollah invoque un accident industriel",
+      "resume": "Trois puissantes explosions ont secoué tôt lundi matin la banlieue sud de Beyrouth, fief du mouvement pro-iranien Hezbollah, qui a invoqué un accident industriel après avoir de nouveau bloqué d'importantes routes de la capitale. Suivez…",
+      "lien": "https://www.france24.com/fr/moyen-orient/20261228-en-direct-moyen-orient-liban-explosions-beyrouth-hezbollah-israel",
+      "pubDate": "2026-12-28T03:39:22.000Z"
+    },
+    {
+      "id": "economie-singapore becomes first country -1",
+      "topicKey": "economie",
+      "topicLabel": "Économie",
+      "source": "BBC Business",
+      "perspective": "UK / Monde",
       "kind": "public",
       "lang": "en-US",
       "isDeclaration": false,
       "titre": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
       "resume": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
       "lien": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
-      "pubDate": "2026-12-28T02:47:31.000Z"
+      "pubDate": "2026-12-28T03:37:58.000Z"
+    },
+    {
+      "id": "declarations-russian forces to continue opera-0",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Russian forces to continue operations &#039;on the ground&#039; until agreements reached — Lavrov",
+      "resume": "Russian Foreign Minister also added that the Kiev regime and its \"patrons\" must recognize military, territorial, and political realities",
+      "lien": "https://tass.com/politics/2241803",
+      "pubDate": "2026-12-28T03:32:00.000Z"
+    },
+    {
+      "id": "monde-direct le bangladesh en etat d a-1",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "RFI",
+      "perspective": "Francophonie / Monde",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "DIRECT - Le Bangladesh en état d'alerte avant le retour annoncé de l'ex-Première ministre Sheikh Hasina",
+      "resume": "L'ancienne Première ministre du Bangladesh, Sheikh Hasina, entend regagner son pays ce lundi 28 décembre, après plus de deux ans d'exil en Inde. Condamnée à mort par contumace, elle s'expose à une arrestation immédiate à son arrivée. La…",
+      "lien": "https://www.rfi.fr/fr/asie-pacifique/20261228-direct-le-bangladesh-en-%C3%A9tat-d-alerte-avant-le-retour-annonc%C3%A9-de-l-ex-premi%C3%A8re-ministre-sheikh-hasina",
+      "pubDate": "2026-12-28T03:27:58.000Z"
+    },
+    {
+      "id": "declarations-attempts to portray cuba as thre-1",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Attempts to portray Cuba as threat to US represent &#039;dirty politics&#039; — foreign minister",
+      "resume": "According to Bruno Rodriguez Parrilla, Cuba is a peaceful nation, a friend of the American people",
+      "lien": "https://tass.com/world/2241801",
+      "pubDate": "2026-12-28T03:22:01.000Z"
+    },
+    {
+      "id": "monde-how the iran war tested china tr-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "SCMP World",
+      "perspective": "Asie / International",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "How the Iran war tested China, Trump and Asia: top 10 SCMP analysis pieces from 2026",
+      "resume": "Catch up on SCMP’s in-depth reporting and analyses on the US-Israel war on Iran and its far-reaching impact across China, Asia and the world. If you would like to see more of our reporting, please consider subscribing. 1. Trump left with…",
+      "lien": "https://www.scmp.com/news/china/diplomacy/article/3378443/how-iran-war-tested-china-trump-and-asia-top-10-scmp-analysis-pieces-2026",
+      "pubDate": "2026-12-28T03:20:08.000Z"
+    },
+    {
+      "id": "chine_asie-malaysian punk gig collects 1 2 -1",
+      "topicKey": "chine_asie",
+      "topicLabel": "Chine & Asie",
+      "source": "SCMP Asia",
+      "perspective": "Asie-Pacifique",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Malaysian punk gig collects 1.2 tonnes of rice for poor",
+      "resume": "Malaysian punk fans donated more than a tonne of rice to feed Kuala Lumpur’s poor at an early morning gig that police halted after spectators climbed a bridge to watch the show. Some 2,000 people gathered on Sunday to see the Indonesian…",
+      "lien": "https://www.scmp.com/week-asia/lifestyle-culture/article/3379491/malaysian-punk-gig-collects-12-tonnes-rice-poor",
+      "pubDate": "2026-12-28T03:12:29.000Z"
+    },
+    {
+      "id": "monde-serbia s student led movement de-3",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "BBC World",
+      "perspective": "UK / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Serbia's student-led movement declares victory in presidential election",
+      "resume": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
+      "lien": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+      "pubDate": "2026-12-28T03:10:33.000Z"
+    },
+    {
+      "id": "declarations-trump refuses to sign chip bill -2",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Trump refuses to sign chip bill to avoid damaging relations with China",
+      "resume": "The US leader did not say that he would veto the bill, and in that case, the bill will automatically take effect and become law without the president’s signature 10 days after the head of state receives it, excluding Sundays",
+      "lien": "https://tass.com/world/2241797",
+      "pubDate": "2026-12-28T03:06:01.000Z"
+    },
+    {
+      "id": "economie-how hong kong s watchdog aims to-0",
+      "topicKey": "economie",
+      "topicLabel": "Économie",
+      "source": "SCMP Business",
+      "perspective": "Asie / Économie",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "How Hong Kong’s watchdog aims to tighten IPO oversight without killing market momentum",
+      "resume": "Hong Kong’s initial public offering (IPO) market roared back to the top tier of global fundraising hubs in 2026, yet a string of alleged share-rigging scandals has left regulators facing a delicate test: how to clean up the market without…",
+      "lien": "https://www.scmp.com/business/markets/article/3379482/how-hong-kongs-watchdog-aims-tighten-ipo-oversight-without-killing-market-momentum",
+      "pubDate": "2026-12-28T03:00:09.000Z"
+    },
+    {
+      "id": "declarations-chemical materials catch fire at-3",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Chemical materials catch fire at Beirut warehouse, triggering explosions — lawmaker",
+      "resume": "A lawmaker from the Loyalty to the Resistance parliamentary bloc Ibrahim al-Moussawi said that it was a fire at a footwear manufacturing facility",
+      "lien": "https://tass.com/emergencies/2241793",
+      "pubDate": "2026-12-28T03:00:01.000Z"
+    },
+    {
+      "id": "declarations-ukmto reports attack on tanker i-4",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "UKMTO reports attack on tanker in Strait of Hormuz",
+      "resume": "All crew members are safe, the United Kingdom Maritime Trade Operations center of the Royal Navy reported",
+      "lien": "https://tass.com/world/2241791",
+      "pubDate": "2026-12-28T02:52:01.000Z"
+    },
+    {
+      "id": "declarations-armenian authorities know russia-5",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Armenian authorities know Russia is country’s main investor — Lavrov",
+      "resume": "Sergey Lavrov pointed out that in January-September 2026, the volume of trade amounted to $3.7 bln, which is 26.8% of Yerevan’s total foreign trade",
+      "lien": "https://tass.com/politics/2241789",
+      "pubDate": "2026-12-28T02:45:00.000Z"
     },
     {
       "id": "sante-surprise sisters and epic advent-0",
@@ -32,7 +228,7 @@
       "pubDate": "2026-12-28T02:36:18.000Z"
     },
     {
-      "id": "economie-aifc to host aifc connect hong k-0",
+      "id": "economie-aifc to host aifc connect hong k-1",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "SCMP Business",
@@ -46,7 +242,7 @@
       "pubDate": "2026-12-28T02:33:30.000Z"
     },
     {
-      "id": "chine_asie-japan executes killer behind car-0",
+      "id": "chine_asie-japan executes killer behind car-2",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP Asia",
@@ -88,7 +284,7 @@
       "pubDate": "2026-12-28T02:04:35.000Z"
     },
     {
-      "id": "chine_asie-maybank singapore breach drains -1",
+      "id": "chine_asie-maybank singapore breach drains -3",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP Asia",
@@ -130,7 +326,7 @@
       "pubDate": "2026-12-28T02:00:05.000Z"
     },
     {
-      "id": "monde-aux etats unis des elus mettent -0",
+      "id": "monde-aux etats unis des elus mettent -1",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France 24",
@@ -172,21 +368,7 @@
       "pubDate": "2026-12-28T01:29:16.000Z"
     },
     {
-      "id": "declarations-armenia becoming expendable in w-0",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Armenia becoming expendable in Western crusade against Russia— Lavrov",
-      "resume": "Actions of the West in the territory of the former Soviet Union leave no doubts that its goal remains the same - strengthening disintegration processes and the so-called restraining of Russia, Russian Foreign Minister Sergey Lavrov said",
-      "lien": "https://tass.com/politics/2241773",
-      "pubDate": "2026-12-28T01:15:01.000Z"
-    },
-    {
-      "id": "monde-organisers detained after 21 die-3",
+      "id": "monde-organisers detained after 21 die-4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "BBC World",
@@ -200,20 +382,6 @@
       "pubDate": "2026-12-28T01:13:42.000Z"
     },
     {
-      "id": "declarations-kiev s western 039 supervisors 0-1",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Kiev’s Western &#039;supervisors&#039; seeking to derail negotiations — Lavrov",
-      "resume": "They are doing everything possible to disrupt the talks, Russian Foreign Minister said",
-      "lien": "https://tass.com/politics/2241771",
-      "pubDate": "2026-12-28T01:12:00.000Z"
-    },
-    {
       "id": "economie-donald trump juge extremement ne-0",
       "topicKey": "economie",
       "topicLabel": "Économie",
@@ -225,10 +393,10 @@
       "titre": "Donald Trump juge « extrêmement néfaste et dangereuse » la loi restreignant les exportations de puces informatiques",
       "resume": "Le président américain redoute notamment que ce texte, qu’il ne signera pas mais qu’il laissera « suivre son cours », sans mettre son veto, ne porte « gravement atteinte » aux relations entre Washington et Pékin.",
       "lien": "https://www.lemonde.fr/international/article/2026/12/28/donald-trump-juge-extremement-nefaste-et-dangereuse-la-loi-restreignant-les-exportations-de-puces-informatiques_6825955_3210.html",
-      "pubDate": "2026-12-28T01:08:12.000Z"
+      "pubDate": "2026-12-28T01:08:10.000Z"
     },
     {
-      "id": "monde-en haiti deux ex presidents et l-1",
+      "id": "monde-en haiti deux ex presidents et l-2",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France 24",
@@ -242,7 +410,7 @@
       "pubDate": "2026-12-28T01:00:34.000Z"
     },
     {
-      "id": "economie-hong kong offices with certified-1",
+      "id": "economie-hong kong offices with certified-2",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "SCMP Business",
@@ -256,7 +424,7 @@
       "pubDate": "2026-12-28T01:00:12.000Z"
     },
     {
-      "id": "chine_asie-japan s education minister quits-2",
+      "id": "chine_asie-japan s education minister quits-4",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP Asia",
@@ -326,7 +494,7 @@
       "pubDate": "2026-12-28T00:01:04.000Z"
     },
     {
-      "id": "chine_asie-can southeast asia afford to kee-3",
+      "id": "chine_asie-can southeast asia afford to kee-5",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP Asia",
@@ -340,35 +508,7 @@
       "pubDate": "2026-12-28T00:00:11.000Z"
     },
     {
-      "id": "declarations-russia prepares for new year cea-2",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Russia prepares for New Year ceasefire — Peskov",
-      "resume": "Russian Presidential Spokesman Dmitry Peskov noted that during the Catholic Christmas ceasefire there were minor violations",
-      "lien": "https://tass.com/politics/2241763",
-      "pubDate": "2026-12-27T23:48:00.000Z"
-    },
-    {
-      "id": "monde-trump refuse de signer la loi de-3",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "RFI",
-      "perspective": "Francophonie / Monde",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Trump refuse de signer la loi de restriction des exportations de puces, mais la laissera entrer en vigueur",
-      "resume": "Le président américain ne prévoit pas d'apposer sa signature au texte de loi voté à la majorité par le Congrès, a-t-il déclaré dimanche 27 décembre. Cela n'empêchera pas le texte d'entrer en vigueur. Donald Trump a également fait part de…",
-      "lien": "https://www.rfi.fr/fr/am%C3%A9riques/20261227-trump-refuse-de-signer-la-loi-de-restriction-des-exportations-de-puces-mais-la-laissera-entrer-en-vigueur",
-      "pubDate": "2026-12-27T23:17:07.000Z"
-    },
-    {
-      "id": "monde-restriction a l exportation de p-2",
+      "id": "monde-restriction a l exportation de p-3",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France 24",
@@ -382,7 +522,7 @@
       "pubDate": "2026-12-27T23:16:02.000Z"
     },
     {
-      "id": "monde-us family of 4 killed driving so-0",
+      "id": "monde-us family of 4 killed driving so-1",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "SCMP World",
@@ -396,7 +536,7 @@
       "pubDate": "2026-12-27T23:14:36.000Z"
     },
     {
-      "id": "monde-zelensky hails strike on russia -1",
+      "id": "monde-zelensky hails strike on russia -2",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "BBC World",
@@ -408,20 +548,6 @@
       "resume": "Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year.",
       "lien": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
       "pubDate": "2026-12-27T23:05:52.000Z"
-    },
-    {
-      "id": "monde-rdc apres les inondations meurtr-4",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "RFI",
-      "perspective": "Francophonie / Monde",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "RDC: après les inondations meurtrières, les familles des disparus kinois dénoncent l'inaction des autorités",
-      "resume": "En République démocratique du Congo (RDC), cinq jours après les pluies diluviennes qui ont fait au moins 115 morts et une douzaine de disparus à Kinshasa, les familles des personnes portées disparues dénoncent l'inaction des autorités,…",
-      "lien": "https://www.rfi.fr/fr/afrique/20261227-rdc-apr%C3%A8s-les-inondations-meurtri%C3%A8res-les-familles-des-disparus-kinois-d%C3%A9noncent-l-inaction-des-autorit%C3%A9s",
-      "pubDate": "2026-12-27T23:04:00.000Z"
     },
     {
       "id": "culture-15 xa0 millions de photos xa0 br-0",
@@ -438,7 +564,7 @@
       "pubDate": "2026-12-27T23:02:31.000Z"
     },
     {
-      "id": "economie-mainland chinese firms fundraisi-2",
+      "id": "economie-mainland chinese firms fundraisi-3",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "SCMP Business",
@@ -494,7 +620,7 @@
       "pubDate": "2026-12-27T22:43:24.000Z"
     },
     {
-      "id": "monde-est de la rdc a uvira les combat-5",
+      "id": "monde-est de la rdc a uvira les combat-4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "RFI",
@@ -536,7 +662,7 @@
       "pubDate": "2026-12-27T22:37:01.000Z"
     },
     {
-      "id": "monde-liban l armee israelienne bombar-1",
+      "id": "monde-liban l armee israelienne bombar-3",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "RFI",
@@ -564,21 +690,7 @@
       "pubDate": "2026-12-27T22:11:32.000Z"
     },
     {
-      "id": "declarations-ukrainian armed forces attack dp-3",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Ukrainian armed forces attack DPR settlements three times in 24 hours",
-      "resume": "One civilian was wounded",
-      "lien": "https://tass.com/politics/2241749",
-      "pubDate": "2026-12-27T22:08:00.000Z"
-    },
-    {
-      "id": "chine_asie-in u turn trump says he won t si-0",
+      "id": "chine_asie-in u turn trump says he won t si-1",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP China",
@@ -606,7 +718,7 @@
       "pubDate": "2026-12-27T22:04:09.000Z"
     },
     {
-      "id": "chine_asie-anthropologist xiang biao on wha-1",
+      "id": "chine_asie-anthropologist xiang biao on wha-2",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP China",
@@ -648,20 +760,6 @@
       "pubDate": "2026-12-27T21:55:31.000Z"
     },
     {
-      "id": "declarations-exclusive trump warns chip bill -5",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "Google News · Dirigeants",
-      "perspective": "Interviews & propos",
-      "kind": "aggregator",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Exclusive: Trump warns chip bill could lead to World War III - Axios",
-      "resume": "Exclusive: Trump warns chip bill could lead to World War III &nbsp;&nbsp; Axios",
-      "lien": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBJR2pDNEdLOGNzbnRBSEpuQUlDcll0Um1STGxaMnpkemZUazJOWXdScER2bzl2WHBPMmZtQlJQS3JyQlVfMWozMmhjWEdxRjJxdm1JWmpLVjQ5eTkxVnczNGlkOHAzYWcwUUM1bw?oc=5",
-      "pubDate": "2026-12-27T21:48:30.000Z"
-    },
-    {
       "id": "monde-we have a chance to free cuba tr-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
@@ -676,7 +774,7 @@
       "pubDate": "2026-12-27T21:47:29.000Z"
     },
     {
-      "id": "monde-tiakola annule sa tournee africa-3",
+      "id": "monde-tiakola annule sa tournee africa-4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France 24",
@@ -690,7 +788,7 @@
       "pubDate": "2026-12-27T21:36:21.000Z"
     },
     {
-      "id": "monde-iran war exposes the fragility o-1",
+      "id": "monde-iran war exposes the fragility o-2",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "SCMP World",
@@ -718,7 +816,7 @@
       "pubDate": "2026-12-27T21:16:59.000Z"
     },
     {
-      "id": "monde-guerre en ukraine la russie frap-4",
+      "id": "monde-guerre en ukraine la russie frap-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France 24",
@@ -732,7 +830,7 @@
       "pubDate": "2026-12-27T21:16:33.000Z"
     },
     {
-      "id": "monde-iss astronauts need third spacew-2",
+      "id": "monde-iss astronauts need third spacew-3",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "SCMP World",
@@ -744,48 +842,6 @@
       "resume": "Two astronauts undertook a second spacewalk Sunday to repair a broken cooling system aboard the International Space Station (ISS), but a further excursion will be required, Nasa said. A pump on one of the station’s two cooling systems…",
       "lien": "https://www.scmp.com/news/world/united-states-canada/article/3379473/iss-astronauts-partially-repair-cooling-system-during-second-spacewalk",
       "pubDate": "2026-12-27T21:14:30.000Z"
-    },
-    {
-      "id": "monde-serbia s student led movement de-2",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "BBC World",
-      "perspective": "UK / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Serbia's student-led movement declares victory in presidential election",
-      "resume": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
-      "lien": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
-      "pubDate": "2026-12-27T21:08:48.000Z"
-    },
-    {
-      "id": "declarations-vance sends letter to iran calli-4",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Vance sends letter to Iran calling for talks to prevent escalation — Axios",
-      "resume": "According to the portal, Washington has a plan for how to move forward regarding Iran and is ready to present it directly to Iranian negotiators, without any mediators",
-      "lien": "https://tass.com/world/2241743",
-      "pubDate": "2026-12-27T21:02:57.000Z"
-    },
-    {
-      "id": "declarations-russian premier offers condolenc-5",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Russian premier offers condolences to figure skating coach Tarasova’s family",
-      "resume": "Mikhail Mishustin described Tatyana Tarasova as \"an outstanding coach, a person of inexhaustible energy and unbending will, selflessly devoted to her craft\"",
-      "lien": "https://tass.com/society/2241741",
-      "pubDate": "2026-12-27T20:52:00.000Z"
     },
     {
       "id": "monde-le mouvement xe9 tudiant revendi-3",
@@ -802,7 +858,7 @@
       "pubDate": "2026-12-27T20:38:18.000Z"
     },
     {
-      "id": "monde-after toppling vucic serbia s st-3",
+      "id": "monde-after toppling vucic serbia s st-4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "SCMP World",
@@ -858,7 +914,7 @@
       "pubDate": "2026-12-27T19:38:57.000Z"
     },
     {
-      "id": "economie-rail passengers in parts of uk u-1",
+      "id": "economie-rail passengers in parts of uk u-2",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "BBC Business",
@@ -872,7 +928,7 @@
       "pubDate": "2026-12-27T19:16:26.000Z"
     },
     {
-      "id": "monde-trump seeks to ban money transfe-4",
+      "id": "monde-trump seeks to ban money transfe-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "SCMP World",
@@ -884,20 +940,6 @@
       "resume": "US ⁠President Donald Trump posted on ⁠Sunday that he would soon ⁠issue an executive order to ban remittances from the United States to Somalia, alleging, without offering evidence, that money sent to the African country by Somali…",
       "lien": "https://www.scmp.com/news/world/united-states-canada/article/3379469/trump-seeks-ban-somalis-sending-money-us-somalia",
       "pubDate": "2026-12-27T18:49:04.000Z"
-    },
-    {
-      "id": "monde-hezbollah warns commander s kill-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "SCMP World",
-      "perspective": "Asie / International",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Hezbollah warns commander’s killing will have ‘dangerous consequences’",
-      "resume": "Hezbollah warned on Sunday that Israel’s killing of the group’s military commander would have “dangerous consequences”, while also vowing to keep up long-running protests against government efforts to disarm it. Hezbollah’s backer Iran…",
-      "lien": "https://www.scmp.com/news/world/middle-east/article/3379468/hezbollah-warns-commanders-killing-will-have-dangerous-consequences",
-      "pubDate": "2026-12-27T18:26:19.000Z"
     },
     {
       "id": "economie-le bhv emblematique grand magasi-1",
@@ -928,7 +970,7 @@
       "pubDate": "2026-12-27T18:00:05.000Z"
     },
     {
-      "id": "monde-funeral held for hezbollah comma-4",
+      "id": "monde-funeral held for hezbollah comma-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "BBC World",
@@ -942,7 +984,7 @@
       "pubDate": "2026-12-27T17:51:10.000Z"
     },
     {
-      "id": "declarations-russian attacks kill 10 in ukrai-4",
+      "id": "declarations-russian attacks kill 10 in ukrai-5",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "Google News · Dirigeants",
@@ -970,7 +1012,7 @@
       "pubDate": "2026-12-27T17:00:02.000Z"
     },
     {
-      "id": "monde-cuba l alliance caricom se propo-2",
+      "id": "monde-cuba l alliance caricom se propo-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "RFI",
@@ -1082,7 +1124,7 @@
       "pubDate": "2026-12-27T16:20:42.000Z"
     },
     {
-      "id": "economie-historic paris bhv department st-4",
+      "id": "economie-historic paris bhv department st-5",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "BBC Business",
@@ -1292,7 +1334,7 @@
       "pubDate": "2026-12-27T14:00:09.000Z"
     },
     {
-      "id": "chine_asie-just 10 pull ups us navy seal s -3",
+      "id": "chine_asie-just 10 pull ups us navy seal s -4",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP China",
@@ -1348,7 +1390,7 @@
       "pubDate": "2026-12-27T13:00:51.000Z"
     },
     {
-      "id": "chine_asie-china rolls out unified pla data-4",
+      "id": "chine_asie-china rolls out unified pla data-5",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP China",
@@ -1402,20 +1444,6 @@
       "resume": "Apr&#xE8;s 170 ans d&#x2019;existence, le BHV, magasin embl&#xE9;matique de la capitale, ferme d&#xE9;finitivement ses portes ce dimanche 27&#xA0;d&#xE9;cembre, faute de repreneur. D&#xE9;sert&#xE9; par les clients et plac&#xE9; en…",
       "lien": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/clap-de-fin-pour-le-bhv-de-paris-apres-170-ans-d-existence_8346026.html#xtor=RSS-3-%5Beconomie%5D",
       "pubDate": "2026-12-27T12:41:58.000Z"
-    },
-    {
-      "id": "chine_asie-nepal helicopter crash kills 4-5",
-      "topicKey": "chine_asie",
-      "topicLabel": "Chine & Asie",
-      "source": "SCMP Asia",
-      "perspective": "Asie-Pacifique",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Nepal helicopter crash kills 4",
-      "resume": "A helicopter crashed in eastern Nepal on Sunday, killing all four people aboard, including the pilot, police said. Nepal has a woeful track record on aviation safety and the Himalayan republic has suffered a spate of deadly light plane and…",
-      "lien": "https://www.scmp.com/news/asia/south-asia/article/3379459/nepal-helicopter-crash-kills-4",
-      "pubDate": "2026-12-27T12:07:11.000Z"
     },
     {
       "id": "culture-la maison du general de gaulle a-2",
@@ -1472,20 +1500,6 @@
       "resume": "Doctors say people may not understand ‘how sick the virus can make you’ since it was largely eliminated until recently Once considered a childhood disease, measles is affecting more adults as vaccination rates decline and outbreaks are…",
       "lien": "https://www.theguardian.com/society/2026/dec/27/measles-outbreak-vaccination-rates",
       "pubDate": "2026-12-27T12:00:50.000Z"
-    },
-    {
-      "id": "chine_asie-pulse device turns china s artil-5",
-      "topicKey": "chine_asie",
-      "topicLabel": "Chine & Asie",
-      "source": "SCMP China",
-      "perspective": "Chine / Hong Kong",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Pulse device turns China’s artillery shells into smart guided warheads at low cost",
-      "resume": "Chinese scientists have tested a small device that could turn a vast stockpile of conventional artillery shells into precision-guided munitions at relatively low cost, according to a peer-reviewed paper. Using brief bursts of thrust to…",
-      "lien": "https://www.scmp.com/news/china/science/article/3379339/pulse-device-turns-chinas-artillery-shells-smart-guided-warheads-low-cost",
-      "pubDate": "2026-12-27T12:00:06.000Z"
     },
     {
       "id": "culture-la part de mystere de nathan fie-3",
@@ -1614,7 +1628,7 @@
       "pubDate": "2026-12-27T09:41:51.000Z"
     },
     {
-      "id": "economie-as new property taxes roll out i-3",
+      "id": "economie-as new property taxes roll out i-4",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "SCMP Business",
@@ -1642,20 +1656,6 @@
       "pubDate": "2026-12-27T08:59:17.000Z"
     },
     {
-      "id": "monde-us ambassador says cuba s regime-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "BBC World",
-      "perspective": "UK / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
-      "resume": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
-      "lien": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
-      "pubDate": "2026-12-27T08:33:11.000Z"
-    },
-    {
       "id": "economie-reportage c est la chute totale -4",
       "topicKey": "economie",
       "topicLabel": "Économie",
@@ -1670,18 +1670,18 @@
       "pubDate": "2026-12-27T08:07:04.000Z"
     },
     {
-      "id": "economie-record rush to court before no f-5",
+      "id": "economie-fast track eurostar gears up for-3",
       "topicKey": "economie",
       "topicLabel": "Économie",
-      "source": "BBC Business",
+      "source": "The Guardian Business",
       "perspective": "UK / Monde",
-      "kind": "public",
+      "kind": "independent",
       "lang": "en-US",
       "isDeclaration": false,
-      "titre": "Record rush to court before no-fault evictions ended",
-      "resume": "No-fault evictions were abolished in May but landlords who had served notice had until 31 July to start court proceedings.",
-      "lien": "https://www.bbc.co.uk/news/articles/cqvg2y8lz9pdo?at_medium=RSS&at_campaign=rss",
-      "pubDate": "2026-12-27T08:03:38.000Z"
+      "titre": "Fast track: Eurostar gears up for new future with rival Virgin",
+      "resume": "After decades of monopoly, rail firm has been forced to share London depot and is plotting new routes to take on competitors Lined up in a depot in east London are members of Eurostar’s original and newer fleet; more or less the same to…",
+      "lien": "https://www.theguardian.com/business/2026/dec/27/eurostar-virgin-share-london-depot",
+      "pubDate": "2026-12-27T08:00:45.000Z"
     }
   ]
 }
