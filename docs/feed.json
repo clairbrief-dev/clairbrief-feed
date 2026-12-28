@@ -1,10 +1,234 @@
 {
-  "generatedAt": "2026-12-28T04:59:10.045Z",
+  "generatedAt": "2026-12-28T05:58:31.621Z",
   "count": 120,
   "sourcesCount": 32,
   "items": [
     {
-      "id": "monde-une ligne peu xe9 loign xe9 e de-0",
+      "id": "chine_asie-bangladesh s ousted pm hasina he-0",
+      "topicKey": "chine_asie",
+      "topicLabel": "Chine & Asie",
+      "source": "SCMP Asia",
+      "perspective": "Asie-Pacifique",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Bangladesh’s ousted PM Hasina heads home as clashes kill 1, injure 20",
+      "resume": "Bangladesh’s ousted Prime Minister Sheikh Hasina made her first public appearance since 2024 at the Indian border on Monday, ahead of a planned return home from self-imposed exile, as violence flared in her nation, leaving at least one…",
+      "lien": "https://www.scmp.com/week-asia/people/article/3379506/bangladeshs-ousted-pm-hasina-heads-home-clashes-kill-1-injure-20",
+      "pubDate": "2026-12-28T05:44:18.000Z"
+    },
+    {
+      "id": "monde-apr xe8 s de nouvelles menaces d-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "France Info Monde",
+      "perspective": "France / UE",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Apr&#xE8;s de nouvelles menaces de Donald Trump, Cuba assure qu'une intervention am&#xE9;ricaine serait \"d&#xE9;pourvue de l&#xE9;gitimit&#xE9; et de l&#xE9;galit&#xE9;\"",
+      "resume": "Le chef d'Etat am&#xE9;ricain a assur&#xE9; &#xE0; Fox News, dimanche, que les Etats-Unis avaient \"l'occasion de lib&#xE9;rer Cuba\". L'&#xEE;le \"ne repr&#xE9;sente aucune menace pour les Etats-Unis\", a r&#xE9;pliqu&#xE9; son pr&#xE9;sident.",
+      "lien": "https://www.franceinfo.fr/monde/cuba/apres-de-nouvelles-menaces-de-donald-trump-cuba-assure-qu-une-intervention-americaine-serait-depourvue-de-legitimite-et-de-legalite_8346578.html#xtor=RSS-3-%5Bmonde%5D",
+      "pubDate": "2026-12-28T05:28:00.000Z"
+    },
+    {
+      "id": "monde-liban des explosions retentissen-1",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "RFI",
+      "perspective": "Francophonie / Monde",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Liban: des explosions retentissent au sud de Beyrouth, le Hezbollah invoque un accident industriel",
+      "resume": "Trois puissantes explosions ont secoué tôt lundi 28 décembre au matin la banlieue sud de Beyrouth, fief du Hezbollah. Le mouvement pro-iranien a invoqué un accident industriel après avoir de nouveau bloqué d'importantes routes de la…",
+      "lien": "https://www.rfi.fr/fr/moyen-orient/20261228-liban-des-explosions-retentissent-au-sud-de-beyrouth-le-hezbollah-invoque-un-accident-industriel",
+      "pubDate": "2026-12-28T05:27:25.000Z"
+    },
+    {
+      "id": "sante-alcohol related liver disease su-0",
+      "topicKey": "sante",
+      "topicLabel": "Santé",
+      "source": "BBC Health",
+      "perspective": "UK / Santé",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Alcohol-related liver disease surges in over-60s in England, requiring more hospital care",
+      "resume": "Treatment for the age group is up by more than a third since before the pandemic, according to new NHS analysis.",
+      "lien": "https://www.bbc.co.uk/news/articles/ckgee7gjp3j9o?at_medium=RSS&at_campaign=rss",
+      "pubDate": "2026-12-28T05:25:21.000Z"
+    },
+    {
+      "id": "declarations-russian forces hit road bridge i-0",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Russian forces hit road bridge in Kharkov Region — top brass",
+      "resume": "The bridge was used to transport military equipment and deliver supplies to the Ukrainian armed forces, the Russian Defense Ministry reported",
+      "lien": "https://tass.com/politics/2241829",
+      "pubDate": "2026-12-28T05:20:28.000Z"
+    },
+    {
+      "id": "monde-red rebellion fans protest as un-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Red rebellion: Fans protest as United climb off bottom of table",
+      "resume": "Manchester United fans have spent more than 20 years protesting against the Glazer family that owns the club.",
+      "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/28/red-rebellion-fans-protest-as-united-climb-off-bottom-of-table?traffic_source=rss",
+      "pubDate": "2026-12-28T05:19:36.000Z"
+    },
+    {
+      "id": "economie-l ue s apprete a bannir le gnl r-0",
+      "topicKey": "economie",
+      "topicLabel": "Économie",
+      "source": "Le Monde Éco",
+      "perspective": "France / UE",
+      "kind": "independent",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "L’UE s’apprête à bannir le GNL russe, un embargo aux enjeux conséquents pour l’Europe et la Russie",
+      "resume": "A compter du 1ᵉʳ janvier, l’Union européenne arrêtera d’importer du gaz naturel liquéfié en provenance de Russie. Un embargo qui entraînera une redistribution complexe des cargaisons russes vers l’Asie et pourrait attiser les tensions sur…",
+      "lien": "https://www.lemonde.fr/economie/article/2026/12/28/l-ue-s-apprete-a-bannir-le-gnl-russe-un-embargo-aux-enjeux-consequents-pour-l-europe-et-la-russie_6826031_3234.html",
+      "pubDate": "2026-12-28T05:12:00.000Z"
+    },
+    {
+      "id": "declarations-russia s cyber fraud prevention -1",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Russia’s cyber fraud prevention index rises by 80%",
+      "resume": "At the same time, fraudulent online resources are being blocked more quickly",
+      "lien": "https://tass.com/economy/2241819",
+      "pubDate": "2026-12-28T05:00:41.000Z"
+    },
+    {
+      "id": "economie-les etats unis relancent la guer-1",
+      "topicKey": "economie",
+      "topicLabel": "Économie",
+      "source": "Le Monde Éco",
+      "perspective": "France / UE",
+      "kind": "independent",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Les Etats-Unis relancent la « guerre des fromages » en encourageant les imitations américaines de produits européens dans les pays tiers",
+      "resume": "Promulgué le 23 décembre, le « Farm Bill » promeut l’exportation de plusieurs produits américains, en grande partie des fromages, sous des noms protégés en Europe, tels que le brie, le camembert ou le parmesan.",
+      "lien": "https://www.lemonde.fr/economie/article/2026/12/28/les-etats-unis-relancent-la-guerre-des-fromages-en-encourageant-les-imitations-americaines-de-produits-europeens-dans-les-pays-tiers_6826029_3234.html",
+      "pubDate": "2026-12-28T05:00:35.000Z"
+    },
+    {
+      "id": "culture-stephane varupenne comedien came-0",
+      "topicKey": "culture",
+      "topicLabel": "Culture",
+      "source": "Le Monde Culture",
+      "perspective": "France / UE",
+      "kind": "independent",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Stéphane Varupenne, comédien caméléon de la Comédie-Française : « Il y a toujours chez moi le syndrome de l’imposteur »",
+      "resume": "A l’affiche de « Ruy Blas », pièce de Victor Hugo dont il incarne le rôle-titre avec une force saisissante, l’acteur de 44 ans est un pilier essentiel de la troupe.",
+      "lien": "https://www.lemonde.fr/culture/article/2026/12/28/stephane-varupenne-comedien-cameleon-de-la-comedie-francaise-il-y-a-toujours-chez-moi-le-syndrome-de-l-imposteur_6826028_3246.html",
+      "pubDate": "2026-12-28T05:00:24.000Z"
+    },
+    {
+      "id": "economie-frais bancaires a l etranger les-2",
+      "topicKey": "economie",
+      "topicLabel": "Économie",
+      "source": "Le Monde Éco",
+      "perspective": "France / UE",
+      "kind": "independent",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Frais bancaires à l’étranger : les banques de réseau affûtent leurs offres",
+      "resume": "Options internationales et offres groupées, les banques de réseau multiplient les possibilités pour réduire les frais sur les paiements et retraits en devises, un terrain largement dominé par les banques en ligne.",
+      "lien": "https://www.lemonde.fr/argent/article/2026/12/28/frais-bancaires-a-l-etranger-les-banques-de-reseau-affutent-leurs-offres_6826027_1657007.html",
+      "pubDate": "2026-12-28T05:00:16.000Z"
+    },
+    {
+      "id": "environnement-dix ans apres l onde de choc des-2",
+      "topicKey": "environnement",
+      "topicLabel": "Environnement",
+      "source": "Le Monde Planète",
+      "perspective": "France / UE",
+      "kind": "independent",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Dix ans après l’onde de choc des vidéos tournées en abattoirs par L214 : « On avait une mobilisation exceptionnelle, mais, une fois l’émotion publique retombée, ça n’a plus suivi »",
+      "resume": "En 2015 et 2016, une série d’enquêtes de l’association a conduit à une rare mobilisation politique sur les conditions d’abattage des animaux. Si la vidéosurveillance se déploie davantage, la volonté d’imposer la transparence s’est étiolée.",
+      "lien": "https://www.lemonde.fr/planete/article/2026/12/28/dix-ans-apres-l-onde-de-choc-des-videos-tournees-en-abattoirs-par-l214-on-avait-une-mobilisation-exceptionnelle-mais-une-fois-l-emotion-publique-retombee-ca-n-a-plus-suivi_6826026_3244.html",
+      "pubDate": "2026-12-28T05:00:13.000Z"
+    },
+    {
+      "id": "monde-controlled chaos the south afric-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "The Guardian World",
+      "perspective": "UK / Monde",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "‘Controlled chaos’: the South African spinners looking to take motorsport to new heights",
+      "resume": "Spinning has evolved from gangland pursuit to family-friendly official motorsport and international attention Tyres screeched as souped-up cars careened around the gravel arena, sending up clouds of smoke that covered spectators in a coat…",
+      "lien": "https://www.theguardian.com/world/2026/dec/28/south-africa-spinning-motorsport",
+      "pubDate": "2026-12-28T05:00:10.000Z"
+    },
+    {
+      "id": "economie-us chip restrictions on beijing -0",
+      "topicKey": "economie",
+      "topicLabel": "Économie",
+      "source": "SCMP Business",
+      "perspective": "Asie / Économie",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "US chip restrictions on Beijing sink Hong Kong stocks and upend China market rebound",
+      "resume": "Hong Kong stocks fell on Monday and a rebound in Chinese mainland stocks fizzled out, as concerns intensified that US legislation aimed to curb China’s access to artificial intelligence (AI) chips would hinder Beijing’s technological…",
+      "lien": "https://www.scmp.com/business/china-business/article/3379508/us-chip-restrictions-beijing-sink-hong-kong-stocks-and-upend-china-market-rebound",
+      "pubDate": "2026-12-28T05:00:07.000Z"
+    },
+    {
+      "id": "monde-en italie le 31 d xe9 cembre on -1",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "France Info Monde",
+      "perspective": "France / UE",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "\"En Italie, le 31 d&#xE9;cembre, on commence &#xE0; manger &#xE0; 19h et on termine le lendemain apr&#xE8;s-midi\"",
+      "resume": "Pour le r&#xE9;veillon du 31 d&#xE9;cembre, partons d&#xE9;couvrir les traditions culinaires en Italie. Dans son &#xE9;picerie-restaurant Grazie Mille (@graziemille.be), en plein c&#x153;ur du quartier europ&#xE9;en &#xE0; Bruxelles,…",
+      "lien": "https://www.franceinfo.fr/culture/cuisine-et-gastronomie/en-italie-le-31-decembre-on-commence-a-manger-a-19h-et-on-termine-le-lendemain-apres-midi_8344481.html#xtor=RSS-3-%5Bmonde%5D",
+      "pubDate": "2026-12-28T05:00:01.000Z"
+    },
+    {
+      "id": "declarations-russian ai software market grows-2",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Russian AI software market grows 2.1-fold to $531.23 mln by November 2026",
+      "resume": "The increase came amid a stabilization in the growth rate of investment in domestic IT solutions",
+      "lien": "https://tass.com/economy/2241817",
+      "pubDate": "2026-12-28T04:55:37.000Z"
+    },
+    {
+      "id": "monde-une ligne peu xe9 loign xe9 e de-2",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France Info Monde",
@@ -16,6 +240,34 @@
       "resume": "Depuis vingt ans, le nouveau Premier ministre isra&#xE9;lien d&#xE9;fend \"un usage disproportionn&#xE9; de la force\" &#xE0; l'&#xE9;gard du Hezbollah dans les villages libanais \"qui servent de base &#xE0; des tirs contre Isra&#xEB;l\".",
       "lien": "https://www.franceinfo.fr/monde/proche-orient/liban/une-ligne-peu-eloignee-de-celle-de-benyamin-netanyahou-quelle-est-la-politique-militaire-de-gadi-eisenkot-au-liban-apres-la-mort-du-chef-militaire-du-hezbollah_8345843.html#xtor=RSS-3-%5Bmonde%5D",
       "pubDate": "2026-12-28T04:55:21.000Z"
+    },
+    {
+      "id": "monde-drame au cameroun president en s-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Courrier Int.",
+      "perspective": "Presse internationale",
+      "kind": "independent",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Drame au Cameroun, président en Serbie, Donald Trump et exécutions au Japon",
+      "resume": "Les principales actualités de ces dernières heures vues par la presse internationale.",
+      "lien": "https://www.courrierinternational.com/article/pendant-que-vous-dormiez-drame-au-cameroun-president-en-serbie-donald-trump-et-executions-au-japon_298290",
+      "pubDate": "2026-12-28T04:55:05.000Z"
+    },
+    {
+      "id": "monde-donald trump dit que les etats u-1",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Courrier Int.",
+      "perspective": "Presse internationale",
+      "kind": "independent",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Donald Trump dit que les États-Unis ont “une chance de libérer Cuba” mais “est-qu’il a un plan ? ”",
+      "resume": "Le président américain a évoqué la situation de l’île avec un journaliste de Fox News, assurant que Cuba détenait des drones et des missiles. “Ça ne me plaît pas”, a insisté Donald Trump. Une menacre de plus alors que Washington semble…",
+      "lien": "https://www.courrierinternational.com/article/tensions-donald-trump-dit-que-les-etats-unis-ont-une-chance-de-liberer-cuba-mais-a-t-il-un-plan_298257",
+      "pubDate": "2026-12-28T04:55:05.000Z"
     },
     {
       "id": "tech-la capture de nicolas maduro les-0",
@@ -32,6 +284,20 @@
       "pubDate": "2026-12-28T04:54:48.000Z"
     },
     {
+      "id": "declarations-trump says he will not sign bill-4",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "Google News · Dirigeants",
+      "perspective": "Interviews & propos",
+      "kind": "aggregator",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Trump says he will not sign bill that puts tight limits on AI chip exports - BBC",
+      "resume": "Trump says he will not sign bill that puts tight limits on AI chip exports &nbsp;&nbsp; BBC",
+      "lien": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBWUzdCd2ZGSlhhOUhpOFB2ZGNTWnlEWmwtalZUcEdVU0xlb0xoT2NFcVR1Uy1wUEZuUHBVX1lldDFvdUFtbl9LX01SRUtHWnItVXhmNEV3Qnhjd2s?oc=5",
+      "pubDate": "2026-12-28T04:52:41.000Z"
+    },
+    {
       "id": "economie-trump says he will not sign bill-0",
       "topicKey": "economie",
       "topicLabel": "Économie",
@@ -41,12 +307,26 @@
       "lang": "en-US",
       "isDeclaration": false,
       "titre": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-      "resume": "Donald Trump said the bill will damage the US relationship with China, but that he will still allow it to move forward without his signature.",
+      "resume": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
       "lien": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
       "pubDate": "2026-12-28T04:52:41.000Z"
     },
     {
-      "id": "economie-totalenergies continue de miser -0",
+      "id": "declarations-armenian leaders bear responsibi-3",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Armenian leaders bear responsibility for country’s chosen course — Lavrov",
+      "resume": "Sergey Lavrov noted that Russia respects Armenia’s right to choose its international partners",
+      "lien": "https://tass.com/politics/2241815",
+      "pubDate": "2026-12-28T04:50:28.000Z"
+    },
+    {
+      "id": "economie-totalenergies continue de miser -3",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "Le Monde Éco",
@@ -60,7 +340,7 @@
       "pubDate": "2026-12-28T04:45:04.000Z"
     },
     {
-      "id": "monde-que diraient les extraterrestres-0",
+      "id": "monde-que diraient les extraterrestres-2",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Courrier Int.",
@@ -74,7 +354,21 @@
       "pubDate": "2026-12-28T04:41:05.000Z"
     },
     {
-      "id": "monde-armee de gentils diner de la pai-1",
+      "id": "declarations-russian forces destroy 104 ukrai-4",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Russian forces destroy 104 Ukrainian UAV control posts in 24 hours",
+      "resume": "According to Vasily Mezhevykh, head of Battlegroup North’s press center, Russian troops also destroyed 25 heavy R-18 combat drones",
+      "lien": "https://tass.com/politics/2241813",
+      "pubDate": "2026-12-28T04:39:49.000Z"
+    },
+    {
+      "id": "monde-armee de gentils diner de la pai-3",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Courrier Int.",
@@ -99,10 +393,10 @@
       "titre": "Les jeux préférés du « Monde » en 2026 : « GTA VI », « Cairn », « The Legend of Zelda : Ocarina of Time Remake »",
       "resume": "De la démesure de Vice City à celle du mont Kami, en passant par l’exploration de Nivalis ou d’une île écossaise brumeuse, nos jeux préférés de l’année sont autant d’invitations au voyage.",
       "lien": "https://www.lemonde.fr/pixels/article/2026/12/28/les-jeux-preferes-du-monde-en-2026-gta-vi-cairn-the-legend-of-zelda-ocarina-of-time-remake_6826023_4408996.html",
-      "pubDate": "2026-12-28T04:30:08.000Z"
+      "pubDate": "2026-12-28T04:30:05.000Z"
     },
     {
-      "id": "economie-la france a l heure du declassem-1",
+      "id": "economie-la france a l heure du declassem-4",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "Le Monde Éco",
@@ -116,7 +410,7 @@
       "pubDate": "2026-12-28T04:29:39.000Z"
     },
     {
-      "id": "monde-ces transfuges americains qui on-2",
+      "id": "monde-ces transfuges americains qui on-4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Courrier Int.",
@@ -158,7 +452,21 @@
       "pubDate": "2026-12-28T04:12:37.000Z"
     },
     {
-      "id": "monde-comment le maroc est devenu un r-3",
+      "id": "declarations-foreign customers will buy russi-5",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Foreign customers will buy Russian civilian aircraft — Rostec CEO",
+      "resume": "Sergey Chemezov noted that Russia must be prepared for this, including in terms of servicing",
+      "lien": "https://tass.com/economy/2241809",
+      "pubDate": "2026-12-28T04:10:17.000Z"
+    },
+    {
+      "id": "monde-comment le maroc est devenu un r-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Courrier Int.",
@@ -186,21 +494,7 @@
       "pubDate": "2026-12-28T04:00:07.000Z"
     },
     {
-      "id": "economie-presidentielle 2027 la conversio-2",
-      "topicKey": "economie",
-      "topicLabel": "Économie",
-      "source": "Le Monde Éco",
-      "perspective": "France / UE",
-      "kind": "independent",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Présidentielle 2027 : la conversion de Marine Le Pen à la retraite par capitalisation laisse toujours des questions en suspens",
-      "resume": "Le projet porté par le Rassemblement national pour compléter le régime par répartition inquiète les professionnels du logement et de la formation professionnelle, dont les fonds seront mis à contribution.",
-      "lien": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/28/presidentielle-2027-la-conversion-de-marine-le-pen-a-la-retraite-par-capitalisation-laisse-toujours-des-questions-en-suspens_6825988_6205049.html",
-      "pubDate": "2026-12-28T04:00:04.000Z"
-    },
-    {
-      "id": "culture-trump le debut de la fin 5 7 don-1",
+      "id": "culture-trump le debut de la fin 5 7 don-2",
       "topicKey": "culture",
       "topicLabel": "Culture",
       "source": "Le Monde Culture",
@@ -214,7 +508,21 @@
       "pubDate": "2026-12-28T04:00:04.000Z"
     },
     {
-      "id": "monde-trump says us federal reserve mo-0",
+      "id": "economie-presidentielle 2027 la conversio-5",
+      "topicKey": "economie",
+      "topicLabel": "Économie",
+      "source": "Le Monde Éco",
+      "perspective": "France / UE",
+      "kind": "independent",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Présidentielle 2027 : la conversion de Marine Le Pen à la retraite par capitalisation laisse toujours des questions en suspens",
+      "resume": "Le projet porté par le Rassemblement national pour compléter le régime par répartition inquiète les professionnels du logement et de la formation professionnelle, dont les fonds seront mis à contribution.",
+      "lien": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/28/presidentielle-2027-la-conversion-de-marine-le-pen-a-la-retraite-par-capitalisation-laisse-toujours-des-questions-en-suspens_6825988_6205049.html",
+      "pubDate": "2026-12-28T04:00:03.000Z"
+    },
+    {
+      "id": "monde-trump says us federal reserve mo-1",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -228,21 +536,7 @@
       "pubDate": "2026-12-28T03:55:21.000Z"
     },
     {
-      "id": "declarations-trump will not sign china ai chi-5",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "Google News · Dirigeants",
-      "perspective": "Interviews & propos",
-      "kind": "aggregator",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Trump will not sign China AI chip bill but will let it become law - Reuters",
-      "resume": "Trump will not sign China AI chip bill but will let it become law &nbsp;&nbsp; Reuters",
-      "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMlI1em1EMVhDMS1PYVhCSktsS0hUQUNaSHdIeUw5dTQyUTlHOF8tRlc3ZG1JRnFHNnBGallLSERvYnJNT1VHeWJNajBsUFhSaExGeXBYdGx0UnlIZE5fQVRRX0d1anBkbkVGdTZSbjhCejdIM2NUUjBlV3dhaDlPbGFydFRqUDd6cC1oWTl5RUQwSDd6eHNRZm9uVzNLM2VYOC1nTjlOV1lUaUpLMmh2RlJBa0tQUnZ2WXVEag?oc=5",
-      "pubDate": "2026-12-28T03:53:17.000Z"
-    },
-    {
-      "id": "chine_asie-anger in laos over rare earth mi-0",
+      "id": "chine_asie-anger in laos over rare earth mi-1",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP Asia",
@@ -256,7 +550,7 @@
       "pubDate": "2026-12-28T03:49:23.000Z"
     },
     {
-      "id": "monde-iran il y a un an debut de la gr-2",
+      "id": "monde-iran il y a un an debut de la gr-3",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "RFI",
@@ -270,7 +564,7 @@
       "pubDate": "2026-12-28T03:46:27.000Z"
     },
     {
-      "id": "monde-japan executes two death row inm-1",
+      "id": "monde-japan executes two death row inm-2",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -312,7 +606,7 @@
       "pubDate": "2026-12-28T03:37:58.000Z"
     },
     {
-      "id": "monde-singapore charges megaspeed with-2",
+      "id": "monde-singapore charges megaspeed with-3",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -326,7 +620,7 @@
       "pubDate": "2026-12-28T03:36:30.000Z"
     },
     {
-      "id": "monde-direct le bangladesh en etat d a-1",
+      "id": "monde-direct bangladesh arrivee a la f-0",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "RFI",
@@ -334,8 +628,8 @@
       "kind": "public",
       "lang": "fr-FR",
       "isDeclaration": false,
-      "titre": "DIRECT - Le Bangladesh en état d'alerte avant le retour annoncé de l'ex-Première ministre Sheikh Hasina",
-      "resume": "L'ancienne Première ministre du Bangladesh, Sheikh Hasina, entend regagner son pays ce lundi 28 décembre, après plus de deux ans d'exil en Inde. Condamnée à mort par contumace, elle s'expose à une arrestation immédiate à son arrivée. La…",
+      "titre": "DIRECT - Bangladesh: arrivée à la frontière, l'ex-Première ministre Sheikh Hasina assure: «Je rentre»",
+      "resume": "L'ancienne Première ministre du Bangladesh, Sheikh Hasina, entend regagner son pays ce lundi 28 décembre, après plus de deux ans d'exil en Inde. Condamnée à mort par contumace, elle s'expose à une arrestation immédiate à son arrivée, mais…",
       "lien": "https://www.rfi.fr/fr/asie-pacifique/20261228-direct-le-bangladesh-en-%C3%A9tat-d-alerte-avant-le-retour-annonc%C3%A9-de-l-ex-premi%C3%A8re-ministre-sheikh-hasina",
       "pubDate": "2026-12-28T03:27:58.000Z"
     },
@@ -354,7 +648,7 @@
       "pubDate": "2026-12-28T03:20:08.000Z"
     },
     {
-      "id": "chine_asie-malaysian punk gig collects 1 2 -1",
+      "id": "chine_asie-malaysian punk gig collects 1 2 -2",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP Asia",
@@ -382,7 +676,7 @@
       "pubDate": "2026-12-28T03:10:33.000Z"
     },
     {
-      "id": "economie-how hong kong s watchdog aims to-0",
+      "id": "economie-how hong kong s watchdog aims to-1",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "SCMP Business",
@@ -396,7 +690,7 @@
       "pubDate": "2026-12-28T03:00:09.000Z"
     },
     {
-      "id": "sante-surprise sisters and epic advent-0",
+      "id": "sante-surprise sisters and epic advent-1",
       "topicKey": "sante",
       "topicLabel": "Santé",
       "source": "BBC Health",
@@ -410,7 +704,7 @@
       "pubDate": "2026-12-28T02:36:18.000Z"
     },
     {
-      "id": "economie-aifc to host aifc connect hong k-1",
+      "id": "economie-aifc to host aifc connect hong k-2",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "SCMP Business",
@@ -424,7 +718,7 @@
       "pubDate": "2026-12-28T02:33:30.000Z"
     },
     {
-      "id": "chine_asie-japan executes killer behind car-2",
+      "id": "chine_asie-japan executes killer behind car-3",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP Asia",
@@ -438,7 +732,7 @@
       "pubDate": "2026-12-28T02:31:44.000Z"
     },
     {
-      "id": "monde-three explosions in beirut s sou-3",
+      "id": "monde-three explosions in beirut s sou-4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -452,7 +746,7 @@
       "pubDate": "2026-12-28T02:16:37.000Z"
     },
     {
-      "id": "monde-china s economy is entering 2027-4",
+      "id": "monde-china s economy is entering 2027-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -466,7 +760,7 @@
       "pubDate": "2026-12-28T02:04:35.000Z"
     },
     {
-      "id": "chine_asie-maybank singapore breach drains -3",
+      "id": "chine_asie-maybank singapore breach drains -4",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP Asia",
@@ -478,20 +772,6 @@
       "resume": "Singapore’s central bank is closely following up with the local arm of Malaysia’s largest bank after a cybersecurity breach led to S$227,000 (US$174,600) in unauthorised transfers from 138 customers’ accounts. Some 1,160 Maybank Singapore…",
       "lien": "https://www.scmp.com/news/asia/southeast-asia/article/3379480/maybank-singapore-breach-drains-us175000-138-accounts",
       "pubDate": "2026-12-28T02:04:30.000Z"
-    },
-    {
-      "id": "monde-live bangladesh on edge before s-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "LIVE: Bangladesh on edge before Sheikh Hasina’s potential return from India",
-      "resume": "Authorities say ousted PM, who faces death sentence, will be immediately arrested if she returns.",
-      "lien": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-bangladesh-sheikh-hasina?traffic_source=rss",
-      "pubDate": "2026-12-28T02:00:39.000Z"
     },
     {
       "id": "tech-after turbulent 2026 the global -0",
@@ -536,20 +816,6 @@
       "pubDate": "2026-12-28T01:13:42.000Z"
     },
     {
-      "id": "economie-donald trump juge extremement ne-3",
-      "topicKey": "economie",
-      "topicLabel": "Économie",
-      "source": "Le Monde Éco",
-      "perspective": "France / UE",
-      "kind": "independent",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Donald Trump juge « extrêmement néfaste et dangereuse » la loi restreignant les exportations de puces informatiques",
-      "resume": "Le président américain redoute notamment que ce texte, qu’il ne signera pas mais qu’il laissera « suivre son cours », sans mettre son veto, ne porte « gravement atteinte » aux relations entre Washington et Pékin.",
-      "lien": "https://www.lemonde.fr/international/article/2026/12/28/donald-trump-juge-extremement-nefaste-et-dangereuse-la-loi-restreignant-les-exportations-de-puces-informatiques_6825955_3210.html",
-      "pubDate": "2026-12-28T01:08:10.000Z"
-    },
-    {
       "id": "monde-en haiti deux ex presidents et l-2",
       "topicKey": "monde",
       "topicLabel": "Monde",
@@ -564,7 +830,7 @@
       "pubDate": "2026-12-28T01:00:34.000Z"
     },
     {
-      "id": "economie-hong kong offices with certified-2",
+      "id": "economie-hong kong offices with certified-3",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "SCMP Business",
@@ -578,7 +844,7 @@
       "pubDate": "2026-12-28T01:00:12.000Z"
     },
     {
-      "id": "chine_asie-japan s education minister quits-4",
+      "id": "chine_asie-japan s education minister quits-5",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP Asia",
@@ -634,20 +900,6 @@
       "pubDate": "2026-12-28T00:01:04.000Z"
     },
     {
-      "id": "chine_asie-can southeast asia afford to kee-5",
-      "topicKey": "chine_asie",
-      "topicLabel": "Chine & Asie",
-      "source": "SCMP Asia",
-      "perspective": "Asie-Pacifique",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Can Southeast Asia afford to keep its options open in the US-China AI race?",
-      "resume": "Southeast Asian nations’ efforts to maintain control over their artificial intelligence infrastructure could become increasingly costly as the US-China rivalry threatens to force them to maintain separate systems for the technology,…",
-      "lien": "https://www.scmp.com/week-asia/economics/article/3379305/can-southeast-asia-afford-keep-its-options-open-us-china-ai-race",
-      "pubDate": "2026-12-28T00:00:11.000Z"
-    },
-    {
       "id": "monde-restriction a l exportation de p-3",
       "topicKey": "monde",
       "topicLabel": "Monde",
@@ -690,7 +942,7 @@
       "pubDate": "2026-12-27T23:05:52.000Z"
     },
     {
-      "id": "culture-15 xa0 millions de photos xa0 br-1",
+      "id": "culture-15 xa0 millions de photos xa0 br-2",
       "topicKey": "culture",
       "topicLabel": "Culture",
       "source": "France Info Culture",
@@ -704,7 +956,7 @@
       "pubDate": "2026-12-27T23:02:31.000Z"
     },
     {
-      "id": "economie-mainland chinese firms fundraisi-3",
+      "id": "economie-mainland chinese firms fundraisi-4",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "SCMP Business",
@@ -718,7 +970,7 @@
       "pubDate": "2026-12-27T23:00:11.000Z"
     },
     {
-      "id": "monde-manifestations de partisans de b-3",
+      "id": "monde-manifestations de partisans de b-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France Info Monde",
@@ -732,7 +984,7 @@
       "pubDate": "2026-12-27T22:57:35.000Z"
     },
     {
-      "id": "culture-mortiers d x2019 artifice xa0 le-2",
+      "id": "culture-mortiers d x2019 artifice xa0 le-3",
       "topicKey": "culture",
       "topicLabel": "Culture",
       "source": "France Info Culture",
@@ -774,20 +1026,6 @@
       "pubDate": "2026-12-27T22:37:54.000Z"
     },
     {
-      "id": "monde-liban l armee israelienne bombar-3",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "RFI",
-      "perspective": "Francophonie / Monde",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Liban: l'armée israélienne bombarde l'est du pays, le Hezbollah jure de poursuivre le combat",
-      "resume": "L'armée israélienne a mené dimanche 27 décembre plusieurs frappes dans l'est du Liban. Au cours de la journée, les funérailles d'un haut responsable militaire du mouvement pro-iranien tué la veille par Israël se sont tenues au sud de la…",
-      "lien": "https://www.rfi.fr/fr/moyen-orient/20261227-liban-l-arm%C3%A9e-isra%C3%A9lienne-bombarde-l-est-du-pays-le-hezbollah-jure-de-poursuivre-le-combat",
-      "pubDate": "2026-12-27T22:27:26.000Z"
-    },
-    {
       "id": "declarations-trump says he won t sign ai chip-1",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
@@ -816,7 +1054,7 @@
       "pubDate": "2026-12-27T22:04:26.000Z"
     },
     {
-      "id": "monde-au liban le hezbollah jure de po-2",
+      "id": "monde-au liban le hezbollah jure de po-4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France Info Monde",
@@ -914,20 +1152,6 @@
       "pubDate": "2026-12-27T21:30:08.000Z"
     },
     {
-      "id": "monde-il faut le tenter xa0 aux xc9 ta-4",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "France Info Monde",
-      "perspective": "France / UE",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "\"Il faut le tenter\"&#xA0;: aux &#xC9;tats-Unis, un couple sauve de justesse des automobilistes en train de couler dans un lac gel&#xE9;",
-      "resume": "C'est la belle histoire de No&#xEB;l, aux &#xC9;tats-Unis&#xA0;: en pleine temp&#xEA;te de neige, dans le Minnesota, un couple d'automobilistes a fait une sortie de route, atterrissant dans un lac gel&#xE9;. Ils se retrouvent alors…",
-      "lien": "https://www.franceinfo.fr/monde/usa/il-faut-le-tenter-aux-etats-unis-un-couple-sauve-de-justesse-des-automobilistes-en-train-de-couler-dans-un-lac-gele_8346341.html#xtor=RSS-3-%5Bmonde%5D",
-      "pubDate": "2026-12-27T21:16:59.000Z"
-    },
-    {
       "id": "monde-guerre en ukraine la russie frap-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
@@ -956,21 +1180,7 @@
       "pubDate": "2026-12-27T21:14:30.000Z"
     },
     {
-      "id": "monde-le mouvement xe9 tudiant revendi-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "France Info Monde",
-      "perspective": "France / UE",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Le mouvement &#xE9;tudiant revendique la victoire de son candidat Radomir Saicic &#xE0; la pr&#xE9;sidentielle serbe",
-      "resume": "Le scrutin a &#xE9;t&#xE9; marqu&#xE9; par une participation tr&#xE8;s faible, autour de 30%.",
-      "lien": "https://www.franceinfo.fr/monde/europe/le-mouvement-etudiant-revendique-la-victoire-de-son-candidat-radomir-saicic-a-la-presidentielle-serbe_8346332.html#xtor=RSS-3-%5Bmonde%5D",
-      "pubDate": "2026-12-27T20:38:18.000Z"
-    },
-    {
-      "id": "monde-serbie le candidat des etudiants-0",
+      "id": "monde-serbie le candidat des etudiants-2",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "RFI",
@@ -1012,34 +1222,6 @@
       "pubDate": "2026-12-27T19:16:26.000Z"
     },
     {
-      "id": "economie-le bhv emblematique grand magasi-4",
-      "topicKey": "economie",
-      "topicLabel": "Économie",
-      "source": "Le Monde Éco",
-      "perspective": "France / UE",
-      "kind": "independent",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Le BHV, emblématique grand magasin parisien, a fermé ses portes après 170 ans d’histoire",
-      "resume": "L’établissement parisien, héritier du Bazar de l’Hôtel de Ville, fondé en 1856 au 52 rue de Rivoli, à Paris, et le BHV Parly 2, situé dans les Yvelines, ont fermé définitivement leurs portes dimanche à 19 heures.",
-      "lien": "https://www.lemonde.fr/economie/article/2026/12/27/le-bhv-emblematique-grand-magasin-parisien-a-ferme-ses-portes-apres-170-ans-d-histoire_6825863_3235.html",
-      "pubDate": "2026-12-27T18:09:48.000Z"
-    },
-    {
-      "id": "economie-emmanuel macron et la promesse p-5",
-      "topicKey": "economie",
-      "topicLabel": "Économie",
-      "source": "Le Monde Éco",
-      "perspective": "France / UE",
-      "kind": "independent",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Emmanuel Macron et la promesse perdue de lutter contre le déterminisme social",
-      "resume": "« Macron, histoire d’une révolution manquée » (6/6). Parvenu au pouvoir en 2017 en promettant de mettre fin à « l’assignation à résidence », le chef de l’Etat, qui a souvent opposé la « réussite » et la « rente », s’est retrouvé à gérer…",
-      "lien": "https://www.lemonde.fr/politique/article/2026/12/27/emmanuel-macron-et-la-promesse-perdue-de-lutter-contre-le-determinisme-social_6825900_823448.html",
-      "pubDate": "2026-12-27T18:00:05.000Z"
-    },
-    {
       "id": "monde-funeral held for hezbollah comma-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
@@ -1054,7 +1236,7 @@
       "pubDate": "2026-12-27T17:51:10.000Z"
     },
     {
-      "id": "culture-ces chansons qui font les f xea -3",
+      "id": "culture-ces chansons qui font les f xea -4",
       "topicKey": "culture",
       "topicLabel": "Culture",
       "source": "France Info Culture",
@@ -1082,7 +1264,7 @@
       "pubDate": "2026-12-27T16:56:30.000Z"
     },
     {
-      "id": "culture-val xe9 rie lemercier pr xe9 par-4",
+      "id": "culture-val xe9 rie lemercier pr xe9 par-5",
       "topicKey": "culture",
       "topicLabel": "Culture",
       "source": "France Info Culture",
@@ -1096,21 +1278,7 @@
       "pubDate": "2026-12-27T16:56:17.000Z"
     },
     {
-      "id": "monde-en coree du sud la tendance du t-4",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Courrier Int.",
-      "perspective": "Presse internationale",
-      "kind": "independent",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "En Corée du Sud, la tendance du “text hip” redonne le goût de la lecture aux jeunes",
-      "resume": "Longtemps considérée comme une activité solitaire et peu attrayante, la lecture, notamment de poésie, redevient une activité prisée des jeunes Sud-Coréens. Au risque de devenir un marqueur de distinction sociale, dont l’industrie du livre…",
-      "lien": "https://www.courrierinternational.com/article/societe-en-coree-du-sud-la-tendance-du-text-hip-redonne-le-gout-de-la-lecture-aux-jeunes_297140",
-      "pubDate": "2026-12-27T16:54:08.000Z"
-    },
-    {
-      "id": "culture-en images au concert de tiakola -2",
+      "id": "culture-en images au concert de tiakola -3",
       "topicKey": "culture",
       "topicLabel": "Culture",
       "source": "Le Monde Culture",
@@ -1124,7 +1292,7 @@
       "pubDate": "2026-12-27T16:52:59.000Z"
     },
     {
-      "id": "monde-at least 21 die in cameroon stad-0",
+      "id": "monde-at least 21 die in cameroon stad-1",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "The Guardian World",
@@ -1138,21 +1306,7 @@
       "pubDate": "2026-12-27T16:48:23.000Z"
     },
     {
-      "id": "culture-tiakola profond xe9 ment bouleve-5",
-      "topicKey": "culture",
-      "topicLabel": "Culture",
-      "source": "France Info Culture",
-      "perspective": "France / UE",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Tiakola, \"profond&#xE9;ment boulevers&#xE9;\" par la bousculade meurtri&#xE8;re avant son concert au Cameroun, annonce l'annulation de sa tourn&#xE9;e en Afrique",
-      "resume": "Le rappeur Tiakola et son label annoncent dimanche l'annulation du reste de la tourn&#xE9;e en Africaine de l'artiste. Cette d&#xE9;cision fait suite &#xE0; la bousculade survenue lors du concert &#xE0; Yaound&#xE9; au Cameroun samedi…",
-      "lien": "https://www.franceinfo.fr/faits-divers/tiakola-profondement-bouleverse-par-la-bousculade-meurtriere-avant-son-concert-au-cameroun-annonce-l-annulation-de-sa-tournee-en-afrique_8346185.html#xtor=RSS-3-%5Bculture%5D",
-      "pubDate": "2026-12-27T16:32:04.000Z"
-    },
-    {
-      "id": "culture-marcello mastroianni irresistibl-3",
+      "id": "culture-marcello mastroianni irresistibl-4",
       "topicKey": "culture",
       "topicLabel": "Culture",
       "source": "Le Monde Culture",
@@ -1192,20 +1346,6 @@
       "resume": "The closure of the famous store, which opened in 1856, follows years of difficulties and recent failed takeover bids.",
       "lien": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss",
       "pubDate": "2026-12-27T16:09:39.000Z"
-    },
-    {
-      "id": "monde-je suis bordelique en retard et -5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Courrier Int.",
-      "perspective": "Presse internationale",
-      "kind": "independent",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "“Je suis bordélique, en retard et enthousiaste : il n’y a pas de parentalité idéale”",
-      "resume": "Que les parents soient bombardés de conseils n’a rien de nouveau, mais avec les réseaux sociaux il est devenu très difficile d’échapper aux opinions non sollicitées. De quoi donner l’impression mensongère qu’être parent est de plus en plus…",
-      "lien": "https://www.courrierinternational.com/article/le-courrier-des-parents-je-suis-bordelique-en-retard-et-enthousiaste-il-n-y-a-pas-de-parentalite-ideale_287665",
-      "pubDate": "2026-12-27T16:01:05.000Z"
     },
     {
       "id": "economie-dario amodei personnalit xe9 de -1",
@@ -1334,7 +1474,7 @@
       "pubDate": "2026-12-27T14:24:01.000Z"
     },
     {
-      "id": "environnement-crise de l eau a mayotte la repr-1",
+      "id": "environnement-crise de l eau a mayotte la repr-4",
       "topicKey": "environnement",
       "topicLabel": "Environnement",
       "source": "Le Monde Planète",
@@ -1390,7 +1530,7 @@
       "pubDate": "2026-12-27T12:41:58.000Z"
     },
     {
-      "id": "culture-la maison du general de gaulle a-4",
+      "id": "culture-la maison du general de gaulle a-5",
       "topicKey": "culture",
       "topicLabel": "Culture",
       "source": "Le Monde Culture",
@@ -1404,7 +1544,7 @@
       "pubDate": "2026-12-27T12:05:19.000Z"
     },
     {
-      "id": "environnement-sebastien lecornu se rendra en g-2",
+      "id": "environnement-sebastien lecornu se rendra en g-5",
       "topicKey": "environnement",
       "topicLabel": "Environnement",
       "source": "Le Monde Planète",
@@ -1446,20 +1586,6 @@
       "pubDate": "2026-12-27T12:00:50.000Z"
     },
     {
-      "id": "culture-la part de mystere de nathan fie-5",
-      "topicKey": "culture",
-      "topicLabel": "Culture",
-      "source": "Le Monde Culture",
-      "perspective": "France / UE",
-      "kind": "independent",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "La part de mystère de Nathan Fielder, coréalisateur de « You Can See Everything », le documentaire dont tout le monde parle",
-      "resume": "Nommé aux Oscars pour son film, le réalisateur, acteur et humoriste canadien âgé de 43 ans est passé maître dans l’art de brouiller les frontières entre le réel et la simulation.",
-      "lien": "https://www.lemonde.fr/culture/article/2026/12/27/la-part-de-mystere-de-nathan-fielder-corealisateur-de-you-can-see-everything-le-documentaire-dont-tout-le-monde-parle_6825873_3246.html",
-      "pubDate": "2026-12-27T12:00:04.000Z"
-    },
-    {
       "id": "sante-un nouveau foyer de grippe aviai-1",
       "topicKey": "sante",
       "topicLabel": "Santé",
@@ -1474,7 +1600,7 @@
       "pubDate": "2026-12-27T11:56:31.000Z"
     },
     {
-      "id": "monde-economic hardship bites as niger-1",
+      "id": "monde-economic hardship bites as niger-2",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "The Guardian World",
@@ -1486,20 +1612,6 @@
       "resume": "Cost of living, deteriorating security and power cuts among voters’ frustrations under Bola Tinubu’s administration On a recent Tuesday morning, Sgt Sunday flagged down a private car on the border of the Nigerian states of Rivers and…",
       "lien": "https://www.theguardian.com/world/2026/dec/26/nigera-election-economic-hardship-bola-tinubu",
       "pubDate": "2026-12-27T11:27:19.000Z"
-    },
-    {
-      "id": "environnement-le consommateur croit acquerir u-3",
-      "topicKey": "environnement",
-      "topicLabel": "Environnement",
-      "source": "Le Monde Planète",
-      "perspective": "France / UE",
-      "kind": "independent",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "« Le consommateur croit acquérir un pain de meilleure qualité, alors qu’en réalité il est trompé »",
-      "resume": "Dans une tribune au « Monde », un collectif d’artisans et de chercheurs défend la fabrication du pain à base de levain 100 % naturel. Ils regrettent que le décret de 1993 autorise à désigner pareillement des produits fabriqués à grand…",
-      "lien": "https://www.lemonde.fr/idees/article/2026/12/27/le-consommateur-croit-acquerir-un-pain-de-meilleure-qualite-alors-qu-en-realite-il-est-trompe_6825870_3232.html",
-      "pubDate": "2026-12-27T11:00:17.000Z"
     },
     {
       "id": "tech-l xe9 pop xe9 e du poulet-2",
@@ -1558,7 +1670,7 @@
       "pubDate": "2026-12-27T09:41:51.000Z"
     },
     {
-      "id": "economie-as new property taxes roll out i-4",
+      "id": "economie-as new property taxes roll out i-5",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "SCMP Business",
@@ -1570,118 +1682,6 @@
       "resume": "Overseas investors in UK residential property – including buyers from Hong Kong and mainland China – face a wave of tax and regulatory reforms in 2027 and 2028 that analysts warn could further erode returns, particularly in England.…",
       "lien": "https://www.scmp.com/business/article/3379314/new-property-taxes-roll-out-uk-hong-kong-mainland-investors-face-returns-risks",
       "pubDate": "2026-12-27T09:00:06.000Z"
-    },
-    {
-      "id": "tech-some chinese developers adopt no-3",
-      "topicKey": "tech",
-      "topicLabel": "Tech & sciences",
-      "source": "SCMP Tech",
-      "perspective": "Asie / Tech",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Some Chinese developers adopt ‘No Claude’ licence to lock Anthropic out of AI models",
-      "resume": "Some Chinese technology developers, including an artificial intelligence research team at Ant Group, have moved to restrict Anthropic’s access to and use of their software, AI models and online content, amid a global backlash against the…",
-      "lien": "https://www.scmp.com/tech/tech-war/article/3379446/some-chinese-developers-adopt-no-claude-licence-lock-anthropic-out-ai-models",
-      "pubDate": "2026-12-27T08:59:17.000Z"
-    },
-    {
-      "id": "economie-reportage c est la chute totale -4",
-      "topicKey": "economie",
-      "topicLabel": "Économie",
-      "source": "France Info Éco",
-      "perspective": "France / UE",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "REPORTAGE. \"C'est la chute totale, on est tous tristes\"&#xA0;: apr&#xE8;s 170&#xA0;ans d'existence, le BHV vit ses derni&#xE8;res heures",
-      "resume": "Ouvert en 1856 &#xE0; Paris, le Bazar de l'H&#xF4;tel de Ville ferme d&#xE9;finitivement ses portes dimanche. Ce grand magasin embl&#xE9;matique de la capitale laisse ses clients et ses salari&#xE9;s faire leurs adieux avec beaucoup de…",
-      "lien": "https://www.franceinfo.fr/economie/commerce/reportage-c-est-la-chute-totale-on-est-tous-tristes-apres-170-ans-d-existence-le-bhv-vit-ses-dernieres-heures_8345768.html#xtor=RSS-3-%5Beconomie%5D",
-      "pubDate": "2026-12-27T08:07:04.000Z"
-    },
-    {
-      "id": "economie-fast track eurostar gears up for-3",
-      "topicKey": "economie",
-      "topicLabel": "Économie",
-      "source": "The Guardian Business",
-      "perspective": "UK / Monde",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Fast track: Eurostar gears up for new future with rival Virgin",
-      "resume": "After decades of monopoly, rail firm has been forced to share London depot and is plotting new routes to take on competitors Lined up in a depot in east London are members of Eurostar’s original and newer fleet; more or less the same to…",
-      "lien": "https://www.theguardian.com/business/2026/dec/27/eurostar-virgin-share-london-depot",
-      "pubDate": "2026-12-27T08:00:45.000Z"
-    },
-    {
-      "id": "economie-quelles sont les opportunit xe9 -5",
-      "topicKey": "economie",
-      "topicLabel": "Économie",
-      "source": "France Info Éco",
-      "perspective": "France / UE",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Quelles sont les opportunit&#xE9;s pour les cadres du priv&#xE9; dans le secteur de la D&#xE9;fense&#xA0;?",
-      "resume": "L'association pour l'emploi des cadres, l'Apec, s'est livr&#xE9;e &#xE0; un petit jeu. Elle a analys&#xE9; les offres d'emploi publi&#xE9;es sur son site internet entre&#xA0;2022 et&#xA0;2025. Uniquement celles li&#xE9;es aux m&#xE9;tiers…",
-      "lien": "https://www.franceinfo.fr/replay-radio/c-est-mon-boulot/quelles-sont-les-opportunites-pour-les-cadres-du-prive-dans-le-secteur-de-la-defense_8305245.html#xtor=RSS-3-%5Beconomie%5D",
-      "pubDate": "2026-12-27T08:00:04.000Z"
-    },
-    {
-      "id": "sante-pr xe9 parer son dry january-4",
-      "topicKey": "sante",
-      "topicLabel": "Santé",
-      "source": "France Info Santé",
-      "perspective": "France / UE",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Pr&#xE9;parer son Dry January",
-      "resume": "&#xC0; l'approche de janvier, vous pensez peut-&#xEA;tre d&#xE9;j&#xE0; &#xE0; l'apr&#xE8;s f&#xEA;te et &#xE0; cette id&#xE9;e de se sevrer d'alcool pendant un mois complet. Le but est alors de donner &#xE0; son organisme un r&#xE9;pit…",
-      "lien": "https://www.franceinfo.fr/replay-radio/c-est-ma-sante/preparer-son-dry-january_8305242.html#xtor=RSS-3-%5Bsante%5D",
-      "pubDate": "2026-12-27T08:00:03.000Z"
-    },
-    {
-      "id": "tech-glisser sur une xe9 tendue gel x-3",
-      "topicKey": "tech",
-      "topicLabel": "Tech & sciences",
-      "source": "France Info Sciences",
-      "perspective": "France / UE",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Glisser sur une &#xE9;tendue gel&#xE9;e s'explique par des mol&#xE9;cules pr&#xE9;fondues",
-      "resume": "Des chercheurs de Su&#xE8;de, d&#x2019;Allemagne et de Chine ont collabor&#xE9; pour &#xE9;lucider un des plus grands myst&#xE8;res de l&#x2019;hiver&#xA0;: pourquoi la glace est-elle si glissante&#xA0;? C&#x2019;est bien plus complexe…",
-      "lien": "https://www.franceinfo.fr/replay-radio/le-billet-sciences-du-week-end/glisser-sur-une-etendue-gelee-s-explique-par-des-molecules-prefondues_8305227.html#xtor=RSS-3-%5Bsciences%5D",
-      "pubDate": "2026-12-27T08:00:02.000Z"
-    },
-    {
-      "id": "declarations-ni reddition ni surprise le pres-1",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "Google News · France/UE",
-      "perspective": "Déclarations FR/UE",
-      "kind": "aggregator",
-      "lang": "fr-FR",
-      "isDeclaration": true,
-      "titre": "« Ni reddition ni surprise » : le président de Cuba Miguel Díaz-Canel affirme qu’il ne se rendra pas en cas d’invasion américaine - Le Parisien",
-      "resume": "« Ni reddition ni surprise » : le président de Cuba Miguel Díaz-Canel affirme qu’il ne se rendra pas en cas d’invasion américaine &nbsp;&nbsp; Le Parisien",
-      "lien": "https://news.google.com/rss/articles/CBMiugJBVV95cUxPb3VyTHR1b21XNGs2a2NZcG51REZzUjZULTlGTnRrZmNROXBSSmxqVElwLWYwb0N0bHhfcEw4Y25BUW5pbUYxQ0VMdUJJMVNyU1lqTnd1dFgyY3J6OTA4Ym9YNkktU3l1OC16UTUzLV90RFpsd000MmFQaTZKRFRISXNCN2VncC1ZVGRLR3BPWVRtaklVX0dodk93MTBSdXdNcG16S2ktTWNFQmFJczdvZDFlTVljQllrNlRXWUVoV2Z6NWNLcWstb2ZzSm84Y3FxZ0xZelc4RDk4NmdxcGpGVW4zcTF6Q0lSUWRJOHBoSXgzbU0wQ09GWm5XV0tPR1VfRmFQSktRbHc0LTBqR2tPMENUNnFaSmpkM1Mtb3BXTlFSVGZhRnV4Z3Zvc3BSZXp5Z2ViaHR2NkFfZw?oc=5",
-      "pubDate": "2026-12-27T07:45:38.000Z"
-    },
-    {
-      "id": "culture-deluxe albums are keeping us hoo-1",
-      "topicKey": "culture",
-      "topicLabel": "Culture",
-      "source": "BBC Culture",
-      "perspective": "UK / Culture",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Deluxe albums are keeping us hooked - for better or worse",
-      "resume": "Artists are adding to albums to keep us listening, but some critics question the quality of the music.",
-      "lien": "https://www.bbc.co.uk/news/articles/cwkgrr57p8l2o?at_medium=RSS&at_campaign=rss",
-      "pubDate": "2026-12-27T07:36:04.000Z"
     }
   ]
 }
