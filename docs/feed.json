@@ -1,10 +1,416 @@
 {
-  "generatedAt": "2026-12-28T16:43:40.573Z",
+  "generatedAt": "2026-12-28T17:40:20.213Z",
   "count": 120,
-  "sourcesCount": 31,
+  "sourcesCount": 30,
   "items": [
     {
-      "id": "monde-les drones cubains l etrange jus-0",
+      "id": "declarations-prime ministers of russia azerba-0",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Prime Ministers of Russia, Azerbaijan discussed trade and economic cooperation",
+      "resume": "The prime ministers also discussed progress in implementation of joint projects of Russia and Azerbaijan in other areas",
+      "lien": "https://tass.com/politics/2242443",
+      "pubDate": "2026-12-28T17:33:39.000Z"
+    },
+    {
+      "id": "monde-frappes americaines sur cuba le -2",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "RFI",
+      "perspective": "Francophonie / Monde",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Frappes américaines sur Cuba: «Le gouvernement cubain est prêt à tout négocier sauf sur sa domination politique»",
+      "resume": "Après des mois de menaces, les États-Unis ont annoncé lundi 28 décembre avoir mené plusieurs frappes aériennes sur Cuba. Selon Donald Trump, les frappes visaient à éliminer un « important programme de drones et de missiles ». Le président…",
+      "lien": "https://www.rfi.fr/fr/%C3%A9conomie/20261228-frappes-am%C3%A9ricaines-sur-cuba-le-gouvernement-cubain-est-pr%C3%AAt-%C3%A0-tout-n%C3%A9gocier-sauf-sur-sa-domination-politique",
+      "pubDate": "2026-12-28T17:29:14.000Z"
+    },
+    {
+      "id": "monde-guerre en ukraine au moins quatr-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "France 24",
+      "perspective": "France / Int.",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Guerre en Ukraine : au moins quatre morts dans une frappe russe dans la région de Kharkiv",
+      "resume": "La Russie a frappé lundi la ville de Barvinkove, dans la région de Kharkiv en Ukraine, faisant au moins quatre morts, selon les déclarations du parquet régional ukrainien.",
+      "lien": "https://www.france24.com/fr/europe/20261228-guerre-ukraine-moins-quatre-morts-frappe-russe-r%C3%A9gion-kharkiv",
+      "pubDate": "2026-12-28T17:26:27.000Z"
+    },
+    {
+      "id": "culture-le musicien et chanteur am xe9 r-0",
+      "topicKey": "culture",
+      "topicLabel": "Culture",
+      "source": "France Info Culture",
+      "perspective": "France / UE",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Le musicien et chanteur am&#xE9;ricain Frank Ocean d&#xE9;voile son premier titre sur la toile apr&#xE8;s six ans d'absence",
+      "resume": "On sait que l'artiste, qui cultive le myst&#xE8;re autour de son processus cr&#xE9;atif, travaillait sur un album au Japon et pr&#xE9;parait &#xE9;galement un film.",
+      "lien": "https://www.franceinfo.fr/culture/musique/le-musicien-et-chanteur-americain-frank-ocean-devoile-son-premier-titre-sur-la-toile-apres-six-ans-d-absence_8347286.html#xtor=RSS-3-%5Bculture%5D",
+      "pubDate": "2026-12-28T17:23:25.000Z"
+    },
+    {
+      "id": "monde-a gaza 75 xa0 000 xa0 palestinie-2",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "France Info Monde",
+      "perspective": "France / UE",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "A Gaza, 75&#xA0;000&#xA0;Palestiniens ont &#xE9;t&#xE9; tu&#xE9;s dans les op&#xE9;rations militaires isra&#xE9;liennes depuis octobre&#xA0;2023, des \"milliers d'autres sont toujours port&#xE9;s disparus\"",
+      "resume": "Les autorit&#xE9;s de l'enclave ont fourni un nouveau bilan lundi, lequel inclut uniquement les morts \"li&#xE9;es aux op&#xE9;rations militaires men&#xE9;es par Isra&#xEB;l durant la guerre\" et non ceux cons&#xE9;cutifs \"au froid, &#xE0;…",
+      "lien": "https://www.franceinfo.fr/monde/proche-orient/israel-palestine/des-milliers-de-personnes-toujours-portees-disparues-le-nombre-de-palestiniens-tues-a-gaza-atteint-75-000-selon-le-decompte-du-ministere-de-la-sante-de-l-enclave_8347403.html#xtor=RSS-3-%5Bmonde%5D",
+      "pubDate": "2026-12-28T17:21:14.000Z"
+    },
+    {
+      "id": "monde-bousculade mortelle avant le con-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "France Info Monde",
+      "perspective": "France / UE",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Bousculade mortelle avant le concert de Tiakola : ce que l'on sait du drame",
+      "resume": "Une affluence sup&#xE9;rieure &#xE0; la capacit&#xE9; du stade, une possible billetterie parall&#xE8;le et des tensions autour des acc&#xE8;s... De nouvelles pistes sont &#xE9;tudi&#xE9;es par les autorit&#xE9;s apr&#xE8;s la bousculade…",
+      "lien": "https://www.franceinfo.fr/monde/afrique/cameroun/bousculade-mortelle-avant-le-concert-de-tiakola-ce-que-l-on-sait-du-drame_8347496.html#xtor=RSS-3-%5Bmonde%5D",
+      "pubDate": "2026-12-28T17:19:37.000Z"
+    },
+    {
+      "id": "declarations-in brief global outcry over us a-1",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "IN BRIEF: Global outcry over US attack on Cuba",
+      "resume": "US President Donald Trump said that the attack had destroyed a military facility and a shipyard in the port of Havana, where attack drones were allegedly manufactured and assembled",
+      "lien": "https://tass.com/world/2242429",
+      "pubDate": "2026-12-28T17:17:13.000Z"
+    },
+    {
+      "id": "tech-the apple watch series 12 is bac-0",
+      "topicKey": "tech",
+      "topicLabel": "Tech & sciences",
+      "source": "The Verge",
+      "perspective": "US / Tech",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "The Apple Watch Series 12 is back to its best price ahead of the new year",
+      "resume": "If you didn’t get the Apple Watch you were hoping for this Christmas, you can still treat yourself to one for considerably less ahead of the new year. Right now, Amazon, Best Buy, and Target are once again selling the 42mm, GPS-enabled…",
+      "lien": "https://www.theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale",
+      "pubDate": "2026-12-28T17:16:06.000Z"
+    },
+    {
+      "id": "monde-trump et sa mafia sont prets a t-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Courrier Int.",
+      "perspective": "Presse internationale",
+      "kind": "independent",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Trump et sa mafia sont prêts à tout pour racketter Cuba",
+      "resume": "Après le Venezuela il y a un an, Cuba est devenue la cible militaire du président des États-Unis, décidé à écraser l’île communiste. Un projet aussi cynique qu’insensé, dénonce ce chroniqueur du “Guardian”.",
+      "lien": "https://www.courrierinternational.com/article/opinion-trump-et-sa-mafia-sont-prets-a-tout-pour-racketter-cuba_298491",
+      "pubDate": "2026-12-28T17:15:04.000Z"
+    },
+    {
+      "id": "declarations-missile russe abattu en finlande-1",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "Google News · France/UE",
+      "perspective": "Déclarations FR/UE",
+      "kind": "aggregator",
+      "lang": "fr-FR",
+      "isDeclaration": true,
+      "titre": "Missile russe abattu en Finlande : le président Stubb affirme que Poutine s'est excusé - RFI",
+      "resume": "Missile russe abattu en Finlande : le président Stubb affirme que Poutine s'est excusé &nbsp;&nbsp; RFI",
+      "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNRWNkcGRBVWRBMFZsVWVkaVNRSHZjamN6cXdsY29aejM0WENwWFdyejk1am96ZHpldGVBdW1vdmxiTkhXa2RyNlBtbXRJZ2ZWOE1wTm1YNVhnMlFiSlp0SDdnaU9nZ0c5VE9PWnJSZVJ2dm5GbngzSGRtNDlpcTRZdnZkNU00NEpmVDhuXzBkenN2TDh0cHN4dV9FWlpQbVE0YXB6UHQzcnFSNkN5dVJyb0RYSTlwSi1LUDJtUjdjTVdhbU9pM1l6Y2Y1TFBpZw?oc=5",
+      "pubDate": "2026-12-28T17:14:49.000Z"
+    },
+    {
+      "id": "monde-shooting at california sikh temp-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "SCMP World",
+      "perspective": "Asie / International",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Shooting at California Sikh temple leaves 6 hospitalised",
+      "resume": "A shooting at a Sikh temple in Northern California left six people hospitalised on Sunday, authorities said on Monday. The shooting was reported at the Gurdwara Sri Guru Hargobind Sahib Ji in French Camp just after 5pm, the San Joaquin…",
+      "lien": "https://www.scmp.com/news/world/united-states-canada/article/3379597/shooting-california-sikh-temple-leaves-6-hospitalised",
+      "pubDate": "2026-12-28T17:14:18.000Z"
+    },
+    {
+      "id": "monde-major airlines halt flights to c-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Major airlines halt flights to Cuba after US air strikes",
+      "resume": "FAA extends airspace restrictions after US attack; airlines reroute flights to avoid Cuban airspace.",
+      "lien": "https://www.aljazeera.com/economy/2026/12/28/major-airlines-halt-flights-to-cuba-after-us-air-strikes?traffic_source=rss",
+      "pubDate": "2026-12-28T17:12:17.000Z"
+    },
+    {
+      "id": "sante-online alcohol detox programme i-0",
+      "topicKey": "sante",
+      "topicLabel": "Santé",
+      "source": "The Guardian Health",
+      "perspective": "UK / Santé",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Online alcohol detox programme is flawed | Letters",
+      "resume": "Peter Hart and Giovanni Musella respond to an NHS trial of an Australian treatment scheme I read with interest your article on the NHS trial of Clean Slate’s home detox programme ( NHS to trial ‘game-changing’ treatment for alcohol…",
+      "lien": "https://www.theguardian.com/society/2026/dec/28/online-alcohol-detox-programme-is-flawed",
+      "pubDate": "2026-12-28T17:05:42.000Z"
+    },
+    {
+      "id": "declarations-trump says rubio discussed cuba -2",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Trump says Rubio discussed Cuba&#039;s future with its leadership before US strike",
+      "resume": "US Secretary of State Marco Rubio presented to Cuban leaders a vision of how to achieve a new and free future for the Cuban people",
+      "lien": "https://tass.com/world/2242427",
+      "pubDate": "2026-12-28T17:05:18.000Z"
+    },
+    {
+      "id": "monde-apr xe8 s l attaque am xe9 ricai-1",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "France Info Monde",
+      "perspective": "France / UE",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Apr&#xE8;s l'attaque am&#xE9;ricaine,\"les Cubains sont indign&#xE9;s, outrag&#xE9;s, catastroph&#xE9;s\", selon le pr&#xE9;sident de l'association Cuba Coop&#xE9;ration France",
+      "resume": "Manuel Pascual \"une agression totale\" et une \"forme de l&#xE2;chet&#xE9;\" de la part des &#xC9;tats-Unis, qu'il d&#xE9;crit comme \"un &#xC9;tat voyou\", apr&#xE8;s l'attaque &#xE9;tats-unienne men&#xE9;e au port de La&#xA0;Havane lundi.",
+      "lien": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/apres-l-attaque-americaine-les-cubains-sont-indignes-outrages-catastrophes-selon-le-president-de-l-association-cuba-cooperation-france_8347451.html#xtor=RSS-3-%5Bmonde%5D",
+      "pubDate": "2026-12-28T17:05:08.000Z"
+    },
+    {
+      "id": "tech-why zombie ant corpses linger lo-0",
+      "topicKey": "tech",
+      "topicLabel": "Tech & sciences",
+      "source": "Ars Technica",
+      "perspective": "US / Tech",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Why zombie-ant corpses linger longer",
+      "resume": "Infected ant cadavers lasted months longer than other infected arthropod remains.",
+      "lien": "https://arstechnica.com/science/2026/12/why-zombie-ant-corpses-linger-longer/",
+      "pubDate": "2026-12-28T17:05:07.000Z"
+    },
+    {
+      "id": "declarations-situation with utility outage in-3",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Situation with utility outage in Dudinka is obvious negligence, Putin says",
+      "resume": "Not everything has yet been done to restore order in Dudinka, the Russian leader said",
+      "lien": "https://tass.com/society/2242421",
+      "pubDate": "2026-12-28T17:00:10.000Z"
+    },
+    {
+      "id": "monde-cuba le regime communiste peut i-1",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "France 24",
+      "perspective": "France / Int.",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Cuba : le régime communiste peut-il survivre à cette nouvelle crise ?",
+      "resume": "Invité de France 24, Vincent Ortiz, docteur en économie et rédacteur en chef de la revue L’Intégrale, analyse les conséquences des frappes américaines sur Cuba. Il revient sur l'impact des sanctions économiques, qui aggravent les…",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261228-cuba-le-r%C3%A9gime-communiste-peut-il-survivre-%C3%A0-cette-nouvelle-crise",
+      "pubDate": "2026-12-28T17:00:03.000Z"
+    },
+    {
+      "id": "monde-greek migration minister makes n-1",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Greek Migration Minister makes no apologies for ‘protecting its borders’",
+      "resume": "Greece&#039;s migration minister defends his country’s policy to crackdown on asylum seekers and undocumented migrants.",
+      "lien": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/28/greek-migration-minister-makes-no-apologies-for-protecting-its?traffic_source=rss",
+      "pubDate": "2026-12-28T17:00:00.000Z"
+    },
+    {
+      "id": "monde-invoquant l occupation ill xe9 g-3",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "France Info Monde",
+      "perspective": "France / UE",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Invoquant l'occupation ill&#xE9;gale de certains de ses territoires, la Syrie n'envisage pas une normalisation de ses relations avec Isra&#xEB;l",
+      "resume": "L'Etat h&#xE9;breu occupe ill&#xE9;galement le plateau de Golan syrien depuis 1967, ainsi que d'autres zones du sud du pays depuis la chute de Bachar al-Assad en d&#xE9;cembre&#xA0;2024.",
+      "lien": "https://www.franceinfo.fr/monde/revolte-en-syrie/invoquant-l-occupation-illegame-de-certains-de-ses-territoires-la-syrie-se-dit-pas-pres-d-envisager-une-normalisation-avec-israel_8347388.html#xtor=RSS-3-%5Bmonde%5D",
+      "pubDate": "2026-12-28T16:59:28.000Z"
+    },
+    {
+      "id": "monde-displaced darfur mothers sell ch-2",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Displaced Darfur mothers sell children’s food paste to cover family needs",
+      "resume": "In Sudanese displacement camp, destitute mothers divide and sell prescribed malnutrition paste to buy basic items.",
+      "lien": "https://www.aljazeera.com/features/2026/12/28/displaced-darfur-mothers-sell-childrens-food-paste-to-cover-family-needs?traffic_source=rss",
+      "pubDate": "2026-12-28T16:58:49.000Z"
+    },
+    {
+      "id": "monde-le mexique condamne fermement le-2",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "France 24",
+      "perspective": "France / Int.",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Le Mexique condamne fermement les frappes américaines à Cuba",
+      "resume": "La présidente mexicaine Claudia Sheinbaum a condamné les frappes américaines sur ses réseaux sociaux, dans la continuité de la tradition mexicaine de non-ingérence dans les affaires étrangères. Une position également défendue par le…",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261228-le-mexique-condamne-fermement-les-frappes-am%C3%A9ricaines-%C3%A0-cuba",
+      "pubDate": "2026-12-28T16:58:21.000Z"
+    },
+    {
+      "id": "sante-m xe9 dicaments du parac xe9 tam-0",
+      "topicKey": "sante",
+      "topicLabel": "Santé",
+      "source": "France Info Santé",
+      "perspective": "France / UE",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "M&#xE9;dicaments : du parac&#xE9;tamol fran&#xE7;ais bient&#xF4;t en pharmacie",
+      "resume": "Le parac&#xE9;tamol, qui vient essentiellement d'Asie, va de nouveau &#xEA;tre fabriqu&#xE9; en France. D'ici &#xE0; 2028, quatre bo&#xEE;tes sur cinq contiendront la mol&#xE9;cule \"made in France\", produite dans une usine de Roussillon,…",
+      "lien": "https://www.franceinfo.fr/sante/medicaments-du-paracetamol-francais-bientot-en-pharmacie_8347235.html#xtor=RSS-3-%5Bsante%5D",
+      "pubDate": "2026-12-28T16:57:14.000Z"
+    },
+    {
+      "id": "tech-with the echo show 16 amazon fin-3",
+      "topicKey": "tech",
+      "topicLabel": "Tech & sciences",
+      "source": "The Verge",
+      "perspective": "US / Tech",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "With the Echo Show 16, Amazon finally put a computer in my kitchen",
+      "resume": "Amazon's new Echo Show 16 shows just what you can do with a family computer in your kitchen. The newest smart display is better at helping keep my family organized, serving as a smart home control panel, showing my photos, and giving me…",
+      "lien": "https://www.theverge.com/tech/1062769/echo-show-16-review-amazon-alexa-plus-smart-display",
+      "pubDate": "2026-12-28T16:54:50.000Z"
+    },
+    {
+      "id": "monde-a happy memory turned into an ob-3",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "A happy memory turned into an obituary: The wedding photos of Gaza",
+      "resume": "Gaza photographer captures wedding joy, but some of her photographs later become tributes to husbands killed during war.",
+      "lien": "https://www.aljazeera.com/news/2026/12/28/a-happy-memory-turned-into-an-obituary-the-wedding-photos-of-gaza?traffic_source=rss",
+      "pubDate": "2026-12-28T16:53:12.000Z"
+    },
+    {
+      "id": "declarations-us aggression against cuba viola-4",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "US aggression against Cuba violates international law, says Lula da Silva’s adviser",
+      "resume": "According to Celso Amorim, the United States’ aggression against Cuba has nothing to do with self-defense",
+      "lien": "https://tass.com/world/2242417",
+      "pubDate": "2026-12-28T16:52:23.000Z"
+    },
+    {
+      "id": "monde-cuba is forced to fight on two f-4",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Cuba is forced to fight on two fronts",
+      "resume": "A cruel dictatorship and a hostile superpower have devastated the lives of the Cuban people.",
+      "lien": "https://www.aljazeera.com/opinions/2026/12/28/cuba-is-forced-to-fight-on-two-fronts?traffic_source=rss",
+      "pubDate": "2026-12-28T16:47:59.000Z"
+    },
+    {
+      "id": "monde-al jazeera visits a cafe overloo-5",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Al Jazeera visits a cafe overlooking the battle for Hormuz",
+      "resume": "Al Jazeera’s Malik Traina visits a cafe where tourists are flocking for a front-row seat of the Strait of Hormuz.",
+      "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/28/al-jazeera-visits-a-cafe-overlooking-the-battle-for-hormuz?traffic_source=rss",
+      "pubDate": "2026-12-28T16:45:53.000Z"
+    },
+    {
+      "id": "monde-trump s cuba strikes trigger glo-1",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "SCMP World",
+      "perspective": "Asie / International",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Trump’s Cuba strikes trigger global backlash",
+      "resume": "Governments across Latin America, Europe and Asia on Monday condemned the US bombing of a naval shipyard in Havana, and some of Washington’s own allies said it broke international law. US President Donald Trump said the shipyard was used…",
+      "lien": "https://www.scmp.com/news/us/diplomacy/article/3379596/trumps-cuba-strikes-trigger-global-backlash",
+      "pubDate": "2026-12-28T16:43:34.000Z"
+    },
+    {
+      "id": "monde-les drones cubains l etrange jus-3",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France 24",
@@ -18,7 +424,21 @@
       "pubDate": "2026-12-28T16:39:49.000Z"
     },
     {
-      "id": "monde-finnish president says putin bla-0",
+      "id": "declarations-finnish leader says putin blames-4",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "Google News · Dirigeants",
+      "perspective": "Interviews & propos",
+      "kind": "aggregator",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Finnish leader says Putin blames ‘technical malfunction’ for missile in Finland - South China Morning Post",
+      "resume": "Finnish leader says Putin blames ‘technical malfunction’ for missile in Finland &nbsp;&nbsp; South China Morning Post",
+      "lien": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPTjdFOFpYRzBVc2RHYVMwdDU1NVI0ckx1STVyejBRM2FBbFNfOHpnbDk5dDJELUNQLU42WHFhOGZ1UjkzTXRYMzVpYUlDYi0tUVVhOVB5SlhMdS1yYldwRGJGdko4cG1WcVRyNHNDNzRWZlVqU1pyOG5aMEpxN0hFVEpLeE1JVS1EX2pxRWMwY0NTVTgxRFJoYnNZcUk0S2ZPa1ZNVEthRm1PVUlTcU4wMGllZXJqQVZQZ0pQVUM2MWNHanFlb2Z5Z0h0VGRMTk9QYkxn?oc=5",
+      "pubDate": "2026-12-28T16:34:36.000Z"
+    },
+    {
+      "id": "monde-finnish president says putin bla-2",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "SCMP World",
@@ -32,21 +452,7 @@
       "pubDate": "2026-12-28T16:34:36.000Z"
     },
     {
-      "id": "tech-the pixel tag is almost the best-5",
-      "topicKey": "tech",
-      "topicLabel": "Tech & sciences",
-      "source": "The Verge",
-      "perspective": "US / Tech",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "The Pixel Tag is almost the best Android tracker around",
-      "resume": "Google has always been late to smart trackers. It didn't launch its tracking network, now called Find Hub, until April 2024 - three years after Apple released the AirTag, and over a decade after the first Tile. It took it another two and a…",
-      "lien": "https://www.theverge.com/tech/1059189/google-pixel-tag-review",
-      "pubDate": "2026-12-28T16:34:03.000Z"
-    },
-    {
-      "id": "monde-cuba toutes les options restent -1",
+      "id": "monde-cuba toutes les options restent -4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France 24",
@@ -60,7 +466,7 @@
       "pubDate": "2026-12-28T16:33:36.000Z"
     },
     {
-      "id": "tech-i m ready to hand my inbox over -3",
+      "id": "tech-i m ready to hand my inbox over -4",
       "topicKey": "tech",
       "topicLabel": "Tech & sciences",
       "source": "The Verge",
@@ -74,7 +480,7 @@
       "pubDate": "2026-12-28T16:33:04.000Z"
     },
     {
-      "id": "monde-bangladesh sheikh hasina n est p-3",
+      "id": "monde-bangladesh sheikh hasina n est p-4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "RFI",
@@ -102,7 +508,7 @@
       "pubDate": "2026-12-28T16:31:11.000Z"
     },
     {
-      "id": "monde-venezuela cuba deux intervention-0",
+      "id": "monde-venezuela cuba deux intervention-1",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Courrier Int.",
@@ -110,13 +516,13 @@
       "kind": "independent",
       "lang": "fr-FR",
       "isDeclaration": false,
-      "titre": "Venezuela, Cuba : deux interventions américaines qui portent “le même sceau”",
-      "resume": "En bombardant le port de La Havane, lundi 28 décembre, les États-Unis ravivent le souvenir du 3 janvier 2026, quand leurs forces spéciales avaient capturé le président Nicolás Maduro, depuis incarcéré à New York.",
+      "titre": "Venezuela, Cuba : deux interventions américaines qui portent le “même sceau”",
+      "resume": "En bombardant le port de La Havane, lundi 28 décembre, les États-Unis ravivent le souvenir du 3 janvier 2026, quand leurs forces spéciales avaient capturé le président Nicolás Maduro, incarcéré depuis à New York.",
       "lien": "https://www.courrierinternational.com/article/vu-de-caracas-venezuela-cuba-deux-interventions-americaines-qui-portent-le-meme-sceau_298493",
       "pubDate": "2026-12-28T16:27:34.000Z"
     },
     {
-      "id": "monde-en images apr xe8 s les frappes -0",
+      "id": "monde-en images apr xe8 s les frappes -4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France Info Monde",
@@ -130,7 +536,7 @@
       "pubDate": "2026-12-28T16:27:27.000Z"
     },
     {
-      "id": "monde-un retrait xe9 fran xe7 ais empr-1",
+      "id": "monde-un retrait xe9 fran xe7 ais empr-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France Info Monde",
@@ -144,21 +550,7 @@
       "pubDate": "2026-12-28T16:24:24.000Z"
     },
     {
-      "id": "monde-vladimir poutine reconna xee t q-2",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "France Info Monde",
-      "perspective": "France / UE",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Vladimir Poutine reconna&#xEE;t qu'un missile russe a bien viol&#xE9; l'espace a&#xE9;rien de la Finlande avant d'&#xEA;tre abattu et d&#xE9;fend la th&#xE8;se d'une \"d&#xE9;faillance technique\"",
-      "resume": "L'incident, in&#xE9;dit depuis la Seconde Guerre mondiale, avait &#xE9;t&#xE9; largement condamn&#xE9; par l'Otan et les pays de l'Union europ&#xE9;enne. Le pr&#xE9;sident finlandais a r&#xE9;it&#xE9;r&#xE9; lundi la \"gravit&#xE9;\" de…",
-      "lien": "https://www.franceinfo.fr/monde/russie/vladimir-poutine-reconnait-qu-un-missile-russe-a-bien-viole-l-espace-aerien-de-la-finlande-avant-d-etre-abattu-et-defend-la-these-d-une-defaillance-technique_8347328.html#xtor=RSS-3-%5Bmonde%5D",
-      "pubDate": "2026-12-28T16:24:22.000Z"
-    },
-    {
-      "id": "monde-finlande poutine admet une defai-2",
+      "id": "monde-finlande poutine admet une defai-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France 24",
@@ -172,7 +564,7 @@
       "pubDate": "2026-12-28T16:21:01.000Z"
     },
     {
-      "id": "tech-springer nature s websites have -0",
+      "id": "tech-springer nature s websites have -1",
       "topicKey": "tech",
       "topicLabel": "Tech & sciences",
       "source": "The Verge",
@@ -186,7 +578,7 @@
       "pubDate": "2026-12-28T16:19:35.000Z"
     },
     {
-      "id": "monde-en france la colere justifie ave-1",
+      "id": "monde-en france la colere justifie ave-2",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Courrier Int.",
@@ -198,62 +590,6 @@
       "resume": "Dans le débat politique français, le mot “colère” est de plus en plus employé, et souvent avec une connotation positive, comme si ce sentiment était forcément le symptôme d’une aspiration légitime, observe ce chroniqueur suisse. Or avant…",
       "lien": "https://www.courrierinternational.com/article/vu-de-suisse-en-france-la-colere-justifie-aveuglement-toutes-les-causes_298458",
       "pubDate": "2026-12-28T16:16:30.000Z"
-    },
-    {
-      "id": "monde-qui est miguel diaz canel le dis-3",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "France Info Monde",
-      "perspective": "France / UE",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Qui est Miguel Diaz-Canel, le discret pr&#xE9;sident cubain d&#xE9;sormais en premi&#xE8;re ligne face &#xE0; Donald Trump&#xA0;?",
-      "resume": "Les Etats-Unis ont men&#xE9; des frappes contre Cuba dans la nuit de dimanche &#xE0; lundi pour \"&#xE9;liminer son programme offensif de missiles et de drones\", selon le pr&#xE9;sident am&#xE9;ricain.",
-      "lien": "https://www.franceinfo.fr/monde/cuba/qui-est-miguel-diaz-canel-le-discret-president-cubain-desormais-en-premiere-ligne-face-a-donald-trump_8346854.html#xtor=RSS-3-%5Bmonde%5D",
-      "pubDate": "2026-12-28T16:16:29.000Z"
-    },
-    {
-      "id": "monde-la france championne du monde de-4",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "France Info Monde",
-      "perspective": "France / UE",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "La France, championne du monde des ronds-points",
-      "resume": "On d&#xE9;nombre en France pr&#xE8;s de 80 000 ronds-points. Une passion tricolore qui sauve des vies, en for&#xE7;ant les conducteurs &#xE0; ralentir. Certaines villes en raffolent particuli&#xE8;rement, comme Saint-Herblain, pr&#xE8;s de…",
-      "lien": "https://www.franceinfo.fr/monde/italie/la-france-championne-du-monde-des-ronds-points_8347256.html#xtor=RSS-3-%5Bmonde%5D",
-      "pubDate": "2026-12-28T16:15:19.000Z"
-    },
-    {
-      "id": "monde-italie xe0 rome la mairie prend -5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "France Info Monde",
-      "perspective": "France / UE",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Italie : &#xE0; Rome, la mairie prend des mesures radicales contre le pipi de chien",
-      "resume": "&#xC0; Rome, les ma&#xEE;tres de chiens doivent d&#xE9;sormais s'&#xE9;quiper d'une bouteille d'eau pendant la promenade, pour lutter contre les odeurs d'urine sur les trottoirs. Ils encourent jusqu'&#xE0; 500 euros d'amende en cas d'oubli.",
-      "lien": "https://www.franceinfo.fr/environnement/biodiversite/animaux/italie-a-rome-la-mairie-prend-des-mesures-radicales-contre-le-pipi-de-chien_8347283.html#xtor=RSS-3-%5Bmonde%5D",
-      "pubDate": "2026-12-28T16:14:38.000Z"
-    },
-    {
-      "id": "monde-replay conference de presse a ma-3",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "France 24",
-      "perspective": "France / Int.",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "REPLAY - Conférence de presse à Mar-A-Lago après les frappes américaines sur l'île de Cuba",
-      "resume": "Différents membres de l'administration américaine ont pris la parole depuis Mar-A-Lago, en Floride, ce lundi 28 décembre, au sujet des frappes américaines sur Cuba. Revivez ces prises de parole, et les réponses de Donald Trump et Marco…",
-      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261228-replay-conf%C3%A9rence-de-presse-%C3%A0-mar-a-lago-apr%C3%A8s-les-frappes-am%C3%A9ricaines-sur-l-%C3%AEle-de-cuba",
-      "pubDate": "2026-12-28T16:14:19.000Z"
     },
     {
       "id": "monde-frappes americaines sur cuba ce -1",
@@ -270,20 +606,6 @@
       "pubDate": "2026-12-28T16:13:44.000Z"
     },
     {
-      "id": "monde-tchad une attaque de boko haram -4",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "France 24",
-      "perspective": "France / Int.",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Tchad : une attaque de Boko Haram fait 56 morts parmi les militaires",
-      "resume": "🇹🇩 Au Tchad, une attaque de Boko Haram dans la région du lac Tchad a fait 56 morts et 145 blessés parmi les militaires. L’armée affirme avoir tué plus de 200 djihadistes dans les combats qui ont suivi.",
-      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261228-tchad-une-attaque-de-boko-haram-fait-56-morts-parmi-les-militaires",
-      "pubDate": "2026-12-28T16:12:26.000Z"
-    },
-    {
       "id": "economie-parac xe9 tamol made in france i-2",
       "topicKey": "economie",
       "topicLabel": "Économie",
@@ -298,7 +620,7 @@
       "pubDate": "2026-12-28T16:12:19.000Z"
     },
     {
-      "id": "monde-moscou n entend pas sauver cuba -2",
+      "id": "monde-moscou n entend pas sauver cuba -3",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Courrier Int.",
@@ -326,21 +648,7 @@
       "pubDate": "2026-12-28T16:08:27.000Z"
     },
     {
-      "id": "monde-did cuba s missiles drones reall-0",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Did Cuba’s missiles, drones really pose a threat to the US?",
-      "resume": "Experts note no evidence has been presented to back up US claims that Havana possesses offensive drone capabilities.",
-      "lien": "https://www.aljazeera.com/news/2026/12/28/did-cubas-missiles-drones-really-pose-a-threat-to-the-us?traffic_source=rss",
-      "pubDate": "2026-12-28T16:06:56.000Z"
-    },
-    {
-      "id": "declarations-us has many demands to cuba but -0",
+      "id": "declarations-us has many demands to cuba but -5",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -354,7 +662,7 @@
       "pubDate": "2026-12-28T16:05:40.000Z"
     },
     {
-      "id": "culture-l homme qui s envola xa0 charlot-0",
+      "id": "culture-l homme qui s envola xa0 charlot-2",
       "topicKey": "culture",
       "topicLabel": "Culture",
       "source": "France Info Culture",
@@ -368,7 +676,7 @@
       "pubDate": "2026-12-28T16:03:09.000Z"
     },
     {
-      "id": "monde-intervention americaine a cuba o-3",
+      "id": "monde-intervention americaine a cuba o-4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Courrier Int.",
@@ -396,7 +704,7 @@
       "pubDate": "2026-12-28T16:00:06.000Z"
     },
     {
-      "id": "monde-us strike on cuba raises questio-1",
+      "id": "monde-us strike on cuba raises questio-3",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "SCMP World",
@@ -410,7 +718,7 @@
       "pubDate": "2026-12-28T15:54:08.000Z"
     },
     {
-      "id": "culture-le mum orsay un mus xe9 e sur ro-1",
+      "id": "culture-le mum orsay un mus xe9 e sur ro-3",
       "topicKey": "culture",
       "topicLabel": "Culture",
       "source": "France Info Culture",
@@ -424,35 +732,7 @@
       "pubDate": "2026-12-28T15:53:48.000Z"
     },
     {
-      "id": "declarations-us lies about offensive weapons -1",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "US lies about offensive weapons on Cuba to justify aggression — minister",
-      "resume": "Bruno Eduardo Rodriguez Parrilla emphasized that Cuba had the legitimate right to defend its people, its sovereignty and its independence",
-      "lien": "https://tass.com/world/2242373",
-      "pubDate": "2026-12-28T15:53:18.000Z"
-    },
-    {
-      "id": "declarations-us market opens in the red after-2",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "US market opens in the red after strike on Cuba",
-      "resume": "The Dow Jones Industrial Average, a key indicator of US business activity, lost 0.32% to 50,376.97 points",
-      "lien": "https://tass.com/economy/2242377",
-      "pubDate": "2026-12-28T15:52:07.000Z"
-    },
-    {
-      "id": "monde-pour el mundo rosalia est la per-4",
+      "id": "monde-pour el mundo rosalia est la per-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Courrier Int.",
@@ -478,90 +758,6 @@
       "resume": "As many as 98 households remain without water as of Monday, while 36 others have no heating supply and 43 have no working sewage system, according to the region’s Emergency Situations Ministry.",
       "lien": "https://www.themoscowtimes.com/2026/12/28/authorities-promise-residents-180-amid-ongoing-emergency-in-russian-arctic-town-a812629",
       "pubDate": "2026-12-28T15:45:32.000Z"
-    },
-    {
-      "id": "monde-replay prise de parole de donald-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "France 24",
-      "perspective": "France / Int.",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "REPLAY - Prise de parole de Donald Trump après les frappes américaines sur Cuba",
-      "resume": "Revivez la prise de parole de Donald Trump, président des États-Unis, quelques heures après les frappes américaines sur le port de La Havane, Cuba, ce lundi 28 décembre 2026.",
-      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261228-replay-prise-de-parole-de-donald-trump-apr%C3%A8s-les-frappes-am%C3%A9ricaines-sur-cuba",
-      "pubDate": "2026-12-28T15:44:26.000Z"
-    },
-    {
-      "id": "monde-iran washington propose un dialo-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "RFI",
-      "perspective": "Francophonie / Monde",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Iran: Washington propose un dialogue direct, Téhéran dénonce une «guerre psychologique»",
-      "resume": "Las de passer par des médiateurs, les États-Unis ont discrètement offert début décembre à l'Iran de négocier face à face, pour éviter une reprise de la guerre. Révélée par le site Axios, l'initiative est accueillie froidement par la…",
-      "lien": "https://www.rfi.fr/fr/moyen-orient/20261228-iran-washington-propose-un-dialogue-direct-t%C3%A9h%C3%A9ran-d%C3%A9nonce-une-guerre-psychologique",
-      "pubDate": "2026-12-28T15:39:39.000Z"
-    },
-    {
-      "id": "monde-frappes americaines a cuba a mia-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Courrier Int.",
-      "perspective": "Presse internationale",
-      "kind": "independent",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Frappes américaines à Cuba : à Miami, les Cubains de Floride exultent",
-      "resume": "Des centaines de personnes, majoritairement issues de la diaspora cubaine, se sont rassemblées à Miami pour célébrer l’attaque américaine sur La Havane. Retour en vidéo.",
-      "lien": "https://www.courrierinternational.com/video/video-frappe-americaine-les-cubains-de-miami-exultent-ceux-de-la-havane-sont-incredules_298490",
-      "pubDate": "2026-12-28T15:39:38.000Z"
-    },
-    {
-      "id": "tech-with the echo show 16 amazon fin-2",
-      "topicKey": "tech",
-      "topicLabel": "Tech & sciences",
-      "source": "The Verge",
-      "perspective": "US / Tech",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "With the Echo Show 16, Amazon finally put a computer in my kitchen",
-      "resume": "Amazon's new Echo Show 16 shows just what you can do with a family computer in your kitchen. The newest smart display is better at helping keep my family organized, serving as a smart home control panel, showing my photos, and giving me…",
-      "lien": "https://www.theverge.com/tech/1062769/echo-show-16-review-amazon-alexa-plus-smart-display",
-      "pubDate": "2026-12-28T15:35:17.000Z"
-    },
-    {
-      "id": "monde-from roosevelt to trump what s b-1",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "From Roosevelt to Trump, what’s behind the US’ anti-Cuba policy?",
-      "resume": "The US has long maintained an anti-Cuba policy and also sought control over the island.",
-      "lien": "https://www.aljazeera.com/news/2026/12/28/from-roosevelt-to-trump-whats-behind-the-us-anti-cuba-policy?traffic_source=rss",
-      "pubDate": "2026-12-28T15:34:24.000Z"
-    },
-    {
-      "id": "sante-m xe9 dicaments du parac xe9 tam-0",
-      "topicKey": "sante",
-      "topicLabel": "Santé",
-      "source": "France Info Santé",
-      "perspective": "France / UE",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "M&#xE9;dicaments : du parac&#xE9;tamol fran&#xE7;ais bient&#xF4;t en pharmacie",
-      "resume": "Le parac&#xE9;tamol, qui vient essentiellement d'Asie, va de nouveau &#xEA;tre fabriqu&#xE9; en France. D'ici &#xE0; 2028, quatre bo&#xEE;tes sur cinq contiendront la mol&#xE9;cule \"made in France\", produite dans une usine de Roussillon,…",
-      "lien": "https://www.franceinfo.fr/sante/medicaments-du-paracetamol-francais-bientot-en-pharmacie_8347235.html#xtor=RSS-3-%5Bsante%5D",
-      "pubDate": "2026-12-28T15:32:29.000Z"
     },
     {
       "id": "russie_eurasie-legendary figure skating coach t-1",
@@ -592,63 +788,7 @@
       "pubDate": "2026-12-28T15:30:06.000Z"
     },
     {
-      "id": "environnement-from acquisition to applications-0",
-      "topicKey": "environnement",
-      "topicLabel": "Environnement",
-      "source": "NASA Breaking",
-      "perspective": "Espace / Climat",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "From Acquisition to Applications: How the CSDA Program Evaluates Commercial Satellite Data",
-      "resume": "CSDA’s Subject Matter Expert-led, evaluation process ensures that commercial satellite data are expertly assessed for accuracy and utility.",
-      "lien": "https://science.nasa.gov/science-research/earth-science/from-acquisition-to-applications-how-the-csda-program-evaluates-commercial-satellite-data/",
-      "pubDate": "2026-12-28T15:25:51.000Z"
-    },
-    {
-      "id": "declarations-deliveries under state defense o-3",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Deliveries under state defense order grew to $100 bln in 2026 — Russia’s First Deputy PM",
-      "resume": "The focus was on production and supplies of items that are in particular demand for needs of the Special Military Operation, Denis Manturov said",
-      "lien": "https://tass.com/defense/2242361",
-      "pubDate": "2026-12-28T15:25:33.000Z"
-    },
-    {
-      "id": "monde-us launches strike on cuba what -2",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "US launches strike on Cuba: What we know",
-      "resume": "Cuban officials denounce US strike as unjustified, assert military readiness to repel aggression and defend sovereignty.",
-      "lien": "https://www.aljazeera.com/news/2026/12/28/us-launches-strike-on-cuba-what-we-know?traffic_source=rss",
-      "pubDate": "2026-12-28T15:22:57.000Z"
-    },
-    {
-      "id": "declarations-trump unlikely to stop at single-4",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Trump unlikely to stop at single strike against Cuba, expert suggests",
-      "resume": "Igor Pshenichnikov predicted \"no significant reaction\" within the United States",
-      "lien": "https://tass.com/world/2242359",
-      "pubDate": "2026-12-28T15:22:41.000Z"
-    },
-    {
-      "id": "tech-trump refuses to sign tougher ai-1",
+      "id": "tech-trump refuses to sign tougher ai-2",
       "topicKey": "tech",
       "topicLabel": "Tech & sciences",
       "source": "The Verge",
@@ -662,7 +802,7 @@
       "pubDate": "2026-12-28T15:13:10.000Z"
     },
     {
-      "id": "tech-big scientific publisher down fo-0",
+      "id": "tech-big scientific publisher down fo-1",
       "topicKey": "tech",
       "topicLabel": "Tech & sciences",
       "source": "Ars Technica",
@@ -674,48 +814,6 @@
       "resume": "So far, no details on what's gone wrong, or schedule for restoring access.",
       "lien": "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/",
       "pubDate": "2026-12-28T15:13:05.000Z"
-    },
-    {
-      "id": "environnement-webb telescope brings hidden sta-1",
-      "topicKey": "environnement",
-      "topicLabel": "Environnement",
-      "source": "NASA Breaking",
-      "perspective": "Espace / Climat",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Webb Telescope Brings Hidden Stars to Light",
-      "resume": "NGC 602, a star cluster in the Small Magellanic Cloud, is featured in this Dec. 18 image from NASA&#8217;s James Webb Space Telescope. This region likely began its star-formation journey 8 million years ago, when two shells of hydrogen gas…",
-      "lien": "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/",
-      "pubDate": "2026-12-28T15:13:01.000Z"
-    },
-    {
-      "id": "declarations-molniya drone can down any ukrai-5",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Molniya drone can down any Ukrainian UAV, including Hornet — UAV operator",
-      "resume": "Artificial intelligence is integrated into the drones’ firmware, which enables a single operator to control multiple drones simultaneously while hunting one or more targets",
-      "lien": "https://tass.com/defense/2242349",
-      "pubDate": "2026-12-28T15:12:32.000Z"
-    },
-    {
-      "id": "monde-indian students detained during -3",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Indian students detained during protest against US strike on Cuba",
-      "resume": "Indian police detained students in New Delhi as they protested the US attack on Cuba.",
-      "lien": "https://www.aljazeera.com/video/2026/12/28/indian-students-detained-during-protest-against-us-strike-on-cuba?traffic_source=rss",
-      "pubDate": "2026-12-28T15:04:43.000Z"
     },
     {
       "id": "tech-inside the new us chip bill what-0",
@@ -730,34 +828,6 @@
       "resume": "Just three days after pledging to sign sweeping legislation tightening chip export controls on China, US President Donald Trump has reversed course. Calling the bill “ridiculous”, he said on Sunday he would neither sign nor veto it,…",
       "lien": "https://www.scmp.com/tech/tech-war/article/3379576/inside-new-us-chip-bill-what-it-targets-how-china-might-retaliate-and-whats-next",
       "pubDate": "2026-12-28T15:00:08.000Z"
-    },
-    {
-      "id": "monde-jerusalem daily political divisi-4",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Jerusalem Daily: political divisions spill into Israeli classrooms",
-      "resume": "A teacher’s remarks about Arabs and anti-government protests have sparked a brawl between students in Israel.",
-      "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/28/jerusalem-daily-political-divisions-spill-into-israeli-classrooms?traffic_source=rss",
-      "pubDate": "2026-12-28T14:55:28.000Z"
-    },
-    {
-      "id": "monde-cubans in miami celebrate us str-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Cubans in Miami celebrate US strikes on Cuba",
-      "resume": "Cubans in Miami celebrate US strikes on Cuba",
-      "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/28/cubans-in-miami-celebrate-us-strikes-on-cuba?traffic_source=rss",
-      "pubDate": "2026-12-28T14:45:39.000Z"
     },
     {
       "id": "economie-singapore charges megaspeed in c-2",
@@ -802,7 +872,7 @@
       "pubDate": "2026-12-28T14:22:56.000Z"
     },
     {
-      "id": "declarations-femmes du monde l interview de n-2",
+      "id": "declarations-femmes du monde l interview de n-4",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "Google News · France/UE",
@@ -816,7 +886,7 @@
       "pubDate": "2026-12-28T14:08:37.000Z"
     },
     {
-      "id": "tech-pigeons in mo cap gear show how -1",
+      "id": "tech-pigeons in mo cap gear show how -2",
       "topicKey": "tech",
       "topicLabel": "Tech & sciences",
       "source": "Ars Technica",
@@ -844,7 +914,7 @@
       "pubDate": "2026-12-28T14:00:07.000Z"
     },
     {
-      "id": "declarations-2027 should bring more ipos says-5",
+      "id": "declarations-cuba combat ready after limited -1",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "Google News · Dirigeants",
@@ -852,10 +922,10 @@
       "kind": "aggregator",
       "lang": "en-US",
       "isDeclaration": true,
-      "titre": "2027 should bring more IPOs, says former Nasdaq CEO Robert Greifeld - CNBC",
-      "resume": "2027 should bring more IPOs, says former Nasdaq CEO Robert Greifeld &nbsp;&nbsp; CNBC",
-      "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMVQzY1Bmbk90bXFMT01rQVoxUTdfWi0zaF9HSEpyZWZSU0JkR3BGeF9tY0NHenVkdjNhVmhkTV9WLWtfMUlsUUJVVEg0amlXQ0RxTUpwQVU0NHJYbVNLcExvbnUybFRFTl8ydHFWOUlfZ2pLUzgwSGViTWtHMHpJa25aU1BqSTA3MFdYS1ItSko2WC1BOHRtT3V1d0RKVmZiVEdYYnZnRm5HMEhPSHc?oc=5",
-      "pubDate": "2026-12-28T13:40:53.000Z"
+      "titre": "Cuba ‘combat-ready’ after ‘limited blow’ from US, president says - The Hill",
+      "resume": "Cuba ‘combat-ready’ after ‘limited blow’ from US, president says &nbsp;&nbsp; The Hill",
+      "lien": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUmVwMklpYUtjLUZyZDZmaWZkdXc5S0psaUFHWmlEYzNZV2x6cXF3SnZJVGFTWXVrN2l6TzVBOHZBN0ZsMndtRU1vaDBkRGNfa2dPeUhfc2tMVksyN2hoc3NGR2RJaUtRNGxoa0h2cFRoU0pvd0pBNWIzSlphU0oxRDRvM1ZVS2_SAYwBQVVfeXFMTnU0SjI1YlFhU2o4bG84MzJNbmMxSlo3Y01zeWl0TWNxQW95cW9nc1poQmFDUW5ZVXJRV0YwM1B0MUM1emxod1FwTEl5eV8xWE0zTnFRbkNweDZkMWNYSkZ0a2RfRzVmc01jSHJCTGUyRU1QUEFHZEJ5dW5RcE5SR3NhZWNITXdlWWtNaFM?oc=5",
+      "pubDate": "2026-12-28T13:54:00.000Z"
     },
     {
       "id": "tech-the us chip bill s real danger f-1",
@@ -872,7 +942,7 @@
       "pubDate": "2026-12-28T13:30:06.000Z"
     },
     {
-      "id": "declarations-trump says u s has launched mili-4",
+      "id": "declarations-trump says u s has launched mili-5",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "Google News · Dirigeants",
@@ -900,7 +970,7 @@
       "pubDate": "2026-12-28T13:14:12.000Z"
     },
     {
-      "id": "monde-gunmen in mozambique kill at lea-2",
+      "id": "monde-gunmen in mozambique kill at lea-4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "SCMP World",
@@ -914,7 +984,7 @@
       "pubDate": "2026-12-28T13:08:00.000Z"
     },
     {
-      "id": "tech-2026 was the year that ai change-2",
+      "id": "tech-2026 was the year that ai change-3",
       "topicKey": "tech",
       "topicLabel": "Tech & sciences",
       "source": "Ars Technica",
@@ -970,7 +1040,7 @@
       "pubDate": "2026-12-28T12:56:39.000Z"
     },
     {
-      "id": "declarations-frappes americaines sur cuba le -1",
+      "id": "declarations-frappes americaines sur cuba le -2",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "Google News · France/UE",
@@ -998,7 +1068,7 @@
       "pubDate": "2026-12-28T12:38:29.000Z"
     },
     {
-      "id": "culture-bd xa0 nouveau festival xe0 ango-2",
+      "id": "culture-bd xa0 nouveau festival xe0 ango-4",
       "topicKey": "culture",
       "topicLabel": "Culture",
       "source": "France Info Culture",
@@ -1068,7 +1138,7 @@
       "pubDate": "2026-12-28T12:00:19.000Z"
     },
     {
-      "id": "tech-tv technica our picks for best 2-3",
+      "id": "tech-tv technica our picks for best 2-4",
       "topicKey": "tech",
       "topicLabel": "Tech & sciences",
       "source": "Ars Technica",
@@ -1082,7 +1152,7 @@
       "pubDate": "2026-12-28T12:00:05.000Z"
     },
     {
-      "id": "culture-la com xe9 die musicale hamilton-3",
+      "id": "culture-la com xe9 die musicale hamilton-5",
       "topicKey": "culture",
       "topicLabel": "Culture",
       "source": "France Info Culture",
@@ -1110,7 +1180,7 @@
       "pubDate": "2026-12-28T11:43:08.000Z"
     },
     {
-      "id": "monde-liban apres les frappes israelie-4",
+      "id": "monde-liban apres les frappes israelie-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "RFI",
@@ -1138,20 +1208,6 @@
       "pubDate": "2026-12-28T11:30:08.000Z"
     },
     {
-      "id": "culture-un rocher pr xe9 historique clas-4",
-      "topicKey": "culture",
-      "topicLabel": "Culture",
-      "source": "France Info Culture",
-      "perspective": "France / UE",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Un rocher pr&#xE9;historique class&#xE9; monument historique partiellement d&#xE9;truit en Dordogne, une enqu&#xEA;te ouverte",
-      "resume": "Un promeneur a d&#xE9;couvert les d&#xE9;g&#xE2;ts vendredi sur la Peyre Dermale, un monolithe datant de la Pr&#xE9;histoire et inscrit au titre des monuments historiques depuis 1960.",
-      "lien": "https://www.franceinfo.fr/culture/patrimoine/un-rocher-prehistorique-classe-monument-historique-partiellement-detruit-en-dordogne-une-enquete-ouverte_8347040.html#xtor=RSS-3-%5Bculture%5D",
-      "pubDate": "2026-12-28T11:18:20.000Z"
-    },
-    {
       "id": "russie_eurasie-slovak pm fico putin discuss ukr-2",
       "topicKey": "russie_eurasie",
       "topicLabel": "Russie & Eurasie",
@@ -1166,7 +1222,7 @@
       "pubDate": "2026-12-28T11:06:02.000Z"
     },
     {
-      "id": "sante-weight loss drugs could slow age-1",
+      "id": "sante-weight loss drugs could slow age-2",
       "topicKey": "sante",
       "topicLabel": "Santé",
       "source": "The Guardian Health",
@@ -1206,20 +1262,6 @@
       "resume": "India is trying to reduce its reliance on foreign suppliers for its submarine programme by finding domestic suppliers of key equipment, but analysts say technological gaps may still leave New Delhi dependent on overseas expertise for its…",
       "lien": "https://www.scmp.com/week-asia/politics/article/3379537/built-locally-powered-abroad-catch-indias-submarine-ambition",
       "pubDate": "2026-12-28T11:00:06.000Z"
-    },
-    {
-      "id": "culture-les c x153 urs affam xe9 s xa0 n-5",
-      "topicKey": "culture",
-      "topicLabel": "Culture",
-      "source": "France Info Culture",
-      "perspective": "France / UE",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "\"Les C&#x153;urs affam&#xE9;s\"&#xA0;: Nanni Moretti de retour avec une com&#xE9;die romantique enflamm&#xE9;e port&#xE9;e par Louis Garrel",
-      "resume": "Le r&#xE9;alisateur italien revient &#xE0; la fiction pure pour nous raconter une histoire d'amour faite de rendez-vous manqu&#xE9;s.",
-      "lien": "https://www.franceinfo.fr/culture/cinema/sorties-de-films/les-c-urs-affames-nanni-moretti-de-retour-avec-une-comedie-romantique-enflammee-portee-par-louis-garrel_8312853.html#xtor=RSS-3-%5Bculture%5D",
-      "pubDate": "2026-12-28T10:59:17.000Z"
     },
     {
       "id": "monde-ousted pm sheikh hasina vows to -0",
@@ -1443,7 +1485,7 @@
       "titre": "Batteries électriques : au Québec, le rêve industriel tourne au fiasco",
       "resume": "La province canadienne se rêvait en grande puissance nord-américaine de l’industrie des batteries, mais des investissements ratés et le ralentissement de la demande mondiale pour les voitures électriques ont eu raison de ces ambitions.",
       "lien": "https://www.lemonde.fr/economie/article/2026/12/28/batteries-electriques-au-quebec-le-reve-industriel-tourne-au-fiasco_6826046_3234.html",
-      "pubDate": "2026-12-28T09:30:03.000Z"
+      "pubDate": "2026-12-28T09:30:01.000Z"
     },
     {
       "id": "economie-i m not a size 10 your rights to-0",
@@ -1614,7 +1656,7 @@
       "pubDate": "2026-12-28T08:23:15.000Z"
     },
     {
-      "id": "declarations-trump says u s launched precisio-2",
+      "id": "declarations-u s launches precision strikes o-2",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "Google News · Dirigeants",
@@ -1622,8 +1664,8 @@
       "kind": "aggregator",
       "lang": "en-US",
       "isDeclaration": true,
-      "titre": "Trump says U.S. launched 'precision strike' against Cuba, Cuba calls the attack 'unjustified' - NPR",
-      "resume": "Trump says U.S. launched 'precision strike' against Cuba, Cuba calls the attack 'unjustified' &nbsp;&nbsp; NPR",
+      "titre": "U.S. launches 'precision strikes' on Cuba and says more action is possible - NPR",
+      "resume": "U.S. launches 'precision strikes' on Cuba and says more action is possible &nbsp;&nbsp; NPR",
       "lien": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9BNU5DOEw2YURxSC1URmkwdG81eWw2T3dCQlFBREJfYnpIQ0hVNUVzT0hXTjIwUmp6VUtWQ3JVYS02ckNDcFlXUzk5bG5hbXVIRVhaVng5UEtqUW1jbjFBYlNBQ3paVUgxeEZ2LV9QUWhrMm8?oc=5",
       "pubDate": "2026-12-28T08:20:42.000Z"
     },
@@ -1640,48 +1682,6 @@
       "resume": "An unprecedented four face-to-face meetings between US President Donald Trump and Chinese President Xi Jinping anchored bilateral relations in 2026. The two leaders preserved a fragile trade truce brokered in Busan, South Korea, in October…",
       "lien": "https://www.scmp.com/plus/news/china/diplomacy/article/3379535/scmp-plus-year-review-2026-us-china-relations",
       "pubDate": "2026-12-28T08:15:08.000Z"
-    },
-    {
-      "id": "declarations-congressman carlos a gimenez sta-0",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "Google News · Dirigeants",
-      "perspective": "Interviews & propos",
-      "kind": "aggregator",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "CONGRESSMAN CARLOS A. GIMENEZ STATEMENT ON PRESIDENT TRUMP’S ACTIONS AGAINST THE CUBAN REGIME - House.gov",
-      "resume": "CONGRESSMAN CARLOS A. GIMENEZ STATEMENT ON PRESIDENT TRUMP’S ACTIONS AGAINST THE CUBAN REGIME &nbsp;&nbsp; House.gov",
-      "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOMmxKSlIyMjhOYTZTalpmbjB0THZVQm1tTDd6ZTlQVXJDSVRyUjNtVnpjWGV1QWJjd042dXpOOXdmWk8wbXZfNUNzRDBONGY4V1cyMXkxYl9QOVpSdTNXNzJhNjdHbGxpNEhLWWMxR0l4ZWNnQkZlNklTb1B0SGJVTV9MQzZsQ2xyZjlHMkd3RXQwaWNoQ2djVGo4S01MNmNYRTFlNUIta0VYUUNZMENPa3g1ekVZVDBsajl1ZDlKLXZYanZ4MEVhempyMFlMNG1mLUNockxB?oc=5",
-      "pubDate": "2026-12-28T08:01:18.000Z"
-    },
-    {
-      "id": "economie-hong kong to target tech firms s-5",
-      "topicKey": "economie",
-      "topicLabel": "Économie",
-      "source": "SCMP Business",
-      "perspective": "Asie / Économie",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Hong Kong to target tech firms, Southeast Asian companies for listings in 2027: minister",
-      "resume": "Hong Kong will seek ways to attract stock market listings from specialised technology companies and Southeast Asian firms in 2027 to strengthen the city’s leading role as a fundraising centre, Secretary for Financial Services and the…",
-      "lien": "https://www.scmp.com/business/banking-finance/article/3379539/hong-kong-target-tech-firms-southeast-asian-companies-listings-2027-minister",
-      "pubDate": "2026-12-28T08:00:12.000Z"
-    },
-    {
-      "id": "economie-le fmi solde son programme de pr-5",
-      "topicKey": "economie",
-      "topicLabel": "Économie",
-      "source": "Le Monde Éco",
-      "perspective": "France / UE",
-      "kind": "independent",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Le FMI solde son programme de prêts à l’Egypte et salue des progrès « satisfaisants » mais « inégaux »",
-      "resume": "L’institution financière a débloqué un dernier prêt de 2,3 milliards de dollars dans le cadre d’un programme entamé en 2022. Si la croissance est solide, les vulnérabilités structurelles de l’économie égyptienne demeurent.",
-      "lien": "https://www.lemonde.fr/economie/article/2026/12/28/le-fmi-solde-son-programme-de-prets-a-l-egypte-et-salue-des-progres-satisfaisants-mais-inegaux_6826040_3234.html",
-      "pubDate": "2026-12-28T08:00:04.000Z"
     }
   ]
 }
