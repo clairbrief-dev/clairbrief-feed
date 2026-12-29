@@ -1,24 +1,24 @@
 {
-  "generatedAt": "2026-12-29T11:40:15.598Z",
+  "generatedAt": "2026-12-29T12:47:10.530Z",
   "count": 120,
   "sourcesCount": 33,
   "items": [
     {
-      "id": "declarations-russian budget approval performe-0",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Russian budget approval performed at professional level — Putin",
-      "resume": "The deputies carried out this work with an understanding of the specific situation the country is in, the head of state noted",
-      "lien": "https://tass.com/politics/2242795",
-      "pubDate": "2026-12-29T11:38:18.000Z"
+      "id": "tech-troisi xe8 me sortie pour deux a-0",
+      "topicKey": "tech",
+      "topicLabel": "Tech & sciences",
+      "source": "France Info Sciences",
+      "perspective": "France / UE",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Troisi&#xE8;me sortie pour deux astronautes de la Station spatiale internationale afin d'achever une r&#xE9;paration",
+      "resume": "L'Am&#xE9;ricain Anil Menon et le Canadien Joshua Kutryk sont d&#xE9;j&#xE0; sortis dans l'espace le 24 d&#xE9;cembre, puis le 27, pour r&#xE9;parer un syst&#xE8;me de refroidissement d&#xE9;fectueux.",
+      "lien": "https://www.franceinfo.fr/sciences/espace/troisieme-sortie-pour-deux-astronautes-de-la-station-spatiale-internationale-afin-d-achever-une-reparation_8348570.html#xtor=RSS-3-%5Bsciences%5D",
+      "pubDate": "2026-12-29T12:46:46.000Z"
     },
     {
-      "id": "declarations-us struck cuba because it did no-1",
+      "id": "declarations-iran detained two foreign vessel-0",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -26,10 +26,332 @@
       "kind": "state",
       "lang": "en-US",
       "isDeclaration": true,
-      "titre": "US struck Cuba because it did not achieve quick success in Iran — expert",
-      "resume": "\"Washington is apparently concerned about losing its position as the world’s leading economic and political power,\" Wing Lok Hung said",
-      "lien": "https://tass.com/world/2242793",
-      "pubDate": "2026-12-29T11:37:03.000Z"
+      "titre": "Iran detained two foreign vessels with 60,000 smuggled fuel on board",
+      "resume": "The affiliation of the vessels and the nationalities of detainees were not specified",
+      "lien": "https://tass.com/world/2242839",
+      "pubDate": "2026-12-29T12:44:04.000Z"
+    },
+    {
+      "id": "declarations-liberation of bokovoye uritskoye-1",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Liberation of Bokovoye, Uritskoye allows Russian army to advance at Belozerskoye — expert",
+      "resume": "According to Andrey Marochko, the transfer of these two settlements under Russian control indicates that the Russian Armed Forces will systematically create fire pockets for Ukrainian units in this direction",
+      "lien": "https://tass.com/politics/2242835",
+      "pubDate": "2026-12-29T12:43:39.000Z"
+    },
+    {
+      "id": "declarations-russia ukraine to exchange 700 p-2",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Russia, Ukraine to exchange 700 POWs each in next two days — Kremlin aide",
+      "resume": "Vladimir Medinsky said that sides continue to put into practice agreements reached in Abu Dhabi",
+      "lien": "https://tass.com/politics/2242841",
+      "pubDate": "2026-12-29T12:43:38.000Z"
+    },
+    {
+      "id": "monde-pourquoi la guerre au soudan ris-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Courrier Int.",
+      "perspective": "Presse internationale",
+      "kind": "independent",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Pourquoi la guerre au Soudan risque-t-elle d’embraser la Corne de l’Afrique ?",
+      "resume": "Des affrontements entre l’armée soudanaise et les Forces de soutien rapide à Gallabat, dans l’est du pays, ont provoqué la fuite de près de 5 000 personnes et alimenté les accusations de Khartoum contre l’Éthiopie. Cette dernière nie toute…",
+      "lien": "https://www.courrierinternational.com/explainer/pourquoi-la-guerre-au-soudan-risque-t-elle-d-embraser-la-corne-de-l-afrique_298787",
+      "pubDate": "2026-12-29T12:41:46.000Z"
+    },
+    {
+      "id": "culture-la s xe9 rie harry potter xe0 l -0",
+      "topicKey": "culture",
+      "topicLabel": "Culture",
+      "source": "France Info Culture",
+      "perspective": "France / UE",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "La s&#xE9;rie \"Harry Potter &#xE0; l'&#xE9;cole des sorciers\" bat tous les records d'audience sur HBO Max",
+      "resume": "Les chiffres de lancement pulv&#xE9;risent le pr&#xE9;c&#xE9;dent record d&#xE9;tenu par \"House of the Dragon\" depuis 2022.",
+      "lien": "https://www.franceinfo.fr/culture/series/la-serie-harry-potter-a-l-ecole-des-sorciers-bat-tous-les-records-d-audience-sur-hbo-max_8348552.html#xtor=RSS-3-%5Bculture%5D",
+      "pubDate": "2026-12-29T12:39:52.000Z"
+    },
+    {
+      "id": "monde-apr xe8 s l attaque am xe9 ricai-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "France Info Monde",
+      "perspective": "France / UE",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Apr&#xE8;s l'attaque am&#xE9;ricaine contre Cuba, la prudence des Allemands vis-&#xE0;-vis de l'alli&#xE9; am&#xE9;ricain",
+      "resume": "Le ton du gouvernement officiel de Friedrich Merz est aussi r&#xE9;serv&#xE9; en Allemagne. Il questionne la l&#xE9;galit&#xE9; de cette intervention sur le plan du droit international, dit attendre des explications et appelle &#xE0;…",
+      "lien": "https://www.franceinfo.fr/monde/cuba/apres-l-attaque-americaine-contre-cuba-la-prudence-des-allemands-vis-a-vis-de-l-allie-americain_8348372.html#xtor=RSS-3-%5Bmonde%5D",
+      "pubDate": "2026-12-29T12:35:37.000Z"
+    },
+    {
+      "id": "monde-cuba les frappes film xe9 es par-1",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "France Info Monde",
+      "perspective": "France / UE",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "CUBA : les frappes film&#xE9;es par la cam&#xE9;ra de surveillance d'une salle de sport",
+      "resume": "La cam&#xE9;ra de vid&#xE9;osurveillance d&#x2019;une salle de gym a captur&#xE9; le moment o&#xF9; les frappes am&#xE9;ricaines ont vis&#xE9; un site sur le port de La Havane le 28/12/2026 &#xE0; Cuba.",
+      "lien": "https://www.franceinfo.fr/monde/cuba/cuba-les-frappes-filmees-par-la-camera-de-surveillance-d-une-salle-de-sport_8348567.html#xtor=RSS-3-%5Bmonde%5D",
+      "pubDate": "2026-12-29T12:33:24.000Z"
+    },
+    {
+      "id": "monde-pope leo welcomes new puppy with-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "SCMP World",
+      "perspective": "Asie / International",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Pope Leo welcomes new puppy with lion-like mane Max into his household",
+      "resume": "Pope Leo has welcomed a six-month-old Chow Chow puppy into his household, the Vatican reported on Tuesday, stressing that the dog is not the pontiff’s personal pet. The puppy, named Max, was given anonymously as a gift intended for the…",
+      "lien": "https://www.scmp.com/news/world/europe/article/3379704/pope-leo-welcomes-new-puppy-lion-mane-max-his-household",
+      "pubDate": "2026-12-29T12:33:07.000Z"
+    },
+    {
+      "id": "tech-us chip bill targets china s ope-0",
+      "topicKey": "tech",
+      "topicLabel": "Tech & sciences",
+      "source": "SCMP Tech",
+      "perspective": "Asie / Tech",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "US chip bill targets China’s open-weight AI models, but can Washington curb their rise?",
+      "resume": "A sweeping US chip bill set to become law this week takes direct aim at China’s surging open-weight AI models, threatening to widen the technological gap with the US by up to nine months, even though analysts question how far Washington’s…",
+      "lien": "https://www.scmp.com/tech/tech-war/article/3379673/us-chip-bill-targets-chinas-open-weight-ai-models-can-washington-curb-their-rise",
+      "pubDate": "2026-12-29T12:30:11.000Z"
+    },
+    {
+      "id": "monde-washington bombs cuba as allies -1",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "SCMP World",
+      "perspective": "Asie / International",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Washington bombs Cuba as allies run for diplomatic cover",
+      "resume": "I won’t write another column condemning US treatment of Cuba. Washington’s strikes on Cuba are so obviously criminal that condemning them would be like shooting fish in a barrel. The more interesting question is what America’s friends have…",
+      "lien": "https://www.scmp.com/opinion/world-opinion/article/3379617/washington-bombs-cuba-allies-run-diplomatic-cover",
+      "pubDate": "2026-12-29T12:30:07.000Z"
+    },
+    {
+      "id": "declarations-diaz canel thanks mexico for sup-3",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Diaz-Canel thanks Mexico for support amid US aggression against Cuba",
+      "resume": "Mexico&#039;s President Claudia Sheinbaum spoke out against the US military attack on Cuba, saying it violated international law and pledged to continue sending humanitarian aid to the island",
+      "lien": "https://tass.com/world/2242823",
+      "pubDate": "2026-12-29T12:29:57.000Z"
+    },
+    {
+      "id": "economie-haote energy saving set to launc-0",
+      "topicKey": "economie",
+      "topicLabel": "Économie",
+      "source": "SCMP Business",
+      "perspective": "Asie / Économie",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Haote Energy Saving set to launch Hong Kong’s first IPO of 2027: sources",
+      "resume": "Chinese energy management company Guangzhou Haote Energy Saving Technology will begin taking investor orders on Wednesday ahead of what could be Hong Kong’s first stock debut of 2027, according to people familiar with the matter. The…",
+      "lien": "https://www.scmp.com/business/banking-finance/article/3379703/chinas-haote-energy-saving-set-launch-hong-kongs-first-ipo-2027-sources",
+      "pubDate": "2026-12-29T12:25:28.000Z"
+    },
+    {
+      "id": "monde-cameroun les organisateurs du co-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "France 24",
+      "perspective": "France / Int.",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Cameroun : les organisateurs du concert de Tiakola interpellés",
+      "resume": "🇨🇲 À Yaoundé, les organisateurs du concert de Tiakola ont été interpellés pour les besoins de l’enquête, selon le gouvernement. La bousculade du 26 décembre a fait au moins 21 morts et une trentaine de blessés. Le pays est toujours sous…",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261229-cameroun-les-organisateurs-du-concert-de-tiakola-interpell%C3%A9s",
+      "pubDate": "2026-12-29T12:25:22.000Z"
+    },
+    {
+      "id": "declarations-kamaz boosted exports by 20 over-4",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Kamaz boosted exports by 20% over 9M 2026 — CEO",
+      "resume": "The company is using support instruments of the Russian Export Center, including logistics subsidizing and pre-export financing",
+      "lien": "https://tass.com/economy/2242821",
+      "pubDate": "2026-12-29T12:24:13.000Z"
+    },
+    {
+      "id": "declarations-zelensky personally approves sch-5",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Zelensky personally approves schemes to siphon Defense Ministry funds — ex-spokesperson",
+      "resume": "According to Yulia Mendel, the embezzling of money from the Defense Ministry coincided with a visit to Kiev by then-British Prime Minister Boris Johnson",
+      "lien": "https://tass.com/world/2242819",
+      "pubDate": "2026-12-29T12:20:53.000Z"
+    },
+    {
+      "id": "monde-en espagne pampelune est un refu-1",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Courrier Int.",
+      "perspective": "Presse internationale",
+      "kind": "independent",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "En Espagne, Pampelune est un “refuge face à la censure culturelle” de la droite",
+      "resume": "En réaction aux offensives de la droite et de l’extrême droite contre le secteur culturel dans plusieurs régions et municipalités espagnoles, Pampelune a choisi de prendre le contre-pied. La capitale de la Navarre (nord du pays) s’érige en…",
+      "lien": "https://www.courrierinternational.com/article/societe-en-espagne-pampelune-est-un-refuge-face-a-la-censure-culturelle-de-la-droite_298753",
+      "pubDate": "2026-12-29T12:16:28.000Z"
+    },
+    {
+      "id": "monde-a quoi peut servir la r xe9 unio-2",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "France Info Monde",
+      "perspective": "France / UE",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "A quoi peut servir la r&#xE9;union du Conseil de s&#xE9;curit&#xE9; de l&#x2019;ONU apr&#xE8;s les frappes am&#xE9;ricaines sur Cuba&#xA0;?&#xA0;",
+      "resume": "Sur le papier, le Conseil de s&#xE9;curit&#xE9; peut prendre un ensemble de mesures pour maintenir la paix ou r&#xE9;duire les tensions, mais l'organisation risque de se heurter au droit de veto des Etats-Unis, l'un de ses…",
+      "lien": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/a-quoi-peut-servir-la-reunion-du-conseil-de-securite-de-l-onu-apres-les-frappes-americaines-sur-cuba_8348303.html#xtor=RSS-3-%5Bmonde%5D",
+      "pubDate": "2026-12-29T12:16:02.000Z"
+    },
+    {
+      "id": "russie_eurasie-russians in europe face a long r-0",
+      "topicKey": "russie_eurasie",
+      "topicLabel": "Russie & Eurasie",
+      "source": "The Moscow Times",
+      "perspective": "Russie / Indépendant",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Russians in Europe Face a Long Road Home for New Year’s",
+      "resume": "As Estonia and Finland seal their borders with Russia over security concerns, thousands of Russians must take long, circuitous journeys to go home for the holiday.",
+      "lien": "https://www.themoscowtimes.com/2026/12/29/russians-in-europe-face-a-long-road-home-for-new-years-a812633",
+      "pubDate": "2026-12-29T12:10:48.000Z"
+    },
+    {
+      "id": "monde-what did sheikh hasina achieve b-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "What did Sheikh Hasina achieve by a failed attempt to return to Bangladesh?",
+      "resume": "Questions being raised on whether her aborted homecoming was calculated gamble, and if it has deepened Delhi-Dhaka rift.",
+      "lien": "https://www.aljazeera.com/news/2026/12/29/what-did-sheikh-hasina-achieve-by-a-failed-attempt-to-return-to-bangladesh?traffic_source=rss",
+      "pubDate": "2026-12-29T12:07:57.000Z"
+    },
+    {
+      "id": "economie-les tarifs des trains intercites-0",
+      "topicKey": "economie",
+      "topicLabel": "Économie",
+      "source": "Le Monde Éco",
+      "perspective": "France / UE",
+      "kind": "independent",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Les tarifs des trains Intercités Paris-Clermont et Paris-Toulouse resteront gelés en 2027",
+      "resume": "Ces deux lignes, qui transportent 4 millions de personnes par an, continuent d’accumuler les incidents malgré les rénovations annoncées.",
+      "lien": "https://www.lemonde.fr/economie/article/2026/12/29/les-tarifs-des-trains-intercites-paris-clermont-et-paris-toulouse-resteront-geles-en-2027_6826250_3234.html",
+      "pubDate": "2026-12-29T12:01:54.000Z"
+    },
+    {
+      "id": "chine_asie-man in singapore to be charged o-0",
+      "topicKey": "chine_asie",
+      "topicLabel": "Chine & Asie",
+      "source": "SCMP Asia",
+      "perspective": "Asie-Pacifique",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Man in Singapore to be charged over attack after stranger patted daughter’s head",
+      "resume": "A man in Singapore who is the husband of ex-opposition politician Nicole Seah will be charged on Wednesday after a video of him shoving a 73-year-old hawker stall owner who had patted the suspect’s daughter on the head ignited a fierce…",
+      "lien": "https://www.scmp.com/week-asia/people/article/3379700/man-singapore-be-charged-over-attack-after-stranger-patted-daughters-head",
+      "pubDate": "2026-12-29T12:00:35.000Z"
+    },
+    {
+      "id": "tech-film technica our top picks for -0",
+      "topicKey": "tech",
+      "topicLabel": "Tech & sciences",
+      "source": "Ars Technica",
+      "perspective": "US / Tech",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Film Technica: Our top picks for the best films of 2026",
+      "resume": "Comedy, drama, romcom, biopic, documentary, sci-fi, horror... 2026 gave us a little bit of everything.",
+      "lien": "https://arstechnica.com/culture/2026/12/film-technica-our-top-picks-for-the-best-films-of-2026/",
+      "pubDate": "2026-12-29T12:00:15.000Z"
+    },
+    {
+      "id": "chine_asie-how us strikes on cuban port hig-0",
+      "topicKey": "chine_asie",
+      "topicLabel": "Chine & Asie",
+      "source": "SCMP China",
+      "perspective": "Chine / Hong Kong",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "How US strikes on Cuban port highlight defence supply chain risks for China",
+      "resume": "China should learn from the US attacks on Cuba by strengthening its national defence supply chains and finding ways to mobilise civilian industries to boost production capacity in an emergency, a military analyst has said. In a strike on…",
+      "lien": "https://www.scmp.com/news/china/military/article/3379697/how-us-strikes-cuban-port-highlight-defence-supply-chain-risks-china",
+      "pubDate": "2026-12-29T12:00:13.000Z"
+    },
+    {
+      "id": "culture-louis garrel epris d italie a l -0",
+      "topicKey": "culture",
+      "topicLabel": "Culture",
+      "source": "Le Monde Culture",
+      "perspective": "France / UE",
+      "kind": "independent",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Louis Garrel, épris d’Italie, à l’affiche des nouveaux films de Nanni Moretti et de Marco Bellocchio",
+      "resume": "Très apprécié de l’autre côté des Alpes, l’acteur joue dans « Les Cœurs affamés », en salle le 30 décembre, et « Falcon », qui devrait être prêt au printemps 2027.",
+      "lien": "https://www.lemonde.fr/culture/article/2026/12/29/louis-garrel-epris-d-italie-a-l-affiche-des-nouveaux-films-de-nanni-moretti-et-de-marco-bellocchio_6826248_3246.html",
+      "pubDate": "2026-12-29T12:00:07.000Z"
     },
     {
       "id": "economie-discounter retailer poundstretch-0",
@@ -43,7 +365,77 @@
       "titre": "Discounter retailer Poundstretcher on brink of administration",
       "resume": "The firm now has 10 business days of breathing room from its creditors as efforts continue to find a new owner.",
       "lien": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss",
-      "pubDate": "2026-12-29T11:34:35.000Z"
+      "pubDate": "2026-12-29T11:59:19.000Z"
+    },
+    {
+      "id": "monde-why has sudan s army accused eth-1",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Why has Sudan’s army accused Ethiopia of supporting rebel RSF?",
+      "resume": "Sudan says it has evidence RSF paramilitary has amassed fighters and weapons on its border with Ethiopia.",
+      "lien": "https://www.aljazeera.com/news/2026/12/29/why-has-sudans-army-accused-ethiopia-of-supporting-rebel-rsf?traffic_source=rss",
+      "pubDate": "2026-12-29T11:55:12.000Z"
+    },
+    {
+      "id": "monde-avant apres attaque am xe9 ricai-3",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "France Info Monde",
+      "perspective": "France / UE",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "AVANT/APRES. Attaque am&#xE9;ricaine contre Cuba&#xA0;: des images satellites montrent les d&#xE9;g&#xE2;ts de la \"frappe limit&#xE9;e\" &#xE0; La Havane",
+      "resume": "Lanc&#xE9;e apr&#xE8;s des mois de pression croissante, cette premi&#xE8;re intervention militaire am&#xE9;ricaine &#xE0; Cuba depuis 1961 a &#xE9;t&#xE9; largement condamn&#xE9;e &#xE0; travers le monde comme un acte d'agression. La…",
+      "lien": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/avant-apres-attaque-americaine-contre-cuba-des-images-satellites-montrent-les-degats-de-la-frappe-limitee_8348480.html#xtor=RSS-3-%5Bmonde%5D",
+      "pubDate": "2026-12-29T11:53:48.000Z"
+    },
+    {
+      "id": "monde-in miami us strikes on cuba draw-2",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "In Miami, US strikes on Cuba draw mixed emotions",
+      "resume": "Air attacks on Havana port site stir different reactions among Florida’s Cuban American community.",
+      "lien": "https://www.aljazeera.com/news/2026/12/29/in-miami-us-strikes-on-cuba-draw-mixed-emotions?traffic_source=rss",
+      "pubDate": "2026-12-29T11:36:38.000Z"
+    },
+    {
+      "id": "monde-tous les russes seront fusilles -2",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Courrier Int.",
+      "perspective": "Presse internationale",
+      "kind": "independent",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "“Tous les Russes seront fusillés” : en Russie, un site parodique devient un “mouvement de contestation national”",
+      "resume": "Depuis la mi-décembre, les internautes russes s’amusent à programmer en ligne leur propre exécution pour le 1er janvier 2027. Mais, depuis que “Gostrasstrel”, site né d’une plaisanterie, a commencé à rendre hommage aux victimes de la…",
+      "lien": "https://www.courrierinternational.com/article/internet-en-russie-un-site-parodique-devient-un-mouvement-de-contestation-national_298396",
+      "pubDate": "2026-12-29T11:36:18.000Z"
+    },
+    {
+      "id": "monde-cristiano ronaldo urges world le-3",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Cristiano Ronaldo urges world leaders to ‘stop the wars’",
+      "resume": "Cristiano Ronaldo made an appeal for world peace at the Global Soccer Awards in Dubai.",
+      "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/29/cristiano-ronaldo-urges-world-leaders-to-stop-the-wars?traffic_source=rss",
+      "pubDate": "2026-12-29T11:34:46.000Z"
     },
     {
       "id": "monde-bangladesh on ne peut pas interd-2",
@@ -60,7 +452,7 @@
       "pubDate": "2026-12-29T11:34:15.000Z"
     },
     {
-      "id": "monde-cuba ne repr xe9 sente aucune me-0",
+      "id": "monde-cuba ne repr xe9 sente aucune me-4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France Info Monde",
@@ -74,7 +466,7 @@
       "pubDate": "2026-12-29T11:31:56.000Z"
     },
     {
-      "id": "tech-moore threads targets us china c-0",
+      "id": "tech-moore threads targets us china c-1",
       "topicKey": "tech",
       "topicLabel": "Tech & sciences",
       "source": "SCMP Tech",
@@ -88,7 +480,7 @@
       "pubDate": "2026-12-29T11:30:25.000Z"
     },
     {
-      "id": "monde-chinese shipyards capture 94 of -0",
+      "id": "monde-chinese shipyards capture 94 of -2",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "SCMP World",
@@ -102,32 +494,18 @@
       "pubDate": "2026-12-29T11:30:08.000Z"
     },
     {
-      "id": "declarations-russian economy and political sy-2",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
+      "id": "culture-harry potter series reaches 46 8-0",
+      "topicKey": "culture",
+      "topicLabel": "Culture",
+      "source": "BBC Culture",
+      "perspective": "UK / Culture",
+      "kind": "public",
       "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Russian economy and political system show their resilience — Putin",
-      "resume": "The head of state thanked members of the State Duma, the lower house of the Russian parliament, for their constructive and useful work in the outgoing year at the meeting with State Duma Speaker Vyacheslav Volodin",
-      "lien": "https://tass.com/economy/2242789",
-      "pubDate": "2026-12-29T11:29:13.000Z"
-    },
-    {
-      "id": "declarations-in brief kremlin on putin fico m-3",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "IN BRIEF: Kremlin on Putin-Fico meeting, US strikes on Cuba",
-      "resume": "The dialogue between Russia and the US will continue even after the strikes on Cuba, Dmitry Peskov said",
-      "lien": "https://tass.com/politics/2242791",
-      "pubDate": "2026-12-29T11:28:03.000Z"
+      "isDeclaration": false,
+      "titre": "Harry Potter series reaches 46.8m global viewers, Skydance says",
+      "resume": "The TV show has broken HBO's previous record, held by Game of Thrones spin-off House of the Dragon, by nearly 20 million viewers.",
+      "lien": "https://www.bbc.co.uk/news/articles/cqvggpd4z5dvo?at_medium=RSS&at_campaign=rss",
+      "pubDate": "2026-12-29T11:27:13.000Z"
     },
     {
       "id": "economie-poundstretcher puts administrato-0",
@@ -144,6 +522,20 @@
       "pubDate": "2026-12-29T11:27:12.000Z"
     },
     {
+      "id": "monde-britain cannot support us strike-4",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Britain cannot support US strike on Cuba, Foreign Secretary says",
+      "resume": "Britain cannot support US strike on Cuba, Foreign Secretary says",
+      "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/29/britain-cannot-support-us-strike-on-cuba-foreign-secretary-says?traffic_source=rss",
+      "pubDate": "2026-12-29T11:23:03.000Z"
+    },
+    {
       "id": "monde-un warns of alarming reports fro-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
@@ -156,20 +548,6 @@
       "resume": "UN humanitarian chief raises alarm over casualties and thousands of people fleeing fighting near Ethiopia border.",
       "lien": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
       "pubDate": "2026-12-29T11:22:35.000Z"
-    },
-    {
-      "id": "declarations-moscow open to dialogue with tok-4",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Moscow open to dialogue with Tokyo, Japan has to reject anti-Russian course first — MFA",
-      "resume": "Russian Deputy Foreign Minister Andrey Rudenko received copies of credentials from Hideki Uyama, Japan’s newly appointed ambassador to Moscow",
-      "lien": "https://tass.com/politics/2242787",
-      "pubDate": "2026-12-29T11:22:16.000Z"
     },
     {
       "id": "environnement-les trafics d animaux sauvages d-0",
@@ -200,7 +578,7 @@
       "pubDate": "2026-12-29T11:19:52.000Z"
     },
     {
-      "id": "russie_eurasie-justice ministry designates make-0",
+      "id": "russie_eurasie-justice ministry designates make-1",
       "topicKey": "russie_eurasie",
       "topicLabel": "Russie & Eurasie",
       "source": "The Moscow Times",
@@ -214,21 +592,7 @@
       "pubDate": "2026-12-29T11:17:19.000Z"
     },
     {
-      "id": "declarations-russia india hold talks on plans-5",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Russia, India hold talks on plans to modernize 270 Su-30MKI fighter jets — ambassador",
-      "resume": "According to Denis Alipov, \"this long-term work is closely linked to the continued implementation of major existing contracts\"",
-      "lien": "https://tass.com/defense/2242785",
-      "pubDate": "2026-12-29T11:16:33.000Z"
-    },
-    {
-      "id": "monde-frappes a cuba avec trump poutin-0",
+      "id": "monde-frappes a cuba avec trump poutin-1",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France 24",
@@ -242,7 +606,7 @@
       "pubDate": "2026-12-29T11:13:47.000Z"
     },
     {
-      "id": "tech-anthropic removes claude feature-0",
+      "id": "tech-anthropic removes claude feature-1",
       "topicKey": "tech",
       "topicLabel": "Tech & sciences",
       "source": "The Verge",
@@ -256,7 +620,7 @@
       "pubDate": "2026-12-29T11:11:29.000Z"
     },
     {
-      "id": "culture-the last pickpocket in new york -0",
+      "id": "culture-the last pickpocket in new york -1",
       "topicKey": "culture",
       "topicLabel": "Culture",
       "source": "France Info Culture",
@@ -270,7 +634,7 @@
       "pubDate": "2026-12-29T11:09:21.000Z"
     },
     {
-      "id": "monde-on ne peut pas remettre en cause-1",
+      "id": "monde-on ne peut pas remettre en cause-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France Info Monde",
@@ -298,7 +662,7 @@
       "pubDate": "2026-12-29T11:05:02.000Z"
     },
     {
-      "id": "monde-l attaque americaine sur cuba a -0",
+      "id": "monde-l attaque americaine sur cuba a -3",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Courrier Int.",
@@ -312,7 +676,7 @@
       "pubDate": "2026-12-29T11:03:10.000Z"
     },
     {
-      "id": "monde-ici personne ne se rend merde le-1",
+      "id": "monde-ici personne ne se rend merde le-2",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France 24",
@@ -340,7 +704,21 @@
       "pubDate": "2026-12-29T11:00:51.000Z"
     },
     {
-      "id": "chine_asie-china s optics valley physicist -0",
+      "id": "culture-bbc faces probe over claims 9m c-4",
+      "topicKey": "culture",
+      "topicLabel": "Culture",
+      "source": "BBC Culture",
+      "perspective": "UK / Culture",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "BBC faces probe over claims £9m cuts could breach Welsh language standards",
+      "resume": "The investigation will assess whether cuts to Radio Cymru programmes comply with Welsh-language standards.",
+      "lien": "https://www.bbc.co.uk/news/articles/cxg55y535y61o?at_medium=RSS&at_campaign=rss",
+      "pubDate": "2026-12-29T11:00:35.000Z"
+    },
+    {
+      "id": "chine_asie-china s optics valley physicist -1",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP China",
@@ -354,7 +732,7 @@
       "pubDate": "2026-12-29T11:00:12.000Z"
     },
     {
-      "id": "economie-hong kong home prices fall for s-0",
+      "id": "economie-hong kong home prices fall for s-1",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "SCMP Business",
@@ -368,7 +746,7 @@
       "pubDate": "2026-12-29T11:00:08.000Z"
     },
     {
-      "id": "monde-gaza tents flooded as officials -0",
+      "id": "monde-gaza tents flood as officials wa-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -376,41 +754,13 @@
       "kind": "public",
       "lang": "en-US",
       "isDeclaration": false,
-      "titre": "Gaza tents flooded as officials warn storm poses ‘extreme danger’",
+      "titre": "Gaza tents flood as officials warn storm poses ‘extreme danger’",
       "resume": "Gaza&#039;s Winter Emergency Committee warns that 230,000 families are at risk of flooding as storm brings more rain.",
       "lien": "https://www.aljazeera.com/news/2026/12/29/gaza-tents-flooded-as-officials-warn-storm-poses-extreme-danger?traffic_source=rss",
       "pubDate": "2026-12-29T10:59:24.000Z"
     },
     {
-      "id": "monde-une nouvelle attaque russe fait -2",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "France Info Monde",
-      "perspective": "France / UE",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Une nouvelle attaque russe fait trois morts &#xE0; Zaporijjia, dans le sud de l'Ukraine",
-      "resume": "Cette ville, situ&#xE9;e &#xE0; une vingtaine de kilom&#xE8;tres seulement des positions russes, est r&#xE9;guli&#xE8;rement frapp&#xE9;e par Moscou.",
-      "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/une-nouvelle-attaque-russe-fait-trois-morts-a-zaporijjia-dans-le-sud-de-l-ukraine_8348477.html#xtor=RSS-3-%5Bmonde%5D",
-      "pubDate": "2026-12-29T10:57:45.000Z"
-    },
-    {
-      "id": "monde-the cuba attack a desperate atte-1",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "The Cuba attack: A desperate attempt to distract",
-      "resume": "Striking an embargoed island cannot make dismal approval ratings, the Iran debacle and the Epstein files go away.",
-      "lien": "https://www.aljazeera.com/opinions/2026/12/29/the-cuba-attack-a-desperate-attempt-to-distract?traffic_source=rss",
-      "pubDate": "2026-12-29T10:53:42.000Z"
-    },
-    {
-      "id": "monde-des milliers de personnes manife-1",
+      "id": "monde-des milliers de personnes manife-4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Courrier Int.",
@@ -424,7 +774,7 @@
       "pubDate": "2026-12-29T10:53:24.000Z"
     },
     {
-      "id": "monde-en images 2026 l annee ou l ia e-2",
+      "id": "monde-en images 2026 l annee ou l ia e-3",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France 24",
@@ -452,21 +802,7 @@
       "pubDate": "2026-12-29T10:46:08.000Z"
     },
     {
-      "id": "declarations-live updates trump says cuba pos-2",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "Google News · Dirigeants",
-      "perspective": "Interviews & propos",
-      "kind": "aggregator",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Live Updates: Trump Says Cuba Poses ‘Direct’ Threat to U.S. as He Seeks to Justify Strikes - The New York Times",
-      "resume": "Live Updates: Trump Says Cuba Poses ‘Direct’ Threat to U.S. as He Seeks to Justify Strikes &nbsp;&nbsp; The New York Times",
-      "lien": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOOThpWGRHVlpIZlJDRzQxU2dZaTlvcEl1WGlsZi1KOGlWeW0wQ0xGTkVWbmxGdE1LZnJRZWZ6U1J2ZEtUc1M5a2FsbXFmTjNscTBXekZtZlBqRWp6ZU1QTmVjLWJ0eDdpeHZIU2N4RUNhcURZa0RvMTRqZWNEZVctWS1Dbw?oc=5",
-      "pubDate": "2026-12-29T10:46:04.000Z"
-    },
-    {
-      "id": "declarations-convinced openai will reach ipo -5",
+      "id": "declarations-convinced openai will reach ipo -4",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "Google News · Dirigeants",
@@ -480,7 +816,7 @@
       "pubDate": "2026-12-29T10:42:44.000Z"
     },
     {
-      "id": "economie-en cote d ivoire derriere le cac-0",
+      "id": "economie-en cote d ivoire derriere le cac-1",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "Le Monde Éco",
@@ -491,24 +827,10 @@
       "titre": "En Côte d’Ivoire, derrière le cacao labellisé, une grande confusion",
       "resume": "Pour compenser la baisse du prix d’achat du cacao, des labels de certifications versent des primes aux coopératives qui s’engagent à respecter un cahier des charges social et environnemental. Mais le bénéfice pour les producteurs reste à…",
       "lien": "https://www.lemonde.fr/afrique/article/2026/12/29/en-cote-d-ivoire-derriere-le-cacao-labellise-une-grande-confusion_6826238_3212.html",
-      "pubDate": "2026-12-29T10:41:43.000Z"
+      "pubDate": "2026-12-29T10:41:42.000Z"
     },
     {
-      "id": "monde-fight submit or rise up what are-2",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Fight, submit or rise up? What are Cuba’s options after US attack?",
-      "resume": "Havana cuts ties with Washington, but analysts say a deal is still possible if its sovereignty is respected.",
-      "lien": "https://www.aljazeera.com/news/2026/12/29/fight-submit-or-rise-up-what-are-cubas-options-after-us-attack?traffic_source=rss",
-      "pubDate": "2026-12-29T10:41:31.000Z"
-    },
-    {
-      "id": "economie-sncf des retards de tgv vers le -1",
+      "id": "economie-sncf des retards de tgv vers le -2",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "Le Monde Éco",
@@ -550,17 +872,17 @@
       "pubDate": "2026-12-29T10:36:47.000Z"
     },
     {
-      "id": "monde-une star de la k pop appel xe9 e-3",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "France Info Monde",
+      "id": "culture-une star de la k pop appel xe9 e-2",
+      "topicKey": "culture",
+      "topicLabel": "Culture",
+      "source": "France Info Culture",
       "perspective": "France / UE",
       "kind": "public",
       "lang": "fr-FR",
       "isDeclaration": false,
       "titre": "Une star de la K-pop appel&#xE9;e &#xE0; annuler un concert du Nouvel&#xA0;An en Birmanie",
       "resume": "Rain doit se produire dans la soir&#xE9;e du r&#xE9;veillon dans un pays en pleine guerre civile.",
-      "lien": "https://www.franceinfo.fr/culture/musique/une-star-de-la-k-pop-appelee-a-annuler-un-concert-du-nouvel-an-en-birmanie_8348396.html#xtor=RSS-3-%5Bmonde%5D",
+      "lien": "https://www.franceinfo.fr/culture/musique/une-star-de-la-k-pop-appelee-a-annuler-un-concert-du-nouvel-an-en-birmanie_8348396.html#xtor=RSS-3-%5Bculture%5D",
       "pubDate": "2026-12-29T10:34:04.000Z"
     },
     {
@@ -576,20 +898,6 @@
       "resume": "C'est un nouveau pas dans la stratégie française de « souveraineté sanitaire » en juillet 2027. Les pharmacies commenceront à vendre du paracétamol majoritairement fabriqué en France. Et d'ici deux ans, c'est la quasi-totalité de ce…",
       "lien": "https://www.rfi.fr/fr/france/20261229-le-parac%C3%A9tamol-au-principe-actif-made-in-france-en-pharmacie-d%C3%A8s-juillet-2027",
       "pubDate": "2026-12-29T10:33:58.000Z"
-    },
-    {
-      "id": "monde-reportage c est une xe9 tape cru-4",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "France Info Monde",
-      "perspective": "France / UE",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "REPORTAGE. \"C'est une &#xE9;tape cruciale pour la lib&#xE9;ration de Cuba\"&#xA0;: &#xE0; Miami, des Cubains exil&#xE9;s c&#xE9;l&#xE8;brent l'intervention militaire de Donald Trump",
-      "resume": "Alors qu'un million de Cubains vivent &#xE0; Miami, plusieurs dizaines d'entre eux se sont rassembl&#xE9;s dans le quartier de Little Havana, jusque tard dans la nuit, pour c&#xE9;l&#xE9;brer les frappes am&#xE9;ricaines qui ont eu lieu…",
-      "lien": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/reportage-c-est-une-etape-cruciale-pour-la-liberation-de-cuba-a-miami-des-cubains-exiles-celebrent-l-intervention-militaire-de-donald-trump_8348321.html#xtor=RSS-3-%5Bmonde%5D",
-      "pubDate": "2026-12-29T10:31:47.000Z"
     },
     {
       "id": "declarations-china condemns us strike on cuba-1",
@@ -620,34 +928,6 @@
       "pubDate": "2026-12-29T10:23:33.000Z"
     },
     {
-      "id": "monde-nous vivons dans un monde g xe9 -5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "France Info Monde",
-      "perspective": "France / UE",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "\"Nous vivons dans un monde g&#xE9;opolitiquement incertain\", constate Jean-Claude Beaujour, avocat et sp&#xE9;cialiste des &#xC9;tats-Unis",
-      "resume": "Jean-Claude Beaujour, avocat, sp&#xE9;cialiste des &#xC9;tats-Unis et secr&#xE9;taire national Horizons aux Outre-mer, &#xE9;tait l'invit&#xE9; de France T&#xE9;l&#xE9;visions ce mardi 29&#xA0;d&#xE9;cembre. Il est notamment revenu sur la…",
-      "lien": "https://www.franceinfo.fr/replay-jt/franceinfo/6h30-9h30/7-heures/nous-vivons-dans-un-monde-geopolitiquement-incertain-constate-jean-claude-beaujour-avocat-et-specialiste-des-etats-unis_8348369.html#xtor=RSS-3-%5Bmonde%5D",
-      "pubDate": "2026-12-29T10:22:00.000Z"
-    },
-    {
-      "id": "monde-cubans describe shrapnel falling-3",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Cubans describe shrapnel falling on homes during US attack",
-      "resume": "Cubans describe shrapnel falling on homes during US attack",
-      "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/29/cubans-describe-shrapnel-falling-on-homes-during-us-attack?traffic_source=rss",
-      "pubDate": "2026-12-29T10:18:34.000Z"
-    },
-    {
       "id": "economie-uk jobs being devoured by ai say-2",
       "topicKey": "economie",
       "topicLabel": "Économie",
@@ -662,7 +942,7 @@
       "pubDate": "2026-12-29T10:09:46.000Z"
     },
     {
-      "id": "monde-excellent milei confirme son sou-2",
+      "id": "monde-excellent milei confirme son sou-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Courrier Int.",
@@ -676,7 +956,7 @@
       "pubDate": "2026-12-29T10:09:21.000Z"
     },
     {
-      "id": "chine_asie-megaspeed charges spotlight sing-0",
+      "id": "chine_asie-megaspeed charges spotlight sing-1",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP Asia",
@@ -690,7 +970,7 @@
       "pubDate": "2026-12-29T10:06:18.000Z"
     },
     {
-      "id": "chine_asie-k pop star rain faces calls to c-1",
+      "id": "chine_asie-k pop star rain faces calls to c-2",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP Asia",
@@ -704,21 +984,7 @@
       "pubDate": "2026-12-29T10:05:08.000Z"
     },
     {
-      "id": "monde-africa s cocoa farmers should no-4",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Africa’s cocoa farmers should not foot Europe’s green bill",
-      "resume": "New EU rules demand proof of where cocoa was grown but do not require farmers to be paid for providing it.",
-      "lien": "https://www.aljazeera.com/opinions/2026/12/29/africas-cocoa-farmers-should-not-foot-europes-green-bill?traffic_source=rss",
-      "pubDate": "2026-12-29T10:03:12.000Z"
-    },
-    {
-      "id": "economie-air china s cuba flight remains -1",
+      "id": "economie-air china s cuba flight remains -2",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "SCMP Business",
@@ -732,7 +998,7 @@
       "pubDate": "2026-12-29T10:00:47.000Z"
     },
     {
-      "id": "economie-8 of mainland china s top 10 bil-2",
+      "id": "economie-8 of mainland china s top 10 bil-3",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "SCMP Business",
@@ -760,7 +1026,7 @@
       "pubDate": "2026-12-29T09:53:00.000Z"
     },
     {
-      "id": "monde-frappes a cuba que dit le droit -3",
+      "id": "monde-frappes a cuba que dit le droit -4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France 24",
@@ -774,7 +1040,7 @@
       "pubDate": "2026-12-29T09:51:51.000Z"
     },
     {
-      "id": "russie_eurasie-fsb arrests cybersecurity ceo ac-1",
+      "id": "russie_eurasie-fsb arrests cybersecurity ceo ac-2",
       "topicKey": "russie_eurasie",
       "topicLabel": "Russie & Eurasie",
       "source": "The Moscow Times",
@@ -788,7 +1054,7 @@
       "pubDate": "2026-12-29T09:49:10.000Z"
     },
     {
-      "id": "monde-au vatican le pape leon xiv accu-4",
+      "id": "monde-au vatican le pape leon xiv accu-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France 24",
@@ -800,62 +1066,6 @@
       "resume": "Le pape Léon XIV a accueilli au Vatican un nouveau compagnon à quatre pattes : un chiot chow-chow blanc et duveteux, prénommé Max. Le bureau de presse du Saint-Siège a confirmé, mardi, que le chien était \"un cadeau\" et qu'il a été confié…",
       "lien": "https://www.france24.com/fr/europe/20261229-au-vatican-le-pape-l%C3%A9on-xiv-accueille-max-un-chow-chow-%C3%A0-la-crini%C3%A8re-de-lion",
       "pubDate": "2026-12-29T09:45:37.000Z"
-    },
-    {
-      "id": "monde-des milliers de cubains rassembl-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "France 24",
-      "perspective": "France / Int.",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Des milliers de Cubains rassemblés à La Havane pour protester contre l'attaque des États-Unis",
-      "resume": "Des milliers de Cubains sont ⁠descendus lundi 28 décembre dans ​les rues de la capitale La Havane pour protester contre les bombardements effectués au cours de la nuit précédente par les Etats-Unis, dénonçant cette attaque ​et promettant…",
-      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261229-des-milliers-de-cubains-rassembl%C3%A9s-%C3%A0-la-havane-pour-protester-contre-l-attaque-des-%C3%A9tats-unis",
-      "pubDate": "2026-12-29T09:45:22.000Z"
-    },
-    {
-      "id": "monde-iran officials denounce us attac-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Iran officials denounce US attack on Cuba, warn of ‘urgent threat’ to peace",
-      "resume": "Top officials accuse Washington of flouting international law and declare solidarity with Cuba after Havana strikes.",
-      "lien": "https://www.aljazeera.com/news/2026/12/29/iran-officials-denounce-us-attack-on-cuba-warn-of-urgent-threat-to-peace?traffic_source=rss",
-      "pubDate": "2026-12-29T09:43:25.000Z"
-    },
-    {
-      "id": "monde-l etrange langueur entre noel et-3",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Courrier Int.",
-      "perspective": "Presse internationale",
-      "kind": "independent",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "L’étrange langueur entre Noël et le Nouvel An : “pas de douche” et toujours le même slip",
-      "resume": "Du 27 au 31 décembre, nous sommes coincés dans une période de flottement entre deux années : pas question d’entreprendre quoi que ce soit avant janvier, d’autant qu’il faut se remettre des agapes de Noël. Un quart des Britanniques sondés…",
-      "lien": "https://www.courrierinternational.com/article/societe-l-etrange-langueur-entre-noel-et-le-nouvel-an-pas-de-douche-et-toujours-le-meme-slip_226023_1",
-      "pubDate": "2026-12-29T09:41:38.000Z"
-    },
-    {
-      "id": "monde-le mexique dans une position del-4",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Courrier Int.",
-      "perspective": "Presse internationale",
-      "kind": "independent",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Le Mexique dans une position délicate après l’attaque américaine à Cuba",
-      "resume": "Après l’attaque américaine contre Cuba, lundi 28 décembre, la présidente mexicaine, Claudia Sheinbaum, a fermement condamné l’intervention de Washington et réaffirmé le soutien humanitaire de Mexico à La Havane. Une prise de position…",
-      "lien": "https://www.courrierinternational.com/article/diplomatie-le-mexique-dans-une-position-delicate-apres-l-attaque-americaine-a-cuba_298521",
-      "pubDate": "2026-12-29T09:36:51.000Z"
     },
     {
       "id": "economie-tr xe8 s heureux et tr xe8 s fie-1",
@@ -872,7 +1082,7 @@
       "pubDate": "2026-12-29T09:23:32.000Z"
     },
     {
-      "id": "economie-le conseil de la simplification -2",
+      "id": "economie-le conseil de la simplification -3",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "Le Monde Éco",
@@ -900,7 +1110,7 @@
       "pubDate": "2026-12-29T09:14:49.000Z"
     },
     {
-      "id": "culture-how life changed for the people -2",
+      "id": "culture-how life changed for the people -3",
       "topicKey": "culture",
       "topicLabel": "Culture",
       "source": "BBC Culture",
@@ -928,20 +1138,6 @@
       "pubDate": "2026-12-29T09:13:04.000Z"
     },
     {
-      "id": "monde-en serbie le nouveau president r-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Courrier Int.",
-      "perspective": "Presse internationale",
-      "kind": "independent",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "En Serbie, le nouveau président, Radomir Saicic, brouille les clivages",
-      "resume": "Élu le 27 décembre avec 84 % des voix, ce chercheur et académicien, passé par l’armée et critique de l’Église orthodoxe, a connu une ascension politique fulgurante. Soutien de la première heure de la révolte étudiante, le sexagénaire est…",
-      "lien": "https://www.courrierinternational.com/article/politique-en-serbie-le-nouveau-president-radomir-saicic-brouille-les-clivages_298422",
-      "pubDate": "2026-12-29T09:07:53.000Z"
-    },
-    {
       "id": "economie-are banking hubs doing enough to-3",
       "topicKey": "economie",
       "topicLabel": "Économie",
@@ -956,7 +1152,7 @@
       "pubDate": "2026-12-29T09:00:45.000Z"
     },
     {
-      "id": "economie-china retreat booking com halts -3",
+      "id": "economie-china retreat booking com halts -4",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "SCMP Business",
@@ -998,7 +1194,7 @@
       "pubDate": "2026-12-29T09:00:05.000Z"
     },
     {
-      "id": "economie-l extreme droite bresilienne sed-3",
+      "id": "economie-l extreme droite bresilienne sed-4",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "Le Monde Éco",
@@ -1040,7 +1236,7 @@
       "pubDate": "2026-12-29T08:49:56.000Z"
     },
     {
-      "id": "culture-mariah carey toujours au sommet -3",
+      "id": "culture-mariah carey toujours au sommet -4",
       "topicKey": "culture",
       "topicLabel": "Culture",
       "source": "France Info Culture",
@@ -1082,7 +1278,7 @@
       "pubDate": "2026-12-29T08:31:01.000Z"
     },
     {
-      "id": "monde-cuba strikes show gloves are off-2",
+      "id": "monde-cuba strikes show gloves are off-4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "SCMP World",
@@ -1096,7 +1292,7 @@
       "pubDate": "2026-12-29T08:30:06.000Z"
     },
     {
-      "id": "tech-scmp plus year in review 2026 ar-2",
+      "id": "tech-scmp plus year in review 2026 ar-3",
       "topicKey": "tech",
       "topicLabel": "Tech & sciences",
       "source": "SCMP Tech",
@@ -1110,7 +1306,7 @@
       "pubDate": "2026-12-29T08:00:06.000Z"
     },
     {
-      "id": "chine_asie-how did chinese social media use-2",
+      "id": "chine_asie-how did chinese social media use-3",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP China",
@@ -1138,7 +1334,7 @@
       "pubDate": "2026-12-29T07:52:02.000Z"
     },
     {
-      "id": "chine_asie-south korea says expanded naval -2",
+      "id": "chine_asie-south korea says expanded naval -3",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP Asia",
@@ -1152,7 +1348,21 @@
       "pubDate": "2026-12-29T07:36:48.000Z"
     },
     {
-      "id": "chine_asie-tourist disputes bar bill in tha-3",
+      "id": "declarations-justice ministry prime minister -5",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "Google News · Dirigeants",
+      "perspective": "Interviews & propos",
+      "kind": "aggregator",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Justice Ministry: Prime Minister must employ close advisers as civil servants - Haaretz",
+      "resume": "Justice Ministry: Prime Minister must employ close advisers as civil servants &nbsp;&nbsp; Haaretz",
+      "lien": "https://news.google.com/rss/articles/CBMiogJBVV95cUxNd1lpZFBPVzI2OW02cGtnUGdCUWl3SkluaTFqN1JrNzZVcjE4bXBJTEFENFpXeU56QXQ1VDFpUzNZUzBSSnBQOGwxWnRMWUQ0WGhVLW1SYWpCSkYtNG9sQjhwRTRfUkNVWUNwaEtUUllUaG95TmlFanMyZ0s3Skpna2l0dVBRUVlOUkpGaGRKelpGYWtRSU8xejc4bUMwN3J1VTJJbW5DN0wyNG9LcVQyeFQ2cEJibmhFM0RncFhReDFYY1ZnQXFLcXZuaTB1SWtibHJZVUpKeXoyb0oxWHJWX19vcldhRDFfNmNHUTFGX3NmVjZvUjNmRFVpMi1adkQzVFU5RXdMTWRDY2RjLTA4MWRBbVZVTjdYdWhYMHdVNjlqdw?oc=5",
+      "pubDate": "2026-12-29T07:30:00.000Z"
+    },
+    {
+      "id": "chine_asie-tourist disputes bar bill in tha-4",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP Asia",
@@ -1166,7 +1376,21 @@
       "pubDate": "2026-12-29T07:15:11.000Z"
     },
     {
-      "id": "tech-au japon des chercheurs d xe9 ve-0",
+      "id": "declarations-algerie le president abdelmajid -0",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "Google News · France/UE",
+      "perspective": "Déclarations FR/UE",
+      "kind": "aggregator",
+      "lang": "fr-FR",
+      "isDeclaration": true,
+      "titre": "Algérie: le président Abdelmajid Tebboune vante ses résultats économiques devant le Parlement - RFI",
+      "resume": "Algérie: le président Abdelmajid Tebboune vante ses résultats économiques devant le Parlement &nbsp;&nbsp; RFI",
+      "lien": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNMXBfM09ReHo4WURxRGxLV0M4Um03c1drTGc2ZWxlTlhMUG1ydkpqMHFvMXJHeERIeVdaSllwc25BZE9BSS1uRmpXRGFFZDhKNGVXLVpid0dwQVBCV0RDU3Z6VXVGTkdmaTN2anhhblZlMDFoeWd4eWhqYUZPLU1lTER3c3hoOHFjX0Q1Ri1OX3pOYkRRLVlOYWZvaFRlRWtXTUQ0dl93alJLV2Y2ZGZFRUZhSGxNUElWS05rRVlnOEJvNGQwX3NWRDYyNDBTZmthVG1POEZRclBmUzM3cjVCUmFNUE9sZw?oc=5",
+      "pubDate": "2026-12-29T07:13:33.000Z"
+    },
+    {
+      "id": "tech-au japon des chercheurs d xe9 ve-1",
       "topicKey": "tech",
       "topicLabel": "Tech & sciences",
       "source": "France Info Sciences",
@@ -1180,7 +1404,7 @@
       "pubDate": "2026-12-29T07:08:23.000Z"
     },
     {
-      "id": "culture-stories of shakespeare theatre d-3",
+      "id": "culture-stories of shakespeare theatre d-5",
       "topicKey": "culture",
       "topicLabel": "Culture",
       "source": "BBC Culture",
@@ -1194,7 +1418,7 @@
       "pubDate": "2026-12-29T07:05:34.000Z"
     },
     {
-      "id": "economie-how exposed are china s trade en-4",
+      "id": "economie-how exposed are china s trade en-5",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "SCMP Business",
@@ -1208,11 +1432,11 @@
       "pubDate": "2026-12-29T07:00:10.000Z"
     },
     {
-      "id": "economie-tianqi lithium raises albemarle -5",
-      "topicKey": "economie",
-      "topicLabel": "Économie",
-      "source": "SCMP Business",
-      "perspective": "Asie / Économie",
+      "id": "tech-tianqi lithium raises albemarle -4",
+      "topicKey": "tech",
+      "topicLabel": "Tech & sciences",
+      "source": "SCMP Tech",
+      "perspective": "Asie / Tech",
       "kind": "independent",
       "lang": "en-US",
       "isDeclaration": false,
@@ -1222,7 +1446,7 @@
       "pubDate": "2026-12-29T07:00:09.000Z"
     },
     {
-      "id": "chine_asie-how the philippines sabah claim -4",
+      "id": "chine_asie-how the philippines sabah claim -5",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP Asia",
@@ -1264,7 +1488,7 @@
       "pubDate": "2026-12-29T06:36:14.000Z"
     },
     {
-      "id": "culture-jesse eisenberg writing the debu-1",
+      "id": "culture-jesse eisenberg writing the debu-2",
       "topicKey": "culture",
       "topicLabel": "Culture",
       "source": "BBC Culture",
@@ -1278,7 +1502,7 @@
       "pubDate": "2026-12-29T06:24:15.000Z"
     },
     {
-      "id": "culture-reportage on doit tester 5 xa0 0-4",
+      "id": "culture-reportage on doit tester 5 xa0 0-5",
       "topicKey": "culture",
       "topicLabel": "Culture",
       "source": "France Info Culture",
@@ -1334,7 +1558,7 @@
       "pubDate": "2026-12-29T06:00:42.000Z"
     },
     {
-      "id": "culture-du guggenheim abu dhabi au musee-0",
+      "id": "culture-du guggenheim abu dhabi au musee-1",
       "topicKey": "culture",
       "topicLabel": "Culture",
       "source": "Le Monde Culture",
@@ -1348,7 +1572,7 @@
       "pubDate": "2026-12-29T06:00:02.000Z"
     },
     {
-      "id": "tech-why hong kong s ipo market thriv-4",
+      "id": "tech-why hong kong s ipo market thriv-5",
       "topicKey": "tech",
       "topicLabel": "Tech & sciences",
       "source": "SCMP Tech",
@@ -1362,7 +1586,7 @@
       "pubDate": "2026-12-29T05:47:26.000Z"
     },
     {
-      "id": "culture-dans les c urs affames nanni mor-1",
+      "id": "culture-dans les c urs affames nanni mor-2",
       "topicKey": "culture",
       "topicLabel": "Culture",
       "source": "Le Monde Culture",
@@ -1376,7 +1600,7 @@
       "pubDate": "2026-12-29T05:22:16.000Z"
     },
     {
-      "id": "chine_asie-did cuba s drones really pose a -3",
+      "id": "chine_asie-did cuba s drones really pose a -4",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP China",
@@ -1388,20 +1612,6 @@
       "resume": "Military analysts have questioned whether the drones the United States says it destroyed in Cuba could pose a direct threat to the US homeland, with one of those shown in photographs released by Washington appearing to be a Chinese…",
       "lien": "https://www.scmp.com/news/china/military/article/3379629/did-cubas-drones-really-pose-direct-threat-us-observers-are-not-so-sure",
       "pubDate": "2026-12-29T05:15:06.000Z"
-    },
-    {
-      "id": "chine_asie-brazen deadly yet lucrative insi-5",
-      "topicKey": "chine_asie",
-      "topicLabel": "Chine & Asie",
-      "source": "SCMP Asia",
-      "perspective": "Asie-Pacifique",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Brazen, deadly yet lucrative: inside Malaysia’s cable theft crisis",
-      "resume": "Fourteen days. That was all it took for a cable theft suspect out on bail to be caught again in Malaysia last month. He had been arrested at Petaling Jaya’s Mutiara Damansara MRT station on November 4 and was caught again at the Jinjang…",
-      "lien": "https://www.scmp.com/news/asia/southeast-asia/article/3379637/brazen-deadly-yet-lucrative-inside-malaysias-cable-theft-crisis",
-      "pubDate": "2026-12-29T05:05:03.000Z"
     },
     {
       "id": "environnement-apod 2026 december 29 the rings -0",
@@ -1416,20 +1626,6 @@
       "resume": "APOD Science APOD APOD: 2026 December 29 – The… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our…",
       "lien": "https://science.nasa.gov/image-article/apod-2026-december-29-the-rings-and-moons-of-uranus/",
       "pubDate": "2026-12-29T05:05:00.000Z"
-    },
-    {
-      "id": "tech-ant group s embodied ai spin off-5",
-      "topicKey": "tech",
-      "topicLabel": "Tech & sciences",
-      "source": "SCMP Tech",
-      "perspective": "Asie / Tech",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Ant Group’s embodied AI spin-off Robbyant raises US$896.2 million in maiden funding round",
-      "resume": "Robbyant, the embodied artificial intelligence firm spun out of Chinese fintech giant Ant Group, has closed a 6 billion yuan (US$896.2 million) maiden funding round, capitalising on strong investor appetite for the software powering…",
-      "lien": "https://www.scmp.com/tech/tech-trends/article/3379636/ant-groups-embodied-ai-spin-robbyant-raises-us8962-million-maiden-funding-round",
-      "pubDate": "2026-12-29T05:01:11.000Z"
     },
     {
       "id": "economie-millions of uk televisions may s-5",
@@ -1460,7 +1656,7 @@
       "pubDate": "2026-12-29T05:00:38.000Z"
     },
     {
-      "id": "culture-des momies retirees de musees br-2",
+      "id": "culture-des momies retirees de musees br-3",
       "topicKey": "culture",
       "topicLabel": "Culture",
       "source": "Le Monde Culture",
@@ -1474,7 +1670,7 @@
       "pubDate": "2026-12-29T05:00:38.000Z"
     },
     {
-      "id": "economie-2026 l annee ou le modele allema-4",
+      "id": "economie-2026 l annee ou le modele allema-5",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "Le Monde Éco",
@@ -1486,202 +1682,6 @@
       "resume": "Attaqué par la Chine dans ses bastions industriels, l’ex-champion européen des exportations revoit ses certitudes sur le libre-échange, l’endettement public et le rôle de l’Etat. Quatre ruptures majeures ont marqué, en 2026, la…",
       "lien": "https://www.lemonde.fr/economie/article/2026/12/29/2026-l-annee-ou-le-modele-allemand-bouscule-par-la-concurrence-chinoise-a-bascule_6826196_3234.html",
       "pubDate": "2026-12-29T05:00:27.000Z"
-    },
-    {
-      "id": "economie-la france a l heure du declassem-5",
-      "topicKey": "economie",
-      "topicLabel": "Économie",
-      "source": "Le Monde Éco",
-      "perspective": "France / UE",
-      "kind": "independent",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "La France à l’heure du déclassement : trouver « l’équilibre entre les jeunes et les vieux », un défi pour maintenir notre modèle social",
-      "resume": "« La peur du déclassement français » (3/10). Depuis 2025, le nombre de décès est supérieur à celui des naissances. Couplé au vieillissement de la population, il fait peser une menace existentielle sur le financement de la protection…",
-      "lien": "https://www.lemonde.fr/societe/article/2026/12/29/la-france-a-l-heure-du-declassement-trouver-l-equilibre-entre-les-jeunes-et-les-vieux-un-defi-pour-maintenir-notre-modele-social_6826194_3224.html",
-      "pubDate": "2026-12-29T05:00:15.000Z"
-    },
-    {
-      "id": "environnement-a crest drome un collectif d hab-5",
-      "topicKey": "environnement",
-      "topicLabel": "Environnement",
-      "source": "Le Monde Planète",
-      "perspective": "France / UE",
-      "kind": "independent",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "A Crest (Drôme), un collectif d’habitants a réduit le nombre de voitures dans la ville",
-      "resume": "Avec la série « On avance », « Le Monde » part à la rencontre de personnes qui agissent collectivement pour le climat et la biodiversité.",
-      "lien": "https://www.lemonde.fr/chaleur-humaine/article/2026/12/29/comment-on-a-reduit-le-nombre-de-voitures-dans-notre-ville-grace-a-l-autopartage_6826192_6125299.html",
-      "pubDate": "2026-12-29T05:00:15.000Z"
-    },
-    {
-      "id": "sante-les besoins de soins dentaires s-1",
-      "topicKey": "sante",
-      "topicLabel": "Santé",
-      "source": "Le Monde Santé",
-      "perspective": "France / UE",
-      "kind": "independent",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "« Les besoins de soins dentaires sont là, mais la baisse du pouvoir d’achat guide les choix » : ces Français obligés de renoncer à soigner leurs dents",
-      "resume": "La problématique est connue mais s’aggrave, alors que le remboursement de certains soins dentaires par l’Assurance-maladie va baisser à compter du 1ᵉʳ janvier 2027. Patients, chirurgiens-dentistes et experts mettent des mots sur le…",
-      "lien": "https://www.lemonde.fr/sante/article/2026/12/29/les-besoins-de-soins-dentaires-sont-la-mais-la-baisse-du-pouvoir-d-achat-guide-les-choix-ces-francais-obliges-de-renoncer-a-soigner-leurs-dents_6826193_1651302.html",
-      "pubDate": "2026-12-29T05:00:15.000Z"
-    },
-    {
-      "id": "culture-la cuisine allemande a aussi de -5",
-      "topicKey": "culture",
-      "topicLabel": "Culture",
-      "source": "France Info Culture",
-      "perspective": "France / UE",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "La cuisine allemande a (aussi) de quoi faire r&#xEA;ver",
-      "resume": "En Italie, en France ou au Japon, les sp&#xE9;cialit&#xE9;s culinaires y sont consid&#xE9;r&#xE9;es comme des attractions &#xE0; part enti&#xE8;re. Mais en Allemagne, la gastronomie ne se pr&#xEA;te pas &#xE0; un voyage touristique en soi.…",
-      "lien": "https://www.franceinfo.fr/monde/europe/allemagne/la-cuisine-allemande-a-aussi-de-quoi-faire-rever_8347505.html#xtor=RSS-3-%5Bculture%5D",
-      "pubDate": "2026-12-29T05:00:05.000Z"
-    },
-    {
-      "id": "sante-cannabis a usage medical nous re-2",
-      "topicKey": "sante",
-      "topicLabel": "Santé",
-      "source": "Le Monde Santé",
-      "perspective": "France / UE",
-      "kind": "independent",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Cannabis à usage médical : « Nous refusons qu’une loi votée demeure lettre morte au détriment des malades »",
-      "resume": "Près de trois ans après le vote de la loi prévoyant un accès pérenne aux médicaments à base de cannabis, les textes d’application ne sont toujours pas publiés, dénonce, dans une tribune au « Monde », un collectif d’élus, d’associations de…",
-      "lien": "https://www.lemonde.fr/idees/article/2026/12/29/cannabis-a-usage-medical-nous-refusons-qu-une-loi-votee-demeure-lettre-morte-au-detriment-des-malades_6826189_3232.html",
-      "pubDate": "2026-12-29T05:00:03.000Z"
-    },
-    {
-      "id": "environnement-counting down to 2027 three-1",
-      "topicKey": "environnement",
-      "topicLabel": "Environnement",
-      "source": "NASA Breaking",
-      "perspective": "Espace / Climat",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Counting Down to 2027: Three",
-      "resume": "The edge of Iceland’s Vatnajökull ice cap curves like the number “3” beside lava that erupted in 2014 and 2015.",
-      "lien": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-three/",
-      "pubDate": "2026-12-29T05:00:00.000Z"
-    },
-    {
-      "id": "culture-samantha morton says being in th-0",
-      "topicKey": "culture",
-      "topicLabel": "Culture",
-      "source": "BBC Culture",
-      "perspective": "UK / Culture",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Samantha Morton says being in The Odyssey 'has changed my life'",
-      "resume": "\"I feel like the cat who's got the cream,\" says the actress, who's been nominated for a Golden Globe for her role.",
-      "lien": "https://www.bbc.co.uk/news/articles/cm3ww8xqgqjlo?at_medium=RSS&at_campaign=rss",
-      "pubDate": "2026-12-29T04:56:34.000Z"
-    },
-    {
-      "id": "monde-direct la russie affirme que don-0",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "RFI",
-      "perspective": "Francophonie / Monde",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "DIRECT - La Russie affirme que Donald Trump n'a pas informé Vladimir Poutine avant de frapper Cuba",
-      "resume": "Le président ⁠états-unien Donald Trump a annoncé lundi 28 décembre que l'armée ⁠américaine ​avait mené ​une frappe « de précision » contre Cuba, détruisant toutes ​les ‌armes offensives ⁠de l'île. Alors que le chef de l'État américain a…",
-      "lien": "https://www.rfi.fr/fr/am%C3%A9riques/20261229-frappes-am%C3%A9ricaines-sur-cuba-le-conseil-de-s%C3%A9curit%C3%A9-de-l-onu-tiendra-une-r%C3%A9union-d-urgence",
-      "pubDate": "2026-12-29T04:53:15.000Z"
-    },
-    {
-      "id": "chine_asie-what happens to us diplomats in -4",
-      "topicKey": "chine_asie",
-      "topicLabel": "Chine & Asie",
-      "source": "SCMP China",
-      "perspective": "Chine / Hong Kong",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "What happens to US diplomats in Havana after Cuba cut ties?",
-      "resume": "Cuba’s severance of diplomatic ties after overnight US air strikes has raised the prospect of an evacuation of the US embassy in Havana, potentially giving American staff a short window to close the mission and leave the island. With the…",
-      "lien": "https://www.scmp.com/news/china/diplomacy/article/3379632/what-happens-us-diplomats-havana-after-cuba-cut-ties",
-      "pubDate": "2026-12-29T04:39:21.000Z"
-    },
-    {
-      "id": "monde-gaza war death toll hits 75 000 -3",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "SCMP World",
-      "perspective": "Asie / International",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Gaza war death toll hits 75,000, health ministry says",
-      "resume": "The Palestinian death toll from the war between Israel and Hamas has reached 75,000, Gaza’s health ministry said on Monday, as Israeli military operations continue under the new Israeli government of Prime Minister Gadi Eisenkot despite a…",
-      "lien": "https://www.scmp.com/news/world/middle-east/article/3379628/gaza-war-death-toll-hits-75000-health-ministry-says",
-      "pubDate": "2026-12-29T04:21:57.000Z"
-    },
-    {
-      "id": "chine_asie-china says it supports cuba in d-5",
-      "topicKey": "chine_asie",
-      "topicLabel": "Chine & Asie",
-      "source": "SCMP China",
-      "perspective": "Chine / Hong Kong",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "China says it supports Cuba in ‘defending its national sovereignty and dignity’",
-      "resume": "Chinese Foreign Minister Wang Yi on Tuesday said Beijing opposed Washington’s arbitrary use of force against Cuba, condemning what he described as blatant violations of international law. Speaking in Beijing at an annual symposium on…",
-      "lien": "https://www.scmp.com/news/china/diplomacy/article/3379618/china-says-it-supports-cuba-defending-its-national-sovereignty-and-dignity",
-      "pubDate": "2026-12-29T03:34:46.000Z"
-    },
-    {
-      "id": "sante-be vigilant for end of year hear-0",
-      "topicKey": "sante",
-      "topicLabel": "Santé",
-      "source": "BBC Health",
-      "perspective": "UK / Santé",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Be vigilant for end-of-year heart attack spike, NHS warns",
-      "resume": "NHS warns festive period seems to increase risk - and sets out the signs to look out for.",
-      "lien": "https://www.bbc.co.uk/news/articles/c6kgg9vv94jgo?at_medium=RSS&at_campaign=rss",
-      "pubDate": "2026-12-29T03:21:17.000Z"
-    },
-    {
-      "id": "declarations-special educational needs reform-4",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "Google News · Dirigeants",
-      "perspective": "Interviews & propos",
-      "kind": "aggregator",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Special educational needs reform rollout 'patchy', minister says - BBC",
-      "resume": "Special educational needs reform rollout 'patchy', minister says &nbsp;&nbsp; BBC",
-      "lien": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5uaHlRZEZXcXNlNXJncnlKUlQxNUtRVVRXRTAxTUZyNU9yeVZLOS1ZbHppMm9rcFJfdlNhallEbnd3TGhQYU9Jd3ZfeWZGUjdyWmhGVjR5b2lGVjQ?oc=5",
-      "pubDate": "2026-12-29T03:11:34.000Z"
-    },
-    {
-      "id": "tech-vr glasses new xbox and 116 inch-0",
-      "topicKey": "tech",
-      "topicLabel": "Tech & sciences",
-      "source": "BBC Tech",
-      "perspective": "UK / Tech",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "VR glasses, new Xbox and 116-inch TVs - five gadgets to look out for in 2027",
-      "resume": "Your guide to five gadgets set to launch next year, alongside some major expected announcements, and why they might be the next big thing.",
-      "lien": "https://www.bbc.co.uk/news/articles/cm8e00xw37lno?at_medium=RSS&at_campaign=rss",
-      "pubDate": "2026-12-29T01:44:59.000Z"
     }
   ]
 }
