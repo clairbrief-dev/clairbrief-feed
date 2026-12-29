@@ -1,10 +1,164 @@
 {
-  "generatedAt": "2026-12-29T22:28:51.982Z",
+  "generatedAt": "2026-12-29T23:28:12.105Z",
   "count": 120,
   "sourcesCount": 30,
   "items": [
     {
-      "id": "monde-spacex seeks us approval for lun-0",
+      "id": "monde-palestinian american father held-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Palestinian-American father held in Israel’s Ofer prison without charge",
+      "resume": "Israeli forces arrested Palestinian-American Hatem Mohtaseb after he visited family in Jerusalem.",
+      "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/29/palestinian-american-father-held-in-israels-ofer-prison-without-charge?traffic_source=rss",
+      "pubDate": "2026-12-29T23:12:08.000Z"
+    },
+    {
+      "id": "tech-meta s ai chief called humans st-0",
+      "topicKey": "tech",
+      "topicLabel": "Tech & sciences",
+      "source": "The Verge",
+      "perspective": "US / Tech",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+      "resume": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, reports The New York…",
+      "lien": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+      "pubDate": "2026-12-29T23:02:50.000Z"
+    },
+    {
+      "id": "economie-how hedge funds and quant firms -0",
+      "topicKey": "economie",
+      "topicLabel": "Économie",
+      "source": "SCMP Business",
+      "perspective": "Asie / Économie",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "How hedge funds and quant firms may fuel Hong Kong’s two-speed office recovery in 2027",
+      "resume": "Hong Kong’s office market is entering 2027 on a wave of financial-sector expansion, with hedge funds and quantitative trading firms aggressively snapping up space amid new tax incentives, even as the recovery remains sharply confined to…",
+      "lien": "https://www.scmp.com/business/banking-finance/article/3379684/how-hedge-funds-and-quant-firms-may-fuel-hong-kongs-two-speed-office-recovery-2027",
+      "pubDate": "2026-12-29T23:00:08.000Z"
+    },
+    {
+      "id": "tech-google victime d un vol de secre-0",
+      "topicKey": "tech",
+      "topicLabel": "Tech & sciences",
+      "source": "Le Monde Pixels",
+      "perspective": "France / UE",
+      "kind": "independent",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Google victime d’un vol de secrets de fabrication de ses modèles d’IA Gemini 4",
+      "resume": "Le groupe travaille avec le FBI pour identifier l’auteur du vol, qui a exploité « une vulnérabilité impliquant un identifiant d’employé » pour s’introduire dans un espace en ligne isolé, réservé aux tests.",
+      "lien": "https://www.lemonde.fr/pixels/article/2026/12/29/google-victime-d-un-vol-de-secrets-de-fabrication-de-ses-modeles-d-ia-gemini-4_6826351_4408996.html",
+      "pubDate": "2026-12-29T22:59:23.000Z"
+    },
+    {
+      "id": "monde-north korea s kim condemns us at-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "SCMP World",
+      "perspective": "Asie / International",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "North Korea’s Kim condemns US attack on Cuba as ‘gravest form of violation of sovereignty’",
+      "resume": "North Korean leader Kim Jong-un condemned the US attack on Cuba, calling it the most severe violation of its sovereignty, even as he reported having “excellent” personal relations with US President Donald Trump, state media said on…",
+      "lien": "https://www.scmp.com/news/asia/east-asia/article/3379736/north-koreas-kim-says-he-has-good-feelings-towards-trump-state-media-reports",
+      "pubDate": "2026-12-29T22:55:02.000Z"
+    },
+    {
+      "id": "monde-direct guerre en ukraine des exp-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "RFI",
+      "perspective": "Francophonie / Monde",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "DIRECT - Guerre en Ukraine: des explosions retentissent à Kiev après une alerte aux missiles russes",
+      "resume": "Des explosions ont retenti dans la capitale ukrainienne, Kiev, dans la nuit du mardi 29 au mercredi 30 décembre 2026, à quelques heures de l'entrée en vigueur d'une nouvelle trêve entre la Russie et l'Ukraine. Plus tôt dans la journée, le…",
+      "lien": "https://www.rfi.fr/fr/europe/20261229-direct-guerre-en-ukraine-des-explosions-retentissent-%C3%A0-kiev-apr%C3%A8s-une-alerte-aux-missiles-russes",
+      "pubDate": "2026-12-29T22:46:36.000Z"
+    },
+    {
+      "id": "monde-rdc ou sont passes les presumes -5",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "RFI",
+      "perspective": "Francophonie / Monde",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "RDC: où sont passés les présumés détenus du Palais de marbre?",
+      "resume": "Une semaine après la diffusion de vidéos de personnes affirmant être détenues au secret au Palais de marbre, à Kinshasa, leurs avocats disent qu'elles n'y sont plus. Une seule a été formellement localisée, à l'auditorat militaire. La…",
+      "lien": "https://www.rfi.fr/fr/afrique/20261229-rdc-o%C3%B9-sont-pass%C3%A9s-les-pr%C3%A9sum%C3%A9s-d%C3%A9tenus-du-palais-de-marbre",
+      "pubDate": "2026-12-29T22:44:13.000Z"
+    },
+    {
+      "id": "economie-l xe9 conomiste paul jorion qui -0",
+      "topicKey": "economie",
+      "topicLabel": "Économie",
+      "source": "France Info Éco",
+      "perspective": "France / UE",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "L'&#xE9;conomiste Paul Jorion, qui avait anticip&#xE9; la crise de 2008, est mort",
+      "resume": "Paul Jorion avait pr&#xE9;vu dans un livre la crise des subprimes aux Etats-Unis. \"Il s'est &#xE9;teint mardi &#xE0; Vannes des suites d'un cancer\", a annonc&#xE9; son fils Sylvestre Sbille.",
+      "lien": "https://www.franceinfo.fr/economie/l-economiste-paul-jorion-qui-avait-anticipe-la-crise-de-2008-est-mort_8349059.html#xtor=RSS-3-%5Beconomie%5D",
+      "pubDate": "2026-12-29T22:41:07.000Z"
+    },
+    {
+      "id": "tech-monoprix vise par une cyberattaq-1",
+      "topicKey": "tech",
+      "topicLabel": "Tech & sciences",
+      "source": "Le Monde Pixels",
+      "perspective": "France / UE",
+      "kind": "independent",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Monoprix visé par une cyberattaque",
+      "resume": "Ni les données bancaires ni les mots de passe des clients ne sont concernés par cette fuite, a souligné l’enseigne, selon laquelle « l’incident est désormais maîtrisé ».",
+      "lien": "https://www.lemonde.fr/pixels/article/2026/12/29/monoprix-vise-par-une-cyberattaque_6826318_4408996.html",
+      "pubDate": "2026-12-29T22:38:39.000Z"
+    },
+    {
+      "id": "declarations-kiev chisinau s possible provoca-0",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Kiev, Chisinau’s possible provocations against Transnistria to receive tough response",
+      "resume": "Deputy Foreign Minister Mikhail Galuzin said that Russia is \"ready for any scenario regarding Transnistria\"",
+      "lien": "https://tass.com/politics/2243147",
+      "pubDate": "2026-12-29T22:35:53.000Z"
+    },
+    {
+      "id": "chine_asie-us congress talked tough on chin-0",
+      "topicKey": "chine_asie",
+      "topicLabel": "Chine & Asie",
+      "source": "SCMP China",
+      "perspective": "Chine / Hong Kong",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "US Congress talked tough on China but passed few bills",
+      "resume": "Countering China was a major theme across numerous committees in the US Congress during the two years of Republican control that ends at noon on Sunday. But only a small proportion of the bills introduced survived the legislative process,…",
+      "lien": "https://www.scmp.com/news/us/diplomacy/article/3379735/us-congress-talked-tough-china-passed-few-bills",
+      "pubDate": "2026-12-29T22:31:21.000Z"
+    },
+    {
+      "id": "monde-spacex seeks us approval for lun-1",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "SCMP World",
@@ -30,6 +184,20 @@
       "resume": "Un nouveau cessez-le-feu est pr&#xE9;vu du 31&#xA0;d&#xE9;cembre au 2&#xA0;janvier pour le Nouvel An. Mais avant son entr&#xE9;e en vigueur, le pr&#xE9;sident ukrainien affirme que Moscou a pr&#xE9;par&#xE9; \"environ 70 missiles\" pour…",
       "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-volodymyr-zelensky-alerte-sur-une-attaque-massive-russe-avant-la-treve-du-nouvel-an_8349107.html#xtor=RSS-3-%5Bmonde%5D",
       "pubDate": "2026-12-29T22:19:04.000Z"
+    },
+    {
+      "id": "monde-senegal idrissa seck de retour e-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "France 24",
+      "perspective": "France / Int.",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Sénégal : Idrissa Seck, de retour en politique, veut former une coalition d'opposition",
+      "resume": "Au Sénégal Idrissa Seck marque son retour sur la scène politique. Il a animé ce mardi une conférence de presse. L'ancien premier ministre et quatre fois candidat à la présidentielle veut mettre sur pied une grande coalition d'opposition…",
+      "lien": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261229-s%C3%A9n%C3%A9gal-idrissa-seck-de-retour-en-politique-veut-former-une-coalition-d-opposition",
+      "pubDate": "2026-12-29T22:17:25.000Z"
     },
     {
       "id": "monde-video apr xe8 s les frappes am x-5",
@@ -74,7 +242,7 @@
       "pubDate": "2026-12-29T22:10:54.000Z"
     },
     {
-      "id": "economie-c est la p xe9 riode la plus cri-1",
+      "id": "economie-c est la p xe9 riode la plus cri-2",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "France Info Éco",
@@ -88,7 +256,7 @@
       "pubDate": "2026-12-29T22:09:58.000Z"
     },
     {
-      "id": "economie-moyens de paiement les fran xe7 -2",
+      "id": "economie-moyens de paiement les fran xe7 -3",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "France Info Éco",
@@ -102,7 +270,7 @@
       "pubDate": "2026-12-29T22:09:14.000Z"
     },
     {
-      "id": "economie-video on commen xe7 ait xe0 avoi-4",
+      "id": "economie-video on commen xe7 ait xe0 avoi-5",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "France Info Éco",
@@ -116,7 +284,7 @@
       "pubDate": "2026-12-29T22:07:11.000Z"
     },
     {
-      "id": "tech-muddled middle the us ai chip di-0",
+      "id": "tech-muddled middle the us ai chip di-1",
       "topicKey": "tech",
       "topicLabel": "Tech & sciences",
       "source": "SCMP Tech",
@@ -130,7 +298,7 @@
       "pubDate": "2026-12-29T22:00:22.000Z"
     },
     {
-      "id": "chine_asie-musk zuckerberg altman and other-0",
+      "id": "chine_asie-musk zuckerberg altman and other-1",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP China",
@@ -172,7 +340,7 @@
       "pubDate": "2026-12-29T21:57:07.000Z"
     },
     {
-      "id": "monde-trump probably violates constitu-2",
+      "id": "monde-trump probably violates constitu-3",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "SCMP World",
@@ -186,7 +354,7 @@
       "pubDate": "2026-12-29T21:50:12.000Z"
     },
     {
-      "id": "monde-could havana invoke cuba s war o-0",
+      "id": "monde-could havana invoke cuba s war o-1",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -200,7 +368,7 @@
       "pubDate": "2026-12-29T21:44:57.000Z"
     },
     {
-      "id": "monde-hezbollah supporters block beiru-1",
+      "id": "monde-hezbollah supporters block beiru-2",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -242,7 +410,7 @@
       "pubDate": "2026-12-29T21:34:32.000Z"
     },
     {
-      "id": "economie-deauville vote en faveur d une t-0",
+      "id": "economie-deauville vote en faveur d une t-1",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "France Info Éco",
@@ -256,7 +424,7 @@
       "pubDate": "2026-12-29T21:31:11.000Z"
     },
     {
-      "id": "monde-driver rescued alive after four -2",
+      "id": "monde-driver rescued alive after four -3",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -270,7 +438,7 @@
       "pubDate": "2026-12-29T21:17:55.000Z"
     },
     {
-      "id": "monde-over 5 700 people died trying to-3",
+      "id": "monde-over 5 700 people died trying to-4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -312,7 +480,7 @@
       "pubDate": "2026-12-29T21:05:18.000Z"
     },
     {
-      "id": "declarations-un security council meeting reve-0",
+      "id": "declarations-un security council meeting reve-1",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -326,7 +494,7 @@
       "pubDate": "2026-12-29T21:04:43.000Z"
     },
     {
-      "id": "declarations-trump eyes new military operatio-1",
+      "id": "declarations-trump eyes new military operatio-2",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -340,7 +508,7 @@
       "pubDate": "2026-12-29T20:59:58.000Z"
     },
     {
-      "id": "tech-google says hacker stole code fr-1",
+      "id": "tech-google says hacker stole code fr-2",
       "topicKey": "tech",
       "topicLabel": "Tech & sciences",
       "source": "SCMP Tech",
@@ -354,7 +522,7 @@
       "pubDate": "2026-12-29T20:56:01.000Z"
     },
     {
-      "id": "declarations-in terms of security countries s-2",
+      "id": "declarations-in terms of security countries s-3",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -368,7 +536,7 @@
       "pubDate": "2026-12-29T20:55:59.000Z"
     },
     {
-      "id": "monde-crise cubaine l onu prisonniere -0",
+      "id": "monde-crise cubaine l onu prisonniere -1",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France 24",
@@ -382,7 +550,7 @@
       "pubDate": "2026-12-29T20:52:58.000Z"
     },
     {
-      "id": "declarations-ukraine to allocate 1 billion eu-3",
+      "id": "declarations-ukraine to allocate 1 billion eu-4",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -396,7 +564,7 @@
       "pubDate": "2026-12-29T20:50:03.000Z"
     },
     {
-      "id": "monde-why a white man is fighting to k-4",
+      "id": "monde-why a white man is fighting to k-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -410,7 +578,7 @@
       "pubDate": "2026-12-29T20:45:22.000Z"
     },
     {
-      "id": "monde-menace reelle ou coup de bluff c-1",
+      "id": "monde-menace reelle ou coup de bluff c-2",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France 24",
@@ -422,20 +590,6 @@
       "resume": "Pour justifier les frappes du 28 décembre sur Cuba, Donald Trump a partagé des images décontextualisées de drones cubains. Selon le secrétaire d'État américain Marco Rubio, le programme de drones du régime \"représentait une menace pour la…",
       "lien": "https://www.france24.com/fr/am%C3%A9riques/20261229-menace-r%C3%A9elle-coup-bluff-montrent-images-drones-cubains-partag%C3%A9es-trump",
       "pubDate": "2026-12-29T20:43:57.000Z"
-    },
-    {
-      "id": "monde-why has trump attacked cuba now-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Why has Trump attacked Cuba now?",
-      "resume": "Western allies say the US strike violates international law.",
-      "lien": "https://www.aljazeera.com/video/inside-story/2026/12/29/why-has-trump-attacked-cuba-now?traffic_source=rss",
-      "pubDate": "2026-12-29T20:42:46.000Z"
     },
     {
       "id": "tech-politics overrules personal expe-0",
@@ -466,7 +620,7 @@
       "pubDate": "2026-12-29T20:40:58.000Z"
     },
     {
-      "id": "declarations-ukrainian foreign minister compl-4",
+      "id": "declarations-ukrainian foreign minister compl-5",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -480,21 +634,7 @@
       "pubDate": "2026-12-29T20:37:29.000Z"
     },
     {
-      "id": "declarations-finnish russian border guards di-5",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Finnish, Russian border guards discuss stray missile incident",
-      "resume": "The officials agreed to schedule the next meeting on the issue for the first half of January",
-      "lien": "https://tass.com/world/2243135",
-      "pubDate": "2026-12-29T20:27:55.000Z"
-    },
-    {
-      "id": "economie-s xe9 bastien lecornu souhaite q-3",
+      "id": "economie-s xe9 bastien lecornu souhaite q-4",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "France Info Éco",
@@ -508,7 +648,7 @@
       "pubDate": "2026-12-29T20:23:30.000Z"
     },
     {
-      "id": "monde-congo brazzaville les opposants -2",
+      "id": "monde-congo brazzaville les opposants -1",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "RFI",
@@ -522,7 +662,7 @@
       "pubDate": "2026-12-29T20:22:45.000Z"
     },
     {
-      "id": "monde-several cuban dissidents detaine-4",
+      "id": "monde-several cuban dissidents detaine-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "SCMP World",
@@ -550,7 +690,7 @@
       "pubDate": "2026-12-29T20:15:00.000Z"
     },
     {
-      "id": "monde-joseph menconi figure du grand b-2",
+      "id": "monde-joseph menconi figure du grand b-3",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France 24",
@@ -562,20 +702,6 @@
       "resume": "Joseph Menconi, figure du grand banditisme corse, a été abattu mardi au volant de sa voiture à Cannes dans un règlement de comptes qui a également fait un blessé, a-t-on appris auprès du procureur de Grasse, Eric Camous.",
       "lien": "https://www.france24.com/fr/france/20261229-joseph-menconi-figure-du-grand-banditisme-corse-assassin%C3%A9-%C3%A0-cannes",
       "pubDate": "2026-12-29T19:38:15.000Z"
-    },
-    {
-      "id": "monde-mexican author of vampire novel -5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "SCMP World",
-      "perspective": "Asie / International",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Mexican author of vampire novel that allegedly inspired murder denounces arrest",
-      "resume": "A Mexican horror author has said “a lesson has to be learned” after he was detained over allegations that his vampire novel resulted in a real-life murder. Free expression advocates condemned the arrest earlier this month of the author,…",
-      "lien": "https://www.scmp.com/news/world/americas/article/3379729/mexican-author-vampire-novel-allegedly-inspired-murder-denounces-arrest",
-      "pubDate": "2026-12-29T19:30:05.000Z"
     },
     {
       "id": "tech-deux astronautes ont r xe9 ussi -0",
@@ -592,7 +718,7 @@
       "pubDate": "2026-12-29T19:25:00.000Z"
     },
     {
-      "id": "chine_asie-air china s cuba flight will not-1",
+      "id": "chine_asie-air china s cuba flight will not-2",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP China",
@@ -648,7 +774,7 @@
       "pubDate": "2026-12-29T18:28:35.000Z"
     },
     {
-      "id": "monde-bousculade au concert de tiakola-3",
+      "id": "monde-bousculade au concert de tiakola-4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France 24",
@@ -662,7 +788,7 @@
       "pubDate": "2026-12-29T18:24:09.000Z"
     },
     {
-      "id": "monde-cote d ivoire plus de 700 soldat-4",
+      "id": "monde-cote d ivoire plus de 700 soldat-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France 24",
@@ -746,20 +872,6 @@
       "pubDate": "2026-12-29T17:57:23.000Z"
     },
     {
-      "id": "economie-apr xe8 s la fermeture d xe9 fin-5",
-      "topicKey": "economie",
-      "topicLabel": "Économie",
-      "source": "France Info Éco",
-      "perspective": "France / UE",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Apr&#xE8;s la fermeture d&#xE9;finitive du BHV, son pr&#xE9;sident sera jug&#xE9; en 2027 pour travail dissimul&#xE9;",
-      "resume": "Karl-St&#xE9;phane Cottendin est suspect&#xE9; par la justice \"d'avoir employ&#xE9; plusieurs salari&#xE9;s dissimul&#xE9;s sans &#xE9;tablir de d&#xE9;clarations pr&#xE9;alables &#xE0; l'embauche\".",
-      "lien": "https://www.franceinfo.fr/economie/entreprises/apres-la-fermeture-definitive-du-bhv-son-president-sera-juge-en-2027-pour-travail-dissimule_8348888.html#xtor=RSS-3-%5Beconomie%5D",
-      "pubDate": "2026-12-29T17:57:06.000Z"
-    },
-    {
       "id": "monde-eleven year old becomes mongolia-4",
       "topicKey": "monde",
       "topicLabel": "Monde",
@@ -774,21 +886,7 @@
       "pubDate": "2026-12-29T17:54:00.000Z"
     },
     {
-      "id": "monde-en images comment la jeunesse fr-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "France 24",
-      "perspective": "France / Int.",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "En images : comment la jeunesse française a réveillé la Gen Z européenne",
-      "resume": "L'année 2026 a été marquée par une série de protestations à travers l'Europe. Ces manifestations, lancées par la jeunesse française réclamant de meilleures conditions d'éducation et de vie, se sont rapidement étendues au continent et ont…",
-      "lien": "https://www.france24.com/fr/france/20261229-images-comment-jeunesse-fran%C3%A7aise-r%C3%A9veill%C3%A9-gen-z-europ%C3%A9enne-r%C3%A9tro-2026",
-      "pubDate": "2026-12-29T17:53:41.000Z"
-    },
-    {
-      "id": "chine_asie-us and china clash at un securit-2",
+      "id": "chine_asie-us and china clash at un securit-3",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP China",
@@ -828,20 +926,6 @@
       "resume": "Trente-quatre jours avant son incarcération, la fondatrice de la start-up Theranos, condamnée à plus de onze ans de prison pour avoir escroqué ses investisseurs, invite les réalisateurs Nathan Fielder et Lance Oppenheim à filmer son…",
       "lien": "https://www.lemonde.fr/culture/article/2026/12/29/you-can-see-everything-une-immersion-dans-l-univers-d-elizabeth-holmes-l-info-spectacle-en-pleine-action_6826286_3246.html",
       "pubDate": "2026-12-29T17:30:00.000Z"
-    },
-    {
-      "id": "declarations-watch cnbc s full interview with-4",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "Google News · Dirigeants",
-      "perspective": "Interviews & propos",
-      "kind": "aggregator",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Watch CNBC's full interview with former Ford CEO Mark Fields - CNBC",
-      "resume": "Watch CNBC's full interview with former Ford CEO Mark Fields &nbsp;&nbsp; CNBC",
-      "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUjBySWd2d054emVVNGczRFMwZzdNTUtOcEl5akNEMUVBX2l5YWxNQlNrQlJQN2cyTUFlSF8xeUNIUlZTQXl3LVhVbk5abG5CUVNXcmozUGtKcnlEeWdGSGFDZUt6LWQ2X0JqVGhuOEVkQ2M0UW5fd0ZSYmJEbW1fU3ZBeW9pMm1WYUd0ZlVrbzVLZ01JNE12Tm4zSXFXdU9IS21SLQ?oc=5",
-      "pubDate": "2026-12-29T17:16:39.000Z"
     },
     {
       "id": "culture-ang xe9 lique kidjo xa0 je suis -3",
@@ -900,20 +984,6 @@
       "pubDate": "2026-12-29T17:00:14.000Z"
     },
     {
-      "id": "monde-le bangladesh accuse l inde d av-4",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "RFI",
-      "perspective": "Francophonie / Monde",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Le Bangladesh accuse l'Inde d'avoir facilité la venue de Sheikh Hasina à sa frontière, New Delhi dément",
-      "resume": "Après le retour avorté de Sheikh Hasina au Bangladesh ce lundi 28 décembre, Dacca a accusé son voisin, l'Inde, d'avoir facilité la venue de l'ex-Première ministre à sa frontière. Des accusations rejetées par New Delhi mardi 29 décembre,…",
-      "lien": "https://www.rfi.fr/fr/asie-pacifique/20261229-le-bangladesh-accuse-l-inde-d-avoir-facilit%C3%A9-la-venue-de-sheikh-hasina-%C3%A0-sa-fronti%C3%A8re-new-delhi-d%C3%A9ment",
-      "pubDate": "2026-12-29T16:38:34.000Z"
-    },
-    {
       "id": "monde-en frappant cuba denonce l iran -4",
       "topicKey": "monde",
       "topicLabel": "Monde",
@@ -928,7 +998,7 @@
       "pubDate": "2026-12-29T16:37:52.000Z"
     },
     {
-      "id": "tech-en 2026 les maths ont ete submer-0",
+      "id": "tech-en 2026 les maths ont ete submer-2",
       "topicKey": "tech",
       "topicLabel": "Tech & sciences",
       "source": "Le Monde Pixels",
@@ -956,7 +1026,7 @@
       "pubDate": "2026-12-29T16:27:14.000Z"
     },
     {
-      "id": "tech-the beats powerbeats pro 2 are 8-0",
+      "id": "tech-the beats powerbeats pro 2 are 8-1",
       "topicKey": "tech",
       "topicLabel": "Tech & sciences",
       "source": "The Verge",
@@ -1012,7 +1082,7 @@
       "pubDate": "2026-12-29T16:12:20.000Z"
     },
     {
-      "id": "tech-wooting s 100he is its next full-1",
+      "id": "tech-wooting s 100he is its next full-2",
       "topicKey": "tech",
       "topicLabel": "Tech & sciences",
       "source": "The Verge",
@@ -1278,7 +1348,7 @@
       "pubDate": "2026-12-29T14:56:55.000Z"
     },
     {
-      "id": "chine_asie-deaths rise to 17 from banglades-0",
+      "id": "chine_asie-deaths rise to 17 from banglades-1",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP Asia",
@@ -1306,7 +1376,7 @@
       "pubDate": "2026-12-29T14:48:15.000Z"
     },
     {
-      "id": "tech-a new app tries to redefine your-3",
+      "id": "tech-a new app tries to redefine your-4",
       "topicKey": "tech",
       "topicLabel": "Tech & sciences",
       "source": "The Verge",
@@ -1348,7 +1418,7 @@
       "pubDate": "2026-12-29T14:27:41.000Z"
     },
     {
-      "id": "tech-playstation has been training ai-4",
+      "id": "tech-playstation has been training ai-5",
       "topicKey": "tech",
       "topicLabel": "Tech & sciences",
       "source": "The Verge",
@@ -1376,7 +1446,7 @@
       "pubDate": "2026-12-29T14:00:53.000Z"
     },
     {
-      "id": "chine_asie-us strikes could leave cuba lean-3",
+      "id": "chine_asie-us strikes could leave cuba lean-4",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP China",
@@ -1446,7 +1516,7 @@
       "pubDate": "2026-12-29T13:36:15.000Z"
     },
     {
-      "id": "tech-minimax overhauls cybersecurity -2",
+      "id": "tech-minimax overhauls cybersecurity -3",
       "topicKey": "tech",
       "topicLabel": "Tech & sciences",
       "source": "SCMP Tech",
@@ -1460,7 +1530,21 @@
       "pubDate": "2026-12-29T13:30:10.000Z"
     },
     {
-      "id": "declarations-kremlin says trump did not infor-3",
+      "id": "declarations-watch cnbc s full interview with-3",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "Google News · Dirigeants",
+      "perspective": "Interviews & propos",
+      "kind": "aggregator",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Watch CNBC's full interview with SailPoint CEO Mark McClain - CNBC",
+      "resume": "Watch CNBC's full interview with SailPoint CEO Mark McClain &nbsp;&nbsp; CNBC",
+      "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNmdaRV9zem5WcUdIWUR3Rk5xMjF4VFh0cDdVYUVuWnRQcHpzRXN1WEdrdXlSVVJ3dkRNNVEzM25la3ViNjBZdk5iQkNXM1ZZaUJNa0lBc0R2SFdWX0lpT3ltWGUzY3BEallYY3pjd0sybVBpel81V0JkZWtJTHB6emx0c2J3QW8xQlRMNGNqV2ViYUZYd2hqMzVqdFdaZEVzcmJj?oc=5",
+      "pubDate": "2026-12-29T13:27:00.000Z"
+    },
+    {
+      "id": "declarations-kremlin says trump did not infor-4",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "Google News · Dirigeants",
@@ -1516,7 +1600,7 @@
       "pubDate": "2026-12-29T13:00:18.000Z"
     },
     {
-      "id": "tech-qui est l imposteur jure c est a-2",
+      "id": "tech-qui est l imposteur jure c est a-4",
       "topicKey": "tech",
       "topicLabel": "Tech & sciences",
       "source": "Le Monde Pixels",
@@ -1530,7 +1614,7 @@
       "pubDate": "2026-12-29T13:00:08.000Z"
     },
     {
-      "id": "chine_asie-more powerful than rare earths c-4",
+      "id": "chine_asie-more powerful than rare earths c-5",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP China",
@@ -1544,7 +1628,7 @@
       "pubDate": "2026-12-29T13:00:08.000Z"
     },
     {
-      "id": "monde-l ukraine et la russie annoncent-3",
+      "id": "monde-l ukraine et la russie annoncent-4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "RFI",
@@ -1586,7 +1670,7 @@
       "pubDate": "2026-12-29T12:41:20.000Z"
     },
     {
-      "id": "tech-us chip bill targets china s ope-3",
+      "id": "tech-us chip bill targets china s ope-4",
       "topicKey": "tech",
       "topicLabel": "Tech & sciences",
       "source": "SCMP Tech",
@@ -1598,90 +1682,6 @@
       "resume": "A sweeping US chip bill set to become law this week takes direct aim at China’s surging open-weight AI models, threatening to widen the technological gap with the US by up to nine months, even though analysts question how far Washington’s…",
       "lien": "https://www.scmp.com/tech/tech-war/article/3379673/us-chip-bill-targets-chinas-open-weight-ai-models-can-washington-curb-their-rise",
       "pubDate": "2026-12-29T12:30:11.000Z"
-    },
-    {
-      "id": "economie-haote energy saving set to launc-0",
-      "topicKey": "economie",
-      "topicLabel": "Économie",
-      "source": "SCMP Business",
-      "perspective": "Asie / Économie",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Haote Energy Saving set to launch Hong Kong’s first IPO of 2027: sources",
-      "resume": "Chinese energy management company Guangzhou Haote Energy Saving Technology will begin taking investor orders on Wednesday ahead of what could be Hong Kong’s first stock debut of 2027, according to people familiar with the matter. The…",
-      "lien": "https://www.scmp.com/business/banking-finance/article/3379703/chinas-haote-energy-saving-set-launch-hong-kongs-first-ipo-2027-sources",
-      "pubDate": "2026-12-29T12:25:28.000Z"
-    },
-    {
-      "id": "russie_eurasie-russians in europe face a long r-4",
-      "topicKey": "russie_eurasie",
-      "topicLabel": "Russie & Eurasie",
-      "source": "The Moscow Times",
-      "perspective": "Russie / Indépendant",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Russians in Europe Face a Long Road Home for New Year’s",
-      "resume": "As Estonia and Finland seal their borders with Russia over security concerns, thousands of Russians must take long, circuitous journeys to go home for the holiday.",
-      "lien": "https://www.themoscowtimes.com/2026/12/29/russians-in-europe-face-a-long-road-home-for-new-years-a812633",
-      "pubDate": "2026-12-29T12:10:48.000Z"
-    },
-    {
-      "id": "chine_asie-man in singapore to be charged o-1",
-      "topicKey": "chine_asie",
-      "topicLabel": "Chine & Asie",
-      "source": "SCMP Asia",
-      "perspective": "Asie-Pacifique",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Man in Singapore to be charged over attack after stranger patted daughter’s head",
-      "resume": "A man in Singapore who is the husband of ex-opposition politician Nicole Seah will be charged on Wednesday after a video of him shoving a 73-year-old hawker stall owner who had patted the suspect’s daughter on the head ignited a fierce…",
-      "lien": "https://www.scmp.com/week-asia/people/article/3379700/man-singapore-be-charged-over-attack-after-stranger-patted-daughters-head",
-      "pubDate": "2026-12-29T12:00:35.000Z"
-    },
-    {
-      "id": "tech-film technica our top picks for -3",
-      "topicKey": "tech",
-      "topicLabel": "Tech & sciences",
-      "source": "Ars Technica",
-      "perspective": "US / Tech",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Film Technica: Our top picks for the best films of 2026",
-      "resume": "Comedy, drama, romcom, biopic, documentary, sci-fi, horror... 2026 gave us a little bit of everything.",
-      "lien": "https://arstechnica.com/culture/2026/12/film-technica-our-top-picks-for-the-best-films-of-2026/",
-      "pubDate": "2026-12-29T12:00:15.000Z"
-    },
-    {
-      "id": "chine_asie-how us strikes on cuban port hig-5",
-      "topicKey": "chine_asie",
-      "topicLabel": "Chine & Asie",
-      "source": "SCMP China",
-      "perspective": "Chine / Hong Kong",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "How US strikes on Cuban port highlight defence supply chain risks for China",
-      "resume": "China should learn from the US attacks on Cuba by strengthening its national defence supply chains and finding ways to mobilise civilian industries to boost production capacity in an emergency, a military analyst has said. In a strike on…",
-      "lien": "https://www.scmp.com/news/china/military/article/3379697/how-us-strikes-cuban-port-highlight-defence-supply-chain-risks-china",
-      "pubDate": "2026-12-29T12:00:13.000Z"
-    },
-    {
-      "id": "monde-bangladesh on ne peut pas interd-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "RFI",
-      "perspective": "Francophonie / Monde",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Bangladesh: «On ne peut pas interdire un parti qui a mené l’indépendance», estime le fils de Sheikh Hasina",
-      "resume": "L’ex-Première ministre du Bangladesh, condamnée à mort dans son pays, a été refoulée à la frontière lundi 28 décembre. Sheikh Hasina, condamnée à mort par contumace pour la répression des manifestations de l’été 2024, à l'origine de la…",
-      "lien": "https://www.rfi.fr/fr/asie-pacifique/20261229-bangladesh-on-ne-peut-pas-interdire-un-parti-qui-a-men%C3%A9-l-ind%C3%A9pendance-estime-le-fils-de-sheikh-hasina",
-      "pubDate": "2026-12-29T11:34:15.000Z"
     }
   ]
 }
