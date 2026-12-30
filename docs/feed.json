@@ -1,10 +1,248 @@
 {
-  "generatedAt": "2026-12-30T05:46:32.555Z",
+  "generatedAt": "2026-12-30T06:54:13.796Z",
   "count": 120,
-  "sourcesCount": 30,
+  "sourcesCount": 28,
   "items": [
     {
-      "id": "monde-direct frappes am xe9 ricaines x-1",
+      "id": "chine_asie-trump s cuba strike tests tariff-0",
+      "topicKey": "chine_asie",
+      "topicLabel": "Chine & Asie",
+      "source": "SCMP Asia",
+      "perspective": "Asie-Pacifique",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Trump’s Cuba strike tests tariff-wary Southeast Asia after Venezuela and Iran",
+      "resume": "Condemnation and protests over the US strikes on Cuba are rippling across Southeast Asia, with a rally planned outside the US embassy in Bangkok on Wednesday evening and foreign ministries from Malaysia to Vietnam decrying Washington’s…",
+      "lien": "https://www.scmp.com/week-asia/politics/article/3379788/trumps-cuba-strike-tests-tariff-wary-southeast-asia-after-venezuela-and-iran",
+      "pubDate": "2026-12-30T06:51:39.000Z"
+    },
+    {
+      "id": "monde-l armee cubaine pourrait elle fa-1",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "RFI",
+      "perspective": "Francophonie / Monde",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "L'armée cubaine pourrait-elle faire le poids face aux forces américaines?",
+      "resume": "La communauté internationale condamne les frappes américaines contre Cuba. Le Conseil de sécurité des Nations unies tenait ce mardi 29 décembre une réunion d'urgence. La Havane appelle l'ONU à empêcher « toute nouvelle agression » des…",
+      "lien": "https://www.rfi.fr/fr/am%C3%A9riques/20261230-l-arm%C3%A9e-cubaine-pourrait-elle-faire-le-poids-face-aux-forces-am%C3%A9ricaines",
+      "pubDate": "2026-12-30T06:32:03.000Z"
+    },
+    {
+      "id": "monde-bryson dechambeau forfeits bankr-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Bryson DeChambeau forfeits bankruptcy claims against troubled LIV Golf",
+      "resume": "LIV Golf, launched with the financial muscle of PIF, filed for bankruptcy protection in New Jersey in September.",
+      "lien": "https://www.aljazeera.com/sports/2026/12/30/bryson-dechambeau-forfeiting-bankruptcy-claims-liv-golf-saudi-arabia?traffic_source=rss",
+      "pubDate": "2026-12-30T06:28:42.000Z"
+    },
+    {
+      "id": "chine_asie-after cuba north korea s nuclear-1",
+      "topicKey": "chine_asie",
+      "topicLabel": "Chine & Asie",
+      "source": "SCMP Asia",
+      "perspective": "Asie-Pacifique",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "After Cuba, North Korea’s nuclear ‘renewal’ raises US deterrence doubts",
+      "resume": "Kim Jong-un has told the world that North Korea can strike first and retaliate, using the recent US attack on Cuba to argue that countries without the power to resist aggression lose their sovereignty. He made the remarks in a policy…",
+      "lien": "https://www.scmp.com/week-asia/politics/article/3379784/after-cuba-north-koreas-nuclear-renewal-raises-us-deterrence-doubts",
+      "pubDate": "2026-12-30T06:22:37.000Z"
+    },
+    {
+      "id": "monde-irak saddam hussein l ami des gr-3",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "RFI",
+      "perspective": "Francophonie / Monde",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Irak: Saddam Hussein, l'ami des grandes puissances devenu l'ennemi à abattre",
+      "resume": "Il y a 20 ans, Saddam Hussein était mis à mort par pendaison. À la tête de l'Irak durant plus de deux décennies, il aura connu les honneurs des grandes puissances, des États-Unis en particulier, avant de devenir un monstre à abattre.",
+      "lien": "https://www.rfi.fr/fr/moyen-orient/20261230-irak-saddam-hussein-l-ami-des-grandes-puissances-devenu-l-ennemi-%C3%A0-abattre",
+      "pubDate": "2026-12-30T06:22:31.000Z"
+    },
+    {
+      "id": "monde-trump suggests iran could have s-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "BBC World",
+      "perspective": "UK / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Trump suggests Iran could have supplied weaponry to Cuba after US faces criticism at UN",
+      "resume": "The US president has sought to justify Monday's strike on Cuba, which the UN chief says violated international law.",
+      "lien": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+      "pubDate": "2026-12-30T06:20:15.000Z"
+    },
+    {
+      "id": "culture-reportage le format papier r xe9-0",
+      "topicKey": "culture",
+      "topicLabel": "Culture",
+      "source": "France Info Culture",
+      "perspective": "France / UE",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "REPORTAGE. \"Le format papier r&#xE9;siste &#xE0; l'envahisseur du num&#xE9;rique\" : les cartes de v&#x153;ux s'offrent une seconde jeunesse",
+      "resume": "&#xC0; l'heure des SMS et des r&#xE9;seaux sociaux, la carte de v&#x153;ux physique est de plus en plus pl&#xE9;biscit&#xE9;e. Pr&#xE8;s d'un Fran&#xE7;ais sur deux compte en offrir une en 2026.",
+      "lien": "https://www.franceinfo.fr/replay-radio/le-choix-franceinfo/reportage-le-format-papier-resiste-a-l-envahisseur-du-numerique-les-cartes-de-v-ux-s-offrent-une-seconde-jeunesse_8321415.html#xtor=RSS-3-%5Bculture%5D",
+      "pubDate": "2026-12-30T06:19:34.000Z"
+    },
+    {
+      "id": "monde-des frappes russes causent une p-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "France Info Monde",
+      "perspective": "France / UE",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Des frappes russes causent une panne d'&#xE9;lectricit&#xE9; totale dans le centre de l'Ukraine, 223 mineurs sont bloqu&#xE9;s sous terre",
+      "resume": "La compagnie r&#xE9;gionale d'&#xE9;lectricit&#xE9; n'a pas pr&#xE9;cis&#xE9; l'heure de r&#xE9;tablissement du courant. La population est invit&#xE9;e &#xE0; &#xE9;viter les d&#xE9;placements non indispensables.",
+      "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/des-frappes-russes-causent-une-panne-d-electricite-totale-dans-le-centre-de-l-ukraine-223-mineurs-sont-bloques-sous-terre_8349470.html#xtor=RSS-3-%5Bmonde%5D",
+      "pubDate": "2026-12-30T06:08:40.000Z"
+    },
+    {
+      "id": "monde-residents in india s lakshadweep-1",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Residents in India’s Lakshadweep protest as cargo curbs empty shop shelves",
+      "resume": "BJP-appointed administrator imposes regulations mandating additional clearance for boats carrying goods to the islands.",
+      "lien": "https://www.aljazeera.com/news/2026/12/30/residents-in-indias-lakshadweep-protest-as-cargo-curbs-empty-shop-shelves?traffic_source=rss",
+      "pubDate": "2026-12-30T06:05:55.000Z"
+    },
+    {
+      "id": "monde-google says hackers stole code f-2",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Google says hackers stole code from Gemini AI models",
+      "resume": "Tech giant&#039;s announcement prompts calls for greater clarity about nature of the breach.",
+      "lien": "https://www.aljazeera.com/economy/2026/12/30/google-says-hackers-stole-code-from-gemini-ai-models?traffic_source=rss",
+      "pubDate": "2026-12-30T06:03:52.000Z"
+    },
+    {
+      "id": "economie-ai growth rising interest rates -2",
+      "topicKey": "economie",
+      "topicLabel": "Économie",
+      "source": "The Guardian Business",
+      "perspective": "UK / Monde",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "AI growth, rising interest rates and more: five charts that underpin the UK economy in 2027",
+      "resume": "Britain has been more resilient than expected despite the Iran war, but growth is forecast to slow Britain’s economy defied expectations for a slowdown in 2026 amid the fallout from the conflict in the Middle East. Despite the US-Israeli…",
+      "lien": "https://www.theguardian.com/business/2026/dec/30/ai-interest-rates-uk-economy-2027-iran-war",
+      "pubDate": "2026-12-30T06:00:13.000Z"
+    },
+    {
+      "id": "chine_asie-22 months in china s shipbuildin-1",
+      "topicKey": "chine_asie",
+      "topicLabel": "Chine & Asie",
+      "source": "SCMP China",
+      "perspective": "Chine / Hong Kong",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "22 months in, China’s shipbuilding power fuels fast-track Type 004 aircraft carrier",
+      "resume": "The latest commercial satellite imagery has highlighted the rapid construction pace of China’s next aircraft carrier, with the upper flight deck appearing largely closed out and all four catapult slots in place. The images, dated December…",
+      "lien": "https://www.scmp.com/news/china/military/article/3379763/22-months-chinas-shipbuilding-power-fuels-fast-track-type-004-aircraft-carrier",
+      "pubDate": "2026-12-30T06:00:12.000Z"
+    },
+    {
+      "id": "economie-hong kong records highest number-0",
+      "topicKey": "economie",
+      "topicLabel": "Économie",
+      "source": "SCMP Business",
+      "perspective": "Asie / Économie",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Hong Kong records highest number of mandatory delistings in 3 years amid tighter rules",
+      "resume": "Hong Kong is on course for its highest level of delistings in three years, as regulators tighten enforcement and raise the bar for companies seeking to resume trading, with the wave of delisting and long suspensions expected to continue…",
+      "lien": "https://www.scmp.com/business/markets/article/3378825/hong-kong-records-highest-number-mandatory-delistings-3-years-amid-tighter-rules",
+      "pubDate": "2026-12-30T06:00:08.000Z"
+    },
+    {
+      "id": "economie-surconsommation d xe9 connexion -0",
+      "topicKey": "economie",
+      "topicLabel": "Économie",
+      "source": "France Info Éco",
+      "perspective": "France / UE",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Surconsommation, d&#xE9;connexion, discours trop lisses 2026, l&#x2019;ann&#xE9;e du ras-le-bol pour les influenceurs",
+      "resume": "Longtemps envi&#xE9;s pour leur train de vie, les influenceurs sont d&#xE9;sormais vivement critiqu&#xE9;s sur les r&#xE9;seaux. Entre &#xE9;talage de richesses, multiplication des placements de produits et perte de spontan&#xE9;it&#xE9;,…",
+      "lien": "https://www.franceinfo.fr/replay-radio/l-il-de-marion/surconsommation-deconnexion-discours-trop-lisses-2026-l-annee-du-ras-le-bol-pour-les-influenceurs_8314869.html#xtor=RSS-3-%5Beconomie%5D",
+      "pubDate": "2026-12-30T05:57:07.000Z"
+    },
+    {
+      "id": "chine_asie-taiwanese f 16 fighters collide -2",
+      "topicKey": "chine_asie",
+      "topicLabel": "Chine & Asie",
+      "source": "SCMP China",
+      "perspective": "Chine / Hong Kong",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Taiwanese F-16 fighters collide during training mission in the US",
+      "resume": "Taiwan’s air force confirmed on Wednesday that two of its F-16 Block 20 fighter jets had collided during a training mission in the United States, with all three pilots escaping safely. The accident, involving two Taiwanese pilots and an…",
+      "lien": "https://www.scmp.com/news/china/military/article/3379782/taiwanese-f-16-fighters-collide-during-training-mission-us",
+      "pubDate": "2026-12-30T05:56:15.000Z"
+    },
+    {
+      "id": "economie-des hu xee tres plus petites et -1",
+      "topicKey": "economie",
+      "topicLabel": "Économie",
+      "source": "France Info Éco",
+      "perspective": "France / UE",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Des hu&#xEE;tres plus petites et plus rares&#x2026; Frapp&#xE9;s par la s&#xE9;cheresse et la baisse du pouvoir d'achat, les ostr&#xE9;iculteurs craignent \"la double peine\"",
+      "resume": "Frapp&#xE9;s par la s&#xE9;cheresse de l'&#xE9;t&#xE9; 2026, les &#xE9;leveurs d'hu&#xEE;tres ont perdu jusqu'&#xE0; 30% de leur production. Malgr&#xE9; les bonnes ventes des f&#xEA;tes de fin d'ann&#xE9;e, le secteur peine &#xE0;…",
+      "lien": "https://www.franceinfo.fr/sante/alimentation/des-huitres-plus-petites-et-moins-abrares-frappes-par-la-secheresse-et-la-baisse-du-pouvoir-d-achat-les-ostreiculteurs-craignent-la-double-peine_8348804.html#xtor=RSS-3-%5Beconomie%5D",
+      "pubDate": "2026-12-30T05:55:47.000Z"
+    },
+    {
+      "id": "economie-gaetan bruel president du cnc le-0",
+      "topicKey": "economie",
+      "topicLabel": "Économie",
+      "source": "Le Monde Éco",
+      "perspective": "France / UE",
+      "kind": "independent",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Gaëtan Bruel, président du CNC : « Le modèle français du cinéma n’a jamais été aussi utile »",
+      "resume": "Les salles de cinéma françaises ont enregistré 190 millions d’entrées en 2026, leur meilleur résultat depuis 2020. Un motif de satisfaction pour le président du Centre national de la cinématographie et de l’image animé qui redoute…",
+      "lien": "https://www.lemonde.fr/economie/article/2026/12/30/gaetan-bruel-president-du-cnc-le-modele-francais-du-cinema-n-a-jamais-ete-aussi-utile_6826562_3234.html",
+      "pubDate": "2026-12-30T05:55:09.000Z"
+    },
+    {
+      "id": "monde-direct frappes am xe9 ricaines x-2",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France Info Monde",
@@ -15,21 +253,21 @@
       "titre": "DIRECT. Frappes am&#xE9;ricaines &#xE0; Cuba&#xA0;: les Etats-Unis sont en pourparlers avec l'&#xEE;le, affirme Donald Trump",
       "resume": "Le pr&#xE9;sident am&#xE9;ricain a assur&#xE9; mardi soir que son secr&#xE9;taire d'Etat Marco Rubio parlait \"quotidiennement\", voire \"une fois par heure\", &#xE0; des responsables cubains qu'il n'a pas identifi&#xE9;s.",
       "lien": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/direct-frappes-americaines-a-cuba-les-etats-unis-sont-en-pourparlers-avec-l-ile-affirme-donald-trump_8349407.html#xtor=RSS-3-%5Bmonde%5D",
-      "pubDate": "2026-12-30T05:43:10.000Z"
+      "pubDate": "2026-12-30T05:52:51.000Z"
     },
     {
-      "id": "economie-des hu xee tres plus petites et -0",
-      "topicKey": "economie",
-      "topicLabel": "Économie",
-      "source": "France Info Éco",
-      "perspective": "France / UE",
+      "id": "monde-sudan s year of war in numbers d-3",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
       "kind": "public",
-      "lang": "fr-FR",
+      "lang": "en-US",
       "isDeclaration": false,
-      "titre": "Des hu&#xEE;tres plus petites et moins abrares&#x2026; Frapp&#xE9;s par la s&#xE9;cheresse et la baisse du pouvoir d'achat, les ostr&#xE9;iculteurs craignent \"la double peine\"",
-      "resume": "Frapp&#xE9;s par la s&#xE9;cheresse de l'&#xE9;t&#xE9; 2026, les &#xE9;leveurs d'hu&#xEE;tres ont perdu jusqu'&#xE0; 30% de leur production. Malgr&#xE9; les bonnes ventes des f&#xEA;tes de fin d'ann&#xE9;e, le secteur peine &#xE0;…",
-      "lien": "https://www.franceinfo.fr/sante/alimentation/des-huitres-plus-petites-et-moins-abrares-frappes-par-la-secheresse-et-la-baisse-du-pouvoir-d-achat-les-ostreiculteurs-craignent-la-double-peine_8348804.html#xtor=RSS-3-%5Beconomie%5D",
-      "pubDate": "2026-12-30T05:41:34.000Z"
+      "titre": "Sudan’s year of war in numbers: Drones, displacement and hunger",
+      "resume": "Drones cause the most confirmed civilian deaths in 2026 as food costs nearly quadruple and 33.7 million people need aid.",
+      "lien": "https://www.aljazeera.com/news/2026/12/30/sudans-year-of-war-in-numbers-drones-displacement-and-hunger?traffic_source=rss",
+      "pubDate": "2026-12-30T05:46:39.000Z"
     },
     {
       "id": "sante-cancer du sein l arr xea t xe9 c-1",
@@ -54,27 +292,13 @@
       "kind": "independent",
       "lang": "en-US",
       "isDeclaration": false,
-      "titre": "Cuba’s power players: who’s who on the Communist-run island",
-      "resume": "US strikes on Cuban military facilities on Monday marked a dramatic escalation of Washington’s campaign against the Communist-run island, whose leaders have vowed to defend the ⁠country despite mounting economic pressure. On Tuesday, US…",
+      "titre": "Cuba’s power players: who’s who on the communist-run island",
+      "resume": "US strikes on Cuban military facilities on Monday marked a dramatic escalation of Washington’s campaign against the communist-run island, whose leaders have vowed to defend the ⁠country despite mounting economic pressure. On Tuesday, US…",
       "lien": "https://www.scmp.com/news/world/americas/article/3379779/cubas-power-players-whos-who-communist-run-island",
       "pubDate": "2026-12-30T05:35:09.000Z"
     },
     {
-      "id": "monde-mali la guerre des airs se pours-2",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "RFI",
-      "perspective": "Francophonie / Monde",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Mali: la guerre des airs se poursuit dans la région de Kidal",
-      "resume": "L'armée malienne et ses partenaires russes de l'Africa Corps ont mené depuis la semaine dernière plusieurs séries de frappes aériennes dans la région de Kidal contre des « groupes armés terroristes », à savoir les jihadistes du Groupe de…",
-      "lien": "https://www.rfi.fr/fr/afrique/20261230-mali-la-guerre-des-airs-se-poursuit-dans-la-r%C3%A9gion-de-kidal",
-      "pubDate": "2026-12-30T05:33:42.000Z"
-    },
-    {
-      "id": "monde-anthony davis heading to warrior-0",
+      "id": "monde-anthony davis heading to warrior-4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -102,7 +326,7 @@
       "pubDate": "2026-12-30T05:30:04.000Z"
     },
     {
-      "id": "monde-us strikes cuba live trump says -1",
+      "id": "monde-us strikes cuba live trump says -5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -110,13 +334,13 @@
       "kind": "public",
       "lang": "en-US",
       "isDeclaration": false,
-      "titre": "US strikes Cuba live: Trump says Rubio in talks with Cuban leaders",
-      "resume": "Cuba denies holding talks with US and rejects Trump&#039;s claims that it was developing offensive weapons as false.",
+      "titre": "US strikes Cuba live: Trump says Rubio holding talks with Cuban leaders",
+      "resume": "Cuba denies holding talks with the US and rejects Trump&#039;s claims that it has been developing offensive weapons.",
       "lien": "https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders?traffic_source=rss",
       "pubDate": "2026-12-30T05:30:00.000Z"
     },
     {
-      "id": "economie-deauville vote en faveur d une t-3",
+      "id": "economie-deauville vote en faveur d une t-4",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "France Info Éco",
@@ -130,7 +354,7 @@
       "pubDate": "2026-12-30T05:28:17.000Z"
     },
     {
-      "id": "culture-disiz et theodora nono la grinta-0",
+      "id": "culture-disiz et theodora nono la grinta-1",
       "topicKey": "culture",
       "topicLabel": "Culture",
       "source": "France Info Culture",
@@ -200,20 +424,6 @@
       "pubDate": "2026-12-30T05:09:28.000Z"
     },
     {
-      "id": "monde-trump suggests iran could have s-0",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "BBC World",
-      "perspective": "UK / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Trump suggests Iran could have supplied weaponry to Cuba after US faces criticism at UN",
-      "resume": "The US president has sought to justify Monday's strike on Cuba, which the UN chief says violated international law.",
-      "lien": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
-      "pubDate": "2026-12-30T05:08:30.000Z"
-    },
-    {
       "id": "monde-adoption rights campaigner philo-4",
       "topicKey": "monde",
       "topicLabel": "Monde",
@@ -242,7 +452,21 @@
       "pubDate": "2026-12-30T05:05:18.000Z"
     },
     {
-      "id": "tech-la coree du sud accuse la coree -0",
+      "id": "environnement-apod 2026 december 30 geminids a-0",
+      "topicKey": "environnement",
+      "topicLabel": "Environnement",
+      "source": "NASA Breaking",
+      "perspective": "Espace / Climat",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "APOD: 2026 December 30 – Geminids Above the Road to a New Year",
+      "resume": "APOD Science APOD APOD: 2026 December 30 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our…",
+      "lien": "https://science.nasa.gov/image-article/apod-2026-december-30-geminids-above-the-road-to-a-new-year/",
+      "pubDate": "2026-12-30T05:05:00.000Z"
+    },
+    {
+      "id": "tech-la coree du sud accuse la coree -1",
       "topicKey": "tech",
       "topicLabel": "Tech & sciences",
       "source": "Le Monde Pixels",
@@ -270,7 +494,7 @@
       "pubDate": "2026-12-30T05:02:01.000Z"
     },
     {
-      "id": "economie-you can see everything comment e-0",
+      "id": "economie-you can see everything comment e-1",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "Le Monde Éco",
@@ -284,7 +508,7 @@
       "pubDate": "2026-12-30T05:00:47.000Z"
     },
     {
-      "id": "economie-dans la tech le difficile retour-1",
+      "id": "economie-dans la tech le difficile retour-2",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "Le Monde Éco",
@@ -298,7 +522,7 @@
       "pubDate": "2026-12-30T05:00:26.000Z"
     },
     {
-      "id": "economie-a aix les bains l immobilier res-2",
+      "id": "economie-a aix les bains l immobilier res-3",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "Le Monde Éco",
@@ -312,7 +536,7 @@
       "pubDate": "2026-12-30T05:00:14.000Z"
     },
     {
-      "id": "economie-hong kong s fine for ex hkma chi-0",
+      "id": "economie-hong kong s fine for ex hkma chi-1",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "SCMP Business",
@@ -340,7 +564,7 @@
       "pubDate": "2026-12-30T05:00:04.000Z"
     },
     {
-      "id": "culture-re voir la s xe9 rie the dropout-1",
+      "id": "culture-re voir la s xe9 rie the dropout-2",
       "topicKey": "culture",
       "topicLabel": "Culture",
       "source": "France Info Culture",
@@ -354,21 +578,21 @@
       "pubDate": "2026-12-30T05:00:03.000Z"
     },
     {
-      "id": "monde-north korea stole record 7bn in -2",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
+      "id": "environnement-counting down to 2027 two-1",
+      "topicKey": "environnement",
+      "topicLabel": "Environnement",
+      "source": "NASA Breaking",
+      "perspective": "Espace / Climat",
       "kind": "public",
       "lang": "en-US",
       "isDeclaration": false,
-      "titre": "North Korea stole record $7bn in crypto in 2026, Seoul spy agency says",
-      "resume": "The record haul includes October’s Binance heist, as South Korea&#039;s spy agency warns of AI-driven attacks next year.",
-      "lien": "https://www.aljazeera.com/news/2026/12/30/north-korea-stole-record-7bn-in-crypto-in-2026-seoul-spy-agency-says?traffic_source=rss",
-      "pubDate": "2026-12-30T04:59:25.000Z"
+      "titre": "Counting Down to 2027: Two",
+      "resume": "A plume of sediment swirls into the shape of the number “2” in Lake Skadar on the Balkan Peninsula.",
+      "lien": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-two/",
+      "pubDate": "2026-12-30T05:00:00.000Z"
     },
     {
-      "id": "economie-thermostat obligatoire dans les -1",
+      "id": "economie-thermostat obligatoire dans les -2",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "France Info Éco",
@@ -382,7 +606,7 @@
       "pubDate": "2026-12-30T04:59:03.000Z"
     },
     {
-      "id": "monde-cuba n occupe plus la place qu e-2",
+      "id": "monde-cuba n occupe plus la place qu e-3",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France Info Monde",
@@ -480,35 +704,7 @@
       "pubDate": "2026-12-30T04:06:03.000Z"
     },
     {
-      "id": "monde-at least 41 killed in truck cras-3",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "At least 41 killed in truck crash in central Nigeria",
-      "resume": "At least 41 people have been killed after a truck carrying livestock, goods and more than 100 people crashed.",
-      "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/30/at-least-41-killed-in-truck-crash-in-central-nigeria?traffic_source=rss",
-      "pubDate": "2026-12-30T04:05:12.000Z"
-    },
-    {
-      "id": "monde-two f 16 fighter jets collide on-4",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Two F-16 fighter jets collide on tarmac at US airport in Arizona",
-      "resume": "US Air Force says both pilots escaped with no apparent injuries after one F-16 rear-ended another on the ground.",
-      "lien": "https://www.aljazeera.com/news/2026/12/30/two-f-16-fighter-jets-collide-on-tarmac-at-us-airport-in-arizona?traffic_source=rss",
-      "pubDate": "2026-12-30T04:01:48.000Z"
-    },
-    {
-      "id": "culture-les films a l affiche 9 temples -1",
+      "id": "culture-les films a l affiche 9 temples -2",
       "topicKey": "culture",
       "topicLabel": "Culture",
       "source": "Le Monde Culture",
@@ -522,7 +718,7 @@
       "pubDate": "2026-12-30T04:00:23.000Z"
     },
     {
-      "id": "chine_asie-china builds and tests maglev ca-0",
+      "id": "chine_asie-china builds and tests maglev ca-3",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP China",
@@ -536,7 +732,7 @@
       "pubDate": "2026-12-30T04:00:14.000Z"
     },
     {
-      "id": "economie-why young global talent choose t-1",
+      "id": "economie-why young global talent choose t-2",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "SCMP Business",
@@ -578,7 +774,7 @@
       "pubDate": "2026-12-30T03:57:19.000Z"
     },
     {
-      "id": "chine_asie-ishowspeed s malaysia live strea-0",
+      "id": "chine_asie-ishowspeed s malaysia live strea-2",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP Asia",
@@ -662,7 +858,7 @@
       "pubDate": "2026-12-30T03:30:22.000Z"
     },
     {
-      "id": "chine_asie-from tung chee hwa to zhu rongji-1",
+      "id": "chine_asie-from tung chee hwa to zhu rongji-4",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP China",
@@ -676,7 +872,7 @@
       "pubDate": "2026-12-30T03:20:08.000Z"
     },
     {
-      "id": "economie-china offers first time ev buyer-2",
+      "id": "economie-china offers first time ev buyer-3",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "SCMP Business",
@@ -688,20 +884,6 @@
       "resume": "China has expanded its subsidies for car purchases in a bid to revive its sluggish automotive market, granting first-time buyers of electric vehicles (EVs) discounts of up to 20,000 yuan (US$2,980) per car. The National Development and…",
       "lien": "https://www.scmp.com/business/china-business/article/3379710/china-offers-first-time-ev-buyers-12-subsidy-revive-slowing-car-market",
       "pubDate": "2026-12-30T03:00:16.000Z"
-    },
-    {
-      "id": "monde-trump says rubio holding daily t-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Trump says Rubio holding daily talks with Cuba after US strikes",
-      "resume": "Donald Trump said US Secretary of State Marco Rubio is holding hourly talks with Cuban officials to deliver US terms.",
-      "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/30/aje-onl-nf_rubio-holding-talks-with-cuba-after-us-strikes-291226?traffic_source=rss",
-      "pubDate": "2026-12-30T02:59:33.000Z"
     },
     {
       "id": "declarations-two american f 16 fighter jets e-2",
@@ -718,7 +900,7 @@
       "pubDate": "2026-12-30T02:53:22.000Z"
     },
     {
-      "id": "chine_asie-south korea s first home grown h-1",
+      "id": "chine_asie-south korea s first home grown h-3",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP Asia",
@@ -741,7 +923,7 @@
       "lang": "fr-FR",
       "isDeclaration": false,
       "titre": "En direct : les États-Unis en pourparlers avec Cuba après les frappes, affirme Donald Trump",
-      "resume": "À l'occasion d'un dîner en Floride avec des dirigeants alliés d'Amérique latine, Donald Trump a assuré que le chef de la diplomatie américaine Marco Rubio menait des \"discussions extrêmement bonnes\" avec Cuba. Il a expliqué que le…",
+      "resume": "À l'occasion d'un dîner en Floride avec des dirigeants alliés d'Amérique latine, Donald Trump a assuré que le chef de la diplomatie américaine, Marco Rubio, menait des \"discussions extrêmement bonnes\" avec Cuba. Il a expliqué que le…",
       "lien": "https://www.france24.com/fr/am%C3%A9riques/20261230-en-direct-marco-rubio-mene-discussions-extremement-bonnes-avec-cuba-assure-donald-trump-frappes",
       "pubDate": "2026-12-30T02:52:14.000Z"
     },
@@ -760,7 +942,7 @@
       "pubDate": "2026-12-30T02:31:00.000Z"
     },
     {
-      "id": "economie-mainland chinese chip firms cva -3",
+      "id": "economie-mainland chinese chip firms cva -4",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "SCMP Business",
@@ -802,7 +984,7 @@
       "pubDate": "2026-12-30T02:07:07.000Z"
     },
     {
-      "id": "chine_asie-will new johor singapore rail li-2",
+      "id": "chine_asie-will new johor singapore rail li-4",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP Asia",
@@ -816,7 +998,7 @@
       "pubDate": "2026-12-30T02:00:13.000Z"
     },
     {
-      "id": "chine_asie-cuba iran and venezuela 3 us att-2",
+      "id": "chine_asie-cuba iran and venezuela 3 us att-5",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP China",
@@ -824,7 +1006,7 @@
       "kind": "independent",
       "lang": "en-US",
       "isDeclaration": false,
-      "titre": "Cuba, Iran and Venezuela: 3 US attacks and what it means for China",
+      "titre": "Cuba, Iran and Venezuela: 3 US attacks and what they mean for China",
       "resume": "The US air strikes on Cuba may not affect China directly but they do have implications for Beijing in defence, economic security and diplomacy, according to observers. The attack on a military facility and naval shipyard in Havana’s port…",
       "lien": "https://www.scmp.com/news/china/diplomacy/article/3379699/cuba-iran-and-venezuela-3-us-attacks-and-what-it-means-china",
       "pubDate": "2026-12-30T02:00:08.000Z"
@@ -839,7 +1021,7 @@
       "lang": "en-US",
       "isDeclaration": false,
       "titre": "F-16 fighter jets catch fire after colliding on ground at US airport",
-      "resume": "Two F-16 fighter ⁠jets collided on the taxiway at Tucson International Airport in Arizona on Tuesday, but both pilots escaped with no apparent injuries, a US ‌Air Force spokesperson said. Emergency crews extinguished fires following the…",
+      "resume": "Update: The jets were later confirmed to belong to Taiwan’s air force - read the full report here. Two F-16 fighter ⁠jets collided on the taxiway at Tucson International Airport in Arizona on Tuesday, but both pilots escaped with no…",
       "lien": "https://www.scmp.com/news/world/united-states-canada/article/3379742/f-16-fighter-jets-catch-fire-after-colliding-ground-us-airport",
       "pubDate": "2026-12-30T01:56:58.000Z"
     },
@@ -867,7 +1049,7 @@
       "lang": "fr-FR",
       "isDeclaration": false,
       "titre": "Congo-Brazzaville : deux figures de l'opposition, Mokoko et Okombi Salissa, libérées",
-      "resume": "L'ex-chef d'État-major Jean-Marie Michel Mokoko et l'ancien ministre André Okombi Salissa, condamnés en 2018 et 2019 à vingt ans de prison, ont été libérés mardi au Congo-Brazzaville, rapporte l'Agence France-Presse (AFP). Selon un de…",
+      "resume": "L'ex-chef d'état-major Jean-Marie Michel Mokoko et l'ancien ministre André Okombi Salissa, condamnés en 2018 et 2019 à vingt ans de prison, ont été libérés, mardi, au Congo-Brazzaville, rapporte l'Agence France-Presse. Selon un de leurs…",
       "lien": "https://www.france24.com/fr/afrique/20261230-congo-brazzaville-deux-figures-opposition-jean-marie-michel-mokoko-okombi-andre-okombi-salissa-liberees-sassou-guesso-prison",
       "pubDate": "2026-12-30T01:42:41.000Z"
     },
@@ -928,7 +1110,7 @@
       "pubDate": "2026-12-30T01:03:49.000Z"
     },
     {
-      "id": "economie-china pushes powerful soes to ta-4",
+      "id": "economie-china pushes powerful soes to ta-5",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "SCMP Business",
@@ -942,7 +1124,7 @@
       "pubDate": "2026-12-30T01:02:34.000Z"
     },
     {
-      "id": "economie-deces de paul jorion anthropolog-3",
+      "id": "economie-deces de paul jorion anthropolog-4",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "Le Monde Éco",
@@ -956,7 +1138,7 @@
       "pubDate": "2026-12-30T00:56:50.000Z"
     },
     {
-      "id": "chine_asie-furore over daily life monitors -3",
+      "id": "chine_asie-furore over daily life monitors -5",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP Asia",
@@ -984,7 +1166,21 @@
       "pubDate": "2026-12-30T00:49:53.000Z"
     },
     {
-      "id": "economie-le bresil interdit d exporter sa-4",
+      "id": "declarations-judge says trump likely violates-5",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "Google News · Dirigeants",
+      "perspective": "Interviews & propos",
+      "kind": "aggregator",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Judge says Trump likely violates the Constitution with Truth Social posts fed first to Wall Street - NBC News",
+      "resume": "Judge says Trump likely violates the Constitution with Truth Social posts fed first to Wall Street &nbsp;&nbsp; NBC News",
+      "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTTkyM3BJYzV5akd2N1Y2OGhMS2x1b0VpMERUcmREOFVRU2lWNFRDaDNOVzU4dzA4dDdUM3k5cHgwNDZLY2F0M3dzSDZtLTdDVlFjcDhJNHJKeXNoeU1RamNlM0JBWUU1bnRSNDl1NGMxWlp6cDBsMlE1NDNNR2Fkd1NBVWtmdG52a0RYcmd2dHhMb3dzT0ZkZ2dVajE2SjJRanNyRnJFSDdnYnNKZTV5a3RQblFyRGo2SjBNdDhLMW5kMk0?oc=5",
+      "pubDate": "2026-12-30T00:46:00.000Z"
+    },
+    {
+      "id": "economie-le bresil interdit d exporter sa-5",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "Le Monde Éco",
@@ -996,62 +1192,6 @@
       "resume": "Brasilia dénonce un traitement discriminatoire de l’UE et menace d’utiliser tous les recours juridiques pour défendre ses exportations agricoles.",
       "lien": "https://www.lemonde.fr/economie/article/2026/12/30/le-bresil-interdit-d-exporter-sa-viande-et-son-miel-vers-l-union-europeenne-envisage-des-mesures-de-reciprocite_6826417_3234.html",
       "pubDate": "2026-12-30T00:36:25.000Z"
-    },
-    {
-      "id": "chine_asie-china s military build up raises-3",
-      "topicKey": "chine_asie",
-      "topicLabel": "Chine & Asie",
-      "source": "SCMP China",
-      "perspective": "Chine / Hong Kong",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "China’s military build-up raises crisis risk with US and allies, Pentagon warns",
-      "resume": "Beijing’s rapid military build-up is heightening the risk of flashpoints involving Washington and its allies, even as the US stresses it has no desire for conflict, according to the Pentagon’s annual assessment released on Tuesday.…",
-      "lien": "https://www.scmp.com/news/us/diplomacy/article/3379738/chinas-military-build-raises-crisis-risk-us-and-allies-pentagon-warns",
-      "pubDate": "2026-12-30T00:14:52.000Z"
-    },
-    {
-      "id": "chine_asie-japan s 620 hour language and cu-4",
-      "topicKey": "chine_asie",
-      "topicLabel": "Chine & Asie",
-      "source": "SCMP Asia",
-      "perspective": "Asie-Pacifique",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Japan’s 620-hour language and culture plan for foreigners draws backlash",
-      "resume": "A government working group has proposed that foreigners who want to settle permanently in Japan complete 620 hours of language and cultural training. Business groups, local councils and migrant-support organisations have raised objections,…",
-      "lien": "https://www.scmp.com/week-asia/people/article/3379680/japans-620-hour-language-and-culture-plan-foreigners-draws-backlash",
-      "pubDate": "2026-12-30T00:00:25.000Z"
-    },
-    {
-      "id": "chine_asie-young chinese officials warned t-4",
-      "topicKey": "chine_asie",
-      "topicLabel": "Chine & Asie",
-      "source": "SCMP China",
-      "perspective": "Chine / Hong Kong",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Young Chinese officials warned to put party and country ahead of career ambitions",
-      "resume": "Young Chinese officials have been told not to put their own careers ahead of public service, with the Communist Party’s mouthpiece warning that thwarted ambition can lead to corruption. In a commentary published on Tuesday, People’s Daily…",
-      "lien": "https://www.scmp.com/news/china/politics/article/3379667/young-chinese-officials-warned-put-party-and-country-ahead-career-ambitions",
-      "pubDate": "2026-12-30T00:00:20.000Z"
-    },
-    {
-      "id": "economie-from local comfort food to globa-5",
-      "topicKey": "economie",
-      "topicLabel": "Économie",
-      "source": "SCMP Business",
-      "perspective": "Asie / Économie",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "From local comfort food to global franchise: Chinese ‘malatang’ king’s South Korea test",
-      "resume": "At around 7pm on a recent Monday, more than half of the dozen tables were occupied at a Yangguofu Malatang restaurant in Yeoksam, an office-packed area in Seoul’s upmarket Gangnam district. Vegetables, fish balls, rice cakes and instant…",
-      "lien": "https://www.scmp.com/business/china-business/article/3379534/local-comfort-food-global-franchise-chinese-malatang-kings-south-korea-test",
-      "pubDate": "2026-12-30T00:00:14.000Z"
     },
     {
       "id": "monde-us arrests venezuelan businessma-3",
@@ -1124,7 +1264,7 @@
       "pubDate": "2026-12-29T23:00:08.000Z"
     },
     {
-      "id": "tech-google victime d un vol de secre-2",
+      "id": "tech-google victime d un vol de secre-3",
       "topicKey": "tech",
       "topicLabel": "Tech & sciences",
       "source": "Le Monde Pixels",
@@ -1152,7 +1292,7 @@
       "pubDate": "2026-12-29T22:55:02.000Z"
     },
     {
-      "id": "monde-direct guerre en ukraine plus de-1",
+      "id": "monde-direct guerre en ukraine plus de-2",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "RFI",
@@ -1166,7 +1306,7 @@
       "pubDate": "2026-12-29T22:46:36.000Z"
     },
     {
-      "id": "economie-l xe9 conomiste paul jorion qui -2",
+      "id": "economie-l xe9 conomiste paul jorion qui -3",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "France Info Éco",
@@ -1180,7 +1320,7 @@
       "pubDate": "2026-12-29T22:41:07.000Z"
     },
     {
-      "id": "tech-monoprix vise par une cyberattaq-3",
+      "id": "tech-monoprix vise par une cyberattaq-4",
       "topicKey": "tech",
       "topicLabel": "Tech & sciences",
       "source": "Le Monde Pixels",
@@ -1191,7 +1331,7 @@
       "titre": "Monoprix visé par une cyberattaque",
       "resume": "Ni les données bancaires ni les mots de passe des clients ne sont concernés par cette fuite, a souligné l’enseigne, selon laquelle « l’incident est désormais maîtrisé ».",
       "lien": "https://www.lemonde.fr/pixels/article/2026/12/29/monoprix-vise-par-une-cyberattaque_6826318_4408996.html",
-      "pubDate": "2026-12-29T22:38:39.000Z"
+      "pubDate": "2026-12-29T22:38:37.000Z"
     },
     {
       "id": "declarations-j eprouve toujours des sentiment-0",
@@ -1208,20 +1348,6 @@
       "pubDate": "2026-12-29T22:36:03.000Z"
     },
     {
-      "id": "chine_asie-us congress talked tough on chin-5",
-      "topicKey": "chine_asie",
-      "topicLabel": "Chine & Asie",
-      "source": "SCMP China",
-      "perspective": "Chine / Hong Kong",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "US Congress talked tough on China but passed few bills",
-      "resume": "Countering China was a major theme across numerous committees in the US Congress during the two years of Republican control that ends at noon on Sunday. But only a small proportion of the bills introduced survived the legislative process,…",
-      "lien": "https://www.scmp.com/news/us/diplomacy/article/3379735/us-congress-talked-tough-china-passed-few-bills",
-      "pubDate": "2026-12-29T22:31:21.000Z"
-    },
-    {
       "id": "monde-musk s spacex plans moon interne-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
@@ -1236,7 +1362,7 @@
       "pubDate": "2026-12-29T22:21:41.000Z"
     },
     {
-      "id": "monde-guerre en ukraine xa0 volodymyr -3",
+      "id": "monde-guerre en ukraine xa0 volodymyr -4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France Info Monde",
@@ -1250,7 +1376,7 @@
       "pubDate": "2026-12-29T22:19:04.000Z"
     },
     {
-      "id": "culture-let it snow l histoire d une cha-2",
+      "id": "culture-let it snow l histoire d une cha-3",
       "topicKey": "culture",
       "topicLabel": "Culture",
       "source": "France Info Culture",
@@ -1264,7 +1390,7 @@
       "pubDate": "2026-12-29T22:10:54.000Z"
     },
     {
-      "id": "economie-c est la p xe9 riode la plus cri-4",
+      "id": "economie-c est la p xe9 riode la plus cri-5",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "France Info Éco",
@@ -1278,21 +1404,7 @@
       "pubDate": "2026-12-29T22:09:58.000Z"
     },
     {
-      "id": "economie-moyens de paiement les fran xe7 -5",
-      "topicKey": "economie",
-      "topicLabel": "Économie",
-      "source": "France Info Éco",
-      "perspective": "France / UE",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Moyens de paiement : les Fran&#xE7;ais utilisent-ils encore les ch&#xE8;ques ?",
-      "resume": "Votre ch&#xE9;quier vit-il ses derni&#xE8;res heures ? L&#x2019;&#xC9;tat supprime petit &#xE0; petit ce moyen de paiement. Il faut dire que chaque titre encaiss&#xE9; lui co&#xFB;te 2,50 euros. Plusieurs communes ont pris les devants et…",
-      "lien": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/moyens-de-paiement-les-francais-utilisent-ils-encore-les-cheques_8349062.html#xtor=RSS-3-%5Beconomie%5D",
-      "pubDate": "2026-12-29T22:09:14.000Z"
-    },
-    {
-      "id": "monde-les images spectaculaires de la -4",
+      "id": "monde-les images spectaculaires de la -5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France Info Monde",
@@ -1306,18 +1418,18 @@
       "pubDate": "2026-12-29T21:59:44.000Z"
     },
     {
-      "id": "monde-les r xe9 solutions du nouvel an-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "France Info Monde",
-      "perspective": "France / UE",
-      "kind": "public",
-      "lang": "fr-FR",
+      "id": "economie-anthropic turns off cybersecurit-1",
+      "topicKey": "economie",
+      "topicLabel": "Économie",
+      "source": "The Guardian Business",
+      "perspective": "UK / Monde",
+      "kind": "independent",
+      "lang": "en-US",
       "isDeclaration": false,
-      "titre": "Les r&#xE9;solutions du Nouvel An marchent plus souvent qu'on ne le croit, selon une &#xE9;tude",
-      "resume": "Selon cette &#xE9;tude, six personnes sur dix continuent &#xE0; respecter leurs engagements au bout de douze mois.",
-      "lien": "https://www.franceinfo.fr/monde/nouvel-an-2026/les-resolutions-du-nouvel-an-marchent-plus-souvent-qu-on-ne-le-croit-selon-une-etude_8348936.html#xtor=RSS-3-%5Bmonde%5D",
-      "pubDate": "2026-12-29T21:57:07.000Z"
+      "titre": "Anthropic turns off cybersecurity test after AI scanned users’ desktops",
+      "resume": "Independent researchers discovered Umber Finch tool was quietly collecting information from some Claude accounts Anthropic turned off a fraud-prevention test from its Claude Desktop product that had scanned data on some users’ computers,…",
+      "lien": "https://www.theguardian.com/technology/2026/dec/29/anthropic-fraud-prevention-test-ai-users-data-scan",
+      "pubDate": "2026-12-29T21:57:03.000Z"
     },
     {
       "id": "monde-cubans tell of anxiety and fears-2",
@@ -1334,7 +1446,7 @@
       "pubDate": "2026-12-29T21:34:32.000Z"
     },
     {
-      "id": "environnement-nasa awards program analysis sup-0",
+      "id": "environnement-nasa awards program analysis sup-2",
       "topicKey": "environnement",
       "topicLabel": "Environnement",
       "source": "NASA Breaking",
@@ -1348,7 +1460,7 @@
       "pubDate": "2026-12-29T21:05:59.000Z"
     },
     {
-      "id": "culture-ces chansons qui font les f xea -3",
+      "id": "culture-ces chansons qui font les f xea -4",
       "topicKey": "culture",
       "topicLabel": "Culture",
       "source": "France Info Culture",
@@ -1376,18 +1488,18 @@
       "pubDate": "2026-12-29T20:41:40.000Z"
     },
     {
-      "id": "monde-congo les opposants jean marie m-3",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "RFI",
-      "perspective": "Francophonie / Monde",
-      "kind": "public",
-      "lang": "fr-FR",
+      "id": "economie-elizabeth holmes lawyers ask jud-3",
+      "topicKey": "economie",
+      "topicLabel": "Économie",
+      "source": "The Guardian Business",
+      "perspective": "UK / Monde",
+      "kind": "independent",
+      "lang": "en-US",
       "isDeclaration": false,
-      "titre": "Congo: les opposants Jean-Marie Michel Mokoko et André Okombi Salissa libérés de prison",
-      "resume": "Au Congo, le général Jean-Marie Michel Mokoko et André Okombi Salissa, deux des principaux opposants du pays, sont libres, a confirmé à RFI ce 29 décembre l'un de leurs avocats, maître Yvon Éric Ibouanga. Détenus respectivement depuis juin…",
-      "lien": "https://www.rfi.fr/fr/afrique/20261229-congo-brazzaville-les-opposants-jean-marie-michel-mokoko-et-andr%C3%A9-okombi-salissa-lib%C3%A9r%C3%A9s-de-prison",
-      "pubDate": "2026-12-29T20:22:45.000Z"
+      "titre": "Elizabeth Holmes lawyers ask judge to throw out fraud conviction",
+      "resume": "Holmes serving 10-year sentence in Texas prison as lawyers allege prosecutors withheld ‘critical data’ from defense Lawyers for Elizabeth Holmes asked a court to throw out her 10-year sentence for fraud, months after the jailed Theranos…",
+      "lien": "https://www.theguardian.com/us-news/2026/dec/29/elizabeth-holmes-lawyers-bid-overturn-conviction",
+      "pubDate": "2026-12-29T20:20:07.000Z"
     },
     {
       "id": "declarations-xpeng ceo says humanoid robots c-0",
@@ -1404,20 +1516,6 @@
       "pubDate": "2026-12-29T20:15:00.000Z"
     },
     {
-      "id": "declarations-franchise model alive strong and-5",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "Google News · Dirigeants",
-      "perspective": "Interviews & propos",
-      "kind": "aggregator",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Franchise model ‘alive,’ ‘strong’ and ‘growing,’ KW CEO says - RealEstateNews.com",
-      "resume": "Franchise model ‘alive,’ ‘strong’ and ‘growing,’ KW CEO says &nbsp;&nbsp; RealEstateNews.com",
-      "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNSjc3bnF3OHIyd3A1UmJfNUxITDBrb2wySnZBSHhkQ0hxR1JZTkZCRS16b05OaDZwN2FhaHUyVHpxR0IzTTFscllldXNhNlhQaC1sLUdpcGczUU1xcDVteC15UlcyelBQZHlWRFFPZE5oSExWbE5EXzJpOS1Mc0V0QWEtRmtvczN0ekVMNjVzOElVMm9tSU53dV9R?oc=5",
-      "pubDate": "2026-12-29T19:46:11.000Z"
-    },
-    {
       "id": "tech-deux astronautes ont r xe9 ussi -1",
       "topicKey": "tech",
       "topicLabel": "Tech & sciences",
@@ -1432,7 +1530,7 @@
       "pubDate": "2026-12-29T19:25:00.000Z"
     },
     {
-      "id": "culture-les pertes li xe9 es xe0 la gr x-4",
+      "id": "culture-les pertes li xe9 es xe0 la gr x-5",
       "topicKey": "culture",
       "topicLabel": "Culture",
       "source": "France Info Culture",
@@ -1502,7 +1600,7 @@
       "pubDate": "2026-12-29T18:10:01.000Z"
     },
     {
-      "id": "culture-9 temples vers le ciel en thaila-2",
+      "id": "culture-9 temples vers le ciel en thaila-3",
       "topicKey": "culture",
       "topicLabel": "Culture",
       "source": "Le Monde Culture",
@@ -1516,7 +1614,7 @@
       "pubDate": "2026-12-29T18:00:03.000Z"
     },
     {
-      "id": "culture-you can see everything une immer-3",
+      "id": "culture-you can see everything une immer-4",
       "topicKey": "culture",
       "topicLabel": "Culture",
       "source": "Le Monde Culture",
@@ -1530,21 +1628,21 @@
       "pubDate": "2026-12-29T17:30:00.000Z"
     },
     {
-      "id": "culture-ang xe9 lique kidjo xa0 je suis -5",
-      "topicKey": "culture",
-      "topicLabel": "Culture",
-      "source": "France Info Culture",
-      "perspective": "France / UE",
-      "kind": "public",
-      "lang": "fr-FR",
+      "id": "economie-dozens of polymarket accounts pl-4",
+      "topicKey": "economie",
+      "topicLabel": "Économie",
+      "source": "The Guardian Business",
+      "perspective": "UK / Monde",
+      "kind": "independent",
+      "lang": "en-US",
       "isDeclaration": false,
-      "titre": "Ang&#xE9;lique Kidjo&#xA0;: \"Je suis toujours en train de me demander si j'ai fait un bon concert\"",
-      "resume": "L'autrice, compositrice et interpr&#xE8;te b&#xE9;ninoise Ang&#xE9;lique Kidjo est l'invit&#xE9;e exceptionnelle, toute cette semaine du Monde &#xC9;lodie, &#xE0; l'occasion de la sortie de son album \"Hope!!\" et de ses concerts en France.…",
-      "lien": "https://www.franceinfo.fr/replay-radio/le-monde-d-elodie/angelique-kidjo-je-suis-toujours-en-train-de-me-demander-si-j-ai-fait-un-bon-concert_8314728.html#xtor=RSS-3-%5Bculture%5D",
-      "pubDate": "2026-12-29T17:15:42.000Z"
+      "titre": "Dozens of Polymarket accounts placed bets on US strike on Cuba hours before military action – report",
+      "resume": "An analytics firm said 61 new accounts placed bets worth $17,000 on US strike, raising concerns about insider trading Dozens of newly created accounts placed bets on the prediction market platform Polymarket ahead of the US strike on Cuba…",
+      "lien": "https://www.theguardian.com/world/2026/dec/29/polymarket-bets-us-attack-cuba",
+      "pubDate": "2026-12-29T17:22:00.000Z"
     },
     {
-      "id": "culture-les films preferes des lecteurs -4",
+      "id": "culture-les films preferes des lecteurs -5",
       "topicKey": "culture",
       "topicLabel": "Culture",
       "source": "Le Monde Culture",
@@ -1558,7 +1656,7 @@
       "pubDate": "2026-12-29T17:00:14.000Z"
     },
     {
-      "id": "tech-en 2026 les maths ont ete submer-4",
+      "id": "tech-en 2026 les maths ont ete submer-5",
       "topicKey": "tech",
       "topicLabel": "Tech & sciences",
       "source": "Le Monde Pixels",
@@ -1584,104 +1682,6 @@
       "resume": "Parmi les objets consid&#xE9;r&#xE9;s comme dangereux, la douane explique mardi avoir saisi des jouets pour enfant ou encore des s&#xE8;che-cheveux \"non conformes\".",
       "lien": "https://www.franceinfo.fr/economie/commerce/les-douanes-saisissent-pres-de-300-000-produits-dangereux-au-port-de-marseille_8348810.html#xtor=RSS-3-%5Bsante%5D",
       "pubDate": "2026-12-29T16:27:14.000Z"
-    },
-    {
-      "id": "tech-the beats powerbeats pro 2 are 8-2",
-      "topicKey": "tech",
-      "topicLabel": "Tech & sciences",
-      "source": "The Verge",
-      "perspective": "US / Tech",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "The Beats Powerbeats Pro 2 are $80 off, marking a new low price",
-      "resume": "If getting more exercise is on your list of New Year’s resolutions, some of our favorite fitness earbuds, the Beats Powerbeats Pro 2, have dropped to a new low price. Now through December 31st, you can buy the black-and-gray model for…",
-      "lien": "https://www.theverge.com/gadgets/1063007/beats-powerbeats-pro-2-google-nest-thermostat-deal-sale",
-      "pubDate": "2026-12-29T16:23:09.000Z"
-    },
-    {
-      "id": "economie-discount retailer poundstretcher-0",
-      "topicKey": "economie",
-      "topicLabel": "Économie",
-      "source": "BBC Business",
-      "perspective": "UK / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Discount retailer Poundstretcher on brink of administration",
-      "resume": "The firm now has 10 business days of breathing room from its creditors as efforts continue to find a new owner.",
-      "lien": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss",
-      "pubDate": "2026-12-29T16:18:28.000Z"
-    },
-    {
-      "id": "economie-huawei le geant chinois des tele-5",
-      "topicKey": "economie",
-      "topicLabel": "Économie",
-      "source": "Le Monde Éco",
-      "perspective": "France / UE",
-      "kind": "independent",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Huawei, le géant chinois des télécoms, a mis en vente son usine flambant neuve en Alsace",
-      "resume": "Menacé de voir ses équipements télécoms bannis de l’Union européenne, ce fleuron de la tech chinoise, qui ambitionnait de fabriquer des antennes 4G et 5G dans ce vaste complexe de 52 000 mètres carrés, a été contraint de changer son projet.",
-      "lien": "https://www.lemonde.fr/economie/article/2026/12/29/huawei-le-geant-chinois-des-telecoms-a-mis-en-vente-son-usine-flambant-neuve-en-alsace_6826280_3234.html",
-      "pubDate": "2026-12-29T16:15:10.000Z"
-    },
-    {
-      "id": "tech-wooting s 100he is its next full-3",
-      "topicKey": "tech",
-      "topicLabel": "Tech & sciences",
-      "source": "The Verge",
-      "perspective": "US / Tech",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Wooting’s 100HE is its next full-size keyboard, coming in 2027",
-      "resume": "Wooting is returning to full-size keyboards with the 100HE, the successor to the Wooting Two HE it launched nearly six years ago. The 100HE is slated to launch in Q3 2027, but Wooting hasn't announced how much it will cost yet. Its teaser…",
-      "lien": "https://www.theverge.com/tech/1063259/wooting-100he-gaming-keyboard",
-      "pubDate": "2026-12-29T16:04:50.000Z"
-    },
-    {
-      "id": "environnement-california s most scenic highway-0",
-      "topicKey": "environnement",
-      "topicLabel": "Environnement",
-      "source": "The Guardian Env.",
-      "perspective": "UK / Monde",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "California’s most scenic highway is crumbling into the Pacific. Can it survive?",
-      "resume": "In 90 years since construction began, Highway 1 has battled mudslides, wildfires and coastal erosion. Viability questions linger after a year of extreme weather California ’s most scenic highway was built on borrowed time. The section of…",
-      "lien": "https://www.theguardian.com/us-news/ng-interactive/2026/dec/29/california-highway-1-pacific-ocean-future-climate",
-      "pubDate": "2026-12-29T16:00:04.000Z"
-    },
-    {
-      "id": "sante-what my grandparents wartime let-0",
-      "topicKey": "sante",
-      "topicLabel": "Santé",
-      "source": "The Guardian Health",
-      "perspective": "UK / Santé",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "What my grandparents’ wartime letters told me about resilience in a time of uncertainty | Gaby Hinsliff",
-      "resume": "As Britain edges towards a prewar footing, we may brace ourselves for hysteria and panic. But it’s the loneliness and monotony we really need to prepare for We found the letters buried at the back of a cupboard, behind my mother’s stash of…",
-      "lien": "https://www.theguardian.com/commentisfree/2026/dec/29/grandparents-wartime-letters-prewar-resilience-britain",
-      "pubDate": "2026-12-29T16:00:04.000Z"
-    },
-    {
-      "id": "culture-un monde entre nous les aleas d -5",
-      "topicKey": "culture",
-      "topicLabel": "Culture",
-      "source": "Le Monde Culture",
-      "perspective": "France / UE",
-      "kind": "independent",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "« Un monde entre nous » : les aléas d’une amitié, de l’enfance à l’âge adulte",
-      "resume": "Dans ce film d’animation, le Japonais Kohei Kadowaki s’attache à raconter, en alternant les points de vue, l’itinéraire croisé de deux camarades de classe aux destins divergents.",
-      "lien": "https://www.lemonde.fr/culture/article/2026/12/29/un-monde-entre-nous-les-aleas-d-une-amitie-de-l-enfance-a-l-age-adulte_6826277_3246.html",
-      "pubDate": "2026-12-29T16:00:04.000Z"
     }
   ]
 }
