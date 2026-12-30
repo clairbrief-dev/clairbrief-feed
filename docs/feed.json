@@ -1,10 +1,234 @@
 {
-  "generatedAt": "2026-12-30T00:42:33.781Z",
+  "generatedAt": "2026-12-30T01:54:21.092Z",
   "count": 120,
   "sourcesCount": 31,
   "items": [
     {
-      "id": "economie-le bresil interdit d exporter sa-0",
+      "id": "declarations-man apprehended after parachutin-0",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Man apprehended after parachuting from Leaning Tower of Pisa in Italy — agency",
+      "resume": "According to a report by Adnkronos, the man was identified after a video of his stunt was posted on a social network and was detained by police as he attempted to leave the municipality",
+      "lien": "https://tass.com/society/2243153",
+      "pubDate": "2026-12-30T01:44:59.000Z"
+    },
+    {
+      "id": "monde-congo brazzaville deux figures d-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "France 24",
+      "perspective": "France / Int.",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Congo-Brazzaville : deux figures de l'opposition, Mokoko et Okombi Salissa, libérées",
+      "resume": "L'ex-chef d'État-major Jean-Marie Michel Mokoko et l'ancien ministre André Okombi Salissa, condamnés en 2018 et 2019 à vingt ans de prison, ont été libérés mardi au Congo-Brazzaville, rapporte l'Agence France-Presse (AFP). Selon un de…",
+      "lien": "https://www.france24.com/fr/afrique/20261230-congo-brazzaville-deux-figures-opposition-jean-marie-michel-mokoko-okombi-andre-okombi-salissa-liberees-sassou-guesso-prison",
+      "pubDate": "2026-12-30T01:42:41.000Z"
+    },
+    {
+      "id": "monde-cuba backlash puts distance betw-1",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "BBC World",
+      "perspective": "UK / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Cuba backlash puts distance between US and European allies",
+      "resume": "The BBC's Tom Bateman explains how the emergency UN meeting seemed to put distance between US and its European allies.",
+      "lien": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss",
+      "pubDate": "2026-12-30T01:33:11.000Z"
+    },
+    {
+      "id": "monde-des canaux de discussions entre -1",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "France 24",
+      "perspective": "France / Int.",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Des canaux de discussions entre les États-Unis et Cuba",
+      "resume": "Des canaux de discussions persistent entre les États-Unis et Cuba. Sans annonce officielle, Donald Trump a évoqué mardi à Mar-a-Lago des \"discussions au plus haut niveau de l'État cubain\". Côté cubain, on assure qu'on ne négociera pas sous…",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261230-des-canaux-de-discussions-entre-les-%C3%A9tats-unis-et-cuba",
+      "pubDate": "2026-12-30T01:30:17.000Z"
+    },
+    {
+      "id": "tech-america weaponised interdependen-0",
+      "topicKey": "tech",
+      "topicLabel": "Tech & sciences",
+      "source": "SCMP Tech",
+      "perspective": "Asie / Tech",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "America weaponised interdependence. China may return the favour",
+      "resume": "The Export Controls Modernisation Act of 2026 cleared Congress last week, with the Senate approving it by unanimous consent and a 331-0 vote in the House of Representatives with 101 members not voting. It will now become law without US…",
+      "lien": "https://www.scmp.com/opinion/china-opinion/article/3379449/america-weaponised-interdependence-china-may-return-favour",
+      "pubDate": "2026-12-30T01:30:09.000Z"
+    },
+    {
+      "id": "monde-us defends attack on cuba after -0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "BBC World",
+      "perspective": "UK / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+      "resume": "UN Secretary General António Guterres accused the US of breaching international law with the strike.",
+      "lien": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+      "pubDate": "2026-12-30T01:21:28.000Z"
+    },
+    {
+      "id": "economie-google says cutting edge ai code-1",
+      "topicKey": "economie",
+      "topicLabel": "Économie",
+      "source": "BBC Business",
+      "perspective": "UK / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Google says cutting-edge AI code stolen in Christmas hack",
+      "resume": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
+      "lien": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+      "pubDate": "2026-12-30T01:21:01.000Z"
+    },
+    {
+      "id": "monde-us arrests businessman with alle-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "US arrests businessman with alleged ties to Venezuela’s Nicolas Maduro",
+      "resume": "The US Department of Justice has accused Walid Badih El Hage of bribery to acquire contracts during Maduro&#039;s tenure.",
+      "lien": "https://www.aljazeera.com/news/2026/12/30/us-arrests-businessman-with-alleged-ties-to-venezuelas-nicolas-maduro?traffic_source=rss",
+      "pubDate": "2026-12-30T01:13:25.000Z"
+    },
+    {
+      "id": "monde-the end of the world why some ex-5",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "BBC World",
+      "perspective": "UK / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "The end of the world? Why some experts are worried - and others aren't",
+      "resume": "2026 saw apocalyptic predictions about the end of the world. What are the real threats?",
+      "lien": "https://www.bbc.co.uk/news/articles/cw300l7240gdo?at_medium=RSS&at_campaign=rss",
+      "pubDate": "2026-12-30T01:03:49.000Z"
+    },
+    {
+      "id": "economie-china pushes powerful soes to ta-0",
+      "topicKey": "economie",
+      "topicLabel": "Économie",
+      "source": "SCMP Business",
+      "perspective": "Asie / Économie",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "China pushes powerful SOEs to take greater role in stabilising stock market",
+      "resume": "China’s state asset watchdog plans to push central state-owned enterprises (SOEs) to step up share buy-backs and stake increases, as well as adjust its performance assessment criteria to encourage listed SOEs to help stabilise the stock…",
+      "lien": "https://www.scmp.com/business/banking-finance/article/3379740/china-pushes-powerful-soes-take-greater-role-stabilising-stock-market",
+      "pubDate": "2026-12-30T01:02:34.000Z"
+    },
+    {
+      "id": "monde-muslims in german town to lose p-1",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Muslims in German town to lose prayer space after AfD resolution",
+      "resume": "Velten&#039;s Muslim and Christian leaders criticise the town council&#039;s decision to drop the group&#039;s prayer lease.",
+      "lien": "https://www.aljazeera.com/news/2026/12/30/muslims-in-german-town-to-lose-prayer-space-after-afd-resolution?traffic_source=rss",
+      "pubDate": "2026-12-30T00:56:56.000Z"
+    },
+    {
+      "id": "economie-deces de paul jorion anthropolog-0",
+      "topicKey": "economie",
+      "topicLabel": "Économie",
+      "source": "Le Monde Éco",
+      "perspective": "France / UE",
+      "kind": "independent",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Décès de Paul Jorion, anthropologue et économiste belge qui avait anticipé la crise des subprimes",
+      "resume": "Auteur de nombreux essais, Paul Jorion a d’abord enseigné l’anthropologie sociale à Bruxelles et à Cambridge avant de s’intéresser à la finance.",
+      "lien": "https://www.lemonde.fr/disparitions/article/2026/12/30/deces-de-paul-jorion-anthropologue-et-economiste-belge-qui-avait-anticipe-la-crise-des-subprimes_6826450_3382.html",
+      "pubDate": "2026-12-30T00:56:50.000Z"
+    },
+    {
+      "id": "chine_asie-furore over daily life monitors -0",
+      "topicKey": "chine_asie",
+      "topicLabel": "Chine & Asie",
+      "source": "SCMP Asia",
+      "perspective": "Asie-Pacifique",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Furore over ‘daily life monitors’ plan for foreigners in Japan’s Miyazaki",
+      "resume": "Governor-elect of Miyazaki prefecture Hideo Higashikokubaru said on Tuesday he would consider appointing officers to monitor the daily lives of foreign residents, if necessary, in the southwestern Japanese prefecture. The…",
+      "lien": "https://www.scmp.com/news/asia/east-asia/article/3379739/furore-over-daily-life-monitors-plan-foreigners-japans-miyazaki",
+      "pubDate": "2026-12-30T00:52:56.000Z"
+    },
+    {
+      "id": "declarations-ukrainian army suffers over 450 -1",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Ukrainian army suffers over 450,000 casualties this year — TASS calculations",
+      "resume": "The estimate is based on data of the Russian Defense Ministry on the special military operation in the period between January 1 and December 29, 2026",
+      "lien": "https://tass.com/defense/2243151",
+      "pubDate": "2026-12-30T00:49:53.000Z"
+    },
+    {
+      "id": "monde-adoption rights campaigner philo-4",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "BBC World",
+      "perspective": "UK / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Adoption rights campaigner Philomena Lee dies aged 93",
+      "resume": "Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena.",
+      "lien": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
+      "pubDate": "2026-12-30T00:47:02.000Z"
+    },
+    {
+      "id": "monde-keeps hope alive a year of seeki-2",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "‘Keeps hope alive’: A year of seeking accountability for US foreign policy",
+      "resume": "As 2026 saw escalations of US military actions abroad, some groups have pursued domestic justice.",
+      "lien": "https://www.aljazeera.com/news/2026/12/30/keeps-hope-alive-a-year-of-seeking-accountability-for-us-foreign-policy?traffic_source=rss",
+      "pubDate": "2026-12-30T00:45:12.000Z"
+    },
+    {
+      "id": "economie-le bresil interdit d exporter sa-1",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "Le Monde Éco",
@@ -32,7 +256,7 @@
       "pubDate": "2026-12-30T00:14:52.000Z"
     },
     {
-      "id": "monde-la capitale ukrainienne attaquee-0",
+      "id": "monde-la capitale ukrainienne attaquee-2",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France 24",
@@ -46,7 +270,7 @@
       "pubDate": "2026-12-30T00:09:55.000Z"
     },
     {
-      "id": "monde-mahamid arabs fleeing niger rais-0",
+      "id": "monde-mahamid arabs fleeing niger rais-3",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -60,7 +284,7 @@
       "pubDate": "2026-12-30T00:01:08.000Z"
     },
     {
-      "id": "chine_asie-japan s 620 hour language and cu-0",
+      "id": "chine_asie-japan s 620 hour language and cu-1",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP Asia",
@@ -88,7 +312,7 @@
       "pubDate": "2026-12-30T00:00:20.000Z"
     },
     {
-      "id": "economie-from local comfort food to globa-0",
+      "id": "economie-from local comfort food to globa-1",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "SCMP Business",
@@ -102,7 +326,7 @@
       "pubDate": "2026-12-30T00:00:14.000Z"
     },
     {
-      "id": "monde-iran war live trump says tehran -1",
+      "id": "monde-iran war live trump says tehran -4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -116,7 +340,7 @@
       "pubDate": "2026-12-30T00:00:00.000Z"
     },
     {
-      "id": "monde-astronauts complete spacewalk to-2",
+      "id": "monde-astronauts complete spacewalk to-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -130,7 +354,7 @@
       "pubDate": "2026-12-29T23:58:34.000Z"
     },
     {
-      "id": "declarations-putin extends new year s greetin-0",
+      "id": "declarations-putin extends new year s greetin-2",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -142,20 +366,6 @@
       "resume": "The Russian president noted that in the outgoing year, Moscow and Pyongyang actively cooperated in the political, trade and economic, humanitarian and other spheres",
       "lien": "https://tass.com/politics/2243149",
       "pubDate": "2026-12-29T23:54:02.000Z"
-    },
-    {
-      "id": "monde-manchester city draw at everton -3",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Manchester City draw at Everton to stumble in Premier League title race",
-      "resume": "Gianluigi Donnarumma benched, but City fail to find a way past struggling Everton; Arsenal have chance to go six clear.",
-      "lien": "https://www.aljazeera.com/sports/2026/12/29/man-city-stumble-in-everton-stalemate-brighton-held-by-spurs?traffic_source=rss",
-      "pubDate": "2026-12-29T23:52:07.000Z"
     },
     {
       "id": "monde-us arrests venezuelan businessma-0",
@@ -170,34 +380,6 @@
       "resume": "The ⁠US Justice ⁠Department said on Tuesday that ⁠a Homeland Security task force arrested a Venezuelan businessman with ties to the government of ousted Venezuelan President Nicolas Maduro on money laundering charges involving Venezuelan…",
       "lien": "https://www.scmp.com/news/world/united-states-canada/article/3379737/us-arrests-venezuelan-businessman-maduro-ties-money-laundering-charges-doj-says",
       "pubDate": "2026-12-29T23:49:42.000Z"
-    },
-    {
-      "id": "monde-what roles did marco rubio and p-4",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "What roles did Marco Rubio and Pete Hegseth play in US strikes on Cuba?",
-      "resume": "Both officials play distinct but significant roles in shaping the strategy, diplomacy and consequences of an attack.",
-      "lien": "https://www.aljazeera.com/news/2026/12/29/what-roles-did-marco-rubio-and-pete-hegseth-play-in-us-strikes-on-cuba?traffic_source=rss",
-      "pubDate": "2026-12-29T23:44:52.000Z"
-    },
-    {
-      "id": "monde-iran warns seoul over expanding -5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Iran warns Seoul over expanding naval operations near Strait of Hormuz",
-      "resume": "South Korea&#039;s parliament voted to extend its naval unit&#039;s mandate to waters south of Oman to aid ship transits.",
-      "lien": "https://www.aljazeera.com/news/2026/12/29/iran-warns-seoul-over-expanding-naval-operations-near-strait-of-hormuz?traffic_source=rss",
-      "pubDate": "2026-12-29T23:42:03.000Z"
     },
     {
       "id": "monde-soudan la ligue arabe condamne a-2",
@@ -256,7 +438,7 @@
       "pubDate": "2026-12-29T23:02:50.000Z"
     },
     {
-      "id": "economie-how hedge funds and quant firms -1",
+      "id": "economie-how hedge funds and quant firms -2",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "SCMP Business",
@@ -368,7 +550,7 @@
       "pubDate": "2026-12-29T22:36:03.000Z"
     },
     {
-      "id": "declarations-kiev chisinau s possible provoca-1",
+      "id": "declarations-kiev chisinau s possible provoca-3",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -424,7 +606,7 @@
       "pubDate": "2026-12-29T22:19:04.000Z"
     },
     {
-      "id": "monde-senegal idrissa seck de retour e-1",
+      "id": "monde-senegal idrissa seck de retour e-3",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France 24",
@@ -522,7 +704,7 @@
       "pubDate": "2026-12-29T22:07:11.000Z"
     },
     {
-      "id": "tech-muddled middle the us ai chip di-1",
+      "id": "tech-muddled middle the us ai chip di-2",
       "topicKey": "tech",
       "topicLabel": "Tech & sciences",
       "source": "SCMP Tech",
@@ -606,7 +788,7 @@
       "pubDate": "2026-12-29T21:39:08.000Z"
     },
     {
-      "id": "monde-cubans tell of anxiety and fears-1",
+      "id": "monde-cubans tell of anxiety and fears-2",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "BBC World",
@@ -662,7 +844,7 @@
       "pubDate": "2026-12-29T21:05:18.000Z"
     },
     {
-      "id": "declarations-un security council meeting reve-2",
+      "id": "declarations-un security council meeting reve-4",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -676,7 +858,7 @@
       "pubDate": "2026-12-29T21:04:43.000Z"
     },
     {
-      "id": "declarations-trump eyes new military operatio-3",
+      "id": "declarations-trump eyes new military operatio-5",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -690,7 +872,7 @@
       "pubDate": "2026-12-29T20:59:58.000Z"
     },
     {
-      "id": "tech-google says hacker stole code fr-2",
+      "id": "tech-google says hacker stole code fr-3",
       "topicKey": "tech",
       "topicLabel": "Tech & sciences",
       "source": "SCMP Tech",
@@ -704,21 +886,7 @@
       "pubDate": "2026-12-29T20:56:01.000Z"
     },
     {
-      "id": "declarations-in terms of security countries s-4",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "In terms of security, countries should rely on UN Security Council, not US — Sachs",
-      "resume": "The economist added during an emergency UN Security Council meeting on Cuba that many governments, by contrast, rely on the administration of US President Donald Trump",
-      "lien": "https://tass.com/world/2243141",
-      "pubDate": "2026-12-29T20:55:59.000Z"
-    },
-    {
-      "id": "monde-crise cubaine l onu prisonniere -2",
+      "id": "monde-crise cubaine l onu prisonniere -4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France 24",
@@ -732,21 +900,7 @@
       "pubDate": "2026-12-29T20:52:58.000Z"
     },
     {
-      "id": "declarations-ukraine to allocate 1 billion eu-5",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Ukraine to allocate 1 billion euros from EU loan to weapons production — PM",
-      "resume": "Sergey Koretsky said that grants on joint production with foreign partners cover air and missile defense systems, missiles and ammunition, drones and counter-drone systems",
-      "lien": "https://tass.com/world/2243139",
-      "pubDate": "2026-12-29T20:50:03.000Z"
-    },
-    {
-      "id": "monde-menace reelle ou coup de bluff c-3",
+      "id": "monde-menace reelle ou coup de bluff c-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France 24",
@@ -772,20 +926,6 @@
       "resume": "Reading people info on RFK Jr.'s statements makes an existing polarization worse.",
       "lien": "https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants/",
       "pubDate": "2026-12-29T20:41:40.000Z"
-    },
-    {
-      "id": "monde-us defends attack on cuba after -0",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "BBC World",
-      "perspective": "UK / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
-      "resume": "UN Secretary General António Guterres accused the US of breaching international law with the strike.",
-      "lien": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
-      "pubDate": "2026-12-29T20:40:58.000Z"
     },
     {
       "id": "declarations-china condemns us strike on cuba-1",
@@ -844,18 +984,18 @@
       "pubDate": "2026-12-29T20:15:00.000Z"
     },
     {
-      "id": "monde-joseph menconi figure du grand b-4",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "France 24",
-      "perspective": "France / Int.",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Joseph Menconi, figure du grand banditisme corse, assassiné à Cannes",
-      "resume": "Joseph Menconi, figure du grand banditisme corse, a été abattu mardi au volant de sa voiture à Cannes dans un règlement de comptes qui a également fait un blessé, a-t-on appris auprès du procureur de Grasse, Eric Camous.",
-      "lien": "https://www.france24.com/fr/france/20261229-joseph-menconi-figure-du-grand-banditisme-corse-assassin%C3%A9-%C3%A0-cannes",
-      "pubDate": "2026-12-29T19:38:15.000Z"
+      "id": "declarations-franchise model alive strong and-3",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "Google News · Dirigeants",
+      "perspective": "Interviews & propos",
+      "kind": "aggregator",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Franchise model ‘alive,’ ‘strong’ and ‘growing,’ KW CEO says - RealEstateNews.com",
+      "resume": "Franchise model ‘alive,’ ‘strong’ and ‘growing,’ KW CEO says &nbsp;&nbsp; RealEstateNews.com",
+      "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNSjc3bnF3OHIyd3A1UmJfNUxITDBrb2wySnZBSHhkQ0hxR1JZTkZCRS16b05OaDZwN2FhaHUyVHpxR0IzTTFscllldXNhNlhQaC1sLUdpcGczUU1xcDVteC15UlcyelBQZHlWRFFPZE5oSExWbE5EXzJpOS1Mc0V0QWEtRmtvczN0ekVMNjVzOElVMm9tSU53dV9R?oc=5",
+      "pubDate": "2026-12-29T19:46:11.000Z"
     },
     {
       "id": "tech-deux astronautes ont r xe9 ussi -0",
@@ -928,34 +1068,6 @@
       "pubDate": "2026-12-29T18:28:35.000Z"
     },
     {
-      "id": "monde-bousculade au concert de tiakola-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "France 24",
-      "perspective": "France / Int.",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Bousculade au concert de Tiakola : le Cameroun sous le choc, les familles en deuil",
-      "resume": "L'heure est au recueillement au Cameroun. Les familles des 21 victimes de la bousculade survenue alors d’un concert de l’artiste franco-congolais Tiakola sont sous le choc. Alors que le gouvernement camerounais affirme que les…",
-      "lien": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261229-bousculade-au-concert-de-tiakola-le-cameroun-sous-le-choc-les-familles-en-deuil",
-      "pubDate": "2026-12-29T18:24:09.000Z"
-    },
-    {
-      "id": "declarations-ukrainian foreign minister says -3",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "Google News · Dirigeants",
-      "perspective": "Interviews & propos",
-      "kind": "aggregator",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Ukrainian Foreign Minister Says Agreement Reached to Secure New Air Defence Interceptors - U.S. News & World Report",
-      "resume": "Ukrainian Foreign Minister Says Agreement Reached to Secure New Air Defence Interceptors &nbsp;&nbsp; U.S. News & World Report",
-      "lien": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPaTVZbmktM2M1VElvSGhkSmxPaUtPTUlFV0p2QkswSFVaZ25pdDJITjd5NVFCXzNWbk1wMDNYd2dpdXpWeUlkSzdMSWFHTXVzanRza203VUc2QjYxWnBWZS1yalF4cEZpQ1owbTdSdXBNR1pPMVFNWi15aU8zZVgwdmF0WWlCTVBUNjVla0RoU3JkcVlDVF8wcWJ1WTZmVTFaY1FQQl9FaWhHbl9pTVB6dTlBcDltN2JjclQ0U2ZPekxZNlZrTTNxajZ3VHpMVWJSeFJCQ3prRkphZw?oc=5",
-      "pubDate": "2026-12-29T18:12:00.000Z"
-    },
-    {
       "id": "economie-musk zuckerberg altman amodei to-0",
       "topicKey": "economie",
       "topicLabel": "Économie",
@@ -1012,11 +1124,11 @@
       "pubDate": "2026-12-29T17:57:23.000Z"
     },
     {
-      "id": "monde-eleven year old becomes mongolia-4",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "BBC World",
-      "perspective": "UK / Monde",
+      "id": "chine_asie-eleven year old becomes mongolia-2",
+      "topicKey": "chine_asie",
+      "topicLabel": "Chine & Asie",
+      "source": "BBC Asia",
+      "perspective": "UK / Asie",
       "kind": "public",
       "lang": "en-US",
       "isDeclaration": false,
@@ -1194,7 +1306,7 @@
       "pubDate": "2026-12-29T16:18:28.000Z"
     },
     {
-      "id": "economie-huawei le geant chinois des tele-1",
+      "id": "economie-huawei le geant chinois des tele-2",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "Le Monde Éco",
@@ -1236,7 +1348,7 @@
       "pubDate": "2026-12-29T16:04:50.000Z"
     },
     {
-      "id": "economie-la capacite des entreprises a tr-2",
+      "id": "economie-la capacite des entreprises a tr-3",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "Le Monde Éco",
@@ -1404,7 +1516,7 @@
       "pubDate": "2026-12-29T15:23:02.000Z"
     },
     {
-      "id": "economie-le surendettement des femmes ref-3",
+      "id": "economie-le surendettement des femmes ref-4",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "Le Monde Éco",
@@ -1432,7 +1544,7 @@
       "pubDate": "2026-12-29T15:12:04.000Z"
     },
     {
-      "id": "economie-a clermont ferrand la politique -4",
+      "id": "economie-a clermont ferrand la politique -5",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "Le Monde Éco",
@@ -1488,7 +1600,7 @@
       "pubDate": "2026-12-29T14:56:55.000Z"
     },
     {
-      "id": "chine_asie-deaths rise to 17 from banglades-2",
+      "id": "chine_asie-deaths rise to 17 from banglades-3",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP Asia",
@@ -1544,20 +1656,6 @@
       "pubDate": "2026-12-29T14:37:50.000Z"
     },
     {
-      "id": "monde-one dead and five injured after -3",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "BBC World",
-      "perspective": "UK / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "One dead and five injured after California Sikh temple shooting",
-      "resume": "Police say Sunday's incident appears to have been isolated and there is currently nothing to indicate the Sikh community was intentionally targeted.",
-      "lien": "https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo?at_medium=RSS&at_campaign=rss",
-      "pubDate": "2026-12-29T14:27:41.000Z"
-    },
-    {
       "id": "economie-uk electric car charger rollout -4",
       "topicKey": "economie",
       "topicLabel": "Économie",
@@ -1572,10 +1670,10 @@
       "pubDate": "2026-12-29T14:00:53.000Z"
     },
     {
-      "id": "economie-apple represente aux yeux des ma-5",
-      "topicKey": "economie",
-      "topicLabel": "Économie",
-      "source": "Le Monde Éco",
+      "id": "tech-apple represente aux yeux des ma-3",
+      "topicKey": "tech",
+      "topicLabel": "Tech & sciences",
+      "source": "Le Monde Pixels",
       "perspective": "France / UE",
       "kind": "independent",
       "lang": "fr-FR",
@@ -1584,104 +1682,6 @@
       "resume": "Se tenant à l’écart des investissements colossaux que l’intelligence artificielle requiert, la firme à la pomme caracole en tête des entreprises de la tech les plus rentables de Wall Street, observe Nicolas Chapuis dans sa chronique au «…",
       "lien": "https://www.lemonde.fr/idees/article/2026/12/29/apple-represente-aux-yeux-des-marches-la-valeur-refuge-a-l-ere-de-l-ia-qui-charrie-autant-de-promesses-que-d-inquietudes_6826258_3232.html",
       "pubDate": "2026-12-29T14:00:07.000Z"
-    },
-    {
-      "id": "russie_eurasie-ukrainian pilot among four kille-0",
-      "topicKey": "russie_eurasie",
-      "topicLabel": "Russie & Eurasie",
-      "source": "BBC Europe",
-      "perspective": "UK / Europe",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
-      "resume": "One survivor was recovered after the plane came down on Monday, authorities say.",
-      "lien": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&at_campaign=rss",
-      "pubDate": "2026-12-29T13:52:30.000Z"
-    },
-    {
-      "id": "russie_eurasie-russia and ukraine to complete u-2",
-      "topicKey": "russie_eurasie",
-      "topicLabel": "Russie & Eurasie",
-      "source": "The Moscow Times",
-      "perspective": "Russie / Indépendant",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Russia and Ukraine to Complete U.S.-Brokered Prisoner Swap This Week",
-      "resume": "The two warring countries will each release 700 prisoners of war on Wednesday and Thursday, officials in Moscow said.",
-      "lien": "https://www.themoscowtimes.com/2026/12/29/russia-and-ukraine-to-complete-us-brokered-prisoner-swap-this-week-a812635",
-      "pubDate": "2026-12-29T13:36:15.000Z"
-    },
-    {
-      "id": "tech-minimax overhauls cybersecurity -3",
-      "topicKey": "tech",
-      "topicLabel": "Tech & sciences",
-      "source": "SCMP Tech",
-      "perspective": "Asie / Tech",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "MiniMax overhauls cybersecurity after AI systems repeatedly breach its defences",
-      "resume": "Chinese artificial intelligence developer MiniMax has overhauled its cybersecurity infrastructure after internal tests showed that AI systems were capable of repeatedly penetrating its defences, the company said on Monday. In a post on…",
-      "lien": "https://www.scmp.com/tech/tech-trends/article/3379695/minimax-overhauls-cybersecurity-after-ai-systems-repeatedly-breach-its-defences",
-      "pubDate": "2026-12-29T13:30:10.000Z"
-    },
-    {
-      "id": "declarations-kremlin says trump did not infor-5",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "Google News · Dirigeants",
-      "perspective": "Interviews & propos",
-      "kind": "aggregator",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Kremlin says Trump did not inform Putin of US plans to strike Cuba - Anadolu Ajansı",
-      "resume": "Kremlin says Trump did not inform Putin of US plans to strike Cuba &nbsp;&nbsp; Anadolu Ajansı",
-      "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOaVVKVV8xRG1XR2RNMnI4N0pkNG1iV2JVSWw3NGNKX3NFRjJNSkpDY3FIN2tzQnk4b1ZZY3VGNVJ4NWlDOHVzSlFqSlFhZVpNejNmRVE0S0VHSmFwRW1QdGxSOHVfZVNkQmhBaEpobVVKVHlsdGRHSzJpQTRjcGx3dDNELVZ1cThfaXdpMXN1SFV3OWp1dEhtVnhyT2VkZ3lTRmk3aXpR?oc=5",
-      "pubDate": "2026-12-29T13:23:36.000Z"
-    },
-    {
-      "id": "russie_eurasie-ex deputy defense minister timur-3",
-      "topicKey": "russie_eurasie",
-      "topicLabel": "Russie & Eurasie",
-      "source": "The Moscow Times",
-      "perspective": "Russie / Indépendant",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Ex-Deputy Defense Minister Timur Ivanov Jailed 13.5 Years in Second Corruption Trial",
-      "resume": "The ruling marks the second prison term handed to Ivanov after he was sentenced to 13 years on separate embezzlement charges in 2025.",
-      "lien": "https://www.themoscowtimes.com/2026/12/29/ex-deputy-defense-minister-timur-ivanov-jailed-13-5-years-in-second-corruption-a812634",
-      "pubDate": "2026-12-29T13:08:26.000Z"
-    },
-    {
-      "id": "economie-sanjeev gupta was once seen as s-3",
-      "topicKey": "economie",
-      "topicLabel": "Économie",
-      "source": "The Guardian Business",
-      "perspective": "UK / Monde",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Sanjeev Gupta was once seen as steel’s saviour. Now his empire is collapsing",
-      "resume": "The once-ebullient businessman is struggling to keep control of his global metals operation as litigation and debts pile up The first steelworks that Sanjeev Gupta bought in the UK was in Newport, south Wales. In 2015, VIPs gathered at a…",
-      "lien": "https://www.theguardian.com/business/2026/dec/29/sanjeev-gupta-steel-saviour-empire-collapsing",
-      "pubDate": "2026-12-29T13:00:54.000Z"
-    },
-    {
-      "id": "tech-a look ahead at health news to w-2",
-      "topicKey": "tech",
-      "topicLabel": "Tech & sciences",
-      "source": "Ars Technica",
-      "perspective": "US / Tech",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "A look ahead at health news to watch in 2027 after a brutal year with RFK Jr.",
-      "resume": "There's plenty to look forward to, despite RFK Jr.'s anti-vaccine agenda.",
-      "lien": "https://arstechnica.com/health/2026/12/a-look-ahead-at-health-news-to-watch-in-2027-after-a-brutal-year-with-rfk-jr/",
-      "pubDate": "2026-12-29T13:00:18.000Z"
     }
   ]
 }
