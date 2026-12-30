@@ -1,10 +1,52 @@
 {
-  "generatedAt": "2026-12-29T23:28:12.105Z",
+  "generatedAt": "2026-12-30T00:42:33.781Z",
   "count": 120,
-  "sourcesCount": 30,
+  "sourcesCount": 31,
   "items": [
     {
-      "id": "monde-palestinian american father held-0",
+      "id": "economie-le bresil interdit d exporter sa-0",
+      "topicKey": "economie",
+      "topicLabel": "Économie",
+      "source": "Le Monde Éco",
+      "perspective": "France / UE",
+      "kind": "independent",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Le Brésil, interdit d’exporter sa viande et son miel vers l’Union européenne, envisage des mesures de « réciprocité »",
+      "resume": "Brasilia dénonce un traitement discriminatoire de l’UE et menace d’utiliser tous les recours juridiques pour défendre ses exportations agricoles.",
+      "lien": "https://www.lemonde.fr/economie/article/2026/12/30/le-bresil-interdit-d-exporter-sa-viande-et-son-miel-vers-l-union-europeenne-envisage-des-mesures-de-reciprocite_6826417_3234.html",
+      "pubDate": "2026-12-30T00:36:25.000Z"
+    },
+    {
+      "id": "chine_asie-china s military build up raises-0",
+      "topicKey": "chine_asie",
+      "topicLabel": "Chine & Asie",
+      "source": "SCMP China",
+      "perspective": "Chine / Hong Kong",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "China’s military build-up raises crisis risk with US and allies, Pentagon warns",
+      "resume": "Beijing’s rapid military build-up is heightening the risk of flashpoints involving Washington and its allies, even as the US stresses it has no desire for conflict, according to the Pentagon’s annual assessment released on Tuesday.…",
+      "lien": "https://www.scmp.com/news/us/diplomacy/article/3379738/chinas-military-build-raises-crisis-risk-us-and-allies-pentagon-warns",
+      "pubDate": "2026-12-30T00:14:52.000Z"
+    },
+    {
+      "id": "monde-la capitale ukrainienne attaquee-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "France 24",
+      "perspective": "France / Int.",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "La capitale ukrainienne attaquée quelques heures avant la trêve du Nouvel an",
+      "resume": "Au moins quatre fortes explosions ont retenti à Kiev, peu après minuit mercredi. Ces frappes interviennent avant une pause de 48 heures dans les combats entre l'Ukraine et la Russie, la deuxième des trois trêves de Noël et du Nouvel An…",
+      "lien": "https://www.france24.com/fr/europe/20261230-kiev-capitale-ukrainienne-attaque-quelques-heures-avant-treve-nouvel-an-volodymyr-zelensky-russie-explosions",
+      "pubDate": "2026-12-30T00:09:55.000Z"
+    },
+    {
+      "id": "monde-mahamid arabs fleeing niger rais-0",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -12,13 +54,195 @@
       "kind": "public",
       "lang": "en-US",
       "isDeclaration": false,
-      "titre": "Palestinian-American father held in Israel’s Ofer prison without charge",
-      "resume": "Israeli forces arrested Palestinian-American Hatem Mohtaseb after he visited family in Jerusalem.",
-      "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/29/palestinian-american-father-held-in-israels-ofer-prison-without-charge?traffic_source=rss",
-      "pubDate": "2026-12-29T23:12:08.000Z"
+      "titre": "Mahamid Arabs fleeing Niger raise tensions along Nigeria border",
+      "resume": "Border residents weigh security concerns against family ties and livelihoods.",
+      "lien": "https://www.aljazeera.com/news/2026/12/30/mahamid-arabs-fleeing-niger-raise-tensions-along-nigeria-border?traffic_source=rss",
+      "pubDate": "2026-12-30T00:01:08.000Z"
     },
     {
-      "id": "tech-meta s ai chief called humans st-0",
+      "id": "chine_asie-japan s 620 hour language and cu-0",
+      "topicKey": "chine_asie",
+      "topicLabel": "Chine & Asie",
+      "source": "SCMP Asia",
+      "perspective": "Asie-Pacifique",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Japan’s 620-hour language and culture plan for foreigners draws backlash",
+      "resume": "A government working group has proposed that foreigners who want to settle permanently in Japan complete 620 hours of language and cultural training. Business groups, local councils and migrant-support organisations have raised objections,…",
+      "lien": "https://www.scmp.com/week-asia/people/article/3379680/japans-620-hour-language-and-culture-plan-foreigners-draws-backlash",
+      "pubDate": "2026-12-30T00:00:25.000Z"
+    },
+    {
+      "id": "chine_asie-young chinese officials warned t-1",
+      "topicKey": "chine_asie",
+      "topicLabel": "Chine & Asie",
+      "source": "SCMP China",
+      "perspective": "Chine / Hong Kong",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Young Chinese officials warned to put party and country ahead of career ambitions",
+      "resume": "Young Chinese officials have been told not to put their own careers ahead of public service, with the Communist Party’s mouthpiece warning that thwarted ambition can lead to corruption. In a commentary published on Tuesday, People’s Daily…",
+      "lien": "https://www.scmp.com/news/china/politics/article/3379667/young-chinese-officials-warned-put-party-and-country-ahead-career-ambitions",
+      "pubDate": "2026-12-30T00:00:20.000Z"
+    },
+    {
+      "id": "economie-from local comfort food to globa-0",
+      "topicKey": "economie",
+      "topicLabel": "Économie",
+      "source": "SCMP Business",
+      "perspective": "Asie / Économie",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "From local comfort food to global franchise: Chinese ‘malatang’ king’s South Korea test",
+      "resume": "At around 7pm on a recent Monday, more than half of the dozen tables were occupied at a Yangguofu Malatang restaurant in Yeoksam, an office-packed area in Seoul’s upmarket Gangnam district. Vegetables, fish balls, rice cakes and instant…",
+      "lien": "https://www.scmp.com/business/china-business/article/3379534/local-comfort-food-global-franchise-chinese-malatang-kings-south-korea-test",
+      "pubDate": "2026-12-30T00:00:14.000Z"
+    },
+    {
+      "id": "monde-iran war live trump says tehran -1",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Iran war live: Trump says Tehran ‘desperate’ for deal; Yemen fighting rages",
+      "resume": "US president says Iran &#039;holding out&#039; over Democratic &#039;retribution&#039; threats once the party takes Congress on January 3.",
+      "lien": "https://www.aljazeera.com/news/liveblog/2026/12/30/iran-war-live-trump-says-tehran-desperate-for-deal-yemen-fighting-rages?traffic_source=rss",
+      "pubDate": "2026-12-30T00:00:00.000Z"
+    },
+    {
+      "id": "monde-astronauts complete spacewalk to-2",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Astronauts complete spacewalk to repair ISS cooling system",
+      "resume": "NASA and CSA astronauts Anil Menon and Joshua Kutryk completed a six-hour spacewalk to repair a faulty cooling pump.",
+      "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/29/astronauts-complete-spacewalk-to-repair-iss-cooling-system?traffic_source=rss",
+      "pubDate": "2026-12-29T23:58:34.000Z"
+    },
+    {
+      "id": "declarations-putin extends new year s greetin-0",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Putin extends New Year’s greetings to North Korean leader Kim Jong Un — agency",
+      "resume": "The Russian president noted that in the outgoing year, Moscow and Pyongyang actively cooperated in the political, trade and economic, humanitarian and other spheres",
+      "lien": "https://tass.com/politics/2243149",
+      "pubDate": "2026-12-29T23:54:02.000Z"
+    },
+    {
+      "id": "monde-manchester city draw at everton -3",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Manchester City draw at Everton to stumble in Premier League title race",
+      "resume": "Gianluigi Donnarumma benched, but City fail to find a way past struggling Everton; Arsenal have chance to go six clear.",
+      "lien": "https://www.aljazeera.com/sports/2026/12/29/man-city-stumble-in-everton-stalemate-brighton-held-by-spurs?traffic_source=rss",
+      "pubDate": "2026-12-29T23:52:07.000Z"
+    },
+    {
+      "id": "monde-us arrests venezuelan businessma-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "SCMP World",
+      "perspective": "Asie / International",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "US arrests Venezuelan businessman with Maduro ties on money laundering charges, DoJ says",
+      "resume": "The ⁠US Justice ⁠Department said on Tuesday that ⁠a Homeland Security task force arrested a Venezuelan businessman with ties to the government of ousted Venezuelan President Nicolas Maduro on money laundering charges involving Venezuelan…",
+      "lien": "https://www.scmp.com/news/world/united-states-canada/article/3379737/us-arrests-venezuelan-businessman-maduro-ties-money-laundering-charges-doj-says",
+      "pubDate": "2026-12-29T23:49:42.000Z"
+    },
+    {
+      "id": "monde-what roles did marco rubio and p-4",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "What roles did Marco Rubio and Pete Hegseth play in US strikes on Cuba?",
+      "resume": "Both officials play distinct but significant roles in shaping the strategy, diplomacy and consequences of an attack.",
+      "lien": "https://www.aljazeera.com/news/2026/12/29/what-roles-did-marco-rubio-and-pete-hegseth-play-in-us-strikes-on-cuba?traffic_source=rss",
+      "pubDate": "2026-12-29T23:44:52.000Z"
+    },
+    {
+      "id": "monde-iran warns seoul over expanding -5",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Iran warns Seoul over expanding naval operations near Strait of Hormuz",
+      "resume": "South Korea&#039;s parliament voted to extend its naval unit&#039;s mandate to waters south of Oman to aid ship transits.",
+      "lien": "https://www.aljazeera.com/news/2026/12/29/iran-warns-seoul-over-expanding-naval-operations-near-strait-of-hormuz?traffic_source=rss",
+      "pubDate": "2026-12-29T23:42:03.000Z"
+    },
+    {
+      "id": "monde-soudan la ligue arabe condamne a-2",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "RFI",
+      "perspective": "Francophonie / Monde",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Soudan: la Ligue arabe condamne à l'unanimité l'«agression» éthiopienne",
+      "resume": "Une session extraordinaire de la Ligue arabe s'est tenue ce mardi 29 décembre, sous la présidence de la Tunisie, pour discuter des récentes attaques dans l'est du Soudan, que Khartoum accuse les paramilitaires des Forces de soutien rapide…",
+      "lien": "https://www.rfi.fr/fr/afrique/20261229-soudan-la-ligue-arabe-condamne-%C3%A0-l-unanimit%C3%A9-l-agression-%C3%A9thiopienne",
+      "pubDate": "2026-12-29T23:31:02.000Z"
+    },
+    {
+      "id": "monde-chypre du nord le gouvernement p-4",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "RFI",
+      "perspective": "Francophonie / Monde",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Chypre du Nord: le gouvernement pro-réunification prend ses fonctions et promet «une ère de paix sociale»",
+      "resume": "Ce mardi 29 décembre 2026, un gouvernement de centre gauche favorable à la réunification de Chypre a pris ses fonctions en République turque de Chypre du Nord. La nouvelle Première ministre, Sila Usar Incirli, a été désignée début décembre…",
+      "lien": "https://www.rfi.fr/fr/europe/20261229-chypre-du-nord-le-gouvernement-pro-r%C3%A9unification-prend-ses-fonctions-et-promet-une-%C3%A8re-de-paix-sociale",
+      "pubDate": "2026-12-29T23:26:22.000Z"
+    },
+    {
+      "id": "tech-trump s strikes on cuba put key -0",
+      "topicKey": "tech",
+      "topicLabel": "Tech & sciences",
+      "source": "The Verge",
+      "perspective": "US / Tech",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Trump’s strikes on Cuba put key energy shipping routes at risk",
+      "resume": "The Trump administration's attacks on Cuban military facilities this week suddenly thrust the security of major oil and gas shipping lanes into question. The US is the world's biggest exporter of liquefied natural gas (LNG) used for…",
+      "lien": "https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs",
+      "pubDate": "2026-12-29T23:24:45.000Z"
+    },
+    {
+      "id": "tech-meta s ai chief called humans st-1",
       "topicKey": "tech",
       "topicLabel": "Tech & sciences",
       "source": "The Verge",
@@ -32,7 +256,7 @@
       "pubDate": "2026-12-29T23:02:50.000Z"
     },
     {
-      "id": "economie-how hedge funds and quant firms -0",
+      "id": "economie-how hedge funds and quant firms -1",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "SCMP Business",
@@ -60,7 +284,7 @@
       "pubDate": "2026-12-29T22:59:23.000Z"
     },
     {
-      "id": "monde-north korea s kim condemns us at-0",
+      "id": "monde-north korea s kim condemns us at-1",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "SCMP World",
@@ -88,7 +312,7 @@
       "pubDate": "2026-12-29T22:46:36.000Z"
     },
     {
-      "id": "monde-rdc ou sont passes les presumes -5",
+      "id": "monde-rdc ou sont passes les presumes -3",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "RFI",
@@ -130,7 +354,21 @@
       "pubDate": "2026-12-29T22:38:39.000Z"
     },
     {
-      "id": "declarations-kiev chisinau s possible provoca-0",
+      "id": "declarations-j eprouve toujours des sentiment-0",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "Google News · France/UE",
+      "perspective": "Déclarations FR/UE",
+      "kind": "aggregator",
+      "lang": "fr-FR",
+      "isDeclaration": true,
+      "titre": "« J’éprouve toujours des sentiments positifs envers Trump »: Kim Jong Un affirme entretenir d’excellentes relations avec le président américain - Le Parisien",
+      "resume": "« J’éprouve toujours des sentiments positifs envers Trump »: Kim Jong Un affirme entretenir d’excellentes relations avec le président américain &nbsp;&nbsp; Le Parisien",
+      "lien": "https://news.google.com/rss/articles/CBMivwJBVV95cUxORGJ0VG9Oc1dqbUR3eGpjYlFaNFlIZVhIbzFCbm4xWW1FVnNGOG5lYVBoWTltaWE2VUdxb0V1ZVNaMXRPTTdvaXFTLWxZdVdOSnpCZFFDTmxPSklMQVRfaWNkaFI1WE04dC1MT2RZUGs3NElvaU5tSnJCdlRPemxDcjUwdHl3SmpTVHRxUDMtdjVhcnlpTTUxQXhtWGRpQUhEN21kdFR1WWJTTWZETV9vMDBxNXUwRGJrMWYzbVRObWpYMzh5XzFQcXVCQWpmMDU5cDRGRENxdWVkcUlVZHp6c3JLRHQzLWJhRWRSdlZ6emQwWHNRMm5pdG1YMjVVNkxZczhJRUFFdnpqSmNTVE9SQlhSSGNSTFY0cDF2S2lERXZDWmRpSDFiZGUzMEppQkN0ZTV4T28zNDc3OEJ2OWRv?oc=5",
+      "pubDate": "2026-12-29T22:36:03.000Z"
+    },
+    {
+      "id": "declarations-kiev chisinau s possible provoca-1",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -144,7 +382,7 @@
       "pubDate": "2026-12-29T22:35:53.000Z"
     },
     {
-      "id": "chine_asie-us congress talked tough on chin-0",
+      "id": "chine_asie-us congress talked tough on chin-2",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP China",
@@ -158,7 +396,7 @@
       "pubDate": "2026-12-29T22:31:21.000Z"
     },
     {
-      "id": "monde-spacex seeks us approval for lun-1",
+      "id": "monde-spacex seeks us approval for lun-2",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "SCMP World",
@@ -186,7 +424,7 @@
       "pubDate": "2026-12-29T22:19:04.000Z"
     },
     {
-      "id": "monde-senegal idrissa seck de retour e-0",
+      "id": "monde-senegal idrissa seck de retour e-1",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France 24",
@@ -298,7 +536,7 @@
       "pubDate": "2026-12-29T22:00:22.000Z"
     },
     {
-      "id": "chine_asie-musk zuckerberg altman and other-1",
+      "id": "chine_asie-musk zuckerberg altman and other-3",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP China",
@@ -340,7 +578,7 @@
       "pubDate": "2026-12-29T21:57:07.000Z"
     },
     {
-      "id": "monde-trump probably violates constitu-3",
+      "id": "monde-trump probably violates constitu-4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "SCMP World",
@@ -352,34 +590,6 @@
       "resume": "US President Donald Trump is probably violating the Constitution by letting Wall Street firms pay US$100,000 a month to receive market-moving posts on his Truth Social platform sooner than the general public, a federal judge said on…",
       "lien": "https://www.scmp.com/news/world/united-states-canada/article/3379732/trump-probably-violates-constitution-early-truth-social-feed-wall-street-judge",
       "pubDate": "2026-12-29T21:50:12.000Z"
-    },
-    {
-      "id": "monde-could havana invoke cuba s war o-1",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Could Havana invoke Cuba’s ‘War of the Whole People’ doctrine?",
-      "resume": "After US strikes on Havana, a doctrine that treats every citizen as a defender is back at the centre of Cuban policy.",
-      "lien": "https://www.aljazeera.com/news/2026/12/29/could-havana-invoke-cubas-war-of-the-whole-people-doctrine?traffic_source=rss",
-      "pubDate": "2026-12-29T21:44:57.000Z"
-    },
-    {
-      "id": "monde-hezbollah supporters block beiru-2",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Hezbollah supporters block Beirut roads over push to disarm group",
-      "resume": "Hezbollah supporters blocked Beirut roads with burning tyres as soldiers carrying riot shields deployed nearby.",
-      "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/29/hezbollah-supporters-block-beirut-roads-over-push-to-disarm-group?traffic_source=rss",
-      "pubDate": "2026-12-29T21:39:58.000Z"
     },
     {
       "id": "monde-guerre en ukraine xa0 le philhar-3",
@@ -424,34 +634,6 @@
       "pubDate": "2026-12-29T21:31:11.000Z"
     },
     {
-      "id": "monde-driver rescued alive after four -3",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Driver rescued alive after four days buried under snow in Kashmir",
-      "resume": "A driver in Indian-administered Drass has been rescued alive after spending four days trapped beneath avalanche debris.",
-      "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/29/driver-rescued-alive-after-four-days-buried-under-snow-in-kashmir?traffic_source=rss",
-      "pubDate": "2026-12-29T21:17:55.000Z"
-    },
-    {
-      "id": "monde-over 5 700 people died trying to-4",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Over 5,700 people died trying to reach Spain this year, aid group says",
-      "resume": "The Atlantic crossing has long stood as one of the world’s most lethal migration corridors.",
-      "lien": "https://www.aljazeera.com/news/2026/12/29/over-5700-people-died-trying-to-reach-spain-this-year-aid-group-says?traffic_source=rss",
-      "pubDate": "2026-12-29T21:06:31.000Z"
-    },
-    {
       "id": "environnement-nasa awards program analysis sup-0",
       "topicKey": "environnement",
       "topicLabel": "Environnement",
@@ -480,7 +662,7 @@
       "pubDate": "2026-12-29T21:05:18.000Z"
     },
     {
-      "id": "declarations-un security council meeting reve-1",
+      "id": "declarations-un security council meeting reve-2",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -494,7 +676,7 @@
       "pubDate": "2026-12-29T21:04:43.000Z"
     },
     {
-      "id": "declarations-trump eyes new military operatio-2",
+      "id": "declarations-trump eyes new military operatio-3",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -522,7 +704,7 @@
       "pubDate": "2026-12-29T20:56:01.000Z"
     },
     {
-      "id": "declarations-in terms of security countries s-3",
+      "id": "declarations-in terms of security countries s-4",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -536,7 +718,7 @@
       "pubDate": "2026-12-29T20:55:59.000Z"
     },
     {
-      "id": "monde-crise cubaine l onu prisonniere -1",
+      "id": "monde-crise cubaine l onu prisonniere -2",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France 24",
@@ -550,7 +732,7 @@
       "pubDate": "2026-12-29T20:52:58.000Z"
     },
     {
-      "id": "declarations-ukraine to allocate 1 billion eu-4",
+      "id": "declarations-ukraine to allocate 1 billion eu-5",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -564,21 +746,7 @@
       "pubDate": "2026-12-29T20:50:03.000Z"
     },
     {
-      "id": "monde-why a white man is fighting to k-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Why a white man is fighting to keep a Caribbean island Black",
-      "resume": "A Bitcoin billionaire wants to build a private city covering almost 12% of the Caribbean island of Nevis.",
-      "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/29/why-a-white-man-is-fighting-to-keep-a-caribbean-island-black?traffic_source=rss",
-      "pubDate": "2026-12-29T20:45:22.000Z"
-    },
-    {
-      "id": "monde-menace reelle ou coup de bluff c-2",
+      "id": "monde-menace reelle ou coup de bluff c-3",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France 24",
@@ -620,18 +788,18 @@
       "pubDate": "2026-12-29T20:40:58.000Z"
     },
     {
-      "id": "declarations-ukrainian foreign minister compl-5",
+      "id": "declarations-china condemns us strike on cuba-1",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
+      "source": "Google News · Dirigeants",
+      "perspective": "Interviews & propos",
+      "kind": "aggregator",
       "lang": "en-US",
       "isDeclaration": true,
-      "titre": "Ukrainian foreign minister complains that strike on Cuba diverts attention from Ukraine",
-      "resume": "Andrey Sibiga added that this situation \"affects potential decisions related to Ukraine\"",
-      "lien": "https://tass.com/world/2243137",
-      "pubDate": "2026-12-29T20:37:29.000Z"
+      "titre": "China condemns US strike on Cuba but hails steady ties with Washington - Reuters",
+      "resume": "China condemns US strike on Cuba but hails steady ties with Washington &nbsp;&nbsp; Reuters",
+      "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObU5QQ1M5R3paWVBZc01NZFJiX21DUjAtQzhVRGlKX3lhc25CUzNmWTBZdzJVZHFqelM1M18zM1dXV0JSQ3FqRmhoRG5qZk5xakpDbWR3V3V4MnZHWXRkTEF6MzJOV0pFSjZEUE9QcnEzS2h4U3E0b0dSZHZZTjY1SFZtelNKc3Jza0RJWTZPcksxN18ySWFZ?oc=5",
+      "pubDate": "2026-12-29T20:31:34.000Z"
     },
     {
       "id": "economie-s xe9 bastien lecornu souhaite q-4",
@@ -662,21 +830,7 @@
       "pubDate": "2026-12-29T20:22:45.000Z"
     },
     {
-      "id": "monde-several cuban dissidents detaine-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "SCMP World",
-      "perspective": "Asie / International",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Several Cuban dissidents detained after US strike on Havana, rights groups say",
-      "resume": "Cuban authorities have detained at least seven opposition figures since the United States bombed a naval shipyard in Havana, human rights organisations reported on Tuesday. The Miami-based NGO Cubalex and Mexico-based Justicia 11J have…",
-      "lien": "https://www.scmp.com/news/world/americas/article/3379730/several-cuban-dissidents-detained-after-us-strike-havana-rights-groups-say",
-      "pubDate": "2026-12-29T20:20:15.000Z"
-    },
-    {
-      "id": "declarations-xpeng ceo says humanoid robots c-1",
+      "id": "declarations-xpeng ceo says humanoid robots c-0",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "Google News · Dirigeants",
@@ -690,7 +844,7 @@
       "pubDate": "2026-12-29T20:15:00.000Z"
     },
     {
-      "id": "monde-joseph menconi figure du grand b-3",
+      "id": "monde-joseph menconi figure du grand b-4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France 24",
@@ -718,7 +872,7 @@
       "pubDate": "2026-12-29T19:25:00.000Z"
     },
     {
-      "id": "chine_asie-air china s cuba flight will not-2",
+      "id": "chine_asie-air china s cuba flight will not-4",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP China",
@@ -774,7 +928,7 @@
       "pubDate": "2026-12-29T18:28:35.000Z"
     },
     {
-      "id": "monde-bousculade au concert de tiakola-4",
+      "id": "monde-bousculade au concert de tiakola-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France 24",
@@ -788,21 +942,7 @@
       "pubDate": "2026-12-29T18:24:09.000Z"
     },
     {
-      "id": "monde-cote d ivoire plus de 700 soldat-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "France 24",
-      "perspective": "France / Int.",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Côte d'Ivoire : plus de 700 soldats déployés en Haïti pour la lutte anti-gang",
-      "resume": "🇨🇮 Plus de 700 soldats ivoiriens s’apprêtent à rejoindre Haïti pour lutter contre les gangs armés. Ce déploiement serait le premier de cette ampleur pour l’armée ivoirienne hors d’Afrique. Il marque une nouvelle étape dans son engagement…",
-      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261229-c%C3%B4te-d-ivoire-plus-de-700-soldats-d%C3%A9ploy%C3%A9s-en-ha%C3%AFti-pour-la-lutte-anti-gang",
-      "pubDate": "2026-12-29T18:15:46.000Z"
-    },
-    {
-      "id": "declarations-ukrainian foreign minister says -0",
+      "id": "declarations-ukrainian foreign minister says -3",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "Google News · Dirigeants",
@@ -810,10 +950,10 @@
       "kind": "aggregator",
       "lang": "en-US",
       "isDeclaration": true,
-      "titre": "Ukrainian foreign minister says agreement reached to secure new air defence interceptors - Reuters",
-      "resume": "Ukrainian foreign minister says agreement reached to secure new air defence interceptors &nbsp;&nbsp; Reuters",
-      "lien": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPeVVQQmpsUDRUSnRWZUppZXp1WmZ4NWFXYkNILUNGWEo2NVQ5TjZQLVYwTWoxN19yNVFHVGljbjFwNlYwb3F0X3BBOXNvLXBhS2hnTS1qQjl6bUtCcnExRDdzZGNuQzdudnZjZGJZejd3aVVzcGR5Nl9GaTJQVVVlLXBiYlhNN0VtT1FHTzBRMjNWYTNlekpNNnd6d3FjTGJpQmM2eW9FczhlSF9DNjg0bGNnVjNnbnBRRzRiYzJqb1VRaTNJZXlLRnVhT1poVXVY?oc=5",
-      "pubDate": "2026-12-29T18:13:01.000Z"
+      "titre": "Ukrainian Foreign Minister Says Agreement Reached to Secure New Air Defence Interceptors - U.S. News & World Report",
+      "resume": "Ukrainian Foreign Minister Says Agreement Reached to Secure New Air Defence Interceptors &nbsp;&nbsp; U.S. News & World Report",
+      "lien": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPaTVZbmktM2M1VElvSGhkSmxPaUtPTUlFV0p2QkswSFVaZ25pdDJITjd5NVFCXzNWbk1wMDNYd2dpdXpWeUlkSzdMSWFHTXVzanRza203VUc2QjYxWnBWZS1yalF4cEZpQ1owbTdSdXBNR1pPMVFNWi15aU8zZVgwdmF0WWlCTVBUNjVla0RoU3JkcVlDVF8wcWJ1WTZmVTFaY1FQQl9FaWhHbl9pTVB6dTlBcDltN2JjclQ0U2ZPekxZNlZrTTNxajZ3VHpMVWJSeFJCQ3prRkphZw?oc=5",
+      "pubDate": "2026-12-29T18:12:00.000Z"
     },
     {
       "id": "economie-musk zuckerberg altman amodei to-0",
@@ -886,7 +1026,7 @@
       "pubDate": "2026-12-29T17:54:00.000Z"
     },
     {
-      "id": "chine_asie-us and china clash at un securit-3",
+      "id": "chine_asie-us and china clash at un securit-5",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP China",
@@ -1026,7 +1166,7 @@
       "pubDate": "2026-12-29T16:27:14.000Z"
     },
     {
-      "id": "tech-the beats powerbeats pro 2 are 8-1",
+      "id": "tech-the beats powerbeats pro 2 are 8-2",
       "topicKey": "tech",
       "topicLabel": "Tech & sciences",
       "source": "The Verge",
@@ -1054,7 +1194,7 @@
       "pubDate": "2026-12-29T16:18:28.000Z"
     },
     {
-      "id": "economie-huawei le geant chinois des tele-0",
+      "id": "economie-huawei le geant chinois des tele-1",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "Le Monde Éco",
@@ -1082,7 +1222,7 @@
       "pubDate": "2026-12-29T16:12:20.000Z"
     },
     {
-      "id": "tech-wooting s 100he is its next full-2",
+      "id": "tech-wooting s 100he is its next full-3",
       "topicKey": "tech",
       "topicLabel": "Tech & sciences",
       "source": "The Verge",
@@ -1096,7 +1236,7 @@
       "pubDate": "2026-12-29T16:04:50.000Z"
     },
     {
-      "id": "economie-la capacite des entreprises a tr-1",
+      "id": "economie-la capacite des entreprises a tr-2",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "Le Monde Éco",
@@ -1180,6 +1320,20 @@
       "pubDate": "2026-12-29T15:53:32.000Z"
     },
     {
+      "id": "environnement-brush fire on hawaii s big islan-1",
+      "topicKey": "environnement",
+      "topicLabel": "Environnement",
+      "source": "The Guardian Env.",
+      "perspective": "UK / Monde",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Brush fire on Hawaii’s Big Island threatens homes and forces evacuations",
+      "resume": "Fire that grew overnight expanded to more than 1,000 acres, encroaching on dozens of residences A fast-moving brush fire on Hawaii’s Big Island consumed more than 1,000 acres (400 hectares) as of Tuesday, threatening dozens of homes and…",
+      "lien": "https://www.theguardian.com/us-news/2026/dec/29/brush-fire-hawaii-big-island-evacuation",
+      "pubDate": "2026-12-29T15:40:13.000Z"
+    },
+    {
       "id": "russie_eurasie-heating begins returning to arct-1",
       "topicKey": "russie_eurasie",
       "topicLabel": "Russie & Eurasie",
@@ -1192,20 +1346,6 @@
       "resume": "Nearly the entire town of Dudinka was left without basic utilities in subzero temperatures following the infrastructure breakdown on Dec. 22.",
       "lien": "https://www.themoscowtimes.com/2026/12/29/heating-begins-returning-to-arctic-town-after-major-utilities-outage-a812636",
       "pubDate": "2026-12-29T15:33:46.000Z"
-    },
-    {
-      "id": "declarations-pallone announces february 9 hea-5",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "Google News · Dirigeants",
-      "perspective": "Interviews & propos",
-      "kind": "aggregator",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Pallone Announces February 9 Hearing with AI CEOs | - Democrats, Energy and Commerce Committee | (.gov)",
-      "resume": "Pallone Announces February 9 Hearing with AI CEOs | &nbsp;&nbsp; Democrats, Energy and Commerce Committee | (.gov)",
-      "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQYWFJVWY5OGxNUGdDcU5lbWFOVHFTUUJYTktXY0J6emtOS0FSRDJ0aEZyNnpzb2ZfTDFKUy12Z2RDOWUtbVZtbjhzTnJNcGJXdlhuV05BT3doMkg4V3NjenJ1cXVocnZTTGd3UXR4NEh4X3NyeHVKd184UTZwRURiX0k3dVRVS0M3eDJkMWpPU2xneTJTUFVkN0FkU1FGbzRvM3NST2xuYTlveE0z?oc=5",
-      "pubDate": "2026-12-29T15:31:38.000Z"
     },
     {
       "id": "sante-madeleine dellamonica doyenne de-4",
@@ -1264,7 +1404,7 @@
       "pubDate": "2026-12-29T15:23:02.000Z"
     },
     {
-      "id": "economie-le surendettement des femmes ref-2",
+      "id": "economie-le surendettement des femmes ref-3",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "Le Monde Éco",
@@ -1292,7 +1432,7 @@
       "pubDate": "2026-12-29T15:12:04.000Z"
     },
     {
-      "id": "economie-a clermont ferrand la politique -3",
+      "id": "economie-a clermont ferrand la politique -4",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "Le Monde Éco",
@@ -1348,7 +1488,7 @@
       "pubDate": "2026-12-29T14:56:55.000Z"
     },
     {
-      "id": "chine_asie-deaths rise to 17 from banglades-1",
+      "id": "chine_asie-deaths rise to 17 from banglades-2",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP Asia",
@@ -1376,7 +1516,7 @@
       "pubDate": "2026-12-29T14:48:15.000Z"
     },
     {
-      "id": "tech-a new app tries to redefine your-4",
+      "id": "tech-a new app tries to redefine your-5",
       "topicKey": "tech",
       "topicLabel": "Tech & sciences",
       "source": "The Verge",
@@ -1418,20 +1558,6 @@
       "pubDate": "2026-12-29T14:27:41.000Z"
     },
     {
-      "id": "tech-playstation has been training ai-5",
-      "topicKey": "tech",
-      "topicLabel": "Tech & sciences",
-      "source": "The Verge",
-      "perspective": "US / Tech",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "PlayStation has been training AI on your personal data for months",
-      "resume": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week. According to a notification sent to…",
-      "lien": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
-      "pubDate": "2026-12-29T14:14:03.000Z"
-    },
-    {
       "id": "economie-uk electric car charger rollout -4",
       "topicKey": "economie",
       "topicLabel": "Économie",
@@ -1446,21 +1572,7 @@
       "pubDate": "2026-12-29T14:00:53.000Z"
     },
     {
-      "id": "chine_asie-us strikes could leave cuba lean-4",
-      "topicKey": "chine_asie",
-      "topicLabel": "Chine & Asie",
-      "source": "SCMP China",
-      "perspective": "Chine / Hong Kong",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "US strikes could leave Cuba leaning on China, but Beijing unlikely to take up arms",
-      "resume": "US military strikes and Washington’s blockade on Cuba’s economy could push Havana to seek a wider mix of civilian and emergency support from China, but Beijing is expected to respond through diplomacy and humanitarian channels rather than…",
-      "lien": "https://www.scmp.com/news/china/diplomacy/article/3379692/us-strikes-could-leave-cuba-leaning-china-beijing-unlikely-take-arms",
-      "pubDate": "2026-12-29T14:00:15.000Z"
-    },
-    {
-      "id": "economie-apple represente aux yeux des ma-4",
+      "id": "economie-apple represente aux yeux des ma-5",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "Le Monde Éco",
@@ -1472,20 +1584,6 @@
       "resume": "Se tenant à l’écart des investissements colossaux que l’intelligence artificielle requiert, la firme à la pomme caracole en tête des entreprises de la tech les plus rentables de Wall Street, observe Nicolas Chapuis dans sa chronique au «…",
       "lien": "https://www.lemonde.fr/idees/article/2026/12/29/apple-represente-aux-yeux-des-marches-la-valeur-refuge-a-l-ere-de-l-ia-qui-charrie-autant-de-promesses-que-d-inquietudes_6826258_3232.html",
       "pubDate": "2026-12-29T14:00:07.000Z"
-    },
-    {
-      "id": "economie-en chine l effondrement du march-5",
-      "topicKey": "economie",
-      "topicLabel": "Économie",
-      "source": "Le Monde Éco",
-      "perspective": "France / UE",
-      "kind": "independent",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "En Chine, l’effondrement du marché automobile déroute les experts",
-      "resume": "Les ventes de véhicules sont au point mort dans le pays, notamment en raison de l’atonie de la consommation. Les constructeurs chinois misent tout sur les exportations qui, elles, explosent.",
-      "lien": "https://www.lemonde.fr/economie/article/2026/12/29/en-chine-l-effondrement-du-marche-automobile-deroute-les-experts_6826257_3234.html",
-      "pubDate": "2026-12-29T14:00:03.000Z"
     },
     {
       "id": "russie_eurasie-ukrainian pilot among four kille-0",
@@ -1530,21 +1628,7 @@
       "pubDate": "2026-12-29T13:30:10.000Z"
     },
     {
-      "id": "declarations-watch cnbc s full interview with-3",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "Google News · Dirigeants",
-      "perspective": "Interviews & propos",
-      "kind": "aggregator",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Watch CNBC's full interview with SailPoint CEO Mark McClain - CNBC",
-      "resume": "Watch CNBC's full interview with SailPoint CEO Mark McClain &nbsp;&nbsp; CNBC",
-      "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNmdaRV9zem5WcUdIWUR3Rk5xMjF4VFh0cDdVYUVuWnRQcHpzRXN1WEdrdXlSVVJ3dkRNNVEzM25la3ViNjBZdk5iQkNXM1ZZaUJNa0lBc0R2SFdWX0lpT3ltWGUzY3BEallYY3pjd0sybVBpel81V0JkZWtJTHB6emx0c2J3QW8xQlRMNGNqV2ViYUZYd2hqMzVqdFdaZEVzcmJj?oc=5",
-      "pubDate": "2026-12-29T13:27:00.000Z"
-    },
-    {
-      "id": "declarations-kremlin says trump did not infor-4",
+      "id": "declarations-kremlin says trump did not infor-5",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "Google News · Dirigeants",
@@ -1598,90 +1682,6 @@
       "resume": "There's plenty to look forward to, despite RFK Jr.'s anti-vaccine agenda.",
       "lien": "https://arstechnica.com/health/2026/12/a-look-ahead-at-health-news-to-watch-in-2027-after-a-brutal-year-with-rfk-jr/",
       "pubDate": "2026-12-29T13:00:18.000Z"
-    },
-    {
-      "id": "tech-qui est l imposteur jure c est a-4",
-      "topicKey": "tech",
-      "topicLabel": "Tech & sciences",
-      "source": "Le Monde Pixels",
-      "perspective": "France / UE",
-      "kind": "independent",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "« Qui est l’imposteur ? », « Jure c’est à toi », « Qui des 30 ? »… : comment le « concept », format roi de YouTube, séduit aujourd’hui la télévision",
-      "resume": "Ces vidéos enregistrent des records d’audience. A tel point que des sociétés de production, en France et à l’étranger, en rachètent désormais les droits d’adaptation.",
-      "lien": "https://www.lemonde.fr/pixels/article/2026/12/29/qui-est-l-imposteur-jure-c-est-a-toi-qui-des-30-comment-le-concept-format-roi-de-youtube-seduit-aujourd-hui-la-television_6826252_4408996.html",
-      "pubDate": "2026-12-29T13:00:08.000Z"
-    },
-    {
-      "id": "chine_asie-more powerful than rare earths c-5",
-      "topicKey": "chine_asie",
-      "topicLabel": "Chine & Asie",
-      "source": "SCMP China",
-      "perspective": "Chine / Hong Kong",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "‘More powerful than rare earths’: China has plenty of ways to hit back at the US",
-      "resume": "China has plenty of cards up its sleeve beyond rare earths in its rivalry with the US, including drug ingredients and power transformers, according to an academic who has worked as an adviser to Beijing. The expert on bilateral relations –…",
-      "lien": "https://www.scmp.com/news/china/diplomacy/article/3379655/more-powerful-rare-earths-china-has-plenty-ways-hit-back-us",
-      "pubDate": "2026-12-29T13:00:08.000Z"
-    },
-    {
-      "id": "monde-l ukraine et la russie annoncent-4",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "RFI",
-      "perspective": "Francophonie / Monde",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "L'Ukraine et la Russie annoncent un nouvel échange de 1400 prisonniers",
-      "resume": "C'est un nouvel échange de prisonniers entre la Russie et l'Ukraine. La nouvelle était attendue, mais elle a été confirmée par Kiev et Moscou. L'échange doit avoir lieu mercredi 30 décembre. Au total, ce sont 700 prisonniers de chaque…",
-      "lien": "https://www.rfi.fr/fr/europe/20261229-l-ukraine-et-la-russie-annoncent-un-nouvel-%C3%A9change-de-700-prisonniers",
-      "pubDate": "2026-12-29T12:54:36.000Z"
-    },
-    {
-      "id": "tech-troisi xe8 me sortie dans l espa-1",
-      "topicKey": "tech",
-      "topicLabel": "Tech & sciences",
-      "source": "France Info Sciences",
-      "perspective": "France / UE",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Troisi&#xE8;me sortie dans l'espace en une semaine pour deux astronautes de la Station spatiale internationale, afin d'achever une r&#xE9;paration",
-      "resume": "L'Am&#xE9;ricain Anil Menon et le Canadien Joshua Kutryk &#xE9;taient d&#xE9;j&#xE0; sortis dans l'espace le 24&#xA0;d&#xE9;cembre, puis le 27, pour r&#xE9;parer un syst&#xE8;me de refroidissement d&#xE9;fectueux.",
-      "lien": "https://www.franceinfo.fr/sciences/espace/troisieme-sortie-pour-deux-astronautes-de-la-station-spatiale-internationale-afin-d-achever-une-reparation_8348570.html#xtor=RSS-3-%5Bsciences%5D",
-      "pubDate": "2026-12-29T12:46:46.000Z"
-    },
-    {
-      "id": "environnement-how owls became the latest socia-1",
-      "topicKey": "environnement",
-      "topicLabel": "Environnement",
-      "source": "The Guardian Env.",
-      "perspective": "UK / Monde",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "How owls became the latest social media scandal: ‘They make people lose their reason’",
-      "resume": "Owls have caused some US birders to behave unethically in pursuit of the perfect picture to post online, advocates say For the first time in modern history, a family of barn owls took up residence in Manhattan in October, exciting avid…",
-      "lien": "https://www.theguardian.com/environment/2026/dec/29/owls-latest-social-media-scandal",
-      "pubDate": "2026-12-29T12:41:20.000Z"
-    },
-    {
-      "id": "tech-us chip bill targets china s ope-4",
-      "topicKey": "tech",
-      "topicLabel": "Tech & sciences",
-      "source": "SCMP Tech",
-      "perspective": "Asie / Tech",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "US chip bill targets China’s open-weight AI models, but can Washington curb their rise?",
-      "resume": "A sweeping US chip bill set to become law this week takes direct aim at China’s surging open-weight AI models, threatening to widen the technological gap with the US by up to nine months, even though analysts question how far Washington’s…",
-      "lien": "https://www.scmp.com/tech/tech-war/article/3379673/us-chip-bill-targets-chinas-open-weight-ai-models-can-washington-curb-their-rise",
-      "pubDate": "2026-12-29T12:30:11.000Z"
     }
   ]
 }
