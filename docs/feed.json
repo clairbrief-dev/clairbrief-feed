@@ -1,35 +1,35 @@
 {
-  "generatedAt": "2026-12-31T11:39:43.997Z",
+  "generatedAt": "2026-12-31T12:44:40.199Z",
   "count": 120,
-  "sourcesCount": 34,
+  "sourcesCount": 33,
   "items": [
     {
-      "id": "chine_asie-trump s repeated taiwan assertio-0",
-      "topicKey": "chine_asie",
-      "topicLabel": "Chine & Asie",
-      "source": "SCMP China",
-      "perspective": "Chine / Hong Kong",
+      "id": "sante-cold health alert across england-0",
+      "topicKey": "sante",
+      "topicLabel": "Santé",
+      "source": "The Guardian Health",
+      "perspective": "UK / Santé",
       "kind": "independent",
       "lang": "en-US",
       "isDeclaration": false,
-      "titre": "Trump’s repeated Taiwan assertions stoke island’s concerns over US defence: analysts",
-      "resume": "US President Donald Trump’s repeated assertions that Taiwan is part of China have stoked concerns on the island over Washington’s willingness to defend it amid an escalating US-China chip war, analysts said. They said Trump’s efforts to…",
-      "lien": "https://www.scmp.com/news/china/military/article/3379969/trumps-repeated-taiwan-assertions-stoke-islands-concerns-over-us-defence-analysts",
-      "pubDate": "2026-12-31T11:31:53.000Z"
+      "titre": "Cold-health alert across England as Storm Eric is set to bring snow and high winds to UK",
+      "resume": "Met Office issues yellow weather warnings for snow across large parts of England, Wales and Scotland Snow and gales of more than 80mph are forecast to sweep across parts of the UK on New Year’s Day as authorities warn of extra pressure on…",
+      "lien": "https://www.theguardian.com/uk-news/2026/dec/31/storm-eric-yellow-weather-warning-snow-cold-health-alert-england-met-office",
+      "pubDate": "2026-12-31T12:38:47.000Z"
     },
     {
-      "id": "monde-mohamed salah avenue mayor defen-0",
+      "id": "monde-man shoots dead girl 9 in hungar-0",
       "topicKey": "monde",
       "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
+      "source": "SCMP World",
+      "perspective": "Asie / International",
+      "kind": "independent",
       "lang": "en-US",
       "isDeclaration": false,
-      "titre": "Mohamed Salah Avenue: Mayor defends call to rename street after footballer",
-      "resume": "Egyptian striker has helped Turkish Super League team Trabzonspor in their title challenge.",
-      "lien": "https://www.aljazeera.com/sports/2026/12/31/mohamed-salah-street-trabzon-turkiye-football-super-lig?traffic_source=rss",
-      "pubDate": "2026-12-31T11:31:33.000Z"
+      "titre": "Man shoots dead girl, 9, in Hungary, shocking nation",
+      "resume": "A man suspected of posting racist threats on social media shot dead a nine-year-old Roma girl in a village in western Hungary, Prime Minister Peter Magyar said on Thursday, describing the attack as “incomprehensible” and a tragedy for all…",
+      "lien": "https://www.scmp.com/news/world/europe/article/3379980/man-shoots-dead-girl-9-hungary-shocking-nation",
+      "pubDate": "2026-12-31T12:34:45.000Z"
     },
     {
       "id": "economie-ftse 100 heads for 10 gain in 20-0",
@@ -43,7 +43,357 @@
       "titre": "FTSE 100 heads for 10% gain in 2026; Oil price jumps 5% as Trump ‘weighs fresh attacks on Iran’ - business live",
       "resume": "London stock market on track for a record-equalling sixth annual gain in a row Today’s jump means the price of Brent crude has gained around 46% so far this year. That would be its biggest annual rise since 2021, when it rose by 50%.…",
       "lien": "https://www.theguardian.com/business/live/2026/dec/31/stock-markets-2926-ftse-100-wall-street-europe-gold-oil-bitcoin-latest-news-updates",
-      "pubDate": "2026-12-31T11:30:57.000Z"
+      "pubDate": "2026-12-31T12:31:34.000Z"
+    },
+    {
+      "id": "monde-avec les mog battles les jeunes -0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Courrier Int.",
+      "perspective": "Presse internationale",
+      "kind": "independent",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Avec les “mog battles”, les jeunes hommes britanniques jouent à celui qui se fera le plus mâle",
+      "resume": "Après les batailles d’aura, duels de rue consistant à enchaîner les mouvements de danse jusqu’à obtenir la victoire à l’applaudimètre, la fin de l’année 2026 a vu naître une autre tendance sur les réseaux sociaux. Au Royaume-Uni, des…",
+      "lien": "https://www.courrierinternational.com/article/tendance-avec-les-mog-battles-les-jeunes-hommes-britanniques-jouent-a-celui-qui-se-fera-le-plus-male_299053",
+      "pubDate": "2026-12-31T12:29:10.000Z"
+    },
+    {
+      "id": "monde-turkish football fans set to uni-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Turkish football fans set to unite at New Year’s march for Gaza in Istanbul",
+      "resume": "Pro-Palestinian flags and banners have become a regular sight in Turkish stadiums amid Israel&#039;s genocidal war on Gaza.",
+      "lien": "https://www.aljazeera.com/sports/2026/12/31/turkish-football-fans-set-to-unite-at-new-years-march-for-gaza-in-istanbul?traffic_source=rss",
+      "pubDate": "2026-12-31T12:29:02.000Z"
+    },
+    {
+      "id": "monde-les celebrations du nouvel an 20-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "France 24",
+      "perspective": "France / Int.",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Les célébrations du Nouvel An 2027 à travers le monde",
+      "resume": "Le Pacifique ouvre le bal des célébrations du Nouvel An, avant que la planète ne bascule progressivement en 2027 aux sons et lumières des feux d'artifice. Retrouvez en images, au fil des fuseaux horaires, le passage à la nouvelle année aux…",
+      "lien": "https://www.france24.com/fr/asie-pacifique/20261231-les-c%C3%A9l%C3%A9brations-du-nouvel-an-2027-%C3%A0-travers-le-monde",
+      "pubDate": "2026-12-31T12:25:37.000Z"
+    },
+    {
+      "id": "monde-alexandrie cette etrange et dang-1",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Courrier Int.",
+      "perspective": "Presse internationale",
+      "kind": "independent",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Alexandrie : cette étrange et dangereuse coutume du Nouvel An",
+      "resume": "Dans la deuxième ville d’Égypte, on rapporte régulièrement des dégâts, voire des blessés, du fait de vaisselle et même d’objets plus volumineux jetés par la fenêtre à minuit pétant. Une tradition locale qui pourrait remonter à la présence…",
+      "lien": "https://www.courrierinternational.com/article/histoire-alexandrie-cette-etrange-et-dangereuse-coutume-du-nouvel-an_299050",
+      "pubDate": "2026-12-31T12:23:06.000Z"
+    },
+    {
+      "id": "declarations-turkey shipped s 400 air defense-0",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Turkey shipped S-400 air defense system to third country — Ministry of Defense",
+      "resume": "For security reasons, the country to which the systems were transferred is not being disclosed at this stage, the country&#039;s Defense Ministry reported",
+      "lien": "https://tass.com/world/2243927",
+      "pubDate": "2026-12-31T12:18:53.000Z"
+    },
+    {
+      "id": "monde-france emmanuel macron a l heure-1",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "RFI",
+      "perspective": "Francophonie / Monde",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "France: Emmanuel Macron à l'heure de ses derniers vœux en tant que président de la République",
+      "resume": "Ce jeudi 31 décembre, Emmanuel Macron va prononcer à 20 heures ses derniers vœux aux Français. Au mois de mai, il quittera l’Élysée après l’élection de son successeur. Comment parlera-t-il de l’avenir de la France, alors que la campagne…",
+      "lien": "https://www.rfi.fr/fr/france/20261231-france-emmanuel-macron-%C3%A0-l-heure-de-ses-derniers-v%C5%93ux-en-tant-que-pr%C3%A9sident-de-la-r%C3%A9publique",
+      "pubDate": "2026-12-31T12:15:24.000Z"
+    },
+    {
+      "id": "monde-tehran says scientists assassina-1",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Tehran says scientists assassinated: Israel’s history of killings in Iran",
+      "resume": "Assassinations mark the continuation of Israel’s covert operations, alongside open conflict.",
+      "lien": "https://www.aljazeera.com/news/2026/12/31/iran-says-scientists-assassinated-how-israel-carried-out-killings-in-iran?traffic_source=rss",
+      "pubDate": "2026-12-31T12:12:55.000Z"
+    },
+    {
+      "id": "monde-niger les mahamid sommes de quit-1",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "France 24",
+      "perspective": "France / Int.",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Niger : les Mahamid sommés de quitter le pays avant le 31 décembre",
+      "resume": "🇳🇪 Au Niger, la communauté arabe Mahamid a jusqu’à ce 31 décembre pour quitter le pays. Accusée par le régime militaire de soutenir les groupes djihadistes, l’ultimatum qui leur est fixé arrive à expiration.",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261231-niger-les-mahamid-somm%C3%A9s-de-quitter-le-pays-avant-le-31-d%C3%A9cembre",
+      "pubDate": "2026-12-31T12:10:00.000Z"
+    },
+    {
+      "id": "economie-energy price cap expected to fal-4",
+      "topicKey": "economie",
+      "topicLabel": "Économie",
+      "source": "The Guardian Business",
+      "perspective": "UK / Monde",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Energy price cap expected to fall by just 1% in April due to cost of grid upgrades",
+      "resume": "Experts says bills will remain high for at least six months as millions in Great Britain face 26% rise from 1 January Business live – latest updates Millions of people who are already bracing for a steep rise in energy costs from New…",
+      "lien": "https://www.theguardian.com/money/2026/dec/31/households-warned-energy-bills-will-not-drop-much-in-april-over-cost-of-grid-upgrades",
+      "pubDate": "2026-12-31T12:09:37.000Z"
+    },
+    {
+      "id": "monde-senegal le bouye et le bissap au-2",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "France 24",
+      "perspective": "France / Int.",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Sénégal : le bouye et le bissap au cœur des douceurs de fin d'année",
+      "resume": "Et si, cette année, les pâtisseries des fêtes avaient un petit goût du Sénégal ? Il faudra désormais compter avec le bouye, le bissap ou encore la noix de cajou. De quoi donner un tout autre goût aux fêtes de fin d’année ! Une jeune…",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261231-s%C3%A9n%C3%A9gal-le-bouye-et-le-bissap-au-c%C5%93ur-des-douceurs-de-fin-d-ann%C3%A9e",
+      "pubDate": "2026-12-31T12:09:21.000Z"
+    },
+    {
+      "id": "declarations-russia returns nearly 6 000 serv-1",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Russia returns nearly 6,000 servicemen from Ukrainian captivity in 18 months — envoy",
+      "resume": "According to Rodion Miroshnik, the agreements reached made it possible to \"free the guys from Ukrainian prisons, give them a chance to survive, be saved and return to their families, to their homeland\"",
+      "lien": "https://tass.com/politics/2243905",
+      "pubDate": "2026-12-31T12:08:55.000Z"
+    },
+    {
+      "id": "chine_asie-pla activity around taiwan dropp-0",
+      "topicKey": "chine_asie",
+      "topicLabel": "Chine & Asie",
+      "source": "SCMP China",
+      "perspective": "Chine / Hong Kong",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "PLA activity around Taiwan dropped in 2026. Will the trend continue in the new year?",
+      "resume": "People’s Liberation Army activities around Taiwan dropped in 2026, reversing the steady escalation seen in recent years. From August 2022 to the end of 2025, fighter jets, warships and coastguard vessels approached the island on almost a…",
+      "lien": "https://www.scmp.com/news/china/military/article/3379965/pla-activity-around-taiwan-dropped-2026-will-trend-continue-new-year",
+      "pubDate": "2026-12-31T12:08:23.000Z"
+    },
+    {
+      "id": "monde-presidentielle 2027 le temps des-3",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "France 24",
+      "perspective": "France / Int.",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Présidentielle 2027 : le temps des parrainages",
+      "resume": "À un peu plus de trois mois de l’élection présidentielle de 2027, les candidats multiplient les déplacements et les rencontres avec les élus pour obtenir les 500 parrainages indispensables à leur candidature. Les précisions d'Alexandre…",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261231-pr%C3%A9sidentielle-2027-le-temps-des-parrainages",
+      "pubDate": "2026-12-31T12:07:04.000Z"
+    },
+    {
+      "id": "economie-from gucci to lululemon how a bo-0",
+      "topicKey": "economie",
+      "topicLabel": "Économie",
+      "source": "BBC Business",
+      "perspective": "UK / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "From Gucci to Lululemon: How a boss's blunder can hurt a business",
+      "resume": "Company leaders' ill-judged remarks can provoke a backlash which takes time to undo.",
+      "lien": "https://www.bbc.co.uk/news/articles/cvj66889373do?at_medium=RSS&at_campaign=rss",
+      "pubDate": "2026-12-31T12:06:55.000Z"
+    },
+    {
+      "id": "declarations-zaporozhye nuclear plant lost of-2",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Zaporozhye nuclear plant lost off-site power twice on December 30",
+      "resume": "External power supply to the facility is currently provided via the Ferrosplavnaya-1 power transmission line",
+      "lien": "https://tass.com/economy/2243907",
+      "pubDate": "2026-12-31T12:06:39.000Z"
+    },
+    {
+      "id": "monde-reportage on attend et on survei-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "France Info Monde",
+      "perspective": "France / UE",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "REPORTAGE. \"On attend et on surveille\"&#xA0;: en Ukraine, des soldats proches du front esp&#xE8;rent que la tr&#xEA;ve du Nouvel An sera vraiment respect&#xE9;e",
+      "resume": "Apr&#xE8;s une nouvelle journ&#xE9;e d'intenses bombardements sur l'Ukraine, Kiev et Moscou observent, depuis mercredi soir, un deuxi&#xE8;me cessez-le-feu apr&#xE8;s celui de No&#xEB;l, qui a &#xE9;t&#xE9; partiellement respect&#xE9;.…",
+      "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/reportage-on-attend-et-on-surveille-en-ukraine-des-soldats-proches-du-front-esperent-que-la-treve-du-nouvel-an-sera-vraiment-respectee_8351162.html#xtor=RSS-3-%5Bmonde%5D",
+      "pubDate": "2026-12-31T12:03:36.000Z"
+    },
+    {
+      "id": "monde-au nigeria le slogan tu triches -2",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Courrier Int.",
+      "perspective": "Presse internationale",
+      "kind": "independent",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Au Nigeria, le slogan “Tu triches, t’es mort” fait craindre des violences électorales",
+      "resume": "À quelques semaines des élections générales de janvier 2027, la formule “Rig and die”, reprise par l’opposition pour dissuader la fraude, envahit les réseaux sociaux et les meetings. Si ses partisans y voient un simple avertissement, la…",
+      "lien": "https://www.courrierinternational.com/article/politique-au-nigeria-le-slogan-tu-triches-t-es-mort-fait-craindre-des-violences-electorales_298933",
+      "pubDate": "2026-12-31T12:03:22.000Z"
+    },
+    {
+      "id": "tech-the best cars ars technica drove-0",
+      "topicKey": "tech",
+      "topicLabel": "Tech & sciences",
+      "source": "Ars Technica",
+      "perspective": "US / Tech",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "The best cars Ars Technica drove in 2026",
+      "resume": "Here are the vehicles that pushed our buttons this year—in a good way.",
+      "lien": "https://arstechnica.com/cars/2026/12/the-best-cars-ars-technica-drove-in-2026/",
+      "pubDate": "2026-12-31T12:00:03.000Z"
+    },
+    {
+      "id": "declarations-avalanche death toll in north in-3",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Avalanche death toll in North India climbs to 28 — authorities",
+      "resume": "63 people are missing",
+      "lien": "https://tass.com/emergencies/2243903",
+      "pubDate": "2026-12-31T11:59:38.000Z"
+    },
+    {
+      "id": "declarations-frappes americaines sur la havan-0",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "Google News · France/UE",
+      "perspective": "Déclarations FR/UE",
+      "kind": "aggregator",
+      "lang": "fr-FR",
+      "isDeclaration": true,
+      "titre": "Frappes américaines sur La Havane : le président cubain affirme que son pays ne compte pas «s’agenouiller devant l’empire - Libération",
+      "resume": "Frappes américaines sur La Havane : le président cubain affirme que son pays ne compte pas «s’agenouiller devant l’empire &nbsp;&nbsp; Libération",
+      "lien": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxQeGYyRHctSUNwVk5VYkZHZnFtX2JQcW5BRnVQWF9GcTBoTnJJVk9zNWFfRjZjOUN4MHpBbC1RM3pVZTh0Z1FWamJRRWRWMU54TXVTdE5mclU0NFRJS0tua3Y3M0cyOFUzNWFtVUR1b2JwaGtlcmRFeEQtb1NsaEhQV2UwdF94djJqTWtKb2REQ2I3Zkx0YmIwcno4SHY1cVZSOUJpOGZIM0xudWdlczJkTDlyTTkxbk9CZEN3b0R2cmZvX01TTGRSVGNuLU9YZUd2UUp1MWkxYXFaVlE0bjhaWEEtV1NrN2F3QmEtT1NZVGlpcjNQR0JYRGVhZENUVERndDRwaFd4Q3BQRjA4TmE0cHNpZmt6UXY0MmI0d2lrNm1zelM4NzNXdGp3?oc=5",
+      "pubDate": "2026-12-31T11:54:00.000Z"
+    },
+    {
+      "id": "declarations-western countries to account for-4",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Western countries to account for 25% of Rosatom’s foreign revenue in 2026",
+      "resume": "Foreign revenue is projected to reach $15.7 billion, with 75% generated by Global South countries",
+      "lien": "https://tass.com/economy/2243901",
+      "pubDate": "2026-12-31T11:49:59.000Z"
+    },
+    {
+      "id": "environnement-avalanche dans le cachemire au m-0",
+      "topicKey": "environnement",
+      "topicLabel": "Environnement",
+      "source": "Le Monde Planète",
+      "perspective": "France / UE",
+      "kind": "independent",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Avalanche dans le Cachemire : au moins 65 personnes sont mortes, selon le ministre des sciences indien",
+      "resume": "L’avalanche aurait frappé un village dimanche, mais une coupure des communications a retardé la transmission aux autorités indiennes. Cette région himalayenne est en proie à une intense tempête hivernale, qui avait déjà causé 30 morts.",
+      "lien": "https://www.lemonde.fr/planete/article/2026/12/31/avalanche-dans-le-cachemire-au-moins-65-personnes-sont-mortes-selon-le-ministre-des-sciences-indien_6826978_3244.html",
+      "pubDate": "2026-12-31T11:46:59.000Z"
+    },
+    {
+      "id": "monde-iran donald trump envisage de no-4",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "France 24",
+      "perspective": "France / Int.",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Iran : Donald Trump envisage de nouvelles frappes, selon plusieurs médias",
+      "resume": "Le chef de la diplomatie iranienne, Abbas Araghchi, a affirmé jeudi que son pays était « prêt » à une reprise de la guerre avec les États-Unis, alors que Donald Trump envisagerait de nouvelles frappes contre l'Iran, selon plusieurs…",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261231-iran-donald-trump-envisage-de-nouvelles-frappes-selon-plusieurs-m%C3%A9dias",
+      "pubDate": "2026-12-31T11:46:57.000Z"
+    },
+    {
+      "id": "chine_asie-trump s repeated taiwan assertio-1",
+      "topicKey": "chine_asie",
+      "topicLabel": "Chine & Asie",
+      "source": "SCMP China",
+      "perspective": "Chine / Hong Kong",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Trump’s repeated Taiwan assertions stoke island’s concerns over US defence: analysts",
+      "resume": "US President Donald Trump’s repeated assertions that Taiwan is part of China have stoked concerns on the island over Washington’s willingness to defend it amid an escalating US-China chip war, analysts said. They said Trump’s efforts to…",
+      "lien": "https://www.scmp.com/news/china/military/article/3379969/trumps-repeated-taiwan-assertions-stoke-islands-concerns-over-us-defence-analysts",
+      "pubDate": "2026-12-31T11:31:53.000Z"
+    },
+    {
+      "id": "monde-mohamed salah avenue mayor defen-2",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Mohamed Salah Avenue: Mayor defends call to rename street after footballer",
+      "resume": "Egyptian striker has helped Turkish Super League team Trabzonspor in their title challenge.",
+      "lien": "https://www.aljazeera.com/sports/2026/12/31/mohamed-salah-street-trabzon-turkiye-football-super-lig?traffic_source=rss",
+      "pubDate": "2026-12-31T11:31:33.000Z"
     },
     {
       "id": "chine_asie-why unrest in bangladesh over ha-0",
@@ -68,13 +418,13 @@
       "kind": "independent",
       "lang": "en-US",
       "isDeclaration": false,
-      "titre": "China issues second urgent alert in three days over AI hackers draining corporate accounts",
+      "titre": "China issues second urgent alert in 3 days over AI hackers draining corporate accounts",
       "resume": "China’s technology and industry regulator has warned that hackers are using artificial intelligence tools to drain corporate accounts through direct bank-payment links, marking Beijing’s second urgent alert on the threat in three days.…",
       "lien": "https://www.scmp.com/tech/tech-trends/article/3379964/china-issues-second-urgent-alert-three-days-over-ai-hackers-draining-corporate-accounts",
       "pubDate": "2026-12-31T11:30:09.000Z"
     },
     {
-      "id": "monde-l iran se dit pr xea t xe0 une x-0",
+      "id": "monde-l iran se dit pr xea t xe0 une x-1",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France Info Monde",
@@ -88,7 +438,7 @@
       "pubDate": "2026-12-31T11:29:13.000Z"
     },
     {
-      "id": "monde-turkiye expects return to f 35 p-1",
+      "id": "monde-turkiye expects return to f 35 p-3",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -102,7 +452,7 @@
       "pubDate": "2026-12-31T11:29:04.000Z"
     },
     {
-      "id": "monde-man kills 9 year old roma girl i-2",
+      "id": "monde-man kills 9 year old roma girl i-4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -130,7 +480,7 @@
       "pubDate": "2026-12-31T11:25:36.000Z"
     },
     {
-      "id": "monde-la russie et l ukraine ont proc -1",
+      "id": "monde-la russie et l ukraine ont proc -2",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France Info Monde",
@@ -158,7 +508,7 @@
       "pubDate": "2026-12-31T11:19:18.000Z"
     },
     {
-      "id": "monde-from the castros to president di-3",
+      "id": "monde-from the castros to president di-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -172,7 +522,7 @@
       "pubDate": "2026-12-31T11:18:21.000Z"
     },
     {
-      "id": "monde-entre les etats unis et cuba plu-0",
+      "id": "monde-entre les etats unis et cuba plu-3",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Courrier Int.",
@@ -200,7 +550,7 @@
       "pubDate": "2026-12-31T11:13:35.000Z"
     },
     {
-      "id": "economie-cyberattaques le site des impots-0",
+      "id": "economie-administration fiscale le site d-0",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "Le Monde Éco",
@@ -208,7 +558,7 @@
       "kind": "independent",
       "lang": "fr-FR",
       "isDeclaration": false,
-      "titre": "Cyberattaques : le site des impôts fermé jusqu’au 4 janvier à titre préventif",
+      "titre": "Administration fiscale : le site des impôts fermé jusqu’au 4 janvier à titre préventif face à la recrudescence de cyberattaques",
       "resume": "Mercredi, Sébastien Lecornu avait prévenu que les Français devraient « encore accepter ces interruptions temporaires », estimant qu’elles permettaient « d’éviter des dégâts bien plus importants ».",
       "lien": "https://www.lemonde.fr/pixels/article/2026/12/31/cyberattaques-le-site-des-impots-ferme-jusqu-au-4-janvier-a-titre-preventif_6826975_4408996.html",
       "pubDate": "2026-12-31T11:13:33.000Z"
@@ -242,7 +592,7 @@
       "pubDate": "2026-12-31T11:05:01.000Z"
     },
     {
-      "id": "chine_asie-2026 china s year of intensive s-1",
+      "id": "chine_asie-2026 china s year of intensive s-2",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP China",
@@ -270,21 +620,7 @@
       "pubDate": "2026-12-31T11:02:36.000Z"
     },
     {
-      "id": "monde-what happened to the year of pea-4",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "What happened to the year of peacemaking?",
-      "resume": "Some world leaders expected 2026 to be a year of peacemaking. AJLabs tracks how instead it became a year of war.",
-      "lien": "https://www.aljazeera.com/video/by-the-numbers-3/2026/12/31/what-happened-to-the-year-of-peacemaking?traffic_source=rss",
-      "pubDate": "2026-12-31T11:01:45.000Z"
-    },
-    {
-      "id": "declarations-death toll from ukrainian attack-0",
+      "id": "declarations-death toll from ukrainian attack-5",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -340,35 +676,7 @@
       "pubDate": "2026-12-31T11:00:08.000Z"
     },
     {
-      "id": "declarations-putin trump talked more than ten-1",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Putin, Trump talked more than ten hours in total this year",
-      "resume": "The leaders held eight telephone conversations",
-      "lien": "https://tass.com/politics/2243897",
-      "pubDate": "2026-12-31T10:59:18.000Z"
-    },
-    {
-      "id": "declarations-rostec s revenue to hit 60 2 bln-2",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Rostec’s revenue to hit $60.2 bln in 2026 — CEO",
-      "resume": "A substantial share of revenue comes from civilian products, Sergey Chemezov said",
-      "lien": "https://tass.com/economy/2243895",
-      "pubDate": "2026-12-31T10:57:38.000Z"
-    },
-    {
-      "id": "monde-en bulgarie la bataille pour les-0",
+      "id": "monde-en bulgarie la bataille pour les-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France 24",
@@ -396,7 +704,7 @@
       "pubDate": "2026-12-31T10:50:55.000Z"
     },
     {
-      "id": "monde-le plaisir perdu de se pomponner-1",
+      "id": "monde-le plaisir perdu de se pomponner-4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Courrier Int.",
@@ -438,21 +746,21 @@
       "pubDate": "2026-12-31T10:39:29.000Z"
     },
     {
-      "id": "monde-photos new year 2027 celebration-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
+      "id": "declarations-iran s foreign minister says his-3",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "Google News · Dirigeants",
+      "perspective": "Interviews & propos",
+      "kind": "aggregator",
       "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Photos: New Year 2027 celebrations around the world",
-      "resume": "Cities worldwide welcomed 2027 with spectacular fireworks, dazzling light shows and street celebrations.",
-      "lien": "https://www.aljazeera.com/gallery/2026/12/31/photos-new-year-2027-celebrations-around-the-world?traffic_source=rss",
-      "pubDate": "2026-12-31T10:38:07.000Z"
+      "isDeclaration": true,
+      "titre": "Iran’s foreign minister says his country is ready for war, and other Mideast news - WTOP News",
+      "resume": "Iran’s foreign minister says his country is ready for war, and other Mideast news &nbsp;&nbsp; WTOP News",
+      "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQOW9Zb1lzcEdNWlU2ZmgzZVBLeFFiNUxrcnJDVkRoWkZUS1BoNVdScTVQdFI4VldpbHNpU3RlbHNpcUhtb2VkemhtdWpsTTN0TE53TU5lTzU3ZHMyOGQ0VnVDZjBtakFtcm5MMFdRVUZ5bVNNTDBVeHVnUUhZWV9WSEpOUEtIVUpoSC1ZMHRXZlF0a1pzZGpHVzRRdkI2c2tNVWk0TDl1ZVpFTGhaWlNzTG1qM2w?oc=5",
+      "pubDate": "2026-12-31T10:38:56.000Z"
     },
     {
-      "id": "monde-trump slaps 15 tariff on copper -0",
+      "id": "monde-trump slaps 15 tariff on copper -1",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "SCMP World",
@@ -466,7 +774,7 @@
       "pubDate": "2026-12-31T10:31:51.000Z"
     },
     {
-      "id": "monde-qui detient veritablement le pou-2",
+      "id": "monde-qui detient veritablement le pou-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Courrier Int.",
@@ -494,20 +802,6 @@
       "pubDate": "2026-12-31T10:27:05.000Z"
     },
     {
-      "id": "monde-drame de crans montana des survi-1",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "France 24",
-      "perspective": "France / Int.",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Drame de Crans-Montana : des survivants toujours hantés par cette nuit",
-      "resume": "Un an après l'incendie d'un ⁠bar qui a ​coûté la vie à 41 personnes dans la station de ski suisse de Crans-Montana, de nombreux survivants et blessés peinent à se remettre de cet incident, ​certains ayant encore des années de convalescence…",
-      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261231-drame-de-crans-montana-des-survivants-toujours-hant%C3%A9s-par-cette-nuit",
-      "pubDate": "2026-12-31T10:26:07.000Z"
-    },
-    {
       "id": "culture-nigerian singer surrenders to po-5",
       "topicKey": "culture",
       "topicLabel": "Culture",
@@ -522,21 +816,7 @@
       "pubDate": "2026-12-31T10:26:02.000Z"
     },
     {
-      "id": "declarations-russian armed forces hit two car-3",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Russian Armed Forces hit two cargo ships with Ukrainian military cargo",
-      "resume": "It was prior to the start of the ceasefire",
-      "lien": "https://tass.com/defense/2243893",
-      "pubDate": "2026-12-31T10:25:48.000Z"
-    },
-    {
-      "id": "chine_asie-more than 60 feared killed by av-1",
+      "id": "chine_asie-avalanche in indian kashmir kill-1",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP Asia",
@@ -544,8 +824,8 @@
       "kind": "independent",
       "lang": "en-US",
       "isDeclaration": false,
-      "titre": "More than 60 feared killed by avalanche in Indian Kashmir",
-      "resume": "More than 60 people are feared dead after an avalanche buried a remote village in Indian-administered Kashmir, the region’s chief minister said on Thursday. The picturesque Himalayan region has been battling its worst winter storm in more…",
+      "titre": "Avalanche in Indian Kashmir kills 28, 60 missing",
+      "resume": "A massive avalanche buried a village in Indian-administered Kashmir killing 28 people and leaving 60 others missing, the region’s deputy chief minister said on Thursday. The picturesque Himalayan region has been battling its worst winter…",
       "lien": "https://www.scmp.com/news/asia/south-asia/article/3379961/more-60-feared-killed-avalanche-indian-kashmir",
       "pubDate": "2026-12-31T10:23:12.000Z"
     },
@@ -564,20 +844,6 @@
       "pubDate": "2026-12-31T10:22:14.000Z"
     },
     {
-      "id": "declarations-russia ukraine completed prisone-4",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Russia, Ukraine completed prisoner swap",
-      "resume": "350 Russian servicemen were returned from territory controlled by the Kiev regime",
-      "lien": "https://tass.com/defense/2243891",
-      "pubDate": "2026-12-31T10:21:18.000Z"
-    },
-    {
       "id": "monde-direct la russie accuse l ukrain-0",
       "topicKey": "monde",
       "topicLabel": "Monde",
@@ -592,7 +858,7 @@
       "pubDate": "2026-12-31T10:18:24.000Z"
     },
     {
-      "id": "monde-secretariat general de l onu ant-2",
+      "id": "monde-secretariat general de l onu ant-3",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "RFI",
@@ -604,20 +870,6 @@
       "resume": "C'est l'heure du bilan pour Antonio Guterres, qui achève son mandat de secrétaire général après dix années à la tête des Nations unies. Grand défenseur de l'Afrique, il a multiplié les déclarations de soutien au continent, pour dénoncer sa…",
       "lien": "https://www.rfi.fr/fr/afrique/20261231-secr%C3%A9tariat-g%C3%A9n%C3%A9ral-de-l-onu-antonio-guterres-un-d%C3%A9fenseur-affich%C3%A9-de-l-afrique-mais-qui-a-peu-pes%C3%A9-sur-son-sort",
       "pubDate": "2026-12-31T10:13:31.000Z"
-    },
-    {
-      "id": "monde-turquie un autocar de tourisme c-2",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "France 24",
-      "perspective": "France / Int.",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Turquie : un autocar de tourisme chute dans un ravin, 23 morts",
-      "resume": "Un autocar transportant des touristes de l'est de la Turquie vers la Géorgie a dérapé sur une route verglacée et quitté la chaussée, faisant 23 morts et 25 blessés, ont annoncé les autorités.",
-      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261231-turquie-un-autocar-de-tourisme-chute-dans-un-ravin-23-morts",
-      "pubDate": "2026-12-31T10:13:03.000Z"
     },
     {
       "id": "monde-uk woman trafficked to epstein r-4",
@@ -634,21 +886,7 @@
       "pubDate": "2026-12-31T10:11:44.000Z"
     },
     {
-      "id": "declarations-russian air defenses downed four-5",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Russian air defenses downed four missiles, 521 drones before ceasefire",
-      "resume": "Prior to the start of the ceasefire, Russian troops struck a 110 kV electrical substation in Barvenkovo in the Kharkov Region",
-      "lien": "https://tass.com/defense/2243887",
-      "pubDate": "2026-12-31T10:06:08.000Z"
-    },
-    {
-      "id": "declarations-le premier ministre singapourien-3",
+      "id": "declarations-le premier ministre singapourien-4",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "Google News · France/UE",
@@ -662,21 +900,7 @@
       "pubDate": "2026-12-31T10:02:02.000Z"
     },
     {
-      "id": "monde-guerre en ukraine debut de la tr-3",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "France 24",
-      "perspective": "France / Int.",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Guerre en Ukraine : début de la trêve sous médiation américaine",
-      "resume": "Une trêve de 48 heures négociée sous médiation américaine a débuté à 21h01 GMT entre l'Ukraine et la Russie pour le Nouvel an, après une journée d'échanges de frappes meurtrières.",
-      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261231-guerre-en-ukraine-d%C3%A9but-de-la-tr%C3%AAve-sous-m%C3%A9diation-am%C3%A9ricaine",
-      "pubDate": "2026-12-31T10:00:55.000Z"
-    },
-    {
-      "id": "sante-now that we ve maxxed out the cr-0",
+      "id": "sante-now that we ve maxxed out the cr-1",
       "topicKey": "sante",
       "topicLabel": "Santé",
       "source": "The Guardian Health",
@@ -690,7 +914,7 @@
       "pubDate": "2026-12-31T10:00:46.000Z"
     },
     {
-      "id": "monde-s xe9 curit xe9 routi xe8 re en -2",
+      "id": "monde-s xe9 curit xe9 routi xe8 re en -3",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France Info Monde",
@@ -732,21 +956,7 @@
       "pubDate": "2026-12-31T09:59:23.000Z"
     },
     {
-      "id": "monde-plus enclin a passer a l action -3",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Courrier Int.",
-      "perspective": "Presse internationale",
-      "kind": "independent",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "“Plus enclin à passer à l’action”, Trump envisage de nouvelles frappes contre l’Iran",
-      "resume": "Face à l’impasse des négociations diplomatiques et à la poursuite des attaques iraniennes dans le détroit d’Ormuz, le président américain étudie la possibilité de reprendre les bombardements contre Téhéran. Une perspective qu’il avait…",
-      "lien": "https://www.courrierinternational.com/article/geopolitique-plus-enclin-a-passer-a-l-action-trump-envisage-de-nouvelles-frappes-contre-l-iran_299016",
-      "pubDate": "2026-12-31T09:51:36.000Z"
-    },
-    {
-      "id": "monde-fin de la finul quel avenir pour-3",
+      "id": "monde-fin de la finul quel avenir pour-4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "RFI",
@@ -774,34 +984,6 @@
       "pubDate": "2026-12-31T09:45:06.000Z"
     },
     {
-      "id": "monde-et si votre resolution pour janv-4",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Courrier Int.",
-      "perspective": "Presse internationale",
-      "kind": "independent",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Et si votre résolution pour janvier était d’hiberner comme un mammifère ?",
-      "resume": "À ceux qui auraient décidé de se mettre à la diète, au crossfit ou au violon, une partie de la presse étrangère suggère de faire tout l’inverse. Car le mois de janvier, sous l’effet conjugué du froid et de l’obscurité, serait en réalité…",
-      "lien": "https://www.courrierinternational.com/article/nouvel-an-et-si-votre-resolution-pour-janvier-etait-d-hiberner-comme-un-mammifere_238858_1",
-      "pubDate": "2026-12-31T09:41:16.000Z"
-    },
-    {
-      "id": "monde-trump canicule coupe du monde et-4",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "France 24",
-      "perspective": "France / Int.",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Trump, canicule, Coupe du monde et guerre en Iran : retour sur les temps forts de 2026",
-      "resume": "De la capture de Nicolas Maduro au blocus du détroit d'Ormuz, en passant par le sacre mondial de l'Espagne et la canicule historique en Europe, retour sur 12 événements majeurs qui ont marqué l'année 2026.",
-      "lien": "https://www.france24.com/fr/am%C3%A9riques/20261231-trump-canicule-coupe-du-monde-guerre-iran-retour-sur-les-temps-forts-de-2026-retro",
-      "pubDate": "2026-12-31T09:36:40.000Z"
-    },
-    {
       "id": "economie-l avion electrique chinois secou-4",
       "topicKey": "economie",
       "topicLabel": "Économie",
@@ -816,7 +998,7 @@
       "pubDate": "2026-12-31T09:30:22.000Z"
     },
     {
-      "id": "chine_asie-iron fist against corruption and-2",
+      "id": "chine_asie-iron fist against corruption and-3",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP China",
@@ -872,7 +1054,7 @@
       "pubDate": "2026-12-31T09:25:08.000Z"
     },
     {
-      "id": "environnement-la tempete eric avec des vents d-1",
+      "id": "environnement-la tempete eric avec des vents d-2",
       "topicKey": "environnement",
       "topicLabel": "Environnement",
       "source": "Le Monde Planète",
@@ -886,7 +1068,7 @@
       "pubDate": "2026-12-31T09:23:04.000Z"
     },
     {
-      "id": "economie-household energy bills forecast -0",
+      "id": "economie-household energy bills forecast -1",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "BBC Business",
@@ -900,7 +1082,7 @@
       "pubDate": "2026-12-31T09:21:59.000Z"
     },
     {
-      "id": "environnement-tempete eric 56 departements pla-2",
+      "id": "environnement-tempete eric 56 departements pla-3",
       "topicKey": "environnement",
       "topicLabel": "Environnement",
       "source": "Le Monde Planète",
@@ -914,21 +1096,7 @@
       "pubDate": "2026-12-31T09:20:45.000Z"
     },
     {
-      "id": "monde-pinocchio heros incompris qui a -5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Courrier Int.",
-      "perspective": "Presse internationale",
-      "kind": "independent",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Pinocchio, héros incompris qui a fait “naître l’humour italien”",
-      "resume": "Le 24 novembre, l’Italie fêtait les 200 ans de la naissance de Collodi, l’auteur des “Aventures de Pinocchio”. Pour l’occasion, “Il Fatto Quotidiano” décrypte l’œuvre culte et explique pourquoi sa dimension satirique, souvent laissée de…",
-      "lien": "https://www.courrierinternational.com/article/litterature-pinocchio-heros-incompris-qui-a-fait-naitre-l-humour-italien_293343",
-      "pubDate": "2026-12-31T09:20:07.000Z"
-    },
-    {
-      "id": "monde-de plus en plus de pays remetten-3",
+      "id": "monde-de plus en plus de pays remetten-4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France Info Monde",
@@ -942,21 +1110,7 @@
       "pubDate": "2026-12-31T09:16:44.000Z"
     },
     {
-      "id": "economie-households warned energy bills w-4",
-      "topicKey": "economie",
-      "topicLabel": "Économie",
-      "source": "The Guardian Business",
-      "perspective": "UK / Monde",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Households warned energy bills will not drop much in April due to cost of grid upgrades",
-      "resume": "Consultancy says millions in Great Britain facing steeper rises from 1 January may only see 1% fall in spring Business live – latest updates Millions of people who are already bracing for a steep rise in energy costs from New Year’s Day…",
-      "lien": "https://www.theguardian.com/money/2026/dec/31/households-warned-energy-bills-will-not-drop-much-in-april-over-cost-of-grid-upgrades",
-      "pubDate": "2026-12-31T09:14:13.000Z"
-    },
-    {
-      "id": "monde-au moins 23 morts et 25 bless xe-4",
+      "id": "monde-au moins 23 morts et 25 bless xe-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France Info Monde",
@@ -968,20 +1122,6 @@
       "resume": "Un autocar transportant des touristes de l&#x2019;est de la Turquie vers la G&#xE9;orgie pour c&#xE9;l&#xE9;brer le Nouvel An a d&#xE9;rap&#xE9; sur une route verglac&#xE9;e et quitt&#xE9; la chauss&#xE9;e t&#xF4;t jeudi 31 d&#xE9;cembre,…",
       "lien": "https://www.franceinfo.fr/faits-divers/accident/au-moins-23-morts-et-25-blesses-apres-la-chute-d-un-car-dans-un-ravin-en-turquie_8351078.html#xtor=RSS-3-%5Bmonde%5D",
       "pubDate": "2026-12-31T09:12:26.000Z"
-    },
-    {
-      "id": "monde-frappes am xe9 ricaines xe0 cuba-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "France Info Monde",
-      "perspective": "France / UE",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Frappes am&#xE9;ricaines &#xE0; Cuba, relations avec Jean-Luc M&#xE9;lenchon, avenir du BHV... Le \"8h30 franceinfo\" de Ian Brossat",
-      "resume": "Ian Brossat, s&#xE9;nateur de Paris et porte-parole du parti communiste fran&#xE7;ais, est l'invit&#xE9; du \"8h30 franceinfo\" jeudi 31 d&#xE9;cembre 2026.",
-      "lien": "https://www.franceinfo.fr/replay-radio/8h30-fauvelle-dely/frappes-americaines-a-cuba-relations-avec-jean-luc-melenchon-avenir-du-bhv-le-8h30-franceinfo-de-ian-brossat_8314803.html#xtor=RSS-3-%5Bmonde%5D",
-      "pubDate": "2026-12-31T09:07:31.000Z"
     },
     {
       "id": "economie-crack open a tinnie canned cockt-5",
@@ -1024,20 +1164,6 @@
       "resume": "Myanmar President Min Aung Hlaing’s visit to China this week could strengthen his government’s position ahead of February’s peace talks, but analysts say Beijing’s considerable influence over ethnic armed groups may do little to persuade…",
       "lien": "https://www.scmp.com/week-asia/politics/article/3379945/can-myanmar-persuade-rebel-armies-join-peace-talks-chinas-backing",
       "pubDate": "2026-12-31T09:00:29.000Z"
-    },
-    {
-      "id": "monde-cyberattaque le site de traiteme-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "France 24",
-      "perspective": "France / Int.",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Cyberattaque : le site de traitement des permis de conduire suspendu préventivement, annonce Nuñez",
-      "resume": "Le site de traitement des demandes de permis de conduire a été suspendu mercredi soir préventivement à la suite d'une suspicion de cyberattaque, a annoncé jeudi Laurent Nuñez.",
-      "lien": "https://www.france24.com/fr/france/20261231-cyberattaque-le-site-de-traitement-des-permis-de-conduire-suspendu-pr%C3%A9ventivement-annonce-nu%C3%B1ez",
-      "pubDate": "2026-12-31T09:00:21.000Z"
     },
     {
       "id": "economie-mainland china hong kong stocks -0",
@@ -1096,7 +1222,7 @@
       "pubDate": "2026-12-31T08:53:53.000Z"
     },
     {
-      "id": "declarations-s 400s belong to turkiye kremlin-2",
+      "id": "declarations-cuban president says us attack l-2",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "Google News · Dirigeants",
@@ -1104,13 +1230,13 @@
       "kind": "aggregator",
       "lang": "en-US",
       "isDeclaration": true,
-      "titre": "S-400s belong to Türkiye, Kremlin says amid transfer debate | Daily Sabah - Daily Sabah",
-      "resume": "S-400s belong to Türkiye, Kremlin says amid transfer debate | Daily Sabah &nbsp;&nbsp; Daily Sabah",
-      "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNU3MtOUJKRC1VNE9oU2o0M3BqUENmcFB5RXZEQXkwV3pqb2NCVHR0QmtrQ29XV0QxUGhvekJZU3I5VTJFTXBpWE9yZGN4bHh0T2E4RGdFUDA2WlZ6SzVMejF3NFE0b0RXVW94UjBxZTlkUzRPbGRndWRrY2xFYWpvZWtLV0RLOFFjTnhRWVdBNGF2T2ktQXpobklJZ1BmV3EwV0VyMkJac9IBrAFBVV95cUxPRzNMb2xfTE1na0w3VWZ1UFZRbFFMTTFLMzc4WC1XOVFWdUtmWWhleFFDcmptNndDdV8wRzhVdGF6R01RdTRhYVp6YzZJZl9SN0ZTRDA5TnQ1V0FxNTRkU1lZUEFhYnk2WGltdlNRZHRZYmVtWnZ0OFRSTXVBTXBhcXREd1pzZG9xOEl3OTlWS2N5S19rajBmaEt0LVlSU2hDWkVPb2FvUEwxQVhv?oc=5",
-      "pubDate": "2026-12-31T08:51:08.000Z"
+      "titre": "Cuban president says US attack left ‘psychological scars’ on citizens - CNN",
+      "resume": "Cuban president says US attack left ‘psychological scars’ on citizens &nbsp;&nbsp; CNN",
+      "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNb2U3MlV2d1ZVWjlKUmcwZm9Kb2ZkYmYzTkZha2E1bWpCVEZHR1R2TWVhSzctRjJqQUVpUi02VjgzT3kyeWhnNHNaNVRmSUNMaEZmUG1CalFnSngzWGRiNEJNN0F4N3l1MU0xNEVQcFM4SFBTSE5ESGN6ZEUyWElsS0R1VDl0dHBwamJ5aGpxWlI?oc=5",
+      "pubDate": "2026-12-31T08:50:03.000Z"
     },
     {
-      "id": "monde-au revoir alexandre alexandre bu-4",
+      "id": "monde-au revoir alexandre alexandre bu-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "RFI",
@@ -1124,7 +1250,7 @@
       "pubDate": "2026-12-31T08:48:32.000Z"
     },
     {
-      "id": "declarations-nouvel an nous avons besoin de s-0",
+      "id": "declarations-nouvel an nous avons besoin de s-1",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "Google News · France/UE",
@@ -1194,21 +1320,7 @@
       "pubDate": "2026-12-31T08:16:11.000Z"
     },
     {
-      "id": "sante-cold health alert across england-1",
-      "topicKey": "sante",
-      "topicLabel": "Santé",
-      "source": "The Guardian Health",
-      "perspective": "UK / Santé",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Cold-health alert across England as Storm Eric to bring snow and high winds to UK",
-      "resume": "Met Office issues yellow weather warnings for snow across large parts of England, Wales and Scotland A cold-health alert has come into force for all of England, as Storm Eric is forecast to bring snow and winds of more than 80mph to parts…",
-      "lien": "https://www.theguardian.com/uk-news/2026/dec/31/storm-eric-yellow-weather-warning-snow-cold-health-alert-england-met-office",
-      "pubDate": "2026-12-31T08:11:47.000Z"
-    },
-    {
-      "id": "economie-bet365 boss gets 276m payout but-2",
+      "id": "economie-bet365 boss gets 276m payout but-3",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "BBC Business",
@@ -1222,7 +1334,7 @@
       "pubDate": "2026-12-31T08:11:04.000Z"
     },
     {
-      "id": "chine_asie-china s new anti spy rules targe-3",
+      "id": "chine_asie-china s new anti spy rules targe-4",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP China",
@@ -1261,7 +1373,7 @@
       "titre": "Avec la fin du remboursement de leurs ordonnances en 2027, les médecins non conventionnés s’interrogent sur leur devenir",
       "resume": "La mesure, inscrite dans la loi de financement de la Sécurité sociale pour 2026, met en émoi le millier de professionnels de « secteur 3 », pour moitié des généralistes. Elle interroge aussi le suivi de leurs patients, qui devront assumer…",
       "lien": "https://www.lemonde.fr/societe/article/2026/12/31/avec-la-fin-du-remboursement-de-leurs-ordonnances-en-2027-les-medecins-non-conventionnes-s-interrogent-sur-leur-devenir_6826955_3224.html",
-      "pubDate": "2026-12-31T08:00:04.000Z"
+      "pubDate": "2026-12-31T08:00:03.000Z"
     },
     {
       "id": "chine_asie-mahathir still mourns wife hopes-3",
@@ -1306,11 +1418,11 @@
       "pubDate": "2026-12-31T07:33:33.000Z"
     },
     {
-      "id": "chine_asie-shen yi on how japan philippines-5",
+      "id": "chine_asie-shen yi on how japan philippines-4",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
-      "source": "SCMP China",
-      "perspective": "Chine / Hong Kong",
+      "source": "SCMP Asia",
+      "perspective": "Asie-Pacifique",
       "kind": "independent",
       "lang": "en-US",
       "isDeclaration": false,
@@ -1320,7 +1432,7 @@
       "pubDate": "2026-12-31T07:31:05.000Z"
     },
     {
-      "id": "monde-tour bus plunges off icy highway-1",
+      "id": "monde-tour bus plunges off icy highway-2",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "SCMP World",
@@ -1334,7 +1446,7 @@
       "pubDate": "2026-12-31T07:21:10.000Z"
     },
     {
-      "id": "economie-trump signs legislation to ban c-1",
+      "id": "economie-trump signs legislation to ban c-2",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "BBC Business",
@@ -1432,20 +1544,6 @@
       "pubDate": "2026-12-31T07:00:01.000Z"
     },
     {
-      "id": "monde-moussa kaka est une voix connue -5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "RFI",
-      "perspective": "Francophonie / Monde",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Moussa Kaka «est une voix connue et respectée dans la région du Sahel», dit le chercheur Seidik Abba",
-      "resume": "Depuis l'apparition du terrorisme jihadiste, l'instauration progressive des pouvoirs militaires et la fondation de l'Alliance des États du Sahel, la région désertique n'a jamais été autant au centre de l'attention africaine et mondiale.…",
-      "lien": "https://www.rfi.fr/fr/podcasts/le-grand-invit%C3%A9-afrique/20261231-moussa-kaka-est-une-voix-connue-dans-la-r%C3%A9gion-du-sahel-qui-est-respect%C3%A9-dit-le-chercheur-seidik-abba",
-      "pubDate": "2026-12-31T06:48:33.000Z"
-    },
-    {
       "id": "economie-le budget 2027 publie au journal-5",
       "topicKey": "economie",
       "topicLabel": "Économie",
@@ -1502,20 +1600,6 @@
       "pubDate": "2026-12-31T06:03:37.000Z"
     },
     {
-      "id": "monde-after 30 years is the anc s domi-0",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "The Guardian World",
-      "perspective": "UK / Monde",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "After 30 years, is the ANC’s domination of South African politics fading?",
-      "resume": "Failure to improve people’s lives and persistent corruption allegations cost the party dearly in recent elections As the dust settled on November’s local elections, South Africans faced a familiar sight: the once mighty African National…",
-      "lien": "https://www.theguardian.com/world/2026/dec/31/30-years-anc-domination-south-african-politics-fading",
-      "pubDate": "2026-12-31T06:00:44.000Z"
-    },
-    {
       "id": "culture-a copenhague deux realisations a-2",
       "topicKey": "culture",
       "topicLabel": "Culture",
@@ -1542,20 +1626,6 @@
       "resume": "APOD Science APOD APOD: 2026 December 31 – A… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our…",
       "lien": "https://science.nasa.gov/image-article/apod-2026-december-31-a-year-of-launches/",
       "pubDate": "2026-12-31T05:05:00.000Z"
-    },
-    {
-      "id": "monde-tens of thousands of minority ar-1",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "The Guardian World",
-      "perspective": "UK / Monde",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Tens of thousands of minority Arabs flee Niger ahead of mass expulsion order",
-      "resume": "Ruling junta’s ‘unlawful’ order could leave Mahamid nomads stateless, say rights groups Tens of thousands of Arab nomads have fled Niger ahead of a 31 December deadline for them to leave the country over alleged support for jihadists. The…",
-      "lien": "https://www.theguardian.com/world/2026/dec/31/minority-arabs-flee-niger-ahead-of-expulsion-order",
-      "pubDate": "2026-12-31T05:00:42.000Z"
     },
     {
       "id": "culture-le pastoralisme une source d ins-3",
@@ -1586,7 +1656,7 @@
       "pubDate": "2026-12-31T05:00:23.000Z"
     },
     {
-      "id": "environnement-en 2026 l ocean a connu des temp-3",
+      "id": "environnement-en 2026 l ocean a connu des temp-4",
       "topicKey": "environnement",
       "topicLabel": "Environnement",
       "source": "Le Monde Planète",
@@ -1612,76 +1682,6 @@
       "resume": "China’s former education training giant is teetering on the verge of delisting after losing 98 per cent of its market value to trade below the stock’s par value. Offcn Education Technology, which was previously known for its recruitment…",
       "lien": "https://www.scmp.com/business/china-business/article/3379881/boom-and-bust-chinas-civil-servant-exam-giant-faces-delisting-risk-amid-debt-woes",
       "pubDate": "2026-12-31T05:00:16.000Z"
-    },
-    {
-      "id": "tech-a ulanqab dans la capitale chino-3",
-      "topicKey": "tech",
-      "topicLabel": "Tech & sciences",
-      "source": "Le Monde Pixels",
-      "perspective": "France / UE",
-      "kind": "independent",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "A Ulanqab, dans la capitale chinoise des centres de données : « On ne parle plus que d’IA en ce moment »",
-      "resume": "Le climat, le prix de l’énergie et la faible distance de la capitale font de cette ville de Mongolie-Intérieure un lieu idéal pour la construction de data centers.",
-      "lien": "https://www.lemonde.fr/economie/article/2026/12/31/a-ulanqab-dans-la-capitale-chinoise-des-centres-de-donnees-on-ne-parle-plus-que-d-ia-en-ce-moment_6826846_3234.html",
-      "pubDate": "2026-12-31T05:00:09.000Z"
-    },
-    {
-      "id": "declarations-verizon s ceo says ai agents wil-5",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "Google News · Dirigeants",
-      "perspective": "Interviews & propos",
-      "kind": "aggregator",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Verizon's CEO Says AI Agents Will Need Their Own Plans - Business Insider",
-      "resume": "Verizon's CEO Says AI Agents Will Need Their Own Plans &nbsp;&nbsp; Business Insider",
-      "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQQTZFSG5XcGFfeFBQS3dXcTd0aVRPaG9DN0VmaEhCODNKU2VVYWliZXgyWHRCbnJCeDVZVzNJQlRJa3NVajQ3bkxYcVFRZW10Z0ZUWnAzZ0xQd09ZZDVsT0lCYnc0eEd1LWlKSVhVeXM1Q0pxYUlwVVUxZGVsUWxva1owM1lPT29UYzd0MA?oc=5",
-      "pubDate": "2026-12-31T05:00:00.000Z"
-    },
-    {
-      "id": "environnement-counting down to 2027 one-1",
-      "topicKey": "environnement",
-      "topicLabel": "Environnement",
-      "source": "NASA Breaking",
-      "perspective": "Espace / Climat",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Counting Down to 2027: One",
-      "resume": "A long lenticular cloud over New Zealand’s South Island stretches into the shape of a “1.”",
-      "lien": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-one/",
-      "pubDate": "2026-12-31T05:00:00.000Z"
-    },
-    {
-      "id": "tech-the epa won t pull the plug on i-0",
-      "topicKey": "tech",
-      "topicLabel": "Tech & sciences",
-      "source": "The Verge",
-      "perspective": "US / Tech",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "The EPA won’t pull the plug on its online archive just yet",
-      "resume": "After initially setting a December 31st deadline to shutter its searchable web archive , the Environmental Protection Agency (EPA) now says it's going to keep the repository of tens of thousands of historical records alive for now. Dozens…",
-      "lien": "https://www.theverge.com/policy/1063798/epa-web-archive-delay",
-      "pubDate": "2026-12-31T04:54:14.000Z"
-    },
-    {
-      "id": "monde-cuban president vows never to su-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "The Guardian World",
-      "perspective": "UK / Monde",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Cuban president vows never to surrender as US urges Americans to consider leaving island",
-      "resume": "Miguel Díaz-Canel says attack on Havana was ‘ridiculous’ because his country poses no threat to the US The Castros who could be key to how Cuba crisis plays out Cuba’s leaders have vowed never to “kneel before the empire” and poured scorn…",
-      "lien": "https://www.theguardian.com/world/2026/dec/30/cuban-president-vows-never-to-surrender-as-world-leaders-condemn-trumps-airstrike",
-      "pubDate": "2026-12-31T04:49:39.000Z"
     }
   ]
 }
