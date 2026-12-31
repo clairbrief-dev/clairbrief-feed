@@ -1,8 +1,162 @@
 {
-  "generatedAt": "2026-12-31T21:29:38.984Z",
+  "generatedAt": "2026-12-31T22:30:48.919Z",
   "count": 120,
   "sourcesCount": 33,
   "items": [
+    {
+      "id": "monde-trump taps epa chief zeldin as a-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "SCMP World",
+      "perspective": "Asie / International",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Trump taps EPA chief Zeldin as acting US envoy to UN, replacing Mike Waltz",
+      "resume": "US President Donald Trump announced on Thursday that Environmental Protection Agency Administrator Lee Zeldin will also serve as acting US ambassador to the United Nations, filling a post left vacant after Trump picked Mike Waltz to become…",
+      "lien": "https://www.scmp.com/news/world/united-states-canada/article/3380004/trump-taps-epa-chief-zeldin-acting-us-envoy-un-replacing-mike-waltz",
+      "pubDate": "2026-12-31T22:28:08.000Z"
+    },
+    {
+      "id": "monde-cuba le president miguel diaz ca-3",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "RFI",
+      "perspective": "Francophonie / Monde",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Cuba: le président Miguel Dìaz-Canel convaincu qu'un «dialogue respectueux» est possible avec Washington",
+      "resume": "Ce jeudi 31 décembre 2026, quelques jours après les frappes américianes sur La Havane, le président cubain Miguel Díaz-Canel s'est dit « convaincu » qu'un « dialogue respectueux » avec Washington était possible. Dans une publication sur…",
+      "lien": "https://www.rfi.fr/fr/am%C3%A9riques/20261231-cuba-le-pr%C3%A9sident-miguel-d%C3%ACaz-canel-convaincu-qu-un-dialogue-respectueux-est-possible-avec-washington",
+      "pubDate": "2026-12-31T22:24:54.000Z"
+    },
+    {
+      "id": "monde-nouvel echange de 350 prisonnier-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "France 24",
+      "perspective": "France / Int.",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Nouvel échange de 350 prisonniers de guerre entre l'Ukraine et la Russie",
+      "resume": "Un nouvel échange de 350 prisonniers de guerre de chaque camp a eu lieu entre l'Ukraine et la Russie jeudi, la dernière étape d'un échange de grande ampleur portant sur 3 404 personnes au total et annoncé en novembre.",
+      "lien": "https://www.france24.com/fr/europe/20261231-nouvel-%C3%A9change-350-prisonniers-guerre-entre-ukraine-russie",
+      "pubDate": "2026-12-31T22:05:03.000Z"
+    },
+    {
+      "id": "monde-replay en dix ans nous avons cha-4",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "France Info Monde",
+      "perspective": "France / UE",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "REPLAY. \"En dix ans, nous avons chang&#xE9; de monde\"&#xA0;: revivez les derniers v&#x153;ux du Nouvel An d'Emmanuel Macron",
+      "resume": "Apr&#xE8;s avoir rappel&#xE9; les diff&#xE9;rentes crises travers&#xE9;es par ses gouvernements, le chef de l'Etat a d&#xE9;clar&#xE9;&#xA0;: \"Nous avons tenu ensemble, vous avez tenu.\"",
+      "lien": "https://www.franceinfo.fr/politique/emmanuel-macron/direct-il-sera-dans-l-action-suivez-les-derniers-v-ux-du-nouvel-an-d-emmanuel-macron_8351732.html#xtor=RSS-3-%5Bmonde%5D",
+      "pubDate": "2026-12-31T22:04:50.000Z"
+    },
+    {
+      "id": "declarations-europe bans russian liquefied na-0",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Europe bans Russian liquefied natural gas imports starting January 1",
+      "resume": "The ban on pipeline gas will take effect on September 30, 2027",
+      "lien": "https://tass.com/economy/2243501",
+      "pubDate": "2026-12-31T22:02:00.000Z"
+    },
+    {
+      "id": "chine_asie-the future of ai is in china say-0",
+      "topicKey": "chine_asie",
+      "topicLabel": "Chine & Asie",
+      "source": "SCMP China",
+      "perspective": "Chine / Hong Kong",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "The future of AI is in China, says computational psychologist Michal Kosinski",
+      "resume": "After over a decade in the US, computational social scientist Michal Kosinski has moved to Hong Kong to look under the bonnet of artificial intelligence – a tool he warns could be less controllable than nuclear weapons. Kosinski, who…",
+      "lien": "https://www.scmp.com/news/china/science/article/3379912/future-ai-china-says-computational-psychologist-michal-kosinski",
+      "pubDate": "2026-12-31T22:00:18.000Z"
+    },
+    {
+      "id": "declarations-iran s foreign minister says cou-3",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "Google News · Dirigeants",
+      "perspective": "Interviews & propos",
+      "kind": "aggregator",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Iran’s foreign minister says country is primed for more war in 2027 - The Washington Post",
+      "resume": "Iran’s foreign minister says country is primed for more war in 2027 &nbsp;&nbsp; The Washington Post",
+      "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNT2ZZeGJxTEd1MG11Y2d2TnFtUGY2ZUdWdk05OEVqUHEwVlZiQWtGLXNwMjN2X1FrT1Fvd0V5dk9xemo4cmdVX1d5VElHTm0wZng2Z0FDam5yUU5jVU1oMDl4cE9oX3RzT1lzMXZSN0s1cXNtZ2tzUFI5RXdZNGh4MFBrU21jSktZbmo4d05TZ0lhTnZSX0ZqQUZpUEZualFnOFMxcDZGSUNkbkR6?oc=5",
+      "pubDate": "2026-12-31T21:58:11.000Z"
+    },
+    {
+      "id": "monde-retrospective de 2026 nos corres-1",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "France 24",
+      "perspective": "France / Int.",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Rétrospective de 2026 : nos correspondants nous racontent leur évènement marquant de l'année",
+      "resume": "A l'occasion du dernier journal de l'Afrique de l'année, nos correspondants nous racontent l'évènement qui les a marqués en 2026. De la visite historique du Pape Léon XIV au Cameroun en passant par la nouvelle épidémie Ebola déclarée en RD…",
+      "lien": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261231-r%C3%A9trospective-de-2026-nos-correspondants-nous-racontent-leur-%C3%A9v%C3%A8nement-marquant-de-l-ann%C3%A9e",
+      "pubDate": "2026-12-31T21:46:37.000Z"
+    },
+    {
+      "id": "monde-trump says us working to get str-1",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "BBC World",
+      "perspective": "UK / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Trump says US working to get stranded Americans out of Cuba",
+      "resume": "The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this.",
+      "lien": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+      "pubDate": "2026-12-31T21:46:27.000Z"
+    },
+    {
+      "id": "monde-india is happy to manufacture fo-1",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "SCMP World",
+      "perspective": "Asie / International",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "India is happy to manufacture for the West – but it won’t cut China out",
+      "resume": "Over five days in December, India concluded a major trade deal with Canada, announced an interim deal with the United States and finalised a free-trade agreement with the European Union – the largest FTA for either side. And the West…",
+      "lien": "https://www.scmp.com/opinion/asia-opinion/article/3379860/india-happy-manufacture-west-it-wont-cut-china-out",
+      "pubDate": "2026-12-31T21:30:08.000Z"
+    },
+    {
+      "id": "monde-on se sent menac xe9 personne ne-1",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "France Info Monde",
+      "perspective": "France / UE",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "\"On se sent menac&#xE9;, personne ne dort plus\" : un 31 d&#xE9;cembre aux c&#xF4;t&#xE9;s des Cubains inquiets",
+      "resume": "Une &#xE9;quipe de France T&#xE9;l&#xE9;visons est arriv&#xE9;e &#xE0; Cuba ce jeudi 31 d&#xE9;cembre, &#xE0; la veille du 68e anniversaire de la r&#xE9;volution. L&#x2019;&#xEE;le est toujours sous pression am&#xE9;ricaine.",
+      "lien": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/on-se-sent-menace-personne-ne-dort-plus-un-31-decembre-aux-cotes-des-cubains-inquiets_8351819.html#xtor=RSS-3-%5Bmonde%5D",
+      "pubDate": "2026-12-31T21:26:26.000Z"
+    },
     {
       "id": "monde-est de la rdc le frn et kinshasa-1",
       "topicKey": "monde",
@@ -18,21 +172,21 @@
       "pubDate": "2026-12-31T21:25:01.000Z"
     },
     {
-      "id": "monde-replay en dix ans nous avons cha-4",
+      "id": "monde-un condemns drone strike that ki-0",
       "topicKey": "monde",
       "topicLabel": "Monde",
-      "source": "France Info Monde",
-      "perspective": "France / UE",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
       "kind": "public",
-      "lang": "fr-FR",
+      "lang": "en-US",
       "isDeclaration": false,
-      "titre": "REPLAY. \"En dix ans, nous avons chang&#xE9; de monde\"&#xA0;: revivez les derniers v&#x153;ux du Nouvel An d'Emmanuel Macron",
-      "resume": "Apr&#xE8;s avoir rappel&#xE9; les diff&#xE9;rentes crises travers&#xE9;es par ses gouvernements, le chef de l'Etat a d&#xE9;clar&#xE9;&#xA0;: \"Nous avons tenu ensemble, vous avez tenu.\"",
-      "lien": "https://www.franceinfo.fr/politique/emmanuel-macron/direct-il-sera-dans-l-action-suivez-les-derniers-v-ux-du-nouvel-an-d-emmanuel-macron_8351732.html#xtor=RSS-3-%5Bmonde%5D",
-      "pubDate": "2026-12-31T21:20:38.000Z"
+      "titre": "UN Condemns drone strike that killed Al Jazeera cameraman in Sudan",
+      "resume": "UN spokesperson Stephane Dujarric condemned a drone strike on a hotel in Sudan that killed Al Jazeera cameraman",
+      "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/31/un-condemns-drone-strike-that-killed-al-jazeera-cameraman-in-sudan?traffic_source=rss",
+      "pubDate": "2026-12-31T21:17:56.000Z"
     },
     {
-      "id": "monde-france s macron defends his reco-0",
+      "id": "monde-france s macron defends his reco-2",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "SCMP World",
@@ -46,7 +200,7 @@
       "pubDate": "2026-12-31T21:15:29.000Z"
     },
     {
-      "id": "monde-cuba un dialogue respectueux est-0",
+      "id": "monde-cuba un dialogue respectueux est-2",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France 24",
@@ -60,7 +214,7 @@
       "pubDate": "2026-12-31T21:12:12.000Z"
     },
     {
-      "id": "monde-the toughest year for cubans bbc-3",
+      "id": "monde-the toughest year for cubans bbc-0",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "BBC World",
@@ -74,7 +228,7 @@
       "pubDate": "2026-12-31T21:09:02.000Z"
     },
     {
-      "id": "declarations-factbox new year holidays in rus-0",
+      "id": "declarations-factbox new year holidays in rus-1",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -116,7 +270,7 @@
       "pubDate": "2026-12-31T21:00:02.000Z"
     },
     {
-      "id": "monde-lula excludes former environment-0",
+      "id": "monde-lula excludes former environment-1",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -130,7 +284,7 @@
       "pubDate": "2026-12-31T20:56:00.000Z"
     },
     {
-      "id": "monde-pakistan says 23 soldiers 45 fig-1",
+      "id": "monde-pakistan says 23 soldiers 45 fig-2",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -144,7 +298,21 @@
       "pubDate": "2026-12-31T20:46:16.000Z"
     },
     {
-      "id": "chine_asie-trump signs two key bills target-0",
+      "id": "monde-des moteurs chinois dans des dro-4",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "RFI",
+      "perspective": "Francophonie / Monde",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Des moteurs chinois dans des drones russes, le nouveau casse-tête de la défense aérienne de l'Ukraine",
+      "resume": "Si la trêve est d'actualité en Ukraine, le pays a été et continuera d'être marqué par les frappes russes. Notamment avec une nouvelle génération de drones utilisés massivement, un véritable casse-tête pour les défenses de Kiev. Le Geran 5,…",
+      "lien": "https://www.rfi.fr/fr/europe/20261231-des-moteurs-chinois-dans-des-drones-russes-le-nouveau-casse-t%C3%AAte-de-la-d%C3%A9fense-a%C3%A9rienne-de-l-ukraine",
+      "pubDate": "2026-12-31T20:42:42.000Z"
+    },
+    {
+      "id": "chine_asie-trump signs car ban nasa space b-1",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP China",
@@ -152,13 +320,13 @@
       "kind": "independent",
       "lang": "en-US",
       "isDeclaration": false,
-      "titre": "Trump signs two key bills targeting China, as Beijing condemns move",
+      "titre": "Trump signs car ban, Nasa space bill targeting China, as Beijing condemns move",
       "resume": "In a flurry of year-end moves this week, US President Donald Trump signed two key bills targeting China and imposed a fresh tariff on refined copper imports, as he seeks to protect America’s domestic industries. Marking one of the biggest…",
       "lien": "https://www.scmp.com/news/us/economy-trade-business/article/3380000/trump-signs-two-key-bills-targeting-china-beijing-condemns-move",
       "pubDate": "2026-12-31T20:39:45.000Z"
     },
     {
-      "id": "monde-colombian president warns of int-2",
+      "id": "monde-colombian president warns of int-3",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -172,7 +340,7 @@
       "pubDate": "2026-12-31T20:34:16.000Z"
     },
     {
-      "id": "declarations-factbox celebrities who passed a-1",
+      "id": "declarations-factbox celebrities who passed a-2",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -186,7 +354,7 @@
       "pubDate": "2026-12-31T20:33:00.000Z"
     },
     {
-      "id": "monde-gurez avalanche in kashmir regio-3",
+      "id": "monde-gurez avalanche in kashmir regio-4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -198,20 +366,6 @@
       "resume": "Rescue efforts continue in India-administered Kashmir’s Gurez valley after avalanches reportedly hit on December 27.",
       "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-quotable-zafar-kashmir-gurez-avalanche-rescue-challenges?traffic_source=rss",
       "pubDate": "2026-12-31T20:28:53.000Z"
-    },
-    {
-      "id": "monde-on se sent menac xe9 personne ne-1",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "France Info Monde",
-      "perspective": "France / UE",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "\"On se sent menac&#xE9;, personne ne dort plus\" : un 31 d&#xE9;cembre aux c&#xF4;t&#xE9;s des Cubains inquiets",
-      "resume": "Une &#xE9;quipe de France T&#xE9;l&#xE9;visons est arriv&#xE9;e &#xE0; Cuba ce jeudi 31 d&#xE9;cembre, &#xE0; la veille du 68e anniversaire de la r&#xE9;volution. L&#x2019;&#xEE;le est toujours sous pression am&#xE9;ricaine.",
-      "lien": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/on-se-sent-menace-personne-ne-dort-plus-un-31-decembre-aux-cotes-des-cubains-inquiets_8351819.html#xtor=RSS-3-%5Bmonde%5D",
-      "pubDate": "2026-12-31T20:23:23.000Z"
     },
     {
       "id": "declarations-statement from jim byron preside-2",
@@ -228,7 +382,7 @@
       "pubDate": "2026-12-31T20:19:49.000Z"
     },
     {
-      "id": "monde-russia and ukraine swap hundreds-2",
+      "id": "monde-russia and ukraine exchange more-4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "BBC World",
@@ -236,13 +390,13 @@
       "kind": "public",
       "lang": "en-US",
       "isDeclaration": false,
-      "titre": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
-      "resume": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day. The mayor of Ukraine's Kharkiv city said a drone attack had killed a 16-year-old boy…",
+      "titre": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
+      "resume": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day.",
       "lien": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
       "pubDate": "2026-12-31T20:15:31.000Z"
     },
     {
-      "id": "monde-cities across the world are welc-4",
+      "id": "monde-cities across the world are welc-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -270,7 +424,7 @@
       "pubDate": "2026-12-31T20:07:54.000Z"
     },
     {
-      "id": "declarations-factbox key events of russia cis-2",
+      "id": "declarations-factbox key events of russia cis-3",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -284,7 +438,7 @@
       "pubDate": "2026-12-31T20:04:00.000Z"
     },
     {
-      "id": "chine_asie-5 years on chinese graduate s ki-1",
+      "id": "chine_asie-5 years on chinese graduate s ki-2",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP China",
@@ -296,20 +450,6 @@
       "resume": "Li Rong still pictures her son’s smiling, youthful face as it was when she last saw him before he left China to study in the United States. Nowadays, when she hears about his classmates’ weddings, she thinks about how he might have been…",
       "lien": "https://www.scmp.com/news/us/article/3379999/i-often-dream-him-5-years-chinese-graduates-killing-chicago-still-unresolved",
       "pubDate": "2026-12-31T20:03:41.000Z"
-    },
-    {
-      "id": "declarations-iran s foreign minister says cou-3",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "Google News · Dirigeants",
-      "perspective": "Interviews & propos",
-      "kind": "aggregator",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Iran’s foreign minister says country is primed for more war in 2027 - The Washington Post",
-      "resume": "Iran’s foreign minister says country is primed for more war in 2027 &nbsp;&nbsp; The Washington Post",
-      "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNT2ZZeGJxTEd1MG11Y2d2TnFtUGY2ZUdWdk05OEVqUHEwVlZiQWtGLXNwMjN2X1FrT1Fvd0V5dk9xemo4cmdVX1d5VElHTm0wZng2Z0FDam5yUU5jVU1oMDl4cE9oX3RzT1lzMXZSN0s1cXNtZ2tzUFI5RXdZNGh4MFBrU21jSktZbmo4d05TZ0lhTnZSX0ZqQUZpUEZualFnOFMxcDZGSUNkbkR6?oc=5",
-      "pubDate": "2026-12-31T20:03:15.000Z"
     },
     {
       "id": "monde-nouvel an 2027 xa0 tour du monde-3",
@@ -326,21 +466,7 @@
       "pubDate": "2026-12-31T20:00:52.000Z"
     },
     {
-      "id": "monde-thai devotees embrace symbolic r-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Thai devotees embrace symbolic rebirth inside coffins for 2027",
-      "resume": "Devotees in Thailand gathered at Wat Takien temple to take part in a Buddhist New Year ritual, lying in coffins",
-      "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/31/thai-devotees-embrace-symbolic-rebirth-inside-coffins-for-2027?traffic_source=rss",
-      "pubDate": "2026-12-31T19:53:38.000Z"
-    },
-    {
-      "id": "declarations-factbox major international even-3",
+      "id": "declarations-factbox major international even-4",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -382,7 +508,7 @@
       "pubDate": "2026-12-31T19:18:15.000Z"
     },
     {
-      "id": "declarations-factbox major aviation disasters-4",
+      "id": "declarations-factbox major aviation disasters-5",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -396,7 +522,7 @@
       "pubDate": "2026-12-31T19:05:01.000Z"
     },
     {
-      "id": "monde-le soudan accuse l ethiopie de s-2",
+      "id": "monde-le soudan accuse l ethiopie de s-4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France 24",
@@ -410,21 +536,7 @@
       "pubDate": "2026-12-31T18:47:59.000Z"
     },
     {
-      "id": "declarations-factbox major man made disasters-5",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "FACTBOX: Major man-made disasters of 2026",
-      "resume": "Two large-scale collapses of mine workings occurred at an illegal mine in the Democratic Republic of Congo in January and March, claiming more than 400 lives",
-      "lien": "https://tass.com/emergencies/2243517",
-      "pubDate": "2026-12-31T18:33:00.000Z"
-    },
-    {
-      "id": "monde-pneus enflammes et quartiers par-4",
+      "id": "monde-nous n avons pas tout reussi pou-0",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "RFI",
@@ -432,21 +544,7 @@
       "kind": "public",
       "lang": "fr-FR",
       "isDeclaration": false,
-      "titre": "Pneus enflammés et quartiers paralysés: à Beyrouth, le Hezbollah poursuit ses blocages",
-      "resume": "Au Liban, le mouvement populaire déclenché par le Hezbollah le 1er décembre pour protester contre des décisions judiciaires le visant a bouclé ce jeudi son premier mois de protestations et de pression sur le pouvoir politique et judiciaire…",
-      "lien": "https://www.rfi.fr/fr/moyen-orient/20261231-%C3%A0-beyrouth-le-hezbollah-provoque-blocages-et-embouteillages-pour-le-r%C3%A9veillon",
-      "pubDate": "2026-12-31T18:31:08.000Z"
-    },
-    {
-      "id": "monde-direct nous n avons pas tout reu-0",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "RFI",
-      "perspective": "Francophonie / Monde",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "DIRECT - «Nous n’avons pas tout réussi»: pour ses derniers vœux aux Français, Emmanuel Macron dresse le bilan de sa présidence",
+      "titre": "«Nous n’avons pas tout réussi»: pour ses derniers vœux aux Français, Emmanuel Macron dresse le bilan de sa présidence",
       "resume": "Le président de la République Emmanuel Macron a adressé ce jeudi 31 décembre, à 20h, ses derniers vœux aux Français en tant que chef de l'État. Pendant une dizaine de minutes il a évoqué l'avenir de la France, tout en revenant sur ses dix…",
       "lien": "https://www.rfi.fr/fr/france/20261231-direct-emmanuel-macron-adresse-ses-derniers-v%C5%93ux-aux-fran%C3%A7ais-en-tant-que-pr%C3%A9sident",
       "pubDate": "2026-12-31T18:22:37.000Z"
@@ -494,7 +592,7 @@
       "pubDate": "2026-12-31T18:00:02.000Z"
     },
     {
-      "id": "monde-at least 31 dead and dozens miss-0",
+      "id": "monde-at least 31 dead and dozens miss-2",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "BBC World",
@@ -550,7 +648,7 @@
       "pubDate": "2026-12-31T17:30:02.000Z"
     },
     {
-      "id": "monde-fireworks in australia and new z-1",
+      "id": "monde-fireworks in australia and new z-3",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "SCMP World",
@@ -592,7 +690,7 @@
       "pubDate": "2026-12-31T17:23:00.000Z"
     },
     {
-      "id": "monde-cuba dans l ombre du president m-2",
+      "id": "monde-cuba dans l ombre du president m-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "RFI",
@@ -732,7 +830,7 @@
       "pubDate": "2026-12-31T16:30:02.000Z"
     },
     {
-      "id": "monde-les evenements qui ont marque l -3",
+      "id": "monde-les evenements qui ont marque l -5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France 24",
@@ -744,34 +842,6 @@
       "resume": "Alors que 2026 touche à sa fin, France 24 vous propose de revenir sur les événements qui ont marqué l’actualité cette année.",
       "lien": "https://www.france24.com/fr/vid%C3%A9o/20261231-les-%C3%A9v%C3%A9nements-qui-ont-marqu%C3%A9-l-actualit%C3%A9-en-2026",
       "pubDate": "2026-12-31T16:27:30.000Z"
-    },
-    {
-      "id": "monde-2027 les premieres festivites en-4",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "France 24",
-      "perspective": "France / Int.",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "2027 ! Les premières festivités en Australie et Nouvelle-Zélande",
-      "resume": "Sydney, la ville portuaire du sud-est de l'Australie, autoproclamée \"capitale mondiale du Nouvel An\", sera parmi les premières à accueillir 2027.",
-      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261231-2027-les-premi%C3%A8res-festivit%C3%A9s-en-australie-et-nouvelle-z%C3%A9lande",
-      "pubDate": "2026-12-31T16:26:57.000Z"
-    },
-    {
-      "id": "monde-senegal une jeune patissiere met-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "France 24",
-      "perspective": "France / Int.",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Sénégal : une jeune pâtissière met en valeur les produits locaux",
-      "resume": "🇸🇳 Au Sénégal, une jeune pâtissière donne aux douceurs des fêtes un goût de terroir. Elle revisite chocolats et petits gâteaux avec du bouye, du bissap et du cajou. Une façon de mettre les produits locaux à l’honneur.",
-      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261231-s%C3%A9n%C3%A9gal-une-jeune-p%C3%A2tissi%C3%A8re-met-en-valeur-les-produits-locaux",
-      "pubDate": "2026-12-31T16:20:50.000Z"
     },
     {
       "id": "culture-plus de 11 xa0 millions de perso-5",
@@ -842,20 +912,6 @@
       "resume": "Le leader français de la volaille a annoncé que la présidence d’HappyVore serait conservée par Guillaume Dubois, cofondateur de l’entreprise de produits végétariens, sans préciser le montant de l’opération.",
       "lien": "https://www.lemonde.fr/economie/article/2026/12/31/happyvore-specialiste-des-aliments-a-base-de-proteines-vegetales-passe-sous-le-controle-du-volailler-ldc_6827001_3234.html",
       "pubDate": "2026-12-31T15:53:04.000Z"
-    },
-    {
-      "id": "monde-inde une avalanche dans la regio-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "RFI",
-      "perspective": "Francophonie / Monde",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Inde: une avalanche dans la région du Cachemire fait de nombreux morts, des dizaines de personnes portées disparues",
-      "resume": "Au moins 28 personnes sont mortes et 60 autres sont portées disparues après une puissante avalanche survenue dans le village de Gurez, au Cachemire sous administration indienne, a annoncé jeudi 31 décembre le chef adjoint de l'exécutif…",
-      "lien": "https://www.rfi.fr/fr/asie-pacifique/20261231-inde-une-avalanche-dans-la-r%C3%A9gion-du-cachemire-fait-de-nombreux-morts-des-dizaines-de-personnes-port%C3%A9es-disparues",
-      "pubDate": "2026-12-31T15:44:38.000Z"
     },
     {
       "id": "economie-matignon demande xe0 l administr-1",
@@ -1068,7 +1124,7 @@
       "pubDate": "2026-12-31T14:57:33.000Z"
     },
     {
-      "id": "monde-no war no peace iran braces for -2",
+      "id": "monde-no war no peace iran braces for -4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "SCMP World",
@@ -1110,7 +1166,7 @@
       "pubDate": "2026-12-31T14:37:45.000Z"
     },
     {
-      "id": "chine_asie-what do the us military s 2026 a-2",
+      "id": "chine_asie-what do the us military s 2026 a-3",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP China",
@@ -1124,7 +1180,7 @@
       "pubDate": "2026-12-31T14:30:07.000Z"
     },
     {
-      "id": "chine_asie-in new year s speech xi focuses -3",
+      "id": "chine_asie-in new year s speech xi focuses -4",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP China",
@@ -1306,21 +1362,7 @@
       "pubDate": "2026-12-31T12:45:48.000Z"
     },
     {
-      "id": "monde-man shoots dead girl 9 in hungar-4",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "SCMP World",
-      "perspective": "Asie / International",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Man shoots dead girl, 9, in Hungary, shocking nation",
-      "resume": "A man suspected of posting racist threats on social media shot dead a nine-year-old Roma girl in a village in western Hungary, Prime Minister Peter Magyar said on Thursday, describing the attack as “incomprehensible” and a tragedy for all…",
-      "lien": "https://www.scmp.com/news/world/europe/article/3379980/man-shoots-dead-girl-9-hungary-shocking-nation",
-      "pubDate": "2026-12-31T12:34:45.000Z"
-    },
-    {
-      "id": "monde-iran warns it is locked and load-1",
+      "id": "monde-iran warns it is locked and load-3",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "BBC World",
@@ -1334,7 +1376,7 @@
       "pubDate": "2026-12-31T12:33:17.000Z"
     },
     {
-      "id": "chine_asie-pla activity around taiwan dropp-4",
+      "id": "chine_asie-pla activity around taiwan dropp-5",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP China",
@@ -1404,21 +1446,7 @@
       "pubDate": "2026-12-31T11:46:59.000Z"
     },
     {
-      "id": "chine_asie-trump s repeated taiwan assertio-5",
-      "topicKey": "chine_asie",
-      "topicLabel": "Chine & Asie",
-      "source": "SCMP China",
-      "perspective": "Chine / Hong Kong",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Trump’s repeated Taiwan assertions stoke island’s concerns over US defence: analysts",
-      "resume": "US President Donald Trump’s repeated assertions that Taiwan is part of China have stoked concerns on the island over Washington’s willingness to defend it amid an escalating US-China chip war, analysts said. They said Trump’s efforts to…",
-      "lien": "https://www.scmp.com/news/china/military/article/3379969/trumps-repeated-taiwan-assertions-stoke-islands-concerns-over-us-defence-analysts",
-      "pubDate": "2026-12-31T11:31:53.000Z"
-    },
-    {
-      "id": "chine_asie-why unrest in bangladesh over ha-1",
+      "id": "chine_asie-why unrest in bangladesh over ha-2",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP Asia",
@@ -1516,20 +1544,6 @@
       "pubDate": "2026-12-31T10:44:19.000Z"
     },
     {
-      "id": "monde-trump slaps 15 tariff on copper -5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "SCMP World",
-      "perspective": "Asie / International",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Trump slaps 15% tariff on copper imports",
-      "resume": "US President Donald Trump has imposed a 15 per cent tariff on refined copper imports starting January 1, 2027, a move that sent copper prices soaring. Copper is a key component in electronics as well as the data centres powering the…",
-      "lien": "https://www.scmp.com/news/world/united-states-canada/article/3379962/trump-slaps-15-tariff-copper-imports",
-      "pubDate": "2026-12-31T10:31:51.000Z"
-    },
-    {
       "id": "declarations-iran ready for war foreign minis-5",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
@@ -1544,7 +1558,7 @@
       "pubDate": "2026-12-31T10:23:26.000Z"
     },
     {
-      "id": "chine_asie-avalanche in indian kashmir kill-2",
+      "id": "chine_asie-avalanche in indian kashmir kill-3",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP Asia",
@@ -1572,7 +1586,7 @@
       "pubDate": "2026-12-31T10:22:14.000Z"
     },
     {
-      "id": "monde-direct l ukraine annonce la mort-3",
+      "id": "monde-direct l ukraine annonce la mort-2",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "RFI",
@@ -1584,20 +1598,6 @@
       "resume": "La Russie a accusé, jeudi 31 décembre, l'Ukraine d'avoir violé la trêve du Nouvel An entrée en vigueur mercredi à 23h01 heure de Kiev, rapportant des centaines d'attaques de drones et d'artillerie. Des drones russes ont aussi frappé à deux…",
       "lien": "https://www.rfi.fr/fr/europe/20261231-direct-la-russie-accuse-l-ukraine-d-avoir-viol%C3%A9-la-tr%C3%AAve-du-nouvel-an-avec-des-attaques-de-drones-et-d-artillerie",
       "pubDate": "2026-12-31T10:18:24.000Z"
-    },
-    {
-      "id": "declarations-le premier ministre singapourien-5",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "Google News · France/UE",
-      "perspective": "Déclarations FR/UE",
-      "kind": "aggregator",
-      "lang": "fr-FR",
-      "isDeclaration": true,
-      "titre": "Le Premier ministre singapourien affirme que l’économie a progressé plus rapidement que prévu malgré les difficultés - Zonebourse",
-      "resume": "Le Premier ministre singapourien affirme que l’économie a progressé plus rapidement que prévu malgré les difficultés &nbsp;&nbsp; Zonebourse",
-      "lien": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPeFFxYTBkdkJoMnlYcU1DcGxLNU93MVNQYWhnRXMtTV82RDFrenhGdzIzOG8xQWtpNGItcG5ZUm1VQTU4bVlfbW1qS2xHREhjeGFVanNjNnZGV0lGMVdqNHRDaWZNMGY4ZU4zRlhPUjJhMzA0Q2prZkpwRFd2SXlpZzJXVm50bzN2c2RTN2NoMFdWZ2dIam5HNFhJWW9OQ1lfUVlVZzZGeXZmUDBQVnJKOGZzaUdjdUxmckdleEVjM1JfdGU3aVphbnRyQ18xdmZ5MERwSVdvRmhSTDRxNHlWZklXbGFsYXh0Qy1jcndGc01yZw?oc=5",
-      "pubDate": "2026-12-31T10:02:02.000Z"
     },
     {
       "id": "culture-the musicians you need to know i-0",
