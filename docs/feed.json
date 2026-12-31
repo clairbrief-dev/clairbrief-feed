@@ -1,8 +1,232 @@
 {
-  "generatedAt": "2026-12-31T02:44:23.904Z",
+  "generatedAt": "2026-12-31T03:44:44.402Z",
   "count": 120,
   "sourcesCount": 36,
   "items": [
+    {
+      "id": "monde-panama ex president gets 10 year-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "SCMP World",
+      "perspective": "Asie / International",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Panama ex-president gets 10-year jail term in bribery scandal, but avoids prison",
+      "resume": "A Panamanian court convicted former president Ricardo Martinelli of money laundering and sentenced him to 10 years in prison over millions of dollars in bribes paid by Brazilian construction giant Odebrecht to secure public works contracts…",
+      "lien": "https://www.scmp.com/news/world/americas/article/3379879/panama-ex-president-gets-10-year-jail-term-bribery-scandal-avoids-prison",
+      "pubDate": "2026-12-31T03:24:37.000Z"
+    },
+    {
+      "id": "environnement-la californie secouee par de vio-0",
+      "topicKey": "environnement",
+      "topicLabel": "Environnement",
+      "source": "Le Monde Planète",
+      "perspective": "France / UE",
+      "kind": "independent",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "La Californie secouée par de violentes intempéries qui contrarient déjà les célébrations du Nouvel An",
+      "resume": "Le risque de crues soudaines et d’inondations urbaines « susceptibles de mettre des vies en danger » sera particulièrement élevé vendredi, ont précisé les services météorologiques américains.",
+      "lien": "https://www.lemonde.fr/planete/article/2026/12/31/la-californie-secouee-par-de-violentes-intemperies-qui-contrarient-deja-les-celebrations-du-nouvel-an_6826714_3244.html",
+      "pubDate": "2026-12-31T03:20:19.000Z"
+    },
+    {
+      "id": "monde-nouvelle frappe au liban une con-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "France 24",
+      "perspective": "France / Int.",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Nouvelle frappe au Liban, \"une continuité de la politique de Benjamin Netanyahu\"",
+      "resume": "Un car a été frappé mercredi dans le nord du Liban par Israël, qui a affirmé qu'il transportait des armes pour le Hezbollah. \"Ça faisait longtemps qu'Israël n'avait pas frappé aussi profondément dans le Liban\", fait remarquer Stéphane…",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261231-nouvelle-frappe-au-liban-une-continuit%C3%A9-de-la-politique-de-benjamin-netanyahu",
+      "pubDate": "2026-12-31T03:18:23.000Z"
+    },
+    {
+      "id": "declarations-xi jinping expresses readiness t-0",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Xi Jinping expresses readiness to maintain close contact with Putin in 2027",
+      "resume": "The Chinese President emphasized that he intends together with the Russian President to steer China-Russia relations in the right direction",
+      "lien": "https://tass.com/world/2243781",
+      "pubDate": "2026-12-31T03:13:00.000Z"
+    },
+    {
+      "id": "monde-israeli president condemns racis-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Israeli president condemns racist attacks against Arab minority",
+      "resume": "Israeli President, Isaac Herzog, condemned racist attacks against Palestinian citizens of Israel.",
+      "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/31/israeli-president-condemns-racist-attacks-against-arab-minority?traffic_source=rss",
+      "pubDate": "2026-12-31T03:05:58.000Z"
+    },
+    {
+      "id": "declarations-magnitude 6 8 earthquake strikes-1",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Magnitude 6.8 earthquake strikes off Indonesia’s coast",
+      "resume": "The epicenter was located 178 km south of the Tulungagung Regency on Java Island, at a depth of 10 km",
+      "lien": "https://tass.com/emergencies/2243779",
+      "pubDate": "2026-12-31T03:04:01.000Z"
+    },
+    {
+      "id": "monde-guterres praises unifil mission -1",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Guterres praises UNIFIL mission in Lebanon as peacekeepers’ mandate ends",
+      "resume": "Despite the end of its mandate, UNIFIL will complete its withdrawal from Lebanon by the end of 2027.",
+      "lien": "https://www.aljazeera.com/news/2026/12/31/guterres-praises-unifil-mission-in-lebanon-as-peacekeepers-mandate-ends?traffic_source=rss",
+      "pubDate": "2026-12-31T03:03:33.000Z"
+    },
+    {
+      "id": "monde-coupures de courant et frappes a-1",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "France 24",
+      "perspective": "France / Int.",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Coupures de courant et frappes avant le début de la trêve du Nouvel An",
+      "resume": "La trêve entre Kiev et Moscou, censée durer 48 heures, arrive à un \"moment critique pour les Ukrainiens\", relève Emmanuelle Chaze, la correspondante de France 24 en direct de Kharkiv. Elle fait part de coupures de courant, de problèmes…",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261231-coupures-de-courant-et-frappes-avant-le-d%C3%A9but-de-la-tr%C3%AAve-du-nouvel-an",
+      "pubDate": "2026-12-31T03:03:15.000Z"
+    },
+    {
+      "id": "economie-wan chai rooftop sells for us 19-0",
+      "topicKey": "economie",
+      "topicLabel": "Économie",
+      "source": "SCMP Business",
+      "perspective": "Asie / Économie",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Wan Chai rooftop sells for US$19m as firm eyes prime Hong Kong advertising spot",
+      "resume": "A rooftop advertising site at Times Tower in Wan Chai has changed hands for HK$150 million (US$19 million), with its commanding position overlooking Victoria Harbour making the spot an attractive proposition even amid wider uncertainties…",
+      "lien": "https://www.scmp.com/business/article/3379873/wan-chai-rooftop-sells-us19m-firm-eyes-prime-hong-kong-advertising-spot",
+      "pubDate": "2026-12-31T03:00:19.000Z"
+    },
+    {
+      "id": "chine_asie-china is the world s factory can-0",
+      "topicKey": "chine_asie",
+      "topicLabel": "Chine & Asie",
+      "source": "SCMP China",
+      "perspective": "Chine / Hong Kong",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "China is the world’s factory. Can it put more of that industrial might to military use?",
+      "resume": "China’s top defence tech university has showcased more than 100 innovations to prospective manufacturers and investors at a new conference aiming to answer Beijing’s call to get more military research out of the lab and into production.…",
+      "lien": "https://www.scmp.com/news/china/military/article/3379795/china-worlds-factory-can-it-put-more-industrial-might-military-use",
+      "pubDate": "2026-12-31T03:00:15.000Z"
+    },
+    {
+      "id": "monde-ukraine en direct le cessez le f-2",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "France 24",
+      "perspective": "France / Int.",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Ukraine en direct : le cessez-le-feu du Nouvel an a débuté, la Russie dit le respecter",
+      "resume": "La trêve de 48 heures entre la Russie et l'Ukraine a débuté mercredi à 21 h 01 (GMT). Le ministère russe de la Défense a dit, tôt jeudi, que ce deuxième cessez-le-feu était respecté par ses forces. Dans un message publié à minuit sur…",
+      "lien": "https://www.france24.com/fr/europe/20261231-ukraine-en-direct-cessez-le-feu-nouvel-an-debut-la-russie-dit-le-respecter-zelensky-poutine-treve",
+      "pubDate": "2026-12-31T02:46:44.000Z"
+    },
+    {
+      "id": "monde-indonesia s papua trapped in a s-2",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Indonesia’s Papua ‘trapped in a spiral of violence’, decades after Dutch rule",
+      "resume": "Papuan leaders call for peace talks after riots kill at least 62 in a conflict that dates to the end of colonial rule.",
+      "lien": "https://www.aljazeera.com/news/2026/12/31/indonesias-papua-trapped-in-a-spiral-of-violence-decades-after-dutch-rule?traffic_source=rss",
+      "pubDate": "2026-12-31T02:33:12.000Z"
+    },
+    {
+      "id": "declarations-cosmonauts wish russians happy n-2",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Cosmonauts wish Russians Happy New Year from aboard ISS",
+      "resume": "\"A lot of interesting work lies ahead, including the development of new rockets and spacecraft and preparations for lunar exploration,\" ISS Commander Pyotr Dubrov said",
+      "lien": "https://tass.com/society/2243773",
+      "pubDate": "2026-12-31T02:33:01.000Z"
+    },
+    {
+      "id": "monde-brazil supreme court justice rej-3",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Brazil Supreme Court justice rejects Bolsonaro’s sentence reduction request",
+      "resume": "Justice Alexandre de Moraes denies request to reduce the sentence from 27 years to 22 under a new law.",
+      "lien": "https://www.aljazeera.com/news/2026/12/31/brazil-supreme-court-justice-rejects-bolsonaros-sentence-reduction-request?traffic_source=rss",
+      "pubDate": "2026-12-31T02:27:02.000Z"
+    },
+    {
+      "id": "monde-new report sheds light on epstei-4",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "New report sheds light on Epstein abuses at Zorro Ranch in New Mexico",
+      "resume": "The New Mexico Survivors Truth Commission denounces law enforcement failures that helped Epstein evade scrutiny.",
+      "lien": "https://www.aljazeera.com/news/2026/12/31/new-report-sheds-new-light-on-epstein-abuses-at-zorro-ranch-in-new-mexico?traffic_source=rss",
+      "pubDate": "2026-12-31T02:26:07.000Z"
+    },
+    {
+      "id": "monde-russia ukraine brief ceasefire t-5",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Russia-Ukraine brief ceasefire takes effect after prisoner swap",
+      "resume": "Russia-Ukraine brief ceasefire takes effect after prisoner swap",
+      "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/31/russia-ukraine-brief-ceasefire-takes-effect-after-prisoner-swap?traffic_source=rss",
+      "pubDate": "2026-12-31T02:25:41.000Z"
+    },
     {
       "id": "sante-what to line your stomach with i-0",
       "topicKey": "sante",
@@ -32,7 +256,7 @@
       "pubDate": "2026-12-31T02:00:45.000Z"
     },
     {
-      "id": "economie-demand surges but bottlenecks pe-0",
+      "id": "economie-demand surges but bottlenecks pe-1",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "SCMP Business",
@@ -60,7 +284,21 @@
       "pubDate": "2026-12-31T01:52:39.000Z"
     },
     {
-      "id": "monde-soudan une attaque de drones fra-0",
+      "id": "declarations-kim jong un pledges support for -3",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Kim Jong Un pledges support for Russia in New Year’s message to Putin — media",
+      "resume": "The North Korean leader wished \"the brotherly people of Russia success and victories\"",
+      "lien": "https://tass.com/world/2243771",
+      "pubDate": "2026-12-31T01:42:00.000Z"
+    },
+    {
+      "id": "monde-soudan une attaque de drones fra-3",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France 24",
@@ -74,21 +312,7 @@
       "pubDate": "2026-12-31T01:28:07.000Z"
     },
     {
-      "id": "monde-un calls for urgent action over -0",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "UN calls for ‘urgent action’ over Cuba opposition leader’s detention",
-      "resume": "Following the US strikes, rights groups report a surge in dissident arrests and surveillance under the Cuban government.",
-      "lien": "https://www.aljazeera.com/news/2026/12/31/un-calls-for-urgent-action-over-cuba-opposition-leaders-detention?traffic_source=rss",
-      "pubDate": "2026-12-31T01:25:51.000Z"
-    },
-    {
-      "id": "environnement-au moins 37 morts en lien avec u-0",
+      "id": "environnement-au moins 37 morts en lien avec u-1",
       "topicKey": "environnement",
       "topicLabel": "Environnement",
       "source": "Le Monde Planète",
@@ -116,7 +340,21 @@
       "pubDate": "2026-12-31T01:08:51.000Z"
     },
     {
-      "id": "economie-the us is turning children into -1",
+      "id": "declarations-us looks forward to details on s-4",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "US looks forward to details on S-400 withdrawal from Turkey — Pentagon",
+      "resume": "The Turkish Defense Ministry stated earlier that the S-400 systems Ankara had purchased from Moscow had left the country",
+      "lien": "https://tass.com/world/2243769",
+      "pubDate": "2026-12-31T01:08:00.000Z"
+    },
+    {
+      "id": "economie-the us is turning children into -2",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "SCMP Business",
@@ -130,7 +368,7 @@
       "pubDate": "2026-12-31T01:00:16.000Z"
     },
     {
-      "id": "declarations-saudi air defenses shoot down mi-0",
+      "id": "declarations-saudi air defenses shoot down mi-5",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -144,49 +382,7 @@
       "pubDate": "2026-12-31T00:48:00.000Z"
     },
     {
-      "id": "monde-israeli drone strikes syrian pas-1",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Israeli drone strikes Syrian passenger bus in north Lebanon",
-      "resume": "An Israeli drone struck a Syrian passenger bus in northern Lebanon, allegedly carrying weapons destined for Hezbollah.",
-      "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/31/aje-onl-nf_israeli-drone-strikes-syrian-bus-in-north-lebanon-301226?traffic_source=rss",
-      "pubDate": "2026-12-31T00:45:45.000Z"
-    },
-    {
-      "id": "monde-al jazeera cameraman eltayib has-2",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Al Jazeera cameraman Eltayib Hassan killed in drone attack in Sudan",
-      "resume": "Al Jazeera&#039;s Hiba Morgan says Eltayib Hassan was killed in a second drone strike as colleagues tried to evacuate him.",
-      "lien": "https://www.aljazeera.com/news/2026/12/31/al-jazeera-cameraman-killed-in-drone-strike-on-hotel-in-eastern-sudan?traffic_source=rss",
-      "pubDate": "2026-12-31T00:40:46.000Z"
-    },
-    {
-      "id": "monde-california hit with record break-3",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "California hit with record breaking storm, impacting millions",
-      "resume": "A powerful winter storm is battering California, bringing blizzards and flash floods.",
-      "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/31/california-hit-with-record-breaking-storm-impacting-millions?traffic_source=rss",
-      "pubDate": "2026-12-31T00:30:02.000Z"
-    },
-    {
-      "id": "monde-premiers pas vers une reouvertur-1",
+      "id": "monde-premiers pas vers une reouvertur-4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France 24",
@@ -198,20 +394,6 @@
       "resume": "\"Beaucoup d'incertitudes persistent pour les personnes qui veulent se rendre à Cuba\", constate Pierrick Leurent, correspondant pour France 24 à Miami. Il constate des signes annonciateurs d'une amélioration de la situation aérienne : une…",
       "lien": "https://www.france24.com/fr/vid%C3%A9o/20261231-premiers-pas-vers-une-r%C3%A9ouverture-des-vols-entre-les-%C3%A9tats-unis-et-cuba",
       "pubDate": "2026-12-31T00:29:31.000Z"
-    },
-    {
-      "id": "declarations-death toll from serbian defense -1",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Death toll from Serbian defense plant blast rises to 21 — Interior Ministry",
-      "resume": "A powerful explosion hit the Prva Iskra facility in the settlement of Baric near Belgrade on the morning of December 12",
-      "lien": "https://tass.com/world/2243765",
-      "pubDate": "2026-12-31T00:18:01.000Z"
     },
     {
       "id": "economie-rising costs and fears of blacko-1",
@@ -228,20 +410,6 @@
       "pubDate": "2026-12-31T00:07:05.000Z"
     },
     {
-      "id": "monde-why does gadarif matter in sudan-4",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Why does Gadarif matter in Sudan’s war?",
-      "resume": "Its farms, grain reserves and border location give Gadarif major economic and military importance.",
-      "lien": "https://www.aljazeera.com/news/2026/12/31/why-does-gadarif-matter-in-sudans-war?traffic_source=rss",
-      "pubDate": "2026-12-31T00:06:23.000Z"
-    },
-    {
       "id": "economie-millions of workers to gain stro-1",
       "topicKey": "economie",
       "topicLabel": "Économie",
@@ -254,20 +422,6 @@
       "resume": "Continued implementation of Employment Rights Act grants protection to qualifying employees after six months Almost 6 million workers across Great Britain will gain stronger protections against unfair dismissal from Friday. In one of the…",
       "lien": "https://www.theguardian.com/law/2026/dec/31/millions-of-workers-to-gain-stronger-unfair-dismissal-rights-from-friday",
       "pubDate": "2026-12-31T00:01:34.000Z"
-    },
-    {
-      "id": "monde-hong kong lights up skies with i-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Hong Kong lights up skies with its largest-ever drone show",
-      "resume": "Hong Kong staged a record 5,000 drones over the skies at Victoria Harbour waterfront.",
-      "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/31/hong-kong-lights-up-skies-with-its-largest-ever-drone-show?traffic_source=rss",
-      "pubDate": "2026-12-31T00:00:45.000Z"
     },
     {
       "id": "chine_asie-why japan s drone build up faces-1",
@@ -284,7 +438,7 @@
       "pubDate": "2026-12-31T00:00:21.000Z"
     },
     {
-      "id": "chine_asie-us companies and 3 countries wer-0",
+      "id": "chine_asie-us companies and 3 countries wer-1",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP China",
@@ -326,21 +480,7 @@
       "pubDate": "2026-12-30T23:44:12.000Z"
     },
     {
-      "id": "declarations-ukrainian army carries out 12 at-2",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Ukrainian army carries out 12 attacks on DPR territory in past day",
-      "resume": "Most of the attacks were reported in the Gorlovka area",
-      "lien": "https://tass.com/politics/2243763",
-      "pubDate": "2026-12-30T23:40:01.000Z"
-    },
-    {
-      "id": "monde-avant son depart antonio guterre-2",
+      "id": "monde-avant son depart de l onu antoni-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France 24",
@@ -348,13 +488,13 @@
       "kind": "public",
       "lang": "fr-FR",
       "isDeclaration": false,
-      "titre": "Avant son départ, Antonio Guterres salue la Finul et appelle les Houthis à libérer les employés de l'ONU",
-      "resume": "Le secrétaire général de l'ONU Antonio Guterres a salué, mercredi, le travail de la Force intérimaire des Nations unies au Liban (Finul), dont le mandat s'achève jeudi. Avant son départ de l'institution, il a exhorté les Houthis à libérer…",
+      "titre": "Avant son départ de l'ONU, Antonio Guterres salue le travail de la Finul dont le mandat s'achève",
+      "resume": "Le secrétaire général de l'ONU Antonio Guterres a salué, mercredi, le travail de la Force intérimaire des Nations unies au Liban (Finul), dont le mandat s'achève jeudi. Avant son départ de l'institution, il a aussi exhorté les Houthis à…",
       "lien": "https://www.france24.com/fr/moyen-orient/20261230-avant-depart-antonio-guterres-salue-finul-appelle-houthis-yemen-liberer-employes-onu-nations-unies-mandat-liban-humanitaire",
       "pubDate": "2026-12-30T23:38:21.000Z"
     },
     {
-      "id": "monde-brazil top court justice rejects-0",
+      "id": "monde-brazil top court justice rejects-1",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "SCMP World",
@@ -368,7 +508,7 @@
       "pubDate": "2026-12-30T23:30:00.000Z"
     },
     {
-      "id": "declarations-us china rare earth feud risks d-5",
+      "id": "declarations-us china rare earth feud risks d-4",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "Google News · Dirigeants",
@@ -396,7 +536,7 @@
       "pubDate": "2026-12-30T23:12:55.000Z"
     },
     {
-      "id": "monde-wallace gromit creator nick park-1",
+      "id": "monde-wallace gromit creator nick park-2",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "SCMP World",
@@ -424,7 +564,7 @@
       "pubDate": "2026-12-30T23:00:43.000Z"
     },
     {
-      "id": "economie-all change hong kong faces uphea-2",
+      "id": "economie-all change hong kong faces uphea-3",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "SCMP Business",
@@ -464,20 +604,6 @@
       "resume": "La plateforme de Donald Trump propose aux investisseurs de d&#xE9;bourser jusqu'&#xE0; 100&#xA0;000 dollars par mois pour obtenir les messages du pr&#xE9;sident am&#xE9;ricain, avec une l&#xE9;g&#xE8;re avance sur le grand public.",
       "lien": "https://www.franceinfo.fr/monde/usa/presidentielle/donald-trump/aux-etats-unis-faire-payer-l-acces-a-truth-social-est-probablement-inconstitutionnel-selon-un-juge-federal_8350580.html#xtor=RSS-3-%5Bmonde%5D",
       "pubDate": "2026-12-30T22:50:03.000Z"
-    },
-    {
-      "id": "declarations-un secretary general guterres le-3",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "UN Secretary General Guterres leaves headquarters after ten years in office",
-      "resume": "Hundreds of UN employees, members of the diplomatic corps and journalists gathered to say goodbye to the Portuguese diplomat",
-      "lien": "https://tass.com/world/2243761",
-      "pubDate": "2026-12-30T22:47:01.000Z"
     },
     {
       "id": "culture-paula jacques les livres la radi-1",
@@ -550,7 +676,7 @@
       "pubDate": "2026-12-30T22:19:08.000Z"
     },
     {
-      "id": "monde-iranian state media publishes ai-2",
+      "id": "monde-iranian state media publishes ai-3",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "SCMP World",
@@ -578,20 +704,6 @@
       "pubDate": "2026-12-30T22:05:45.000Z"
     },
     {
-      "id": "declarations-moscow couple reaches far easter-4",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Moscow couple reaches Far Eastern city of Vladivostok after walking across Russia",
-      "resume": "The couple covered more than 9,600 kilometers over nearly 11 months of walking across Russia, becoming the first to document such a journey in detail in both social and traditional media",
-      "lien": "https://tass.com/society/2243759",
-      "pubDate": "2026-12-30T22:05:01.000Z"
-    },
-    {
       "id": "monde-france le conseil constitutionne-3",
       "topicKey": "monde",
       "topicLabel": "Monde",
@@ -606,7 +718,7 @@
       "pubDate": "2026-12-30T22:01:06.000Z"
     },
     {
-      "id": "chine_asie-how china hawk mike waltz s new -1",
+      "id": "chine_asie-how china hawk mike waltz s new -2",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP China",
@@ -704,7 +816,7 @@
       "pubDate": "2026-12-30T21:39:38.000Z"
     },
     {
-      "id": "monde-microsoft ai chief predicts majo-3",
+      "id": "monde-microsoft ai chief predicts rogu-4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "SCMP World",
@@ -712,13 +824,13 @@
       "kind": "independent",
       "lang": "en-US",
       "isDeclaration": false,
-      "titre": "Microsoft AI chief predicts major rogue AI incident, medical breakthroughs in 2027",
+      "titre": "Microsoft AI chief predicts rogue AI incident, medical breakthroughs in 2027",
       "resume": "Microsoft’s AI chief Mustafa Suleyman predicted a serious loss-of-control incident ⁠involving AI next year, ⁠alongside a wave of medical ⁠breakthroughs, as he urged labs and governments to put safety above all else. His warnings come as…",
       "lien": "https://www.scmp.com/news/world/united-states-canada/article/3379868/microsoft-ai-chief-predicts-major-rogue-ai-incident-medical-breakthroughs-2027",
       "pubDate": "2026-12-30T21:38:10.000Z"
     },
     {
-      "id": "monde-china and eu can cooperate on cl-4",
+      "id": "monde-china and eu can cooperate on cl-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "SCMP World",
@@ -732,7 +844,7 @@
       "pubDate": "2026-12-30T21:30:08.000Z"
     },
     {
-      "id": "declarations-uganda to begin pumping crude oi-4",
+      "id": "declarations-uganda to begin pumping crude oi-5",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "Google News · Dirigeants",
@@ -744,34 +856,6 @@
       "resume": "Uganda to begin pumping crude oil exports in January, president says &nbsp;&nbsp; ABC News - Breaking News, Latest News and Videos",
       "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQ2ZDYVdBcXZ0cDNqTFNwb1piQ0ZlSTRtY3ctSVI4T2w2dTdraUVUcmdPTUpIV3dZYTdBeTQwUnNweWFqUlVWeHd4UFJCS2laajdFc0llM1J3Nm40Rk1fU05MYk1HdmhONDd5R3RDbTZjUjg3Uk4tN1hRYlR2eGVRVHd1X1B3bjBDZHcyaGFXNVZVeHh2UGFQVlhXcExxazduYXNTM3hKeXgyQUVTYTJB0gG0AUFVX3lxTE4wX3JUZ2xTYmZ6NTJfTFVvZjBaYzFqc0RmWW9sblFtMExGTTUwbk1wbTZHcVJSdEhYNE15MW1ZUkRhV0R4cnhfLS1oekZvdzdNT0YxZGQ5dDhVb2djV05Ea25hNFk3Yl8tRnJjTmkzbFd4d3FTSTJpZllBWlZwZkVjbHk5LUNhSXN5WTBXb0RsS0gyOC1rWXV4c2RHSUFRSlozRjNJSFJYYmdCakF1RGxHS1ZEWA?oc=5",
       "pubDate": "2026-12-30T21:24:00.000Z"
-    },
-    {
-      "id": "monde-les mahamid expulses fuient le n-3",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "France 24",
-      "perspective": "France / Int.",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Les Mahamid expulsés fuient le Niger alors que les frontières se ferment et que l'échéance approche",
-      "resume": "Des dizaines de milliers de Mahamid, minorité arabe du Niger, ont fui le pays avant une échéance d'expulsion fixée au 31 décembre par les militaires au pouvoir, qui les réprime violemment en affirmant qu'ils soutiennent les jihadistes.",
-      "lien": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261230-les-mahamid-expuls%C3%A9s-fuient-le-niger-alors-que-les-fronti%C3%A8res-se-ferment-et-que-l-%C3%A9ch%C3%A9ance-approche",
-      "pubDate": "2026-12-30T21:20:23.000Z"
-    },
-    {
-      "id": "monde-boss of gucci owner sorry for sa-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "SCMP World",
-      "perspective": "Asie / International",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Boss of Gucci owner sorry for saying top spenders were milked ‘like cows’",
-      "resume": "Kering CEO Luca de Meo apologised Wednesday for telling Gucci employees that big-spending luxury consumers were milked “like cows”, acknowledging that the company had taken its most loyal customers for granted. Gucci and its French parent…",
-      "lien": "https://www.scmp.com/news/world/europe/article/3379867/kering-ceo-apologises-saying-guccis-biggest-spenders-were-milked-cows",
-      "pubDate": "2026-12-30T21:09:19.000Z"
     },
     {
       "id": "tech-do drummers face higher death ri-0",
@@ -788,20 +872,6 @@
       "pubDate": "2026-12-30T21:07:58.000Z"
     },
     {
-      "id": "declarations-ceasefire announced by putin beg-5",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Ceasefire announced by Putin begins",
-      "resume": "It will last until 12:01 a.m. Moscow time on Jan. 2, 2027",
-      "lien": "https://tass.com/politics/2243753",
-      "pubDate": "2026-12-30T21:05:03.000Z"
-    },
-    {
       "id": "monde-second 48 hour ceasefire between-0",
       "topicKey": "monde",
       "topicLabel": "Monde",
@@ -814,20 +884,6 @@
       "resume": "The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
       "lien": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
       "pubDate": "2026-12-30T21:03:27.000Z"
-    },
-    {
-      "id": "monde-cyberattaques la france a la mer-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "France 24",
-      "perspective": "France / Int.",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Cyberattaques : la France à la merci des pirates ?",
-      "resume": "Après le cadastre et le ministère de l'Intérieur, c'est au tour des sites internet de l'Assemblée nationale et des élections législatives d'être victimes d'une cyberattaque. Le Premier ministre, Sébastien Lecornu, évoque une vague de…",
-      "lien": "https://www.france24.com/fr/%C3%A9missions/les-cl%C3%A9s-de-l-info/20261230-cyberattaques-la-france-%C3%A0-la-merci-des-pirates",
-      "pubDate": "2026-12-30T20:54:23.000Z"
     },
     {
       "id": "monde-au liban isra xeb l dit avoir fr-5",
@@ -928,7 +984,7 @@
       "pubDate": "2026-12-30T20:12:33.000Z"
     },
     {
-      "id": "environnement-essais nucleaires francais le co-1",
+      "id": "environnement-essais nucleaires francais le co-2",
       "topicKey": "environnement",
       "topicLabel": "Environnement",
       "source": "Le Monde Planète",
@@ -1306,7 +1362,7 @@
       "pubDate": "2026-12-30T17:32:50.000Z"
     },
     {
-      "id": "environnement-nos liens millenaires avec les a-2",
+      "id": "environnement-nos liens millenaires avec les a-3",
       "topicKey": "environnement",
       "topicLabel": "Environnement",
       "source": "Le Monde Planète",
@@ -1415,7 +1471,7 @@
       "titre": "Un apéro avec Anna Roy, sage-femme : « Une chose dont je suis fière, c’est d’avoir contribué à faire reconnaître ma profession à sa juste valeur »",
       "resume": "Chaque semaine, « L’Epoque » paie son coup. Chroniqueuse de l’émission « La Maison des maternelles », sur France Télévisions, la maïeuticienne est l’autrice de plusieurs ouvrages, dont le dernier, « Stop », est consacré à la charge mentale…",
       "lien": "https://www.lemonde.fr/m-perso/article/2026/12/30/un-apero-avec-anna-roy-sage-femme-une-chose-dont-je-suis-fiere-c-est-d-avoir-contribue-a-faire-reconnaitre-ma-profession-a-sa-juste-valeur_6826620_4497916.html",
-      "pubDate": "2026-12-30T17:00:06.000Z"
+      "pubDate": "2026-12-30T17:00:03.000Z"
     },
     {
       "id": "culture-ang xe9 lique kidjo et le d xe9 -4",
@@ -1460,7 +1516,7 @@
       "pubDate": "2026-12-30T16:46:37.000Z"
     },
     {
-      "id": "environnement-la tempete eric avec des vents d-3",
+      "id": "environnement-la tempete eric avec des vents d-4",
       "topicKey": "environnement",
       "topicLabel": "Environnement",
       "source": "Le Monde Planète",
@@ -1626,62 +1682,6 @@
       "resume": "The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana.",
       "lien": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
       "pubDate": "2026-12-30T16:12:12.000Z"
-    },
-    {
-      "id": "economie-millions of britons risk too hig-2",
-      "topicKey": "economie",
-      "topicLabel": "Économie",
-      "source": "The Guardian Business",
-      "perspective": "UK / Monde",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Millions of Britons risk too-high energy bills if they fail to read meters this week",
-      "resume": "Experts urge the 4 million-plus households that are on standard tariffs but do not have smart meters to take action Millions of Britons risk paying higher energy bills than they need to in the new year if they do not submit a meter reading…",
-      "lien": "https://www.theguardian.com/money/2026/dec/30/millions-risk-too-high-energy-bills-price-cap-rise",
-      "pubDate": "2026-12-30T16:02:53.000Z"
-    },
-    {
-      "id": "culture-la france a l heure du declassem-4",
-      "topicKey": "culture",
-      "topicLabel": "Culture",
-      "source": "Le Monde Culture",
-      "perspective": "France / UE",
-      "kind": "independent",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "La France à l’heure du déclassement : comment le modèle de l’« exception culturelle » a été sapé au fil des coupes budgétaires",
-      "resume": "« La peur du déclassement français » (5/10). La France a longtemps fait de la création artistique une priorité et un symbole de son identité. Mais les récents gels et coupes des budgets de l’Etat et des collectivités locales ont provoqué…",
-      "lien": "https://www.lemonde.fr/politique/article/2026/12/30/la-france-a-l-heure-du-declassement-comment-le-modele-de-l-exception-culturelle-a-ete-sape-au-fil-des-coupes-budgetaires_6826610_823448.html",
-      "pubDate": "2026-12-30T16:00:09.000Z"
-    },
-    {
-      "id": "monde-liban l armee israelienne frappe-4",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "RFI",
-      "perspective": "Francophonie / Monde",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Liban: l'armée israélienne frappe un car, l'accusant de transporter des armes pour le Hezbollah",
-      "resume": "L'armée israélienne a indiqué ce mercredi 30 décembre 2026 avoir frappé un véhicule civil qui transportait des armes du Hezbollah, au nord du Liban, dans la région de Tripoli. Selon une source sécuritaire libanaise etdes agences de presse,…",
-      "lien": "https://www.rfi.fr/fr/moyen-orient/20261230-liban-l-arm%C3%A9e-isra%C3%A9lienne-dit-avoir-frapp%C3%A9-un-v%C3%A9hicule-transportant-des-armes-pour-le-hezbollah",
-      "pubDate": "2026-12-30T15:59:53.000Z"
-    },
-    {
-      "id": "tech-le service de paiement en ligne -3",
-      "topicKey": "tech",
-      "topicLabel": "Tech & sciences",
-      "source": "Le Monde Pixels",
-      "perspective": "France / UE",
-      "kind": "independent",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Le service de paiement en ligne des amendes Antai a rouvert après une cyberattaque",
-      "resume": "Le ministère de l’intérieur avait annoncé le 24 décembre, suspendre à titre conservatoire l’accès au site de l’Agence nationale de traitement automatisé des infractions (Antai).",
-      "lien": "https://www.lemonde.fr/societe/article/2026/12/30/le-service-de-paiement-en-ligne-des-amendes-antai-a-rouvert-apres-une-cyberattaque_6826609_3224.html",
-      "pubDate": "2026-12-30T15:51:32.000Z"
     }
   ]
 }
