@@ -1,8 +1,50 @@
 {
-  "generatedAt": "2026-12-31T01:52:36.550Z",
+  "generatedAt": "2026-12-31T02:44:23.904Z",
   "count": 120,
-  "sourcesCount": 34,
+  "sourcesCount": 36,
   "items": [
+    {
+      "id": "sante-what to line your stomach with i-0",
+      "topicKey": "sante",
+      "topicLabel": "Santé",
+      "source": "BBC Health",
+      "perspective": "UK / Santé",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "What to line your stomach with if you're drinking tonight - from a hangover scientist",
+      "resume": "Dr Andrew Scholey a member of the Alcohol Hangover Research Group gives his advice on what you should be eating the morning after a heavy night.",
+      "lien": "https://www.bbc.co.uk/news/articles/cq23jm3lde5vo?at_medium=RSS&at_campaign=rss",
+      "pubDate": "2026-12-31T02:10:25.000Z"
+    },
+    {
+      "id": "chine_asie-why are south korean students pr-0",
+      "topicKey": "chine_asie",
+      "topicLabel": "Chine & Asie",
+      "source": "SCMP Asia",
+      "perspective": "Asie-Pacifique",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Why are South Korean students protesting against another president?",
+      "resume": "Two years ago, Park Seung-min was one of many South Koreans who supported the removal of then president Yoon Suk-yeol over his short-lived martial law declaration. Last week, the 23-year-old cheered on students protesting against the very…",
+      "lien": "https://www.scmp.com/week-asia/people/article/3379858/why-are-south-korean-students-protesting-against-another-president",
+      "pubDate": "2026-12-31T02:00:45.000Z"
+    },
+    {
+      "id": "economie-demand surges but bottlenecks pe-0",
+      "topicKey": "economie",
+      "topicLabel": "Économie",
+      "source": "SCMP Business",
+      "perspective": "Asie / Économie",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Demand surges, but bottlenecks persist. How far can China’s chip supply chain go in 2027?",
+      "resume": "China’s semiconductor self-sufficiency drive is entering a pivotal phase in 2027, as tightening US export controls force local tech firms to rely more heavily on domestic chips. While Beijing’s push is helping local suppliers capture a…",
+      "lien": "https://www.scmp.com/tech/big-tech/article/3379007/demand-surges-bottlenecks-persist-how-far-can-chinas-chip-supply-chain-go-2027",
+      "pubDate": "2026-12-31T02:00:18.000Z"
+    },
     {
       "id": "economie-australian supermarket giant woo-2",
       "topicKey": "economie",
@@ -15,7 +57,21 @@
       "titre": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
       "resume": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
       "lien": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
-      "pubDate": "2026-12-31T01:38:59.000Z"
+      "pubDate": "2026-12-31T01:52:39.000Z"
+    },
+    {
+      "id": "monde-soudan une attaque de drones fra-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "France 24",
+      "perspective": "France / Int.",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Soudan : une attaque de drones frappe Gedaref, un caméraman d'Al Jazeera tué",
+      "resume": "Un hôtel de Gedaref, dans l'est du Soudan près de la frontière éthiopienne, a été touché par des frappes de drones, jeudi. La chaîne Al Jazeera rapporte qu'un de ses caméramans, Al-Tayeb Hassan, a été tué dans l'attaque.",
+      "lien": "https://www.france24.com/fr/afrique/20261231-soudan-cameraman-al-jazeera-tue-dans-attaque-de-drones-gedaref-ethiopie-guerre-frontiere",
+      "pubDate": "2026-12-31T01:28:07.000Z"
     },
     {
       "id": "monde-un calls for urgent action over -0",
@@ -46,20 +102,6 @@
       "pubDate": "2026-12-31T01:18:45.000Z"
     },
     {
-      "id": "monde-bishop says more than 30 christi-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "BBC World",
-      "perspective": "UK / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Bishop says more than 30 Christians beheaded in Mozambique",
-      "resume": "The latest attacks have drawn condemnation from countries around the world.",
-      "lien": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss",
-      "pubDate": "2026-12-31T01:16:09.000Z"
-    },
-    {
       "id": "chine_asie-islamabad tries to go cashless a-1",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
@@ -74,7 +116,7 @@
       "pubDate": "2026-12-31T01:08:51.000Z"
     },
     {
-      "id": "economie-the us is turning children into -0",
+      "id": "economie-the us is turning children into -1",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "SCMP Business",
@@ -116,7 +158,7 @@
       "pubDate": "2026-12-31T00:45:45.000Z"
     },
     {
-      "id": "monde-al jazeera cameraman killed in d-2",
+      "id": "monde-al jazeera cameraman eltayib has-2",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -124,13 +166,27 @@
       "kind": "public",
       "lang": "en-US",
       "isDeclaration": false,
-      "titre": "Al Jazeera cameraman killed in drone strike on hotel in eastern Sudan",
-      "resume": "This is a breaking news story.",
+      "titre": "Al Jazeera cameraman Eltayib Hassan killed in drone attack in Sudan",
+      "resume": "Al Jazeera&#039;s Hiba Morgan says Eltayib Hassan was killed in a second drone strike as colleagues tried to evacuate him.",
       "lien": "https://www.aljazeera.com/news/2026/12/31/al-jazeera-cameraman-killed-in-drone-strike-on-hotel-in-eastern-sudan?traffic_source=rss",
       "pubDate": "2026-12-31T00:40:46.000Z"
     },
     {
-      "id": "monde-premiers pas vers une reouvertur-0",
+      "id": "monde-california hit with record break-3",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "California hit with record breaking storm, impacting millions",
+      "resume": "A powerful winter storm is battering California, bringing blizzards and flash floods.",
+      "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/31/california-hit-with-record-breaking-storm-impacting-millions?traffic_source=rss",
+      "pubDate": "2026-12-31T00:30:02.000Z"
+    },
+    {
+      "id": "monde-premiers pas vers une reouvertur-1",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France 24",
@@ -172,7 +228,7 @@
       "pubDate": "2026-12-31T00:07:05.000Z"
     },
     {
-      "id": "monde-why does gadarif matter in sudan-3",
+      "id": "monde-why does gadarif matter in sudan-4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -200,7 +256,7 @@
       "pubDate": "2026-12-31T00:01:34.000Z"
     },
     {
-      "id": "monde-hong kong lights up skies with i-4",
+      "id": "monde-hong kong lights up skies with i-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -214,7 +270,7 @@
       "pubDate": "2026-12-31T00:00:45.000Z"
     },
     {
-      "id": "chine_asie-why japan s drone build up faces-0",
+      "id": "chine_asie-why japan s drone build up faces-1",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP Asia",
@@ -240,34 +296,6 @@
       "resume": "American corporations, Russia, Turkey and Oman were the main beneficiaries of the US-Israeli attacks on Iran, according to a new Chinese study. “Those who orchestrate wars do not necessarily profit from them – and firing the first shot…",
       "lien": "https://www.scmp.com/news/china/diplomacy/article/3379826/us-companies-and-3-countries-were-main-winners-iran-war-chinese-analysis-says",
       "pubDate": "2026-12-31T00:00:16.000Z"
-    },
-    {
-      "id": "monde-iran war live more tankers catch-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Iran war live: More tankers catch fire after hitting Strait of Hormuz mines",
-      "resume": "More tankers catch fire after hitting mines in the Strait of Hormuz as Trump prepares to meet his team on Iran combat.",
-      "lien": "https://www.aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines?traffic_source=rss",
-      "pubDate": "2026-12-31T00:00:00.000Z"
-    },
-    {
-      "id": "declarations-outgoing city council president -5",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "Google News · Dirigeants",
-      "perspective": "Interviews & propos",
-      "kind": "aggregator",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Outgoing City Council President Says He Will Nominate Steve Novick for Role - Willamette Week",
-      "resume": "Outgoing City Council President Says He Will Nominate Steve Novick for Role &nbsp;&nbsp; Willamette Week",
-      "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQYllBanZXczNDYmEtcjdYSFI0SGtQVjRkV2NZR2ZoOG9SVnJhdG1QSnRyUDdDM1lxNEZ5Wl8zUHQzQk9vWVBIM04yWkZhamlJNjNNdS1QclVOVGowaF9OdHNWdVdrVk85UHFWSFdPRDJnWkxycV9HQy0yeUpEYzUxS1N4NDQtRGU3d0UzTGRIQ0hjaDBfbkhvaFRtMlltaHJmcDRrZGN1RG56SW1SZHMtLUs3dXZwQ0l0U2M4?oc=5",
-      "pubDate": "2026-12-30T23:58:48.000Z"
     },
     {
       "id": "culture-nick park shirley ballas and lan-0",
@@ -312,7 +340,7 @@
       "pubDate": "2026-12-30T23:40:01.000Z"
     },
     {
-      "id": "monde-avant son depart antonio guterre-1",
+      "id": "monde-avant son depart antonio guterre-2",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France 24",
@@ -326,7 +354,7 @@
       "pubDate": "2026-12-30T23:38:21.000Z"
     },
     {
-      "id": "monde-top brazil court rejects sentenc-0",
+      "id": "monde-brazil top court justice rejects-0",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "SCMP World",
@@ -334,13 +362,13 @@
       "kind": "independent",
       "lang": "en-US",
       "isDeclaration": false,
-      "titre": "Top Brazil court rejects sentence reduction for Bolsonaro over coup plot",
+      "titre": "Brazil top court justice rejects sentence reduction for Bolsonaro over coup plot",
       "resume": "A Brazilian Supreme Court justice on Wednesday rejected a request to reduce former president Jair Bolsonaro’s 27-year sentence for plotting a coup, despite the approval of a law designed to reduce such punishments. “Because the legal…",
       "lien": "https://www.scmp.com/news/world/americas/article/3379871/top-brazil-court-rejects-sentence-reduction-bolsonaro-over-coup-plot",
       "pubDate": "2026-12-30T23:30:00.000Z"
     },
     {
-      "id": "declarations-us china rare earth feud risks d-4",
+      "id": "declarations-us china rare earth feud risks d-5",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "Google News · Dirigeants",
@@ -396,7 +424,7 @@
       "pubDate": "2026-12-30T23:00:43.000Z"
     },
     {
-      "id": "economie-all change hong kong faces uphea-1",
+      "id": "economie-all change hong kong faces uphea-2",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "SCMP Business",
@@ -478,6 +506,20 @@
       "resume": "La loi adopt&#xE9;e en juin interdit le cumul de revenus issus d'activit&#xE9;s illicites avec des allocations de ch&#xF4;mage. Le montant des prestations peut &#xEA;tre r&#xE9;duit &#xE0; hauteur des revenus illicites per&#xE7;us.",
       "lien": "https://www.franceinfo.fr/economie/emploi/chomage/la-loi-anti-fraude-concernant-les-allocations-chomage-entre-en-vigueur_8350577.html#xtor=RSS-3-%5Beconomie%5D",
       "pubDate": "2026-12-30T22:36:51.000Z"
+    },
+    {
+      "id": "monde-cuba s foreign minister criticiz-5",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "The Guardian World",
+      "perspective": "UK / Monde",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Cuba’s foreign minister criticizes Trump’s ‘Shield of Americas’ meeting as ‘buying complicity’ – as it happened",
+      "resume": "This live blog is now closed. You can read our latest full report here: Cuban president vows never to surrender The Castros who could be key to how Cuba crisis plays out in Miami When Crystyan Hernandez fled Cuba for Miami in 2015, he…",
+      "lien": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
+      "pubDate": "2026-12-30T22:27:55.000Z"
     },
     {
       "id": "monde-en 2027 la gr xe8 ce va serrer l-4",
@@ -690,7 +732,7 @@
       "pubDate": "2026-12-30T21:30:08.000Z"
     },
     {
-      "id": "declarations-uganda to begin pumping crude oi-3",
+      "id": "declarations-uganda to begin pumping crude oi-4",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "Google News · Dirigeants",
@@ -704,7 +746,7 @@
       "pubDate": "2026-12-30T21:24:00.000Z"
     },
     {
-      "id": "monde-les mahamid expulses fuient le n-2",
+      "id": "monde-les mahamid expulses fuient le n-3",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France 24",
@@ -718,7 +760,7 @@
       "pubDate": "2026-12-30T21:20:23.000Z"
     },
     {
-      "id": "monde-kering ceo apologises for saying-5",
+      "id": "monde-boss of gucci owner sorry for sa-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "SCMP World",
@@ -726,8 +768,8 @@
       "kind": "independent",
       "lang": "en-US",
       "isDeclaration": false,
-      "titre": "Kering CEO apologises for saying Gucci’s biggest spenders were milked ‘like cows’",
-      "resume": "Luca de Meo, chief executive of the French fashion conglomerate Kering, apologised on Wednesday after outrage over his comparison of top-spending clients to “cows” sent the Gucci owners’ share price tumbling. De Meo made the comments at a…",
+      "titre": "Boss of Gucci owner sorry for saying top spenders were milked ‘like cows’",
+      "resume": "Kering CEO Luca de Meo apologised Wednesday for telling Gucci employees that big-spending luxury consumers were milked “like cows”, acknowledging that the company had taken its most loyal customers for granted. Gucci and its French parent…",
       "lien": "https://www.scmp.com/news/world/europe/article/3379867/kering-ceo-apologises-saying-guccis-biggest-spenders-were-milked-cows",
       "pubDate": "2026-12-30T21:09:19.000Z"
     },
@@ -774,7 +816,7 @@
       "pubDate": "2026-12-30T21:03:27.000Z"
     },
     {
-      "id": "monde-cyberattaques la france a la mer-4",
+      "id": "monde-cyberattaques la france a la mer-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France 24",
@@ -800,6 +842,20 @@
       "resume": "La cargaison d'armes \"visait &#xE0; renforcer les capacit&#xE9;s op&#xE9;rationnelles\" du mouvement pro-iranien, selon l'arm&#xE9;e isra&#xE9;lienne. De son c&#xF4;t&#xE9;, l'arm&#xE9;e libanaise n'a trouv&#xE9; \"aucune arme ni munition…",
       "lien": "https://www.franceinfo.fr/monde/proche-orient/liban/au-liban-israel-dit-avoir-frappe-un-car-transportant-des-armes-du-hezbollah-qui-dement_8350469.html#xtor=RSS-3-%5Bmonde%5D",
       "pubDate": "2026-12-30T20:49:29.000Z"
+    },
+    {
+      "id": "declarations-new ukraine peace talks possible-0",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "Google News · Dirigeants",
+      "perspective": "Interviews & propos",
+      "kind": "aggregator",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "New Ukraine peace talks possible in January, Kremlin says - Al Jazeera",
+      "resume": "New Ukraine peace talks possible in January, Kremlin says &nbsp;&nbsp; Al Jazeera",
+      "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUHQ0Tjg3N2FGdjFCTWhYbzNHTnF0WlNhLTgxWVhSMG9nOHNxM0Z4Z05MNi1PaUlzWnIybUJKMVlBTzFiazA2MUJFLTRGd19WSVpOMXRHZ1RlNVJZdlZrb2djSkhQLWhSQzhyTjRQdldTemtCTVdHQ2RaX2ZpbFZFWkd1WjAzdkJTZXpvNTZBOFhVSTFYamNYUWdyb2p5ZknSAaQBQVVfeXFMTjUtbktVSlREcnI1RXdGRGx6NGR2N2FHNFg3VnZYdmY1OWczTzRtSjR4X2oxTG4tcTdHSnFUYTYzMXVyR0I2cEVCQ25kRjJxVXlGV2ZfcVZOZ2hEY0V4Y25wdTlCa3RuR1VPSnJEb3RoQ1JDMWpVb3BkZ25RRF9ZVnBGZUdCTURBaXZPU0VuVUF3UTVWUmZDUzYwaWpUd1ZqM2g0THM?oc=5",
+      "pubDate": "2026-12-30T20:34:10.000Z"
     },
     {
       "id": "monde-en cisjordanie occupee une vague-5",
@@ -1278,6 +1334,20 @@
       "pubDate": "2026-12-30T17:22:34.000Z"
     },
     {
+      "id": "declarations-us working on new round of russi-2",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "Google News · Dirigeants",
+      "perspective": "Interviews & propos",
+      "kind": "aggregator",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "US working on new round of Russia-Ukraine peace talks in January, Kremlin says - Reuters",
+      "resume": "US working on new round of Russia-Ukraine peace talks in January, Kremlin says &nbsp;&nbsp; Reuters",
+      "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRnhzWF9PNVRHTnlQeDhIYTU2Q2JKMHVuZDk5WlJmODdJeDBvYWFYeEg4QjF6UjdnamhQNDZXSUlodFk1NFl0WnlTWU1nOThqRTNDYXlhMkVVOEZkSTh4UTJReTZDZEtEUS11QlZNcEJtUHB4ckthOXVZTXhVT3Zzc2xYWDVRYTRRTUZYa0tKN3NXTzRtX3FnU3hJMFpxSUFaY2xDS3lYS1NyNUpqbWNlZE5kNEdLYmhp?oc=5",
+      "pubDate": "2026-12-30T17:11:43.000Z"
+    },
+    {
       "id": "monde-cuba le prouve plus trump est fa-1",
       "topicKey": "monde",
       "topicLabel": "Monde",
@@ -1290,20 +1360,6 @@
       "resume": "Paraître fort : telle est l’obsession d’un président des États-Unis prisonnier de ses peurs, selon ce chroniqueur du “Financial Times”. De plus en plus impotent à Washington, Trump s’est donc lancé dans une nouvelle aventure dans ce qu’il…",
       "lien": "https://www.courrierinternational.com/article/opinion-cuba-le-prouve-plus-trump-est-faible-plus-il-met-le-monde-en-peril_298930",
       "pubDate": "2026-12-30T17:11:12.000Z"
-    },
-    {
-      "id": "declarations-cuban president says us claims o-0",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "Google News · Dirigeants",
-      "perspective": "Interviews & propos",
-      "kind": "aggregator",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Cuban president says US claims of drone threat ‘completely ridiculous’ - Al Jazeera",
-      "resume": "Cuban president says US claims of drone threat ‘completely ridiculous’ &nbsp;&nbsp; Al Jazeera",
-      "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOa00xX0daMngxM1RMVEVhNE15T0JvV05YZmtFeXJmdVJhb2U0VW9WcXM0eHp0VEF5MEVpQnZJWjlreV9Dcm12eUhIY0xYeHV6Z3RWYTl0ck5ITXh3WHZvaG5BOWZSYkU3aWVWdjRraHNDRWdZY2dSUlVSWGRLdDFTSWRCakhSSDktM1pJVERTQ3BOOENYc0N4UmVUcmJaM1dIRzI4cmJEMjdkNG05el840gG0AUFVX3lxTE5aMGtBZ3lpNzY2Mkc5d3ZRUndrYXNnblllSUp4QnQ0ZXl3OS16eFF5YlVFYW9EU21HS0lDYllyaUxFbGZ3VHNmQXBSZ2JObHhPM0pWbXpneVE1ZkZDdXlOZk40VHlHVTFaVEk1RXNVSkNyWjhJRUwwMWR6X3RydGxMVm53QnNEcnVDRDJjMklPS0dZd2dMTTZmOTR4V013a2JmbF84eUFGT3FNNnlBUldzaDVLQw?oc=5",
-      "pubDate": "2026-12-30T17:04:55.000Z"
     },
     {
       "id": "tech-snapchat will add a 90 minute ti-2",
@@ -1544,7 +1600,7 @@
       "pubDate": "2026-12-30T16:13:38.000Z"
     },
     {
-      "id": "declarations-cuba will not kneel before the e-2",
+      "id": "declarations-cuba will not kneel before the e-3",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "Google News · Dirigeants",
@@ -1626,62 +1682,6 @@
       "resume": "Le ministère de l’intérieur avait annoncé le 24 décembre, suspendre à titre conservatoire l’accès au site de l’Agence nationale de traitement automatisé des infractions (Antai).",
       "lien": "https://www.lemonde.fr/societe/article/2026/12/30/le-service-de-paiement-en-ligne-des-amendes-antai-a-rouvert-apres-une-cyberattaque_6826609_3224.html",
       "pubDate": "2026-12-30T15:51:32.000Z"
-    },
-    {
-      "id": "declarations-statement on president trump s l-1",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "Google News · Dirigeants",
-      "perspective": "Interviews & propos",
-      "kind": "aggregator",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Statement on President Trump’s latest attack on Cuba - Center for Arms Control and Non-Proliferation",
-      "resume": "Statement on President Trump’s latest attack on Cuba &nbsp;&nbsp; Center for Arms Control and Non-Proliferation",
-      "lien": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNLURmN1BYb3dYcnp1aW5ZLUxYeW0zWGhRVXc4R0hfQmZnUU84VDFlUkhtR0dLT2pKS2tCNzRENk5YLWFuZFFHQXBVclNSLWRqS0VfQjd4RUtHMEw0cU5RdzdBQl9uRkhEWnhuQnhOWlkzaU1pRFF6OGhPTDFTM0ZwdkRPcll2TF9DM0E?oc=5",
-      "pubDate": "2026-12-30T15:47:24.000Z"
-    },
-    {
-      "id": "economie-meta ai boss apologises for usin-3",
-      "topicKey": "economie",
-      "topicLabel": "Économie",
-      "source": "BBC Business",
-      "perspective": "UK / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
-      "resume": "Alexandr Wang apologised for his language and said his comments had been taken \"out of context\".",
-      "lien": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
-      "pubDate": "2026-12-30T15:32:19.000Z"
-    },
-    {
-      "id": "culture-lucien herve le photographe amou-5",
-      "topicKey": "culture",
-      "topicLabel": "Culture",
-      "source": "Le Monde Culture",
-      "perspective": "France / UE",
-      "kind": "independent",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Lucien Hervé, le photographe amoureux de l’architecture",
-      "resume": "Le Pavillon populaire de Montpellier consacre une belle rétrospective à l’artiste, exilé hongrois installé à Paris qui a travaillé au côté de Le Corbusier.",
-      "lien": "https://www.lemonde.fr/culture/article/2026/12/30/lucien-herve-le-photographe-amoureux-de-l-architecture_6826608_3246.html",
-      "pubDate": "2026-12-30T15:30:08.000Z"
-    },
-    {
-      "id": "sante-medicament contre le cancer du p-3",
-      "topicKey": "sante",
-      "topicLabel": "Santé",
-      "source": "Le Monde Santé",
-      "perspective": "France / UE",
-      "kind": "independent",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Médicament contre le cancer du pancréas : la Haute Autorité de santé favorable au remboursement du Rasonque par l’Assurance-maladie",
-      "resume": "Cet aval de la HAS va permettre à la molécule, le daraxonrasib, d’être disponible dès janvier et, si le gouvernement et l’Assurance-maladie en décident ainsi, d’être remboursée à 100 %.",
-      "lien": "https://www.lemonde.fr/sante/article/2026/12/30/medicament-contre-le-cancer-du-pancreas-la-haute-autorite-de-sante-favorable-au-remboursement-par-l-assurance-maladie_6826605_1651302.html",
-      "pubDate": "2026-12-30T15:07:24.000Z"
     }
   ]
 }
