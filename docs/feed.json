@@ -1,24 +1,80 @@
 {
-  "generatedAt": "2026-12-31T10:44:07.060Z",
+  "generatedAt": "2026-12-31T11:39:43.997Z",
   "count": 120,
-  "sourcesCount": 32,
+  "sourcesCount": 34,
   "items": [
     {
-      "id": "monde-dozens feared dead after avalanc-0",
+      "id": "chine_asie-trump s repeated taiwan assertio-0",
+      "topicKey": "chine_asie",
+      "topicLabel": "Chine & Asie",
+      "source": "SCMP China",
+      "perspective": "Chine / Hong Kong",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Trump’s repeated Taiwan assertions stoke island’s concerns over US defence: analysts",
+      "resume": "US President Donald Trump’s repeated assertions that Taiwan is part of China have stoked concerns on the island over Washington’s willingness to defend it amid an escalating US-China chip war, analysts said. They said Trump’s efforts to…",
+      "lien": "https://www.scmp.com/news/china/military/article/3379969/trumps-repeated-taiwan-assertions-stoke-islands-concerns-over-us-defence-analysts",
+      "pubDate": "2026-12-31T11:31:53.000Z"
+    },
+    {
+      "id": "monde-mohamed salah avenue mayor defen-0",
       "topicKey": "monde",
       "topicLabel": "Monde",
-      "source": "BBC World",
-      "perspective": "UK / Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
       "kind": "public",
       "lang": "en-US",
       "isDeclaration": false,
-      "titre": "Dozens feared dead after avalanche buries Kashmir village",
-      "resume": "At least 28 people have been killed and more than 60 missing after a massive avalanche struck Kashmir.",
-      "lien": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
-      "pubDate": "2026-12-31T10:33:42.000Z"
+      "titre": "Mohamed Salah Avenue: Mayor defends call to rename street after footballer",
+      "resume": "Egyptian striker has helped Turkish Super League team Trabzonspor in their title challenge.",
+      "lien": "https://www.aljazeera.com/sports/2026/12/31/mohamed-salah-street-trabzon-turkiye-football-super-lig?traffic_source=rss",
+      "pubDate": "2026-12-31T11:31:33.000Z"
     },
     {
-      "id": "monde-la russie dit avoir de nouveau x-0",
+      "id": "economie-ftse 100 heads for 10 gain in 20-0",
+      "topicKey": "economie",
+      "topicLabel": "Économie",
+      "source": "The Guardian Business",
+      "perspective": "UK / Monde",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "FTSE 100 heads for 10% gain in 2026; Oil price jumps 5% as Trump ‘weighs fresh attacks on Iran’ - business live",
+      "resume": "London stock market on track for a record-equalling sixth annual gain in a row Today’s jump means the price of Brent crude has gained around 46% so far this year. That would be its biggest annual rise since 2021, when it rose by 50%.…",
+      "lien": "https://www.theguardian.com/business/live/2026/dec/31/stock-markets-2926-ftse-100-wall-street-europe-gold-oil-bitcoin-latest-news-updates",
+      "pubDate": "2026-12-31T11:30:57.000Z"
+    },
+    {
+      "id": "chine_asie-why unrest in bangladesh over ha-0",
+      "topicKey": "chine_asie",
+      "topicLabel": "Chine & Asie",
+      "source": "SCMP Asia",
+      "perspective": "Asie-Pacifique",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Why unrest in Bangladesh over Hasina’s failed return may hurt its garment sector",
+      "resume": "Political unrest in Bangladesh following ousted leader Sheikh Hasina’s failed bid to re-enter the country could undermine international confidence in its garment industry just as India stands to gain greater access to Western markets…",
+      "lien": "https://www.scmp.com/week-asia/economics/article/3379968/why-unrest-bangladesh-over-hasinas-failed-return-may-hurt-its-garment-sector",
+      "pubDate": "2026-12-31T11:30:15.000Z"
+    },
+    {
+      "id": "tech-china issues second urgent alert-0",
+      "topicKey": "tech",
+      "topicLabel": "Tech & sciences",
+      "source": "SCMP Tech",
+      "perspective": "Asie / Tech",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "China issues second urgent alert in three days over AI hackers draining corporate accounts",
+      "resume": "China’s technology and industry regulator has warned that hackers are using artificial intelligence tools to drain corporate accounts through direct bank-payment links, marking Beijing’s second urgent alert on the threat in three days.…",
+      "lien": "https://www.scmp.com/tech/tech-trends/article/3379964/china-issues-second-urgent-alert-three-days-over-ai-hackers-draining-corporate-accounts",
+      "pubDate": "2026-12-31T11:30:09.000Z"
+    },
+    {
+      "id": "monde-l iran se dit pr xea t xe0 une x-0",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France Info Monde",
@@ -26,10 +82,374 @@
       "kind": "public",
       "lang": "fr-FR",
       "isDeclaration": false,
-      "titre": "La Russie dit avoir de nouveau &#xE9;chang&#xE9; avec l'Ukraine 350 prisonniers de guerre de chaque camp",
-      "resume": "Ce nouvel &#xE9;change, apr&#xE8;s celui d&#xE9;j&#xE0; intervenu mercredi, porte &#xE0; 700 le nombre de soldats de chaque camp rapatri&#xE9;s cette semaine.",
+      "titre": "L'Iran se dit \"pr&#xEA;t\" &#xE0; une &#xE9;ventuelle reprise de la guerre avec les Etats-Unis",
+      "resume": "\"The New York Times\" et Axios affirment que le pr&#xE9;sident am&#xE9;ricain a tenu une r&#xE9;union sur le sujet avec ses plus proches conseillers. \"Ne nous menacez pas\", a r&#xE9;pondu le chef de la diplomatie iranienne.",
+      "lien": "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/l-iran-se-dit-pret-a-toute-eventuelle-reprise-de-la-guerre-par-les-etats-unis_8351207.html#xtor=RSS-3-%5Bmonde%5D",
+      "pubDate": "2026-12-31T11:29:13.000Z"
+    },
+    {
+      "id": "monde-turkiye expects return to f 35 p-1",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Turkiye expects return to F-35 programme after removal of S-400s",
+      "resume": "Ankara says it expects US to lift sanctions, restrictions on Turkiye after Russia&#039;s S-400 systems left the country.",
+      "lien": "https://www.aljazeera.com/news/2026/12/31/turkiye-expects-return-to-f-35-programme-after-removal-of-s-400s?traffic_source=rss",
+      "pubDate": "2026-12-31T11:29:04.000Z"
+    },
+    {
+      "id": "monde-man kills 9 year old roma girl i-2",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Man kills 9-year-old Roma girl in Hungary after alleged racist threats",
+      "resume": "Prime Minister Peter Magyar says man suspected of shooting dead a nine-year-old Roma girl posted racist threats online.",
+      "lien": "https://www.aljazeera.com/news/2026/12/31/man-kills-9-year-old-roma-girl-in-hungary-after-alleged-racist-threats?traffic_source=rss",
+      "pubDate": "2026-12-31T11:28:13.000Z"
+    },
+    {
+      "id": "monde-russia and ukraine swap hundreds-1",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "BBC World",
+      "perspective": "UK / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire appears to hold",
+      "resume": "The truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
+      "lien": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+      "pubDate": "2026-12-31T11:25:36.000Z"
+    },
+    {
+      "id": "monde-la russie et l ukraine ont proc -1",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "France Info Monde",
+      "perspective": "France / UE",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "La Russie et l'Ukraine ont proc&#xE9;d&#xE9; &#xE0; un nouvel &#xE9;change de 350 prisonniers de guerre de chaque camp",
+      "resume": "Ce nouvel &#xE9;change, apr&#xE8;s celui d&#xE9;j&#xE0; intervenu mercredi, porte &#xE0; 700 le nombre de soldats russes et ukrainiens rapatri&#xE9;s cette semaine.",
       "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/la-russie-dit-avoir-de-nouveau-echange-avec-l-ukraine-350-prisonniers-de-guerre-de-chaque-camp_8351165.html#xtor=RSS-3-%5Bmonde%5D",
-      "pubDate": "2026-12-31T10:32:36.000Z"
+      "pubDate": "2026-12-31T11:20:05.000Z"
+    },
+    {
+      "id": "monde-at least 28 dead and dozens miss-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "BBC World",
+      "perspective": "UK / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "At least 28 dead and dozens missing after avalanche buries Kashmir village",
+      "resume": "At least 28 people have been killed and more than 60 missing after a massive avalanche struck a remote Kashmir valley.",
+      "lien": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+      "pubDate": "2026-12-31T11:19:18.000Z"
+    },
+    {
+      "id": "monde-from the castros to president di-3",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "From the Castros to President Diaz-Canel: Who holds power in Cuba?",
+      "resume": "The Trump administration claims to be in talks with Cuba&#039;s leaders, but won&#039;t be drawn on who.",
+      "lien": "https://www.aljazeera.com/features/2026/12/31/from-the-castros-to-president-diaz-canel-who-holds-power-in-cuba?traffic_source=rss",
+      "pubDate": "2026-12-31T11:18:21.000Z"
+    },
+    {
+      "id": "monde-entre les etats unis et cuba plu-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Courrier Int.",
+      "perspective": "Presse internationale",
+      "kind": "independent",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Entre les États-Unis et Cuba, plus de soixante ans d’hostilité",
+      "resume": "Les frappes américaines du 28 décembre sur des installations militaires du port de La Havane, à Cuba, ouvrent un nouveau chapitre dans l’histoire des deux pays, marquée par des décennies d’hostilité. Retour sur les épisodes de tension les…",
+      "lien": "https://www.courrierinternational.com/video/video-entre-les-etats-unis-et-cuba-plus-de-soixante-ans-d-hostilite_298789",
+      "pubDate": "2026-12-31T11:17:13.000Z"
+    },
+    {
+      "id": "declarations-india minister says at least 65 -0",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "Google News · Dirigeants",
+      "perspective": "Interviews & propos",
+      "kind": "aggregator",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "India minister says at least 65 people have been killed in an avalanche in Himalayan Kashmir - NPR",
+      "resume": "India minister says at least 65 people have been killed in an avalanche in Himalayan Kashmir &nbsp;&nbsp; NPR",
+      "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNRDVQSWZSQnBUSGVMdlFneHZiYVk4bTBUSTNnTjNVTFR5T2Q1Z2JrX3ktV3NMYV92TzVfZTdOejZ4eS1mU3hyZGRzQ1RudXdwaXNKMnNYRGNtdmxXU0xiOFB4anFzd0ZpanozMHRCVm54ZHpobmdmWUtHczY3aWYydkwxTzlIY1p5T2UwX2xsSjE5d3IzX3U4LXBwZw?oc=5",
+      "pubDate": "2026-12-31T11:13:35.000Z"
+    },
+    {
+      "id": "economie-cyberattaques le site des impots-0",
+      "topicKey": "economie",
+      "topicLabel": "Économie",
+      "source": "Le Monde Éco",
+      "perspective": "France / UE",
+      "kind": "independent",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Cyberattaques : le site des impôts fermé jusqu’au 4 janvier à titre préventif",
+      "resume": "Mercredi, Sébastien Lecornu avait prévenu que les Français devraient « encore accepter ces interruptions temporaires », estimant qu’elles permettaient « d’éviter des dégâts bien plus importants ».",
+      "lien": "https://www.lemonde.fr/pixels/article/2026/12/31/cyberattaques-le-site-des-impots-ferme-jusqu-au-4-janvier-a-titre-preventif_6826975_4408996.html",
+      "pubDate": "2026-12-31T11:13:33.000Z"
+    },
+    {
+      "id": "monde-tour bus crashes in turkey killi-5",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "BBC World",
+      "perspective": "UK / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Tour bus crashes in Turkey, killing 23 and injuring 25",
+      "resume": "The vehicle had been travelling to Georgia for new year's celebrations before it plunged 50m down a slope.",
+      "lien": "https://www.bbc.co.uk/news/articles/cxg55q0zp831o?at_medium=RSS&at_campaign=rss",
+      "pubDate": "2026-12-31T11:08:35.000Z"
+    },
+    {
+      "id": "economie-les ventes de livres en chute li-0",
+      "topicKey": "economie",
+      "topicLabel": "Économie",
+      "source": "France Info Éco",
+      "perspective": "France / UE",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Les ventes de livres en chute libre",
+      "resume": "Le livre est en crise, les ventes ont baiss&#xE9; de 6,2% au premier semestre.",
+      "lien": "https://www.franceinfo.fr/culture/livres/les-ventes-de-livres-en-chute-libre_8351210.html#xtor=RSS-3-%5Beconomie%5D",
+      "pubDate": "2026-12-31T11:05:01.000Z"
+    },
+    {
+      "id": "chine_asie-2026 china s year of intensive s-1",
+      "topicKey": "chine_asie",
+      "topicLabel": "Chine & Asie",
+      "source": "SCMP China",
+      "perspective": "Chine / Hong Kong",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "2026 – China’s year of intensive, strategic major-power diplomacy",
+      "resume": "China spent 2026 on an intense schedule of high-level diplomacy to stabilise ties with major powers as changes in US foreign policy generated upheaval around the world. Despite a series of diplomatic advances, Beijing faced persistent…",
+      "lien": "https://www.scmp.com/news/china/diplomacy/article/3379966/2026-chinas-year-intensive-strategic-major-power-diplomacy",
+      "pubDate": "2026-12-31T11:03:21.000Z"
+    },
+    {
+      "id": "culture-le cr xe9 ateur de wallace et gr-1",
+      "topicKey": "culture",
+      "topicLabel": "Culture",
+      "source": "France Info Culture",
+      "perspective": "France / UE",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Le cr&#xE9;ateur de \"Wallace et Gromit\" parmi les personnalit&#xE9;s distingu&#xE9;es par le roi Charles III d'Angleterre",
+      "resume": "Nick Park, r&#xE9;alisateur ma&#xEE;tre du stop motion, est adoub&#xE9; &#xE0; 68 ans pour sa carri&#xE8;re et ses &#x153;uvres caritatives.",
+      "lien": "https://www.franceinfo.fr/culture/cinema/films-animation/le-createur-de-wallace-et-gromit-parmi-les-personnalites-distinguees-par-le-roi-charles-iii-d-angleterre_8351177.html#xtor=RSS-3-%5Bculture%5D",
+      "pubDate": "2026-12-31T11:02:36.000Z"
+    },
+    {
+      "id": "monde-what happened to the year of pea-4",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "What happened to the year of peacemaking?",
+      "resume": "Some world leaders expected 2026 to be a year of peacemaking. AJLabs tracks how instead it became a year of war.",
+      "lien": "https://www.aljazeera.com/video/by-the-numbers-3/2026/12/31/what-happened-to-the-year-of-peacemaking?traffic_source=rss",
+      "pubDate": "2026-12-31T11:01:45.000Z"
+    },
+    {
+      "id": "declarations-death toll from ukrainian attack-0",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Death toll from Ukrainian attack on Lgov increased to 21 — governor",
+      "resume": "A day of mourning will be declared in the Kursk Region on January 2",
+      "lien": "https://tass.com/emergencies/2243899",
+      "pubDate": "2026-12-31T11:01:14.000Z"
+    },
+    {
+      "id": "environnement-conservationists optimistic flor-0",
+      "topicKey": "environnement",
+      "topicLabel": "Environnement",
+      "source": "The Guardian Env.",
+      "perspective": "UK / Monde",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Conservationists optimistic Florida flamingos can flourish after long absence",
+      "resume": "Wildlife groups hopeful that return of birds almost hunted to extinction will be followed by evidence of breeding Wildlife groups in Florida are increasingly hopeful that the return of a stable population of flamingos in the state – after…",
+      "lien": "https://www.theguardian.com/us-news/2026/dec/31/flamingos-florida-breeding",
+      "pubDate": "2026-12-31T11:00:48.000Z"
+    },
+    {
+      "id": "economie-fin du mandat d antonio guterres-1",
+      "topicKey": "economie",
+      "topicLabel": "Économie",
+      "source": "Le Monde Éco",
+      "perspective": "France / UE",
+      "kind": "independent",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Fin du mandat d’Antonio Guterres à l’ONU : « Certains pays ne veulent plus d’un secrétaire général aussi offensif sur la question du climat »",
+      "resume": "Le dirigeant des Nations unies, qui quitte ses fonctions jeudi 31 décembre, a fait de la question climatique un axe structurant de ses deux mandats. Un positionnement qui a contribué au blocage autour de sa succession, estime, dans un…",
+      "lien": "https://www.lemonde.fr/planete/article/2026/12/31/fin-du-mandat-d-antonio-guterres-a-l-onu-certains-pays-ne-veulent-plus-d-un-secretaire-general-aussi-offensif-sur-la-question-du-climat_6826973_3244.html",
+      "pubDate": "2026-12-31T11:00:20.000Z"
+    },
+    {
+      "id": "economie-le rouleau compresseur chinois p-2",
+      "topicKey": "economie",
+      "topicLabel": "Économie",
+      "source": "Le Monde Éco",
+      "perspective": "France / UE",
+      "kind": "independent",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "« Le rouleau compresseur chinois poursuit sa folle destruction des capacités industrielles européennes »",
+      "resume": "Trois grands risques économiques se profilent pour 2027 : les dommages potentiellement générés par l’intelligence artificielle, la désindustrialisation intensifiée par la concurrence chinoise et la crise sociale alimentant les colères,…",
+      "lien": "https://www.lemonde.fr/idees/article/2026/12/31/le-rouleau-compresseur-chinois-poursuit-sa-folle-destruction-des-capacites-industrielles-europeennes_6826972_3232.html",
+      "pubDate": "2026-12-31T11:00:08.000Z"
+    },
+    {
+      "id": "declarations-putin trump talked more than ten-1",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Putin, Trump talked more than ten hours in total this year",
+      "resume": "The leaders held eight telephone conversations",
+      "lien": "https://tass.com/politics/2243897",
+      "pubDate": "2026-12-31T10:59:18.000Z"
+    },
+    {
+      "id": "declarations-rostec s revenue to hit 60 2 bln-2",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Rostec’s revenue to hit $60.2 bln in 2026 — CEO",
+      "resume": "A substantial share of revenue comes from civilian products, Sergey Chemezov said",
+      "lien": "https://tass.com/economy/2243895",
+      "pubDate": "2026-12-31T10:57:38.000Z"
+    },
+    {
+      "id": "monde-en bulgarie la bataille pour les-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "France 24",
+      "perspective": "France / Int.",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "En Bulgarie, la bataille pour les archives de la police secrète communiste",
+      "resume": "En Bulgarie, quelques mois à peine après son élection en avril dernier, le gouvernement a déposé un projet de loi visant à fermer la Comdos, la Commission chargée de conserver les archives et de révéler les liens de citoyens bulgares avec…",
+      "lien": "https://www.france24.com/fr/%C3%A9missions/billet-retour/20261231-en-bulgarie-la-bataille-pour-les-archives-de-la-police-secr%C3%A8te-communiste-comdos-radev",
+      "pubDate": "2026-12-31T10:50:57.000Z"
+    },
+    {
+      "id": "sante-new year flu surge possible afte-0",
+      "topicKey": "sante",
+      "topicLabel": "Santé",
+      "source": "BBC Health",
+      "perspective": "UK / Santé",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "New year flu surge possible after Christmas meet-ups, despite fall in cases",
+      "resume": "Fewer people were in hospital with flu last week in England but cases could pick up again after the festive celebrations, say experts.",
+      "lien": "https://www.bbc.co.uk/news/articles/cqx220kzwj7ro?at_medium=RSS&at_campaign=rss",
+      "pubDate": "2026-12-31T10:50:55.000Z"
+    },
+    {
+      "id": "monde-le plaisir perdu de se pomponner-1",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Courrier Int.",
+      "perspective": "Presse internationale",
+      "kind": "independent",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Le plaisir perdu de se pomponner à plusieurs avant une fête",
+      "resume": "On n’a jamais autant détaillé et mis en scène les routines de beauté et leurs étapes innombrables qu’aujourd’hui sur les réseaux sociaux. Et pourtant, fait remarquer une chroniqueuse beauté dans le “Harper’s Bazaar”, on a oublié que la…",
+      "lien": "https://www.courrierinternational.com/article/reveillon-le-plaisir-perdu-de-se-pomponner-a-plusieurs-avant-une-fete_298955",
+      "pubDate": "2026-12-31T10:45:00.000Z"
+    },
+    {
+      "id": "sante-le syndicat samu urgences de fra-0",
+      "topicKey": "sante",
+      "topicLabel": "Santé",
+      "source": "France Info Santé",
+      "perspective": "France / UE",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Le syndicat Samu-Urgences de France appelle &#xE0; la gr&#xE8;ve &#xE0; partir du 4 janvier pour obtenir plus de moyens",
+      "resume": "Dans un communiqu&#xE9;, le syndicat d'urgentistes d&#xE9;nonce une \"crise de trop\" et \"l'absence de r&#xE9;ponses\" du gouvernement. Il estim&#xE9; que \"la qualit&#xE9;, la s&#xE9;curit&#xE9; comme la continuit&#xE9; des soins sont…",
+      "lien": "https://www.franceinfo.fr/sante/hopital/urgences-et-samu/le-syndicat-samu-urgences-de-france-appelle-les-urgentistes-a-la-greve-a-partir-du-4-janvier-pour-obtenir-plus-de-moyens_8351060.html#xtor=RSS-3-%5Bsante%5D",
+      "pubDate": "2026-12-31T10:44:19.000Z"
+    },
+    {
+      "id": "culture-en australie un xe9 crivain mult-2",
+      "topicKey": "culture",
+      "topicLabel": "Culture",
+      "source": "France Info Culture",
+      "perspective": "France / UE",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "En Australie, un &#xE9;crivain multir&#xE9;compens&#xE9; accus&#xE9; d'avoir utilis&#xE9; l'IA g&#xE9;n&#xE9;rative",
+      "resume": "Retir&#xE9; de plusieurs prix, Kailum Graves soutient qu'il n'aurait utilis&#xE9; qu'une application de relecture grammaticale.",
+      "lien": "https://www.franceinfo.fr/culture/livres/en-australie-un-ecrivain-multirecompense-accuse-d-avoir-utilise-l-ia-generative_8351048.html#xtor=RSS-3-%5Bculture%5D",
+      "pubDate": "2026-12-31T10:39:29.000Z"
+    },
+    {
+      "id": "monde-photos new year 2027 celebration-5",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Photos: New Year 2027 celebrations around the world",
+      "resume": "Cities worldwide welcomed 2027 with spectacular fireworks, dazzling light shows and street celebrations.",
+      "lien": "https://www.aljazeera.com/gallery/2026/12/31/photos-new-year-2027-celebrations-around-the-world?traffic_source=rss",
+      "pubDate": "2026-12-31T10:38:07.000Z"
     },
     {
       "id": "monde-trump slaps 15 tariff on copper -0",
@@ -46,7 +466,7 @@
       "pubDate": "2026-12-31T10:31:51.000Z"
     },
     {
-      "id": "monde-qui detient veritablement le pou-0",
+      "id": "monde-qui detient veritablement le pou-2",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Courrier Int.",
@@ -69,12 +489,12 @@
       "lang": "en-US",
       "isDeclaration": false,
       "titre": "Trump signs bill banning Chinese car sales in US until at least 2042",
-      "resume": "Lawmakers and automotive firms had sounded ​alarm over national security and job concerns Donald Trump has banned the sale of Chinese cars in the US until at least 2042, a step framed as an effort to protect the American automotive sector…",
+      "resume": "Lawmakers and automotive firms had sounded ​alarm over national security and job concerns Business live – latest updates Donald Trump has banned the sale of Chinese cars in the US until at least 2042, a step framed as an effort to protect…",
       "lien": "https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill",
       "pubDate": "2026-12-31T10:27:05.000Z"
     },
     {
-      "id": "monde-drame de crans montana des survi-0",
+      "id": "monde-drame de crans montana des survi-1",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France 24",
@@ -102,7 +522,7 @@
       "pubDate": "2026-12-31T10:26:02.000Z"
     },
     {
-      "id": "declarations-russian armed forces hit two car-0",
+      "id": "declarations-russian armed forces hit two car-3",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -116,21 +536,7 @@
       "pubDate": "2026-12-31T10:25:48.000Z"
     },
     {
-      "id": "monde-liban le mandat de la finul arri-1",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "France 24",
-      "perspective": "France / Int.",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Liban : le mandat de la Finul arrive à son terme",
-      "resume": "Le secrétaire général de l'ONU Antonio Guterres a salué mercredi le travail de la Force intérimaire des Nations unies au Liban (Finul), dont le mandat s'achève jeudi et qui a \"sauvé d'innombrables vies\" depuis son déploiement en 1978.",
-      "lien": "https://www.france24.com/fr/vid%C3%A9o/20261231-liban-le-mandat-de-la-finul-arrive-%C3%A0-son-terme-1",
-      "pubDate": "2026-12-31T10:23:56.000Z"
-    },
-    {
-      "id": "chine_asie-more than 60 feared killed by av-0",
+      "id": "chine_asie-more than 60 feared killed by av-1",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP Asia",
@@ -158,7 +564,7 @@
       "pubDate": "2026-12-31T10:22:14.000Z"
     },
     {
-      "id": "declarations-russia ukraine completed prisone-1",
+      "id": "declarations-russia ukraine completed prisone-4",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -170,34 +576,6 @@
       "resume": "350 Russian servicemen were returned from territory controlled by the Kiev regime",
       "lien": "https://tass.com/defense/2243891",
       "pubDate": "2026-12-31T10:21:18.000Z"
-    },
-    {
-      "id": "sante-le syndicat samu urgences de fra-0",
-      "topicKey": "sante",
-      "topicLabel": "Santé",
-      "source": "France Info Santé",
-      "perspective": "France / UE",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Le syndicat Samu-Urgences de France appelle les urgentistes &#xE0; la gr&#xE8;ve &#xE0; partir du 4 janvier pour obtenir plus de moyens",
-      "resume": "Pas moins de \"633 patients ont dormi sur un brancard dans 45 services d'urgence\" sur le territoire, dans la nuit du 21 au 22 d&#xE9;cembre, une situation qui n'est ni \"acceptable\" ni \"une fatalit&#xE9;\", affirme le syndicat dans un…",
-      "lien": "https://www.franceinfo.fr/sante/hopital/urgences-et-samu/le-syndicat-samu-urgences-de-france-appelle-les-urgentistes-a-la-greve-a-partir-du-4-janvier-pour-obtenir-plus-de-moyens_8351060.html#xtor=RSS-3-%5Bsante%5D",
-      "pubDate": "2026-12-31T10:20:40.000Z"
-    },
-    {
-      "id": "economie-ftse 100 heads for 10 gain in 20-0",
-      "topicKey": "economie",
-      "topicLabel": "Économie",
-      "source": "The Guardian Business",
-      "perspective": "UK / Monde",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "FTSE 100 heads for 10% gain in 2026; Oil price jumps 5% as Trump ‘weighs fresh attacks on Iran’ - business live",
-      "resume": "London stock market on track for a record-equalling sixth annual gain in a row Today’s jump means the price of Brent crude has gained around 46% so far this year. That would be its biggest annual rise since 2021, when it rose by 50%.…",
-      "lien": "https://www.theguardian.com/business/live/2026/dec/31/stock-markets-2926-ftse-100-wall-street-europe-gold-oil-bitcoin-latest-news-updates",
-      "pubDate": "2026-12-31T10:18:27.000Z"
     },
     {
       "id": "monde-direct la russie accuse l ukrain-0",
@@ -212,20 +590,6 @@
       "resume": "La Russie a accusé, jeudi 31 décembre, l'Ukraine d'avoir violé la trêve entrée en vigueur entre leurs forces pour le Nouvel An, rapportant des centaines d'attaques de drones et d'artillerie. Cette trêve de 48 heures entre l'Ukraine et la…",
       "lien": "https://www.rfi.fr/fr/europe/20261231-direct-la-russie-accuse-l-ukraine-d-avoir-viol%C3%A9-la-tr%C3%AAve-du-nouvel-an-avec-des-attaques-de-drones-et-d-artillerie",
       "pubDate": "2026-12-31T10:18:24.000Z"
-    },
-    {
-      "id": "monde-un accident d autocar fait 23 mo-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "France Info Monde",
-      "perspective": "France / UE",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Un accident d'autocar fait 23 morts en Turquie, le pr&#xE9;sident Recep Tayyip Erdogan promet une enqu&#xEA;te",
-      "resume": "Le v&#xE9;hicule, qui transportait 45 passagers et trois membres du personnel, faisait partie d'un convoi touristique voyageant de Diyarbakir vers les villes g&#xE9;orgiennes de Batoumi et Tbilissi.",
-      "lien": "https://www.franceinfo.fr/monde/turquie/un-accident-d-autocar-fait-23-morts-en-turquie-erdogan-promet-une-enquete_8351027.html#xtor=RSS-3-%5Bmonde%5D",
-      "pubDate": "2026-12-31T10:14:34.000Z"
     },
     {
       "id": "monde-secretariat general de l onu ant-2",
@@ -265,12 +629,12 @@
       "lang": "en-US",
       "isDeclaration": false,
       "titre": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges",
-      "resume": "A new report into pedophile financier Jeffery Epstein's ranch in New Mexico has uncovered Andrew Mountbatten Windsor allegedly visited.",
+      "resume": "The commission is the first state-level legislative inquiry of its kind, and was scathing of past failures by law enforcement related to Epstein.",
       "lien": "https://www.bbc.co.uk/news/articles/c39ww88kpjpro?at_medium=RSS&at_campaign=rss",
       "pubDate": "2026-12-31T10:11:44.000Z"
     },
     {
-      "id": "declarations-russian air defenses downed four-2",
+      "id": "declarations-russian air defenses downed four-5",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -282,20 +646,6 @@
       "resume": "Prior to the start of the ceasefire, Russian troops struck a 110 kV electrical substation in Barvenkovo in the Kharkov Region",
       "lien": "https://tass.com/defense/2243887",
       "pubDate": "2026-12-31T10:06:08.000Z"
-    },
-    {
-      "id": "declarations-russian battlegroups observe cea-3",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Russian battlegroups observe ceasefire in Special Military Operation zone",
-      "resume": "Since the start of the ceasefire, the Ukrainian army violated it 420 times",
-      "lien": "https://tass.com/defense/2243883",
-      "pubDate": "2026-12-31T10:05:51.000Z"
     },
     {
       "id": "declarations-le premier ministre singapourien-3",
@@ -340,7 +690,7 @@
       "pubDate": "2026-12-31T10:00:46.000Z"
     },
     {
-      "id": "monde-s xe9 curit xe9 routi xe8 re en -1",
+      "id": "monde-s xe9 curit xe9 routi xe8 re en -2",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France Info Monde",
@@ -354,7 +704,7 @@
       "pubDate": "2026-12-31T10:00:29.000Z"
     },
     {
-      "id": "economie-ia les societes modernes jouent -0",
+      "id": "economie-ia les societes modernes jouent -3",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "Le Monde Éco",
@@ -368,7 +718,7 @@
       "pubDate": "2026-12-31T10:00:02.000Z"
     },
     {
-      "id": "economie-le simulateur de cotisation de l-0",
+      "id": "economie-le simulateur de cotisation de l-1",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "France Info Éco",
@@ -382,49 +732,7 @@
       "pubDate": "2026-12-31T09:59:23.000Z"
     },
     {
-      "id": "monde-handala rises over istanbul ahea-0",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Handala rises over Istanbul ahead of New Year’s Day Palestine march",
-      "resume": "An 18-metre Handala balloon has been erected in Istanbul ahead of a New Year’s Day march for Palestine.",
-      "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/31/handala-rises-over-istanbul-ahead-of-new-years-day-palestine-march?traffic_source=rss",
-      "pubDate": "2026-12-31T09:56:24.000Z"
-    },
-    {
-      "id": "monde-what s next for the global econo-1",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "What’s next for the global economy in 2027?",
-      "resume": "A historic oil shock and an AI boom shaped 2026, while rising living costs and mounting debt cloud the outlook for 2027.",
-      "lien": "https://www.aljazeera.com/video/counting-the-cost/2026/12/31/whats-next-for-the-global-economy-in-2027?traffic_source=rss",
-      "pubDate": "2026-12-31T09:56:11.000Z"
-    },
-    {
-      "id": "monde-palestinians hope 2027 finally b-2",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Palestinians hope 2027 finally brings peace after years of Israel’s war",
-      "resume": "After more than three years of Israel’s genocidal war on Gaza, Palestinians are hoping 2027 brings peace and security.",
-      "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/31/palestinians-hope-2027-finally-brings-peace-after-years-of-israels-war?traffic_source=rss",
-      "pubDate": "2026-12-31T09:51:41.000Z"
-    },
-    {
-      "id": "monde-plus enclin a passer a l action -1",
+      "id": "monde-plus enclin a passer a l action -3",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Courrier Int.",
@@ -436,20 +744,6 @@
       "resume": "Face à l’impasse des négociations diplomatiques et à la poursuite des attaques iraniennes dans le détroit d’Ormuz, le président américain étudie la possibilité de reprendre les bombardements contre Téhéran. Une perspective qu’il avait…",
       "lien": "https://www.courrierinternational.com/article/geopolitique-plus-enclin-a-passer-a-l-action-trump-envisage-de-nouvelles-frappes-contre-l-iran_299016",
       "pubDate": "2026-12-31T09:51:36.000Z"
-    },
-    {
-      "id": "monde-at least 4 400 died or missing a-3",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "At least 4,400 died or missing at sea in 2026, UN Refugee Agency says",
-      "resume": "Number of people ​dying or going missing rose by 15 percent to 2,233 on Mediterranean ​routes, UN data shows.",
-      "lien": "https://www.aljazeera.com/news/2026/12/31/at-least-4400-died-or-missing-at-sea-in-2026-un-refugee-agency-says?traffic_source=rss",
-      "pubDate": "2026-12-31T09:50:37.000Z"
     },
     {
       "id": "monde-fin de la finul quel avenir pour-3",
@@ -480,7 +774,7 @@
       "pubDate": "2026-12-31T09:45:06.000Z"
     },
     {
-      "id": "monde-et si votre resolution pour janv-2",
+      "id": "monde-et si votre resolution pour janv-4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Courrier Int.",
@@ -492,20 +786,6 @@
       "resume": "À ceux qui auraient décidé de se mettre à la diète, au crossfit ou au violon, une partie de la presse étrangère suggère de faire tout l’inverse. Car le mois de janvier, sous l’effet conjugué du froid et de l’obscurité, serait en réalité…",
       "lien": "https://www.courrierinternational.com/article/nouvel-an-et-si-votre-resolution-pour-janvier-etait-d-hiberner-comme-un-mammifere_238858_1",
       "pubDate": "2026-12-31T09:41:16.000Z"
-    },
-    {
-      "id": "declarations-trump eyeing new strikes on iran-4",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Trump eyeing new strikes on Iran — CNN",
-      "resume": "According to the sources, potential strikes on the area near Pickaxe Mountain in Iran, where a nuclear facility is allegedly located, are being considered",
-      "lien": "https://tass.com/world/2243877",
-      "pubDate": "2026-12-31T09:38:57.000Z"
     },
     {
       "id": "monde-trump canicule coupe du monde et-4",
@@ -522,7 +802,7 @@
       "pubDate": "2026-12-31T09:36:40.000Z"
     },
     {
-      "id": "economie-l avion electrique chinois secou-1",
+      "id": "economie-l avion electrique chinois secou-4",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "Le Monde Éco",
@@ -536,7 +816,7 @@
       "pubDate": "2026-12-31T09:30:22.000Z"
     },
     {
-      "id": "chine_asie-iron fist against corruption and-0",
+      "id": "chine_asie-iron fist against corruption and-2",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP China",
@@ -564,7 +844,7 @@
       "pubDate": "2026-12-31T09:29:21.000Z"
     },
     {
-      "id": "culture-nouvel an 2027 derniers pr xe9 p-1",
+      "id": "culture-nouvel an 2027 derniers pr xe9 p-4",
       "topicKey": "culture",
       "topicLabel": "Culture",
       "source": "France Info Culture",
@@ -578,7 +858,7 @@
       "pubDate": "2026-12-31T09:29:08.000Z"
     },
     {
-      "id": "economie-info radio france cyberattaques -1",
+      "id": "economie-info radio france cyberattaques -2",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "France Info Éco",
@@ -592,7 +872,7 @@
       "pubDate": "2026-12-31T09:25:08.000Z"
     },
     {
-      "id": "environnement-la tempete eric avec des vents d-0",
+      "id": "environnement-la tempete eric avec des vents d-1",
       "topicKey": "environnement",
       "topicLabel": "Environnement",
       "source": "Le Monde Planète",
@@ -620,7 +900,7 @@
       "pubDate": "2026-12-31T09:21:59.000Z"
     },
     {
-      "id": "environnement-tempete eric 56 departements pla-1",
+      "id": "environnement-tempete eric 56 departements pla-2",
       "topicKey": "environnement",
       "topicLabel": "Environnement",
       "source": "Le Monde Planète",
@@ -634,7 +914,7 @@
       "pubDate": "2026-12-31T09:20:45.000Z"
     },
     {
-      "id": "monde-pinocchio heros incompris qui a -3",
+      "id": "monde-pinocchio heros incompris qui a -5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Courrier Int.",
@@ -648,7 +928,7 @@
       "pubDate": "2026-12-31T09:20:07.000Z"
     },
     {
-      "id": "monde-de plus en plus de pays remetten-2",
+      "id": "monde-de plus en plus de pays remetten-3",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France Info Monde",
@@ -660,20 +940,6 @@
       "resume": "Pour la premi&#xE8;re fois, les Pays-Bas interdisent les feux d'artifice pour les particuliers, en raison de trop nombreux accidents graves et m&#xEA;me de d&#xE9;c&#xE8;s. Si les feux d'artifice du Nouvel An sont encore loin de devenir…",
       "lien": "https://www.franceinfo.fr/replay-radio/le-tour-de-la-question/de-plus-en-plus-de-pays-remettent-en-cause-la-tradition-des-feux-d-artifice-tires-par-les-particuliers_8350916.html#xtor=RSS-3-%5Bmonde%5D",
       "pubDate": "2026-12-31T09:16:44.000Z"
-    },
-    {
-      "id": "monde-guatemala receives final us depo-4",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Guatemala receives final US deportees as 73,000 return in 2026",
-      "resume": "Guatemala receives final US deportees as 73,000 return in 2026",
-      "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/31/guatemala-receives-final-us-deportees-as-73000-return-in-2026?traffic_source=rss",
-      "pubDate": "2026-12-31T09:14:17.000Z"
     },
     {
       "id": "economie-households warned energy bills w-4",
@@ -690,7 +956,7 @@
       "pubDate": "2026-12-31T09:14:13.000Z"
     },
     {
-      "id": "monde-au moins 23 morts et 25 bless xe-3",
+      "id": "monde-au moins 23 morts et 25 bless xe-4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France Info Monde",
@@ -704,21 +970,7 @@
       "pubDate": "2026-12-31T09:12:26.000Z"
     },
     {
-      "id": "declarations-soil collapse occurred in cave n-5",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Soil collapse occurred in cave near Krasnoyarsk — emergency services",
-      "resume": "There are no casualties",
-      "lien": "https://tass.com/emergencies/2243859",
-      "pubDate": "2026-12-31T09:12:04.000Z"
-    },
-    {
-      "id": "monde-frappes am xe9 ricaines xe0 cuba-4",
+      "id": "monde-frappes am xe9 ricaines xe0 cuba-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France Info Monde",
@@ -730,20 +982,6 @@
       "resume": "Ian Brossat, s&#xE9;nateur de Paris et porte-parole du parti communiste fran&#xE7;ais, est l'invit&#xE9; du \"8h30 franceinfo\" jeudi 31 d&#xE9;cembre 2026.",
       "lien": "https://www.franceinfo.fr/replay-radio/8h30-fauvelle-dely/frappes-americaines-a-cuba-relations-avec-jean-luc-melenchon-avenir-du-bhv-le-8h30-franceinfo-de-ian-brossat_8314803.html#xtor=RSS-3-%5Bmonde%5D",
       "pubDate": "2026-12-31T09:07:31.000Z"
-    },
-    {
-      "id": "monde-live at least 28 people dead as -5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "LIVE: At least 28 people dead as avalanche hits India-administered Kashmir",
-      "resume": "Around 60 people are buried under avalanche that hit Gund Gul Sheikh village in Gurez area of disputed Himalayan region.",
-      "lien": "https://www.aljazeera.com/news/liveblog/2026/12/31/live-about-60-feared-dead-as-avalanche-hits-india-administered-kashmir?traffic_source=rss",
-      "pubDate": "2026-12-31T09:03:59.000Z"
     },
     {
       "id": "economie-crack open a tinnie canned cockt-5",
@@ -774,7 +1012,7 @@
       "pubDate": "2026-12-31T09:00:46.000Z"
     },
     {
-      "id": "chine_asie-can myanmar persuade rebel armie-1",
+      "id": "chine_asie-can myanmar persuade rebel armie-2",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP Asia",
@@ -830,20 +1068,6 @@
       "pubDate": "2026-12-31T09:00:10.000Z"
     },
     {
-      "id": "monde-au liban le hezbollah donne un t-4",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Courrier Int.",
-      "perspective": "Presse internationale",
-      "kind": "independent",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Au Liban, le Hezbollah donne un tour “résolument putschiste” à sa mobilisation",
-      "resume": "Pour mobiliser massivement ses troupes et faire plier les autorités libanaises, qui se sont engagées à le désarmer, le “parti de Dieu” cherche à substituer à l’argument de la “résistance”, affaibli par les revers infligés par Israël, celui…",
-      "lien": "https://www.courrierinternational.com/article/analyse-au-liban-le-hezbollah-donne-un-tour-resolument-putschiste-a-sa-mobilisation_298950",
-      "pubDate": "2026-12-31T09:00:03.000Z"
-    },
-    {
       "id": "culture-reform says it would sell channe-4",
       "topicKey": "culture",
       "topicLabel": "Culture",
@@ -858,7 +1082,7 @@
       "pubDate": "2026-12-31T08:54:54.000Z"
     },
     {
-      "id": "tech-cyberattaque le site de traiteme-1",
+      "id": "tech-cyberattaque le site de traiteme-2",
       "topicKey": "tech",
       "topicLabel": "Tech & sciences",
       "source": "Le Monde Pixels",
@@ -869,7 +1093,7 @@
       "titre": "Cyberattaque : le site de traitement des permis de conduire suspendu préventivement, annonce Laurent Nuñez",
       "resume": "« Nous avons eu une intrusion dans le système de France Titres », plus précisément « le système qui gère les demandes de permis de conduire sans qu’il y ait eu exfiltration de données », a expliqué jeudi le ministre de l’intérieur.",
       "lien": "https://www.lemonde.fr/pixels/article/2026/12/31/cyberattaque-le-site-de-traitement-des-permis-de-conduire-suspendu-preventivement-annonce-laurent-nunez_6826957_4408996.html",
-      "pubDate": "2026-12-31T08:53:55.000Z"
+      "pubDate": "2026-12-31T08:53:53.000Z"
     },
     {
       "id": "declarations-s 400s belong to turkiye kremlin-2",
@@ -928,7 +1152,7 @@
       "pubDate": "2026-12-31T08:35:33.000Z"
     },
     {
-      "id": "economie-ian brossat se dit favorable xe0-2",
+      "id": "economie-ian brossat se dit favorable xe0-3",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "France Info Éco",
@@ -942,21 +1166,7 @@
       "pubDate": "2026-12-31T08:27:37.000Z"
     },
     {
-      "id": "monde-la gradiva le film francais qui -5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Courrier Int.",
-      "perspective": "Presse internationale",
-      "kind": "independent",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "“La Gradiva”, le film français qui bouleverse les États‑Unis",
-      "resume": "C’est peut-être le plus beau film de 2026 : “La Gradiva”, ce drame initiatique lauréat de la Semaine de la critique au Festival de Cannes, suit une classe de terminale en voyage scolaire à Naples. Sorti en France le 21 octobre dernier, le…",
-      "lien": "https://www.courrierinternational.com/stories/cinema-la-gradiva-le-film-francais-qui-bouleverse-les-etats-unis_297069",
-      "pubDate": "2026-12-31T08:27:29.000Z"
-    },
-    {
-      "id": "economie-huawei jette l x2019 xe9 ponge e-3",
+      "id": "economie-huawei jette l x2019 xe9 ponge e-4",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "France Info Éco",
@@ -1012,7 +1222,7 @@
       "pubDate": "2026-12-31T08:11:04.000Z"
     },
     {
-      "id": "chine_asie-china s new anti spy rules targe-1",
+      "id": "chine_asie-china s new anti spy rules targe-3",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP China",
@@ -1021,7 +1231,7 @@
       "lang": "en-US",
       "isDeclaration": false,
       "titre": "China’s new anti-spy rules target AI and drones, codify powers to inspect financial assets",
-      "resume": "China has unveiled a detailed rule book for how to enforce its sweeping anti-spying law, clarifying enforcement procedures and expanding the statutory toolkit of its top intelligence agency. According to a report and the full 46-article…",
+      "resume": "China has unveiled a detailed rule book for how to implement its sweeping anti-spying law, clarifying enforcement procedures and expanding the statutory toolkit of its top intelligence agency. According to a report and the full 46-article…",
       "lien": "https://www.scmp.com/news/china/politics/article/3379931/chinas-new-anti-spy-rules-target-ai-and-drones-codify-powers-inspect-financial-assets",
       "pubDate": "2026-12-31T08:01:45.000Z"
     },
@@ -1054,7 +1264,7 @@
       "pubDate": "2026-12-31T08:00:04.000Z"
     },
     {
-      "id": "chine_asie-mahathir still mourns wife hopes-2",
+      "id": "chine_asie-mahathir still mourns wife hopes-3",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP Asia",
@@ -1068,7 +1278,7 @@
       "pubDate": "2026-12-31T07:53:53.000Z"
     },
     {
-      "id": "tech-tencent vows company wide ai ove-1",
+      "id": "tech-tencent vows company wide ai ove-2",
       "topicKey": "tech",
       "topicLabel": "Tech & sciences",
       "source": "SCMP Tech",
@@ -1082,7 +1292,7 @@
       "pubDate": "2026-12-31T07:47:37.000Z"
     },
     {
-      "id": "economie-au japon face xe0 la d xe9 saffe-4",
+      "id": "economie-au japon face xe0 la d xe9 saffe-5",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "France Info Éco",
@@ -1096,21 +1306,7 @@
       "pubDate": "2026-12-31T07:33:33.000Z"
     },
     {
-      "id": "economie-la ministre du num xe9 rique ass-5",
-      "topicKey": "economie",
-      "topicLabel": "Économie",
-      "source": "France Info Éco",
-      "perspective": "France / UE",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "La ministre du Num&#xE9;rique assure que \"l'&#xC9;tat n'est pas d&#xE9;pass&#xE9;\", \"une affirmation culott&#xE9;e\", r&#xE9;pond un expert en cybers&#xE9;curit&#xE9;",
-      "resume": "\"On a besoin de plus d'enqu&#xEA;teurs cyber, on a besoin de former plus de gens au sein de la police et de la gendarmerie\", plaide Baptiste Robert, hacker &#xE9;thique, jeudi sur franceinfo, alors que les piratages de sites se multiplient.",
-      "lien": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/la-ministre-du-numerique-assure-que-l-etat-n-est-pas-depasse-une-affirmation-culottee-repond-un-expert-en-cybersecurite_8350988.html#xtor=RSS-3-%5Beconomie%5D",
-      "pubDate": "2026-12-31T07:31:38.000Z"
-    },
-    {
-      "id": "chine_asie-shen yi on how japan philippines-3",
+      "id": "chine_asie-shen yi on how japan philippines-5",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP China",
@@ -1166,7 +1362,7 @@
       "pubDate": "2026-12-31T07:06:52.000Z"
     },
     {
-      "id": "chine_asie-foreign tourists craving for seo-4",
+      "id": "chine_asie-foreign tourists craving for seo-5",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP Asia",
@@ -1222,7 +1418,7 @@
       "pubDate": "2026-12-31T07:00:11.000Z"
     },
     {
-      "id": "culture-le jeu vid xe9 o en 2026 xe7 a d-2",
+      "id": "culture-le jeu vid xe9 o en 2026 xe7 a d-5",
       "topicKey": "culture",
       "topicLabel": "Culture",
       "source": "France Info Culture",
@@ -1234,34 +1430,6 @@
       "resume": "Ce jeudi 31&#xA0;d&#xE9;cembre, retour sur une ann&#xE9;e riche en actualit&#xE9; gaming, entre sortie du tr&#xE8;s attendu de GTA VI, les 40 ans de la licence \"The Legend of Zelda\", la crise de l'industrie et la fin programm&#xE9; du…",
       "lien": "https://www.franceinfo.fr/replay-radio/ca-dit-quoi/le-jeu-video-en-2026-ca-dit-quoi_8343464.html#xtor=RSS-3-%5Bculture%5D",
       "pubDate": "2026-12-31T07:00:01.000Z"
-    },
-    {
-      "id": "culture-reportage produits d xe9 riv xe9-3",
-      "topicKey": "culture",
-      "topicLabel": "Culture",
-      "source": "France Info Culture",
-      "perspective": "France / UE",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "REPORTAGE. Produits d&#xE9;riv&#xE9;s, affiches, jeux&#x2026; Quand le g&#xE9;n&#xE9;ral de Gaulle devient une ic&#xF4;ne \"hype\" au-del&#xE0; de la politique",
-      "resume": "Avec les six millions d'entr&#xE9;es des deux films \"La Bataille de Gaulle, le g&#xE9;n&#xE9;ral change d'image. Moins politique, il devient une figure populaire qui pla&#xEE;t et inspire des objets d&#xE9;riv&#xE9;s, parfois insolites.",
-      "lien": "https://www.franceinfo.fr/replay-radio/le-choix-franceinfo/reportage-produits-derives-affiches-jeux-quand-le-general-de-gaulle-devient-une-icone-hype-au-dela-de-la-politique_8323284.html#xtor=RSS-3-%5Bculture%5D",
-      "pubDate": "2026-12-31T06:53:29.000Z"
-    },
-    {
-      "id": "monde-new year ceasefire between russi-1",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "BBC World",
-      "perspective": "UK / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "New year ceasefire between Russia and Ukraine appears to be holding",
-      "resume": "The truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
-      "lien": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-      "pubDate": "2026-12-31T06:49:42.000Z"
     },
     {
       "id": "monde-moussa kaka est une voix connue -5",
@@ -1278,21 +1446,7 @@
       "pubDate": "2026-12-31T06:48:33.000Z"
     },
     {
-      "id": "culture-en allemagne une p xe9 tition po-4",
-      "topicKey": "culture",
-      "topicLabel": "Culture",
-      "source": "France Info Culture",
-      "perspective": "France / UE",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "En Allemagne, une p&#xE9;tition pour interdire les feux d'artifice priv&#xE9;s pendant le Nouvel An r&#xE9;colte plus de trois millions de signatures",
-      "resume": "Presque consid&#xE9;r&#xE9;s comme une tradition, ces engins pyrotechniques sont jug&#xE9;s dangereux par le syndicat de police &#xE0; l'origine de la p&#xE9;tition. Il r&#xE9;clame leur interdiction.",
-      "lien": "https://www.franceinfo.fr/monde/europe/allemagne/en-allemagne-une-petition-pour-interdire-les-feux-d-artifice-prives-pendant-le-nouvel-an-recolte-plus-de-trois-millions-de-signatures_8350208.html#xtor=RSS-3-%5Bculture%5D",
-      "pubDate": "2026-12-31T06:34:32.000Z"
-    },
-    {
-      "id": "economie-le budget 2027 publie au journal-2",
+      "id": "economie-le budget 2027 publie au journal-5",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "Le Monde Éco",
@@ -1304,20 +1458,6 @@
       "resume": "En 2024 et 2025, faute de budget voté à temps, le Parlement avait dû adopter en fin d’année une loi spéciale, et les lois de finances n’avaient été promulguées qu’en février 2025 et 2026.",
       "lien": "https://www.lemonde.fr/politique/article/2026/12/31/le-budget-2027-publie-au-journal-officiel-une-premiere-a-cette-date-depuis-deux-ans_6826951_823448.html",
       "pubDate": "2026-12-31T06:31:01.000Z"
-    },
-    {
-      "id": "russie_eurasie-tour bus crashes in turkey killi-1",
-      "topicKey": "russie_eurasie",
-      "topicLabel": "Russie & Eurasie",
-      "source": "BBC Europe",
-      "perspective": "UK / Europe",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Tour bus crashes in Turkey, killing 23 and injuring 25",
-      "resume": "The bus plunged from a height of 50m in a mountainous region in eastern Turkey, the government says.",
-      "lien": "https://www.bbc.co.uk/news/articles/cxg55q0zp831o?at_medium=RSS&at_campaign=rss",
-      "pubDate": "2026-12-31T06:09:41.000Z"
     },
     {
       "id": "sante-budget de la s xe9 cu xa0 on va -4",
@@ -1332,20 +1472,6 @@
       "resume": "Le Conseil constitutionnel a censur&#xE9; mercredi la \"taxe lapin\", une p&#xE9;nalit&#xE9; financi&#xE8;re pour les patients qui n'honorent pas leurs rendez-vous.",
       "lien": "https://www.franceinfo.fr/sante/budget-de-la-secu-on-va-continuer-a-avoir-quelques-patients-qui-n-ont-aucun-sens-civique-estime-le-medecin-jerome-marty-apres-la-censure-de-la-taxe-lapin_8350898.html#xtor=RSS-3-%5Bsante%5D",
       "pubDate": "2026-12-31T06:07:41.000Z"
-    },
-    {
-      "id": "chine_asie-philippines sara duterte urged t-5",
-      "topicKey": "chine_asie",
-      "topicLabel": "Chine & Asie",
-      "source": "SCMP Asia",
-      "perspective": "Asie-Pacifique",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Philippines’ Sara Duterte urged to ‘accept the reality’ she’s no longer VP",
-      "resume": "Sara Duterte has been urged to “accept the reality” and move on after insisting she remained the Philippine vice-president despite being convicted and ousted by the Senate impeachment court two weeks ago. President Ferdinand Marcos Jnr…",
-      "lien": "https://www.scmp.com/week-asia/politics/article/3379909/philippines-sara-duterte-urged-accept-reality-shes-no-longer-vp",
-      "pubDate": "2026-12-31T06:06:06.000Z"
     },
     {
       "id": "tech-traitement du cancer exploration-1",
@@ -1376,18 +1502,18 @@
       "pubDate": "2026-12-31T06:03:37.000Z"
     },
     {
-      "id": "chine_asie-pla showcases missile bristled a-4",
-      "topicKey": "chine_asie",
-      "topicLabel": "Chine & Asie",
-      "source": "SCMP China",
-      "perspective": "Chine / Hong Kong",
+      "id": "monde-after 30 years is the anc s domi-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "The Guardian World",
+      "perspective": "UK / Monde",
       "kind": "independent",
       "lang": "en-US",
       "isDeclaration": false,
-      "titre": "PLA showcases missile-bristled amphibious ‘tank killer’ in Taiwan landing force video",
-      "resume": "China has debuted an amphibious “tank killer” featuring a 12-tube missile launcher, as the People’s Liberation Army accelerates its push for the heavy firepower needed for a potential Taiwan Strait assault. The new vehicle can be seen…",
-      "lien": "https://www.scmp.com/news/china/military/article/3379880/pla-showcases-missile-bristled-amphibious-tank-killer-taiwan-landing-force-video",
-      "pubDate": "2026-12-31T06:00:14.000Z"
+      "titre": "After 30 years, is the ANC’s domination of South African politics fading?",
+      "resume": "Failure to improve people’s lives and persistent corruption allegations cost the party dearly in recent elections As the dust settled on November’s local elections, South Africans faced a familiar sight: the once mighty African National…",
+      "lien": "https://www.theguardian.com/world/2026/dec/31/30-years-anc-domination-south-african-politics-fading",
+      "pubDate": "2026-12-31T06:00:44.000Z"
     },
     {
       "id": "culture-a copenhague deux realisations a-2",
@@ -1404,20 +1530,6 @@
       "pubDate": "2026-12-31T05:30:07.000Z"
     },
     {
-      "id": "economie-qui est mort en 2026 la liste de-3",
-      "topicKey": "economie",
-      "topicLabel": "Économie",
-      "source": "Le Monde Éco",
-      "perspective": "France / UE",
-      "kind": "independent",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Qui est mort en 2026 ? La liste des disparitions marquantes de l’année",
-      "resume": "Nathalie Baye, Lionel Jospin, Dolly Parton, Clint Eastwood… Responsables politiques, intellectuels, icônes du cinéma ou de la littérature : retrouvez les personnalités qui se sont éteintes durant l’année 2026.",
-      "lien": "https://www.lemonde.fr/disparitions/visuel/2026/12/31/les-morts-de-2026-notre-retrospective-des-disparitions-marquantes-de-l-annee_6826912_3382.html",
-      "pubDate": "2026-12-31T05:20:55.000Z"
-    },
-    {
       "id": "environnement-apod 2026 december 31 a year of -0",
       "topicKey": "environnement",
       "topicLabel": "Environnement",
@@ -1432,18 +1544,18 @@
       "pubDate": "2026-12-31T05:05:00.000Z"
     },
     {
-      "id": "economie-quand la maison de vente aux enc-4",
-      "topicKey": "economie",
-      "topicLabel": "Économie",
-      "source": "Le Monde Éco",
-      "perspective": "France / UE",
+      "id": "monde-tens of thousands of minority ar-1",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "The Guardian World",
+      "perspective": "UK / Monde",
       "kind": "independent",
-      "lang": "fr-FR",
+      "lang": "en-US",
       "isDeclaration": false,
-      "titre": "Quand la maison de vente aux enchères adjuge une fausse Rolex",
-      "resume": "L’acheteur obtient l’annulation de l’achat : le vendeur doit rendre le prix, et l’intermédiaire sa commission.",
-      "lien": "https://www.lemonde.fr/argent/article/2026/12/31/quand-la-maison-de-vente-aux-encheres-adjuge-une-fausse-rolex_6826851_1657007.html",
-      "pubDate": "2026-12-31T05:00:39.000Z"
+      "titre": "Tens of thousands of minority Arabs flee Niger ahead of mass expulsion order",
+      "resume": "Ruling junta’s ‘unlawful’ order could leave Mahamid nomads stateless, say rights groups Tens of thousands of Arab nomads have fled Niger ahead of a 31 December deadline for them to leave the country over alleged support for jihadists. The…",
+      "lien": "https://www.theguardian.com/world/2026/dec/31/minority-arabs-flee-niger-ahead-of-expulsion-order",
+      "pubDate": "2026-12-31T05:00:42.000Z"
     },
     {
       "id": "culture-le pastoralisme une source d ins-3",
@@ -1457,7 +1569,7 @@
       "titre": "Le pastoralisme, une source d’inspiration pour les artistes",
       "resume": "Du Massif central aux Pyrénées, des initiatives culturelles se multiplient pour rendre compte du quotidien des bergers et des bergères.",
       "lien": "https://www.lemonde.fr/culture/article/2026/12/31/le-pastoralisme-une-source-d-inspiration-pour-les-artistes_6826850_3246.html",
-      "pubDate": "2026-12-31T05:00:33.000Z"
+      "pubDate": "2026-12-31T05:00:29.000Z"
     },
     {
       "id": "economie-cash is king again ai cyberattac-4",
@@ -1474,7 +1586,7 @@
       "pubDate": "2026-12-31T05:00:23.000Z"
     },
     {
-      "id": "environnement-en 2026 l ocean a connu des temp-2",
+      "id": "environnement-en 2026 l ocean a connu des temp-3",
       "topicKey": "environnement",
       "topicLabel": "Environnement",
       "source": "Le Monde Planète",
@@ -1502,10 +1614,10 @@
       "pubDate": "2026-12-31T05:00:16.000Z"
     },
     {
-      "id": "economie-a ulanqab dans la capitale chino-5",
-      "topicKey": "economie",
-      "topicLabel": "Économie",
-      "source": "Le Monde Éco",
+      "id": "tech-a ulanqab dans la capitale chino-3",
+      "topicKey": "tech",
+      "topicLabel": "Tech & sciences",
+      "source": "Le Monde Pixels",
       "perspective": "France / UE",
       "kind": "independent",
       "lang": "fr-FR",
@@ -1514,20 +1626,6 @@
       "resume": "Le climat, le prix de l’énergie et la faible distance de la capitale font de cette ville de Mongolie-Intérieure un lieu idéal pour la construction de data centers.",
       "lien": "https://www.lemonde.fr/economie/article/2026/12/31/a-ulanqab-dans-la-capitale-chinoise-des-centres-de-donnees-on-ne-parle-plus-que-d-ia-en-ce-moment_6826846_3234.html",
       "pubDate": "2026-12-31T05:00:09.000Z"
-    },
-    {
-      "id": "culture-david hockney catherine ringer n-5",
-      "topicKey": "culture",
-      "topicLabel": "Culture",
-      "source": "France Info Culture",
-      "perspective": "France / UE",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "David Hockney, Catherine Ringer, Nathalie Baye... Les grandes figures de la culture qui nous ont quitt&#xE9;s en&#xA0;2026",
-      "resume": "L'ann&#xE9;e&#xA0;&#xE9;coul&#xE9;e a vu dispara&#xEE;tre des personnalit&#xE9;s marquantes du cin&#xE9;ma, de la chanson, de la mode, de la pens&#xE9;e ou de la peinture.",
-      "lien": "https://www.franceinfo.fr/culture/david-hockney-catherine-ringer-nathalie-baye-les-grandes-figures-de-la-culture-qui-nous-ont-quittes-en-2026_8309343.html#xtor=RSS-3-%5Bculture%5D",
-      "pubDate": "2026-12-31T05:00:02.000Z"
     },
     {
       "id": "declarations-verizon s ceo says ai agents wil-5",
@@ -1572,116 +1670,18 @@
       "pubDate": "2026-12-31T04:54:14.000Z"
     },
     {
-      "id": "chine_asie-china takes step closer to clean-5",
-      "topicKey": "chine_asie",
-      "topicLabel": "Chine & Asie",
-      "source": "SCMP China",
-      "perspective": "Chine / Hong Kong",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "China takes step closer to clean hydrogen fuel with megawatt-power trial",
-      "resume": "China has carried out the world’s largest sea trial of a technology that makes hydrogen directly from seawater, bringing it closer to turning offshore wind into a clean fuel for everything from steel mills to cargo ships and rockets. The…",
-      "lien": "https://www.scmp.com/news/china/science/article/3379888/china-boosts-sea-hydrogen-production-160-times-megawatt-power-trial",
-      "pubDate": "2026-12-31T04:12:39.000Z"
-    },
-    {
-      "id": "monde-panama ex president gets 10 year-2",
+      "id": "monde-cuban president vows never to su-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
-      "source": "SCMP World",
-      "perspective": "Asie / International",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Panama ex-president gets 10-year jail term in bribery scandal, but avoids prison",
-      "resume": "A Panamanian court convicted former president Ricardo Martinelli of money laundering and sentenced him to 10 years in prison over millions of dollars in bribes paid by Brazilian construction giant Odebrecht to secure public works contracts…",
-      "lien": "https://www.scmp.com/news/world/americas/article/3379879/panama-ex-president-gets-10-year-jail-term-bribery-scandal-avoids-prison",
-      "pubDate": "2026-12-31T03:24:37.000Z"
-    },
-    {
-      "id": "environnement-la californie secouee par de vio-3",
-      "topicKey": "environnement",
-      "topicLabel": "Environnement",
-      "source": "Le Monde Planète",
-      "perspective": "France / UE",
-      "kind": "independent",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "La Californie secouée par de violentes intempéries, qui contrarient déjà les célébrations du Nouvel An",
-      "resume": "Le risque de crues soudaines et d’inondations urbaines « à même de mettre des vies en danger » sera particulièrement élevé vendredi, ont précisé les services météorologiques américains.",
-      "lien": "https://www.lemonde.fr/planete/article/2026/12/31/la-californie-secouee-par-de-violentes-intemperies-qui-contrarient-deja-les-celebrations-du-nouvel-an_6826714_3244.html",
-      "pubDate": "2026-12-31T03:20:19.000Z"
-    },
-    {
-      "id": "sante-what to line your stomach with i-0",
-      "topicKey": "sante",
-      "topicLabel": "Santé",
-      "source": "BBC Health",
-      "perspective": "UK / Santé",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "What to line your stomach with if you're drinking tonight - from a hangover scientist",
-      "resume": "Dr Andrew Scholey, a member of the Alcohol Hangover Research Group, gives his advice on what to eat before a heavy night.",
-      "lien": "https://www.bbc.co.uk/news/articles/cq23jm3lde5vo?at_medium=RSS&at_campaign=rss",
-      "pubDate": "2026-12-31T02:10:25.000Z"
-    },
-    {
-      "id": "tech-demand surges but bottlenecks pe-4",
-      "topicKey": "tech",
-      "topicLabel": "Tech & sciences",
-      "source": "SCMP Tech",
-      "perspective": "Asie / Tech",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Demand surges, but bottlenecks persist. How far can China’s chip supply chain go in 2027?",
-      "resume": "China’s semiconductor self-sufficiency drive is entering a pivotal phase in 2027, as tightening US export controls force local tech firms to rely more heavily on domestic chips. While Beijing’s push is helping local suppliers capture a…",
-      "lien": "https://www.scmp.com/tech/big-tech/article/3379007/demand-surges-bottlenecks-persist-how-far-can-chinas-chip-supply-chain-go-2027",
-      "pubDate": "2026-12-31T02:00:18.000Z"
-    },
-    {
-      "id": "culture-claudia winkleman on the total d-1",
-      "topicKey": "culture",
-      "topicLabel": "Culture",
-      "source": "BBC Culture",
-      "perspective": "UK / Culture",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Claudia Winkleman on the 'total difference' between civilian and celebrity Traitors players",
-      "resume": "The show's host says the civilians' drive to win prize money on the TV show affects how they play the game.",
-      "lien": "https://www.bbc.co.uk/news/articles/credqd1jz2lxo?at_medium=RSS&at_campaign=rss",
-      "pubDate": "2026-12-31T01:57:48.000Z"
-    },
-    {
-      "id": "economie-woolworths says cyber attack cos-5",
-      "topicKey": "economie",
-      "topicLabel": "Économie",
-      "source": "BBC Business",
+      "source": "The Guardian World",
       "perspective": "UK / Monde",
-      "kind": "public",
+      "kind": "independent",
       "lang": "en-US",
       "isDeclaration": false,
-      "titre": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
-      "resume": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
-      "lien": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
-      "pubDate": "2026-12-31T01:52:39.000Z"
-    },
-    {
-      "id": "environnement-au moins 37 morts liees a une va-4",
-      "topicKey": "environnement",
-      "topicLabel": "Environnement",
-      "source": "Le Monde Planète",
-      "perspective": "France / UE",
-      "kind": "independent",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Au moins 37 morts liées à une vague de chaleur extrême dans le nord-ouest de l’Argentine ; jusqu’à 55 °C relevés",
-      "resume": "Dans la province de Jujuy, frontalière du Chili et de la Bolivie, où le bilan humain est le plus lourd, « on a atteint des températures que l’on n’avait vraiment jamais connues jusqu’ici », a déclaré le responsable de l’autorité sanitaire…",
-      "lien": "https://www.lemonde.fr/international/article/2026/12/31/au-moins-37-morts-en-lien-avec-une-vague-de-chaleur-extreme-dans-le-nord-ouest-de-l-argentine-jusqu-a-55-c-releves_6826681_3210.html",
-      "pubDate": "2026-12-31T01:18:45.000Z"
+      "titre": "Cuban president vows never to surrender as US urges Americans to consider leaving island",
+      "resume": "Miguel Díaz-Canel says attack on Havana was ‘ridiculous’ because his country poses no threat to the US The Castros who could be key to how Cuba crisis plays out Cuba’s leaders have vowed never to “kneel before the empire” and poured scorn…",
+      "lien": "https://www.theguardian.com/world/2026/dec/30/cuban-president-vows-never-to-surrender-as-world-leaders-condemn-trumps-airstrike",
+      "pubDate": "2026-12-31T04:49:39.000Z"
     }
   ]
 }
