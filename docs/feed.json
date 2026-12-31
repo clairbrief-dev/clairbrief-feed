@@ -1,8 +1,134 @@
 {
-  "generatedAt": "2026-12-31T00:41:00.643Z",
+  "generatedAt": "2026-12-31T01:52:36.550Z",
   "count": 120,
-  "sourcesCount": 33,
+  "sourcesCount": 34,
   "items": [
+    {
+      "id": "economie-australian supermarket giant woo-2",
+      "topicKey": "economie",
+      "topicLabel": "Économie",
+      "source": "BBC Business",
+      "perspective": "UK / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
+      "resume": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
+      "lien": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
+      "pubDate": "2026-12-31T01:38:59.000Z"
+    },
+    {
+      "id": "monde-un calls for urgent action over -0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "UN calls for ‘urgent action’ over Cuba opposition leader’s detention",
+      "resume": "Following the US strikes, rights groups report a surge in dissident arrests and surveillance under the Cuban government.",
+      "lien": "https://www.aljazeera.com/news/2026/12/31/un-calls-for-urgent-action-over-cuba-opposition-leaders-detention?traffic_source=rss",
+      "pubDate": "2026-12-31T01:25:51.000Z"
+    },
+    {
+      "id": "environnement-au moins 37 morts en lien avec u-0",
+      "topicKey": "environnement",
+      "topicLabel": "Environnement",
+      "source": "Le Monde Planète",
+      "perspective": "France / UE",
+      "kind": "independent",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Au moins 37 morts en lien avec une vague de chaleur extrême dans le nord-ouest de l’Argentine ; jusqu’à 55 °C relevés",
+      "resume": "Dans la province de Jujuy, frontalière du Chili et de la Bolivie, où le bilan humain est le plus lourd, « on a atteint des températures qu’on n’avait vraiment jamais connues jusqu’ici », a déclaré le responsable de l’autorité sanitaire…",
+      "lien": "https://www.lemonde.fr/international/article/2026/12/31/au-moins-37-morts-en-lien-avec-une-vague-de-chaleur-extreme-dans-le-nord-ouest-de-l-argentine-jusqu-a-55-c-releves_6826681_3210.html",
+      "pubDate": "2026-12-31T01:18:45.000Z"
+    },
+    {
+      "id": "monde-bishop says more than 30 christi-5",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "BBC World",
+      "perspective": "UK / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Bishop says more than 30 Christians beheaded in Mozambique",
+      "resume": "The latest attacks have drawn condemnation from countries around the world.",
+      "lien": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss",
+      "pubDate": "2026-12-31T01:16:09.000Z"
+    },
+    {
+      "id": "chine_asie-islamabad tries to go cashless a-1",
+      "topicKey": "chine_asie",
+      "topicLabel": "Chine & Asie",
+      "source": "BBC Asia",
+      "perspective": "UK / Asie",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Islamabad tries to go 'cashless' as Pakistan faces digital payment issues",
+      "resume": "This comes even as banks and digital payment providers report service disruptions.",
+      "lien": "https://www.bbc.co.uk/news/articles/ck8ddgprq20mo?at_medium=RSS&at_campaign=rss",
+      "pubDate": "2026-12-31T01:08:51.000Z"
+    },
+    {
+      "id": "economie-the us is turning children into -0",
+      "topicKey": "economie",
+      "topicLabel": "Économie",
+      "source": "SCMP Business",
+      "perspective": "Asie / Économie",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "The US is turning children into shareholders. Should China follow?",
+      "resume": "Four days before Christmas, more than 9 million American children became shareholders in a rocket company. Two SpaceX shares, worth about US$300 combined, landed on December 21 in each child’s government-backed “Trump Account”, a gift from…",
+      "lien": "https://www.scmp.com/business/banking-finance/article/3379385/us-turning-children-shareholders-should-china-follow",
+      "pubDate": "2026-12-31T01:00:16.000Z"
+    },
+    {
+      "id": "declarations-saudi air defenses shoot down mi-0",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Saudi air defenses shoot down missile launched from Yemen",
+      "resume": "Shortly before the incident, Saudi Arabia’s General Directorate of Civil Defense warned residents of the capital of a potential threat",
+      "lien": "https://tass.com/world/2243767",
+      "pubDate": "2026-12-31T00:48:00.000Z"
+    },
+    {
+      "id": "monde-israeli drone strikes syrian pas-1",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Israeli drone strikes Syrian passenger bus in north Lebanon",
+      "resume": "An Israeli drone struck a Syrian passenger bus in northern Lebanon, allegedly carrying weapons destined for Hezbollah.",
+      "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/31/aje-onl-nf_israeli-drone-strikes-syrian-bus-in-north-lebanon-301226?traffic_source=rss",
+      "pubDate": "2026-12-31T00:45:45.000Z"
+    },
+    {
+      "id": "monde-al jazeera cameraman killed in d-2",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Al Jazeera cameraman killed in drone strike on hotel in eastern Sudan",
+      "resume": "This is a breaking news story.",
+      "lien": "https://www.aljazeera.com/news/2026/12/31/al-jazeera-cameraman-killed-in-drone-strike-on-hotel-in-eastern-sudan?traffic_source=rss",
+      "pubDate": "2026-12-31T00:40:46.000Z"
+    },
     {
       "id": "monde-premiers pas vers une reouvertur-0",
       "topicKey": "monde",
@@ -18,7 +144,35 @@
       "pubDate": "2026-12-31T00:29:31.000Z"
     },
     {
-      "id": "monde-why does gadarif matter in sudan-0",
+      "id": "declarations-death toll from serbian defense -1",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Death toll from Serbian defense plant blast rises to 21 — Interior Ministry",
+      "resume": "A powerful explosion hit the Prva Iskra facility in the settlement of Baric near Belgrade on the morning of December 12",
+      "lien": "https://tass.com/world/2243765",
+      "pubDate": "2026-12-31T00:18:01.000Z"
+    },
+    {
+      "id": "economie-rising costs and fears of blacko-1",
+      "topicKey": "economie",
+      "topicLabel": "Économie",
+      "source": "BBC Business",
+      "perspective": "UK / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Rising costs and fears of blackouts: Inside the battle to keep Britain's lights on",
+      "resume": "Questions are being raised about Britain's energy security and the system's increasing cost.",
+      "lien": "https://www.bbc.co.uk/news/articles/cwz0kze7zxjmo?at_medium=RSS&at_campaign=rss",
+      "pubDate": "2026-12-31T00:07:05.000Z"
+    },
+    {
+      "id": "monde-why does gadarif matter in sudan-3",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -46,7 +200,7 @@
       "pubDate": "2026-12-31T00:01:34.000Z"
     },
     {
-      "id": "monde-hong kong lights up skies with i-1",
+      "id": "monde-hong kong lights up skies with i-4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -88,7 +242,7 @@
       "pubDate": "2026-12-31T00:00:16.000Z"
     },
     {
-      "id": "monde-iran war live more tankers catch-2",
+      "id": "monde-iran war live more tankers catch-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -100,6 +254,20 @@
       "resume": "More tankers catch fire after hitting mines in the Strait of Hormuz as Trump prepares to meet his team on Iran combat.",
       "lien": "https://www.aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines?traffic_source=rss",
       "pubDate": "2026-12-31T00:00:00.000Z"
+    },
+    {
+      "id": "declarations-outgoing city council president -5",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "Google News · Dirigeants",
+      "perspective": "Interviews & propos",
+      "kind": "aggregator",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Outgoing City Council President Says He Will Nominate Steve Novick for Role - Willamette Week",
+      "resume": "Outgoing City Council President Says He Will Nominate Steve Novick for Role &nbsp;&nbsp; Willamette Week",
+      "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQYllBanZXczNDYmEtcjdYSFI0SGtQVjRkV2NZR2ZoOG9SVnJhdG1QSnRyUDdDM1lxNEZ5Wl8zUHQzQk9vWVBIM04yWkZhamlJNjNNdS1QclVOVGowaF9OdHNWdVdrVk85UHFWSFdPRDJnWkxycV9HQy0yeUpEYzUxS1N4NDQtRGU3d0UzTGRIQ0hjaDBfbkhvaFRtMlltaHJmcDRrZGN1RG56SW1SZHMtLUs3dXZwQ0l0U2M4?oc=5",
+      "pubDate": "2026-12-30T23:58:48.000Z"
     },
     {
       "id": "culture-nick park shirley ballas and lan-0",
@@ -130,7 +298,7 @@
       "pubDate": "2026-12-30T23:44:12.000Z"
     },
     {
-      "id": "declarations-ukrainian army carries out 12 at-0",
+      "id": "declarations-ukrainian army carries out 12 at-2",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -172,32 +340,18 @@
       "pubDate": "2026-12-30T23:30:00.000Z"
     },
     {
-      "id": "monde-israeli president condemns racis-3",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
+      "id": "declarations-us china rare earth feud risks d-4",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "Google News · Dirigeants",
+      "perspective": "Interviews & propos",
+      "kind": "aggregator",
       "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Israeli president condemns racism after attacks on Palestinian citizens",
-      "resume": "Herzog tells Palestinian citizens of Israel that there is ‘zero tolerance’ for racism in any form.",
-      "lien": "https://www.aljazeera.com/news/2026/12/30/israeli-president-condemns-racism-after-attacks-on-palestinian-citizens?traffic_source=rss",
-      "pubDate": "2026-12-30T23:29:19.000Z"
-    },
-    {
-      "id": "chine_asie-the quiet indian films that made-1",
-      "topicKey": "chine_asie",
-      "topicLabel": "Chine & Asie",
-      "source": "BBC Asia",
-      "perspective": "UK / Asie",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "The 'quiet' Indian films that made a mark in 2026",
-      "resume": "Indian cinema saw many smaller films win over audiences in unexpected ways this year.",
-      "lien": "https://www.bbc.co.uk/news/articles/c9vgg16xdmm1o?at_medium=RSS&at_campaign=rss",
-      "pubDate": "2026-12-30T23:17:53.000Z"
+      "isDeclaration": true,
+      "titre": "US-China Rare Earth Feud Risks ‘Domino Effect,’ Mining CEO Says - Bloomberg.com",
+      "resume": "US-China Rare Earth Feud Risks ‘Domino Effect,’ Mining CEO Says &nbsp;&nbsp; Bloomberg.com",
+      "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQU0tiRXNPdW16TWk2LWpVZkg1QWl5SW1ldTk2Q3RvOXQzXzJiY1pJUTZYZ0RwLTkxeS1uREY0SFFWbTFhaUFMRjlUNnJ3WW8xOWlFLWY0dFdyX2dOTUttOVY3c0UteGViT3R0WXU5Q0lDZ1dpd2N3OTFTQk9MNVZPTW1YUXNHc0xIeGNsNlBnNTM4Vy1ZNy02a1RiSVc4UktvTFVrNkFvQTN6cS10M3ROVg?oc=5",
+      "pubDate": "2026-12-30T23:23:33.000Z"
     },
     {
       "id": "culture-philomena lee militante pour les-0",
@@ -242,7 +396,7 @@
       "pubDate": "2026-12-30T23:00:43.000Z"
     },
     {
-      "id": "economie-all change hong kong faces uphea-0",
+      "id": "economie-all change hong kong faces uphea-1",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "SCMP Business",
@@ -284,7 +438,7 @@
       "pubDate": "2026-12-30T22:50:03.000Z"
     },
     {
-      "id": "declarations-un secretary general guterres le-1",
+      "id": "declarations-un secretary general guterres le-3",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -296,20 +450,6 @@
       "resume": "Hundreds of UN employees, members of the diplomatic corps and journalists gathered to say goodbye to the Portuguese diplomat",
       "lien": "https://tass.com/world/2243761",
       "pubDate": "2026-12-30T22:47:01.000Z"
-    },
-    {
-      "id": "monde-liverpool come back to rout 10 m-4",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Liverpool come back to rout 10-man Aston Villa 5-2 in thriller",
-      "resume": "Liverpool were 2-0 down at Villa Park after 26 minutes but were revitalised by Mings&#039;s dismissal late in the first half.",
-      "lien": "https://www.aljazeera.com/sports/2026/12/30/liverpool-come-back-to-rout-10-man-aston-villa-5-2-in-thriller?traffic_source=rss",
-      "pubDate": "2026-12-30T22:46:57.000Z"
     },
     {
       "id": "culture-paula jacques les livres la radi-1",
@@ -324,20 +464,6 @@
       "resume": "Elle avait obtenu le prix Femina en 1991 pour son roman « Deborah et les anges dissipés ». Elle est morte le 29 décembre à l’âge de 77 ans.",
       "lien": "https://www.lemonde.fr/disparitions/article/2026/12/30/paula-jacques-les-livres-la-radio-et-l-egypte-au-c-ur_6826646_3382.html",
       "pubDate": "2026-12-30T22:42:55.000Z"
-    },
-    {
-      "id": "monde-how are cubans reacting to the u-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "How are Cubans reacting to the US attack on Havana?",
-      "resume": "Cuban leaders rally against US attacks, call for unity as uncertainty lingers over capital.",
-      "lien": "https://www.aljazeera.com/news-analysis/2026/12/30/how-are-cubans-reacting-to-the-us-attack-on-havana?traffic_source=rss",
-      "pubDate": "2026-12-30T22:42:02.000Z"
     },
     {
       "id": "economie-la loi anti fraude concernant le-0",
@@ -382,7 +508,7 @@
       "pubDate": "2026-12-30T22:19:08.000Z"
     },
     {
-      "id": "monde-iranian state media publishes vi-2",
+      "id": "monde-iranian state media publishes ai-2",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "SCMP World",
@@ -390,7 +516,7 @@
       "kind": "independent",
       "lang": "en-US",
       "isDeclaration": false,
-      "titre": "Iranian state media publishes video threatening assassination of Trump",
+      "titre": "Iranian state media publishes AI video of Trump being assassinated",
       "resume": "Iranian state media published a video on ⁠Wednesday showing US ⁠President Donald Trump being assassinated ⁠by a figure resembling an Iranian military man, the latest Iranian video threatening Trump or his family. The video shows a masked…",
       "lien": "https://www.scmp.com/news/world/middle-east/article/3379869/iranian-state-media-publishes-video-threatening-trump-shooting",
       "pubDate": "2026-12-30T22:09:22.000Z"
@@ -410,7 +536,7 @@
       "pubDate": "2026-12-30T22:05:45.000Z"
     },
     {
-      "id": "declarations-moscow couple reaches far easter-2",
+      "id": "declarations-moscow couple reaches far easter-4",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -564,6 +690,20 @@
       "pubDate": "2026-12-30T21:30:08.000Z"
     },
     {
+      "id": "declarations-uganda to begin pumping crude oi-3",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "Google News · Dirigeants",
+      "perspective": "Interviews & propos",
+      "kind": "aggregator",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Uganda to begin pumping crude oil exports in January, president says - ABC News - Breaking News, Latest News and Videos",
+      "resume": "Uganda to begin pumping crude oil exports in January, president says &nbsp;&nbsp; ABC News - Breaking News, Latest News and Videos",
+      "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQ2ZDYVdBcXZ0cDNqTFNwb1piQ0ZlSTRtY3ctSVI4T2w2dTdraUVUcmdPTUpIV3dZYTdBeTQwUnNweWFqUlVWeHd4UFJCS2laajdFc0llM1J3Nm40Rk1fU05MYk1HdmhONDd5R3RDbTZjUjg3Uk4tN1hRYlR2eGVRVHd1X1B3bjBDZHcyaGFXNVZVeHh2UGFQVlhXcExxazduYXNTM3hKeXgyQUVTYTJB0gG0AUFVX3lxTE4wX3JUZ2xTYmZ6NTJfTFVvZjBaYzFqc0RmWW9sblFtMExGTTUwbk1wbTZHcVJSdEhYNE15MW1ZUkRhV0R4cnhfLS1oekZvdzdNT0YxZGQ5dDhVb2djV05Ea25hNFk3Yl8tRnJjTmkzbFd4d3FTSTJpZllBWlZwZkVjbHk5LUNhSXN5WTBXb0RsS0gyOC1rWXV4c2RHSUFRSlozRjNJSFJYYmdCakF1RGxHS1ZEWA?oc=5",
+      "pubDate": "2026-12-30T21:24:00.000Z"
+    },
+    {
       "id": "monde-les mahamid expulses fuient le n-2",
       "topicKey": "monde",
       "topicLabel": "Monde",
@@ -606,7 +746,7 @@
       "pubDate": "2026-12-30T21:07:58.000Z"
     },
     {
-      "id": "declarations-ceasefire announced by putin beg-3",
+      "id": "declarations-ceasefire announced by putin beg-5",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -632,34 +772,6 @@
       "resume": "The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
       "lien": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
       "pubDate": "2026-12-30T21:03:27.000Z"
-    },
-    {
-      "id": "declarations-west spends over 110 billion eur-4",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "West spends over 110 billion euro on Ukraine in 2026 — premier",
-      "resume": "Sergey Koretsky believes that from the very first days of 2027, work must be accelerated to pass European integration bills",
-      "lien": "https://tass.com/world/2243743",
-      "pubDate": "2026-12-30T21:01:46.000Z"
-    },
-    {
-      "id": "declarations-trump to hold cabinet meeting on-5",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Trump to hold cabinet meeting on December 30 to discuss Iran — CBS News",
-      "resume": "According to the work schedule published by the White House, the US leader is holding closed meetings at his residence Mar-a-Lago",
-      "lien": "https://tass.com/world/2243741",
-      "pubDate": "2026-12-30T20:59:23.000Z"
     },
     {
       "id": "monde-cyberattaques la france a la mer-4",
@@ -760,7 +872,7 @@
       "pubDate": "2026-12-30T20:12:33.000Z"
     },
     {
-      "id": "environnement-essais nucleaires francais le co-0",
+      "id": "environnement-essais nucleaires francais le co-1",
       "topicKey": "environnement",
       "topicLabel": "Environnement",
       "source": "Le Monde Planète",
@@ -830,20 +942,6 @@
       "pubDate": "2026-12-30T19:21:39.000Z"
     },
     {
-      "id": "chine_asie-bonding at bite club the shark a-0",
-      "topicKey": "chine_asie",
-      "topicLabel": "Chine & Asie",
-      "source": "BBC Asia",
-      "perspective": "UK / Asie",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Bonding at Bite Club: The shark attack survivor group you hope to never join",
-      "resume": "Dave Pearson founded the unusual club 15 years ago after finding it difficult to cope with his experience.",
-      "lien": "https://www.bbc.co.uk/news/articles/cmwy07x8xn96o?at_medium=RSS&at_campaign=rss",
-      "pubDate": "2026-12-30T19:17:46.000Z"
-    },
-    {
       "id": "environnement-tb 26 11 woven fabric for use in-2",
       "topicKey": "environnement",
       "topicLabel": "Environnement",
@@ -886,6 +984,20 @@
       "pubDate": "2026-12-30T19:00:02.000Z"
     },
     {
+      "id": "declarations-cuba le president diaz canel aff-3",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "Google News · France/UE",
+      "perspective": "Déclarations FR/UE",
+      "kind": "aggregator",
+      "lang": "fr-FR",
+      "isDeclaration": true,
+      "titre": "CUBA : le président Diaz-Canel affirme que Cuba ne se rendra ni ne s’agenouillera « face à l’empire - Le Reporter sablais",
+      "resume": "CUBA : le président Diaz-Canel affirme que Cuba ne se rendra ni ne s’agenouillera « face à l’empire &nbsp;&nbsp; Le Reporter sablais",
+      "lien": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRkxCLUNmcndjZzNKemNlMXF4NGstLWMtLW9iN2xKQmhiX0dhNGhNRHBETms2UnlVV1VOcFhvUlZkdmRDckdIQnhDV2JxTnRZTTZ1Ni04aFRsTzBERmVfQnY2Qk5TcFJVLWxKRURfbnV4MEM0blpUNWRuRWNnT2U2anZMQ0gzSEdCTnBIUUJaa0VrcXdYX0Q5OF8tUVdWdTcwSjRXWDhKQUludFlkWllBazlfdUhqbWhJWXJ3TXdkVzJXWkpZano0?oc=5",
+      "pubDate": "2026-12-30T18:53:57.000Z"
+    },
+    {
       "id": "monde-analysis vance and rubio navigat-2",
       "topicKey": "monde",
       "topicLabel": "Monde",
@@ -898,20 +1010,6 @@
       "resume": "The two potential presidential contenders have to balance Trump’s legacy-defining ambitions with a frustrated Republican base.",
       "lien": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss",
       "pubDate": "2026-12-30T18:49:24.000Z"
-    },
-    {
-      "id": "declarations-cuba le president diaz canel aff-4",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "Google News · France/UE",
-      "perspective": "Déclarations FR/UE",
-      "kind": "aggregator",
-      "lang": "fr-FR",
-      "isDeclaration": true,
-      "titre": "CUBA : le président Diaz-Canel affirme que Cuba ne se rendra ni ne s’agenouillera « face à l’empire - Le Reporter sablais",
-      "resume": "CUBA : le président Diaz-Canel affirme que Cuba ne se rendra ni ne s’agenouillera « face à l’empire &nbsp;&nbsp; Le Reporter sablais",
-      "lien": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRkxCLUNmcndjZzNKemNlMXF4NGstLWMtLW9iN2xKQmhiX0dhNGhNRHBETms2UnlVV1VOcFhvUlZkdmRDckdIQnhDV2JxTnRZTTZ1Ni04aFRsTzBERmVfQnY2Qk5TcFJVLWxKRURfbnV4MEM0blpUNWRuRWNnT2U2anZMQ0gzSEdCTnBIUUJaa0VrcXdYX0Q5OF8tUVdWdTcwSjRXWDhKQUludFlkWllBazlfdUhqbWhJWXJ3TXdkVzJXWkpZano0?oc=5",
-      "pubDate": "2026-12-30T18:48:24.000Z"
     },
     {
       "id": "culture-nathan fielder cor xe9 alisateur-5",
@@ -1012,7 +1110,7 @@
       "pubDate": "2026-12-30T18:08:23.000Z"
     },
     {
-      "id": "tech-snapchat owner agrees to pay up -0",
+      "id": "tech-snapchat owner agrees to pay up -1",
       "topicKey": "tech",
       "topicLabel": "Tech & sciences",
       "source": "BBC Tech",
@@ -1110,7 +1208,7 @@
       "pubDate": "2026-12-30T17:50:01.000Z"
     },
     {
-      "id": "declarations-cybersecurite nous avons une feu-1",
+      "id": "declarations-cybersecurite nous avons une feu-0",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "Google News · France/UE",
@@ -1138,7 +1236,7 @@
       "pubDate": "2026-12-30T17:43:03.000Z"
     },
     {
-      "id": "declarations-cuba ne va pas s agenouiller dev-3",
+      "id": "declarations-cuba ne va pas s agenouiller dev-2",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "Google News · France/UE",
@@ -1152,7 +1250,7 @@
       "pubDate": "2026-12-30T17:32:50.000Z"
     },
     {
-      "id": "environnement-nos liens millenaires avec les a-1",
+      "id": "environnement-nos liens millenaires avec les a-2",
       "topicKey": "environnement",
       "topicLabel": "Environnement",
       "source": "Le Monde Planète",
@@ -1192,6 +1290,20 @@
       "resume": "Paraître fort : telle est l’obsession d’un président des États-Unis prisonnier de ses peurs, selon ce chroniqueur du “Financial Times”. De plus en plus impotent à Washington, Trump s’est donc lancé dans une nouvelle aventure dans ce qu’il…",
       "lien": "https://www.courrierinternational.com/article/opinion-cuba-le-prouve-plus-trump-est-faible-plus-il-met-le-monde-en-peril_298930",
       "pubDate": "2026-12-30T17:11:12.000Z"
+    },
+    {
+      "id": "declarations-cuban president says us claims o-0",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "Google News · Dirigeants",
+      "perspective": "Interviews & propos",
+      "kind": "aggregator",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Cuban president says US claims of drone threat ‘completely ridiculous’ - Al Jazeera",
+      "resume": "Cuban president says US claims of drone threat ‘completely ridiculous’ &nbsp;&nbsp; Al Jazeera",
+      "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOa00xX0daMngxM1RMVEVhNE15T0JvV05YZmtFeXJmdVJhb2U0VW9WcXM0eHp0VEF5MEVpQnZJWjlreV9Dcm12eUhIY0xYeHV6Z3RWYTl0ck5ITXh3WHZvaG5BOWZSYkU3aWVWdjRraHNDRWdZY2dSUlVSWGRLdDFTSWRCakhSSDktM1pJVERTQ3BOOENYc0N4UmVUcmJaM1dIRzI4cmJEMjdkNG05el840gG0AUFVX3lxTE5aMGtBZ3lpNzY2Mkc5d3ZRUndrYXNnblllSUp4QnQ0ZXl3OS16eFF5YlVFYW9EU21HS0lDYllyaUxFbGZ3VHNmQXBSZ2JObHhPM0pWbXpneVE1ZkZDdXlOZk40VHlHVTFaVEk1RXNVSkNyWjhJRUwwMWR6X3RydGxMVm53QnNEcnVDRDJjMklPS0dZd2dMTTZmOTR4V013a2JmbF84eUFGT3FNNnlBUldzaDVLQw?oc=5",
+      "pubDate": "2026-12-30T17:04:55.000Z"
     },
     {
       "id": "tech-snapchat will add a 90 minute ti-2",
@@ -1292,7 +1404,7 @@
       "pubDate": "2026-12-30T16:46:37.000Z"
     },
     {
-      "id": "environnement-la tempete eric avec des vents d-2",
+      "id": "environnement-la tempete eric avec des vents d-3",
       "topicKey": "environnement",
       "topicLabel": "Environnement",
       "source": "Le Monde Planète",
@@ -1432,6 +1544,20 @@
       "pubDate": "2026-12-30T16:13:38.000Z"
     },
     {
+      "id": "declarations-cuba will not kneel before the e-2",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "Google News · Dirigeants",
+      "perspective": "Interviews & propos",
+      "kind": "aggregator",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Cuba 'will not kneel before the empire', President Díaz-Canel says - BBC",
+      "resume": "Cuba 'will not kneel before the empire', President Díaz-Canel says &nbsp;&nbsp; BBC",
+      "lien": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1qdHdpMlY4MzVuck9vUW1XcXM1TlpqRDdXUVhlZ0xpS3NTYkpNaF9CN3NCcnV1WUNaLU84VVR1eG1zZFVtX0NKdk03WlU4OEZnUXBvRHpaLURQRzA?oc=5",
+      "pubDate": "2026-12-30T16:12:12.000Z"
+    },
+    {
       "id": "monde-cuba will not kneel before the e-1",
       "topicKey": "monde",
       "topicLabel": "Monde",
@@ -1502,21 +1628,21 @@
       "pubDate": "2026-12-30T15:51:32.000Z"
     },
     {
-      "id": "monde-bishop says more than 30 christi-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "BBC World",
-      "perspective": "UK / Monde",
-      "kind": "public",
+      "id": "declarations-statement on president trump s l-1",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "Google News · Dirigeants",
+      "perspective": "Interviews & propos",
+      "kind": "aggregator",
       "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Bishop says more than 30 Christians beheaded in Mozambique",
-      "resume": "The latest attacks have drawn condemnation from countries around the world.",
-      "lien": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss",
-      "pubDate": "2026-12-30T15:35:16.000Z"
+      "isDeclaration": true,
+      "titre": "Statement on President Trump’s latest attack on Cuba - Center for Arms Control and Non-Proliferation",
+      "resume": "Statement on President Trump’s latest attack on Cuba &nbsp;&nbsp; Center for Arms Control and Non-Proliferation",
+      "lien": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNLURmN1BYb3dYcnp1aW5ZLUxYeW0zWGhRVXc4R0hfQmZnUU84VDFlUkhtR0dLT2pKS2tCNzRENk5YLWFuZFFHQXBVclNSLWRqS0VfQjd4RUtHMEw0cU5RdzdBQl9uRkhEWnhuQnhOWlkzaU1pRFF6OGhPTDFTM0ZwdkRPcll2TF9DM0E?oc=5",
+      "pubDate": "2026-12-30T15:47:24.000Z"
     },
     {
-      "id": "economie-meta ai boss apologises for usin-1",
+      "id": "economie-meta ai boss apologises for usin-3",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "BBC Business",
@@ -1556,132 +1682,6 @@
       "resume": "Cet aval de la HAS va permettre à la molécule, le daraxonrasib, d’être disponible dès janvier et, si le gouvernement et l’Assurance-maladie en décident ainsi, d’être remboursée à 100 %.",
       "lien": "https://www.lemonde.fr/sante/article/2026/12/30/medicament-contre-le-cancer-du-pancreas-la-haute-autorite-de-sante-favorable-au-remboursement-par-l-assurance-maladie_6826605_1651302.html",
       "pubDate": "2026-12-30T15:07:24.000Z"
-    },
-    {
-      "id": "declarations-frappes americaines a la havane -2",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "Google News · France/UE",
-      "perspective": "Déclarations FR/UE",
-      "kind": "aggregator",
-      "lang": "fr-FR",
-      "isDeclaration": true,
-      "titre": "Frappes américaines à La Havane : le président de Cuba affirme que son pays n’est « pas disposé à s’agenouiller devant l’empire - Le Parisien",
-      "resume": "Frappes américaines à La Havane : le président de Cuba affirme que son pays n’est « pas disposé à s’agenouiller devant l’empire &nbsp;&nbsp; Le Parisien",
-      "lien": "https://news.google.com/rss/articles/CBMisAJBVV95cUxNbzNrUThBYWlRX3ZpV3lFeW1KZ09rY0dHUEVfT29CUUJGUmVDYWNhY1hOeS1wcnNXR0I3Zmo3MWF6OEMzWklGU0hfVHd2Sk5fNGlxejZfdUN1LUoyVkIySWFSQzk1dzV0eHdCTnBjM0doZ1Atc1k0U3J0R2tuRE51cmc4N19QdmNlODVSX2dPUTFtSC15dHYzQ3VaODFkSWZwMnpfRkI3ODBTaHBtVHNNRFVIUFJtZThRNFRRamZ4Z21FbS15RTFEZnl0NFBEdkthVmlRaTFjZ2NNVGdYY0NmUklzbVl5NVd3UnU2RnY2OTFsYU5aZnBQQjAwV01CMTcyTFFjaHBmREFObi1KcHZkNXVsWjRpa2VpU3JVaGZZQkpDVkV1MVZic3FnR3RRYjdx?oc=5",
-      "pubDate": "2026-12-30T14:56:56.000Z"
-    },
-    {
-      "id": "sante-prix disponibilit xe9 esp xe9 ra-3",
-      "topicKey": "sante",
-      "topicLabel": "Santé",
-      "source": "France Info Santé",
-      "perspective": "France / UE",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Prix, disponibilit&#xE9;, esp&#xE9;rance de vie... Quatre questions sur le Rasonque, ce traitement contre le cancer du pancr&#xE9;as qui vient d'obtenir le feu vert de la Haute Autorit&#xE9; de sant&#xE9;",
-      "resume": "Apr&#xE8;s une forte mobilisation des patients et une pression de l'ex&#xE9;cutif, le laboratoire am&#xE9;ricain Revolution Medicines a lanc&#xE9; une proc&#xE9;dure acc&#xE9;l&#xE9;r&#xE9;e pour permettre l'autorisation de ce…",
-      "lien": "https://www.franceinfo.fr/sante/cancer/prix-disponibilite-esperance-de-vie-quatre-questions-sur-le-rasonque-ce-traitement-contre-le-cancer-du-pancreas-qui-vient-d-obtenir-le-feu-vert-de-la-haute-autorite-de-sante_8349677.html#xtor=RSS-3-%5Bsante%5D",
-      "pubDate": "2026-12-30T14:38:22.000Z"
-    },
-    {
-      "id": "russie_eurasie-trump and putin discuss ukraine -1",
-      "topicKey": "russie_eurasie",
-      "topicLabel": "Russie & Eurasie",
-      "source": "The Moscow Times",
-      "perspective": "Russie / Indépendant",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Trump and Putin Discuss Ukraine War, Attack on Cuba in Latest Phone Call",
-      "resume": "Trump said he has a “strong feeling” that Putin wants to end the war despite nearly two years of U.S.-led peace talks yielding few results.",
-      "lien": "https://www.themoscowtimes.com/2026/12/30/trump-and-putin-discuss-ukraine-war-attack-on-cuba-in-latest-phone-call-a812644",
-      "pubDate": "2026-12-30T14:37:38.000Z"
-    },
-    {
-      "id": "tech-google s gemini ai code breach i-3",
-      "topicKey": "tech",
-      "topicLabel": "Tech & sciences",
-      "source": "The Verge",
-      "perspective": "US / Tech",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Google’s Gemini AI code breach is being investigated by the FBI",
-      "resume": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is…",
-      "lien": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
-      "pubDate": "2026-12-30T14:28:47.000Z"
-    },
-    {
-      "id": "economie-luca de meo dg de kering filme e-3",
-      "topicKey": "economie",
-      "topicLabel": "Économie",
-      "source": "Le Monde Éco",
-      "perspective": "France / UE",
-      "kind": "independent",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Luca de Meo, DG de Kering, filmé en traitant ses clients importants de « vaches » à lait, la famille Pinault lui renouvelle sa confiance",
-      "resume": "Dans une vidéo d’une réunion interne publiée sur Instagram par un ancien responsable du groupe, le dirigeant italien compare des clients importants du groupe de luxe à des « vaches » à lait et les qualifie de « fous ».",
-      "lien": "https://www.lemonde.fr/economie/article/2026/12/30/luca-de-meo-dit-que-kering-trait-comme-des-vaches-certains-de-ses-clients-la-famille-pinault-lui-renouvelle-sa-confiance_6826601_3234.html",
-      "pubDate": "2026-12-30T14:22:34.000Z"
-    },
-    {
-      "id": "declarations-bombardement americain a cuba le-0",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "Google News · France/UE",
-      "perspective": "Déclarations FR/UE",
-      "kind": "aggregator",
-      "lang": "fr-FR",
-      "isDeclaration": true,
-      "titre": "Bombardement américain à Cuba : le président cubain affirme que les drones cubains n’ont représenté « à aucun moment » une menace pour les Etats-Unis - Le Monde.fr",
-      "resume": "Bombardement américain à Cuba : le président cubain affirme que les drones cubains n’ont représenté « à aucun moment » une menace pour les Etats-Unis &nbsp;&nbsp; Le Monde.fr",
-      "lien": "https://news.google.com/rss/articles/CBMirgJBVV95cUxNRUNUQmRvM0ZhXy1XQmNyRHBlSDV6TU8ycWtUVDZfWjlMVS1YYWhmaWRsdlJoVHB4UlJWdVVtbUg0Z3o0cWpzMm9ZcGllQ0JxZEI2WmdDTGRMMTRpazdtSmg5VFhNZTB5VGxXN0hNMFFBem9qX0U2T1VBN0o4U3AzWEg2S1pNdU9Od2paVEItRnVIQjNmXzBOVmRyeTRwdjN0Z1BjQ0xnRllxcjg0dFJrUzIyS3ZmTFFBVXRLZTE5MjNNYXhNVmx1SmxwZzBxb2dzV0RlZGhWMFlLVHNtcy0zQzIwc2hjMEJTSU1WN2o4QjI4dGJGd21EN1lpa3F0NVdNWjJyUmp3dWM0dDBYdTJDdFE2TWNzVWozMmlpMVA0SWk2SklQcTVWRG14alZNQQ?oc=5",
-      "pubDate": "2026-12-30T14:10:29.000Z"
-    },
-    {
-      "id": "chine_asie-cuba looks to singapore s chairm-1",
-      "topicKey": "chine_asie",
-      "topicLabel": "Chine & Asie",
-      "source": "SCMP Asia",
-      "perspective": "Asie-Pacifique",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Cuba looks to Singapore’s chairmanship to deepen Asean ties",
-      "resume": "Cuba is looking to Singapore’s coming chairmanship of Asean to strengthen ties with Southeast Asia, its ambassador to the city state has said, two days after US air strikes on Havana. But Lisbet Quesada Luna said on Wednesday that…",
-      "lien": "https://www.scmp.com/week-asia/politics/article/3379857/cuba-looks-singapores-chairmanship-deepen-asean-ties",
-      "pubDate": "2026-12-30T14:07:49.000Z"
-    },
-    {
-      "id": "russie_eurasie-russia hikes tariffs on coffee s-2",
-      "topicKey": "russie_eurasie",
-      "topicLabel": "Russie & Eurasie",
-      "source": "The Moscow Times",
-      "perspective": "Russie / Indépendant",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Russia Hikes Tariffs on Coffee, Seafood and Sweets From ‘Unfriendly’ Countries",
-      "resume": "The import duty on roasted coffee will nearly double from 13% to 25%, with instant coffee facing a 35% duty.",
-      "lien": "https://www.themoscowtimes.com/2026/12/30/russia-hikes-tariffs-on-coffee-seafood-and-sweets-from-unfriendly-countries-a812643",
-      "pubDate": "2026-12-30T14:03:22.000Z"
-    },
-    {
-      "id": "chine_asie-stranded and stockpiling how chi-3",
-      "topicKey": "chine_asie",
-      "topicLabel": "Chine & Asie",
-      "source": "SCMP China",
-      "perspective": "Chine / Hong Kong",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Stranded and stockpiling: how Chinese in Cuba are coping after the US strikes",
-      "resume": "US strikes on Cuba have left Chinese nationals on the island uncertain about their next steps, with some stockpiling fuel and supplies, others stranded by cancelled flights and a few already opting to leave. A Chinese language teacher who…",
-      "lien": "https://www.scmp.com/news/china/diplomacy/article/3379799/stranded-and-stockpiling-how-chinese-cuba-are-coping-after-us-strikes",
-      "pubDate": "2026-12-30T14:00:19.000Z"
     }
   ]
 }
