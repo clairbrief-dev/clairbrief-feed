@@ -1,10 +1,150 @@
 {
-  "generatedAt": "2027-01-01T02:50:55.661Z",
+  "generatedAt": "2027-01-01T03:49:30.977Z",
   "count": 120,
-  "sourcesCount": 30,
+  "sourcesCount": 31,
   "items": [
     {
-      "id": "monde-trump triggers cold war era anti-0",
+      "id": "declarations-tanker attacked off oman s coast-0",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Tanker attacked off Oman’s coast — UKMTO",
+      "resume": "No casualties were reported",
+      "lien": "https://tass.com/world/2244007",
+      "pubDate": "2027-01-01T03:31:40.000Z"
+    },
+    {
+      "id": "declarations-moscow planetarium outlines key -1",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Moscow Planetarium outlines key astronomical events of 2027",
+      "resume": "Russians will be able to observe two of the five eclipses: a penumbral lunar eclipse will be visible across Russia on February 21, while the partial phases of the total solar eclipse will be visible on August 2",
+      "lien": "https://tass.com/science/2243521",
+      "pubDate": "2027-01-01T03:14:01.000Z"
+    },
+    {
+      "id": "monde-australian ex minister questions-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "SCMP World",
+      "perspective": "Asie / International",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Australian ex-minister questions whether plane hit Pentagon on 9/11",
+      "resume": "Australia’s former finance minister has questioned whether a plane actually hit the Pentagon during the September 11, 2001 attacks on the United States, in comments released Friday quickly disavowed by the country’s ex-leader. Nick…",
+      "lien": "https://www.scmp.com/news/asia/australasia/article/3380013/australian-ex-minister-questions-whether-plane-hit-pentagon-9/11",
+      "pubDate": "2027-01-01T03:12:06.000Z"
+    },
+    {
+      "id": "declarations-taiwan president says taiwan is -2",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "Google News · Dirigeants",
+      "perspective": "Interviews & propos",
+      "kind": "aggregator",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Taiwan president says 'Taiwan is Taiwan, China is China' after Trump remark - Reuters",
+      "resume": "Taiwan president says 'Taiwan is Taiwan, China is China' after Trump remark &nbsp;&nbsp; Reuters",
+      "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTDZCcE5xVUNPV21kOU5SQTRNYi1iejhrTGhXbm9uVEt5VWEtV0ktVTNvV1hzbGg4d0pxR0hSTFNTbVZJOGgtWHpuLTJHU2pWUHNUR3RCYkt5eEVEekY4N0lLTlBHNjlRWTd4WmRyZkhTQWRzMHVjTV9nMk9tRTVDcUpTRk5qMFNsTGpXNHRXQUJRaHFjVkk1cUtucTFJV1gzZ2dmd01BaEk4cVFzSEFWRkw2RE5BaTk5YU5uRQ?oc=5",
+      "pubDate": "2027-01-01T03:05:02.000Z"
+    },
+    {
+      "id": "environnement-nasa applauds president trump si-0",
+      "topicKey": "environnement",
+      "topicLabel": "Environnement",
+      "source": "NASA Breaking",
+      "perspective": "Espace / Climat",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "NASA Applauds President Trump Signing Bipartisan 2026 Authorization Act",
+      "resume": "On Dec. 30 President Donald J. Trump signed the bipartisan NASA Authorization Act of 2026 into law, providing legislative direction and authorizing funding levels for the agency for fiscal year 2027. The legislation advances American…",
+      "lien": "https://www.nasa.gov/news-release/nasa/",
+      "pubDate": "2027-01-01T03:02:03.000Z"
+    },
+    {
+      "id": "monde-trump urges us probes under cold-1",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "SCMP World",
+      "perspective": "Asie / International",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Trump urges US probes under Cold War-era anti-communist law",
+      "resume": "US President Donald Trump issued a memorandum on Thursday urging federal probes and enforcement actions under a rarely used Cold War-era law that had outlawed the Communist Party in the United States, sparking free speech concerns. Trump’s…",
+      "lien": "https://www.scmp.com/news/world/united-states-canada/article/3380011/trump-urges-us-probes-under-cold-war-era-anti-communist-law",
+      "pubDate": "2027-01-01T02:52:47.000Z"
+    },
+    {
+      "id": "monde-tornado hits la as powerful stor-4",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "BBC World",
+      "perspective": "UK / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Tornado hits LA as powerful storm upends California New Year celebrations",
+      "resume": "Southern California is bracing for continued excessive rainfall, high winds, and potential flooding.",
+      "lien": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+      "pubDate": "2027-01-01T02:52:11.000Z"
+    },
+    {
+      "id": "monde-kim jong un urges cuba to safegu-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Kim Jong Un urges Cuba to ‘safeguard its sovereignty’ following US strikes",
+      "resume": "North Korean leader backs Havana after US attack and praises advances in Pyongyang’s missile defence capabilities.",
+      "lien": "https://www.aljazeera.com/news/2027/1/1/kim-jong-un-urges-cuba-to-safeguard-its-sovereignty-following-us-strikes?traffic_source=rss",
+      "pubDate": "2027-01-01T02:47:11.000Z"
+    },
+    {
+      "id": "monde-gaza families live in dire condi-1",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Gaza families live in dire conditions as world ushers in New Year",
+      "resume": "Thousands of displaced Palestinian families in Gaza continue living in extremely desperate conditions.",
+      "lien": "https://www.aljazeera.com/video/newsfeed/2027/1/1/gaza-families-live-in-dire-conditions-as-world-ushers-in-new-year?traffic_source=rss",
+      "pubDate": "2027-01-01T02:45:44.000Z"
+    },
+    {
+      "id": "declarations-catherine pollard assumes post o-2",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Catherine Pollard assumes post of interim UN secretary-general",
+      "resume": "Guyanese diplomat has become the first woman at the helm of the global organization",
+      "lien": "https://tass.com/world/2244003",
+      "pubDate": "2027-01-01T02:36:01.000Z"
+    },
+    {
+      "id": "monde-trump triggers cold war era anti-2",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -18,7 +158,7 @@
       "pubDate": "2027-01-01T02:18:25.000Z"
     },
     {
-      "id": "declarations-russia s main new year s spruce -0",
+      "id": "declarations-russia s main new year s spruce -3",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -32,7 +172,21 @@
       "pubDate": "2027-01-01T02:13:01.000Z"
     },
     {
-      "id": "chine_asie-pakistan says 18 soldiers killed-0",
+      "id": "declarations-taiwan president says taiwan is -1",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "Google News · Dirigeants",
+      "perspective": "Interviews & propos",
+      "kind": "aggregator",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Taiwan President Says 'Taiwan Is Taiwan, China Is China' After Trump Remark - U.S. News & World Report",
+      "resume": "Taiwan President Says 'Taiwan Is Taiwan, China Is China' After Trump Remark &nbsp;&nbsp; U.S. News & World Report",
+      "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOUGZPWklYbVZRdGVJTDkxVGRaWDV0RGF2ZXFVelU1T2dGRHl6Y2E1Q2tNRUpBcEY4MzVqQVQzZDZUZk9EMUdzS3ZOZjktVkY4RDZiX21zWkF6TmZPVTdtdmJyQWY1NzRRYU1rR1VEaE1KMnVaZERrd212YVNFd091d0pwQWxoZ2RsenNTR1g2OGxPSUE4cTRRUVA4cWduUXZVM0JTVHQtOTNtd0NaemNBMWVLYi0zdlRLOFYzRXRrZGh6V1JM?oc=5",
+      "pubDate": "2027-01-01T02:05:00.000Z"
+    },
+    {
+      "id": "chine_asie-pakistan says 18 soldiers killed-1",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP Asia",
@@ -88,6 +242,20 @@
       "pubDate": "2027-01-01T01:56:56.000Z"
     },
     {
+      "id": "declarations-zelensky says ukraine in talks w-4",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Zelensky says Ukraine in talks with US on deliveries of 100 F-16 fighter jets",
+      "resume": "Belgian Defense Minister Theo Francken recently pointed to problems with repairing F-16 fighter jets transferred to Ukraine due to a shortage of spare parts",
+      "lien": "https://tass.com/world/2243999",
+      "pubDate": "2027-01-01T01:46:01.000Z"
+    },
+    {
       "id": "monde-at least 60 dead after avalanche-0",
       "topicKey": "monde",
       "topicLabel": "Monde",
@@ -116,7 +284,7 @@
       "pubDate": "2027-01-01T01:43:13.000Z"
     },
     {
-      "id": "monde-trump announces 15 percent tarif-1",
+      "id": "monde-trump announces 15 percent tarif-3",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -130,21 +298,7 @@
       "pubDate": "2027-01-01T01:41:26.000Z"
     },
     {
-      "id": "declarations-macron says history will judge h-0",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "Google News · Dirigeants",
-      "perspective": "Interviews & propos",
-      "kind": "aggregator",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Macron says 'history will judge' his 10 years as president in last New Year's Eve address - PBS",
-      "resume": "Macron says 'history will judge' his 10 years as president in last New Year's Eve address &nbsp;&nbsp; PBS",
-      "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQR1pLZXJxZUNTUFI3V2xVMWxkMnJ6UjJWVjg3QUppcGpVVTYzQlhHSzZweUlRVDI2QS1iR2pDU1h3OEVyTW9KdzZ6Z3I5VFZNeFFqMUU1Nnp1ZlB3Vk1pREhoOTVEdXY5YnJlSUJVeFpUdk16dk83YlhHOWFpZGFBXzNlRV9ha0I3YV9uanVBdWJqR1RRbHNxVC1CQnNKZmltTDJoT3RaaV9FSTRNbmtsa0pjU0kwb0pMWFNZYmVB?oc=5",
-      "pubDate": "2027-01-01T01:37:12.000Z"
-    },
-    {
-      "id": "monde-nigeria recalls un ambassador ov-2",
+      "id": "monde-nigeria recalls un ambassador ov-4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -172,7 +326,7 @@
       "pubDate": "2027-01-01T01:32:30.000Z"
     },
     {
-      "id": "declarations-kyrgyzstan assumes presidency in-1",
+      "id": "declarations-kyrgyzstan assumes presidency in-5",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -186,7 +340,7 @@
       "pubDate": "2027-01-01T01:11:00.000Z"
     },
     {
-      "id": "monde-actor kiefer sutherland facing c-4",
+      "id": "monde-actor kiefer sutherland facing c-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "BBC World",
@@ -200,7 +354,7 @@
       "pubDate": "2027-01-01T01:08:55.000Z"
     },
     {
-      "id": "monde-european leaders address war eco-3",
+      "id": "monde-european leaders address war eco-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -228,34 +382,6 @@
       "pubDate": "2027-01-01T01:00:12.000Z"
     },
     {
-      "id": "monde-betting on the cuba strike what -4",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Betting on the Cuba strike: What we know",
-      "resume": "US enacts new law banning bets on wars as Polymarket traders again reap profits minutes after Cuba attack.",
-      "lien": "https://www.aljazeera.com/news/2027/1/1/betting-on-the-cuba-strike-what-we-know?traffic_source=rss",
-      "pubDate": "2027-01-01T00:58:06.000Z"
-    },
-    {
-      "id": "monde-kenya aid cuts deepen refugee hu-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Kenya aid cuts deepen refugee hunger",
-      "resume": "More than 625,000 refugees risk losing food assistance as funding runs short.",
-      "lien": "https://www.aljazeera.com/news/2027/1/1/kenya-aid-cuts-deepen-refugee-hunger?traffic_source=rss",
-      "pubDate": "2027-01-01T00:32:37.000Z"
-    },
-    {
       "id": "declarations-statement by prime minister carn-5",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
@@ -268,34 +394,6 @@
       "resume": "Statement by Prime Minister Carney on proposed U.S. auto tariffs &nbsp;&nbsp; Prime Minister of Canada",
       "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUEgtLUNvU21qMloyamY5eTcyeHhBekVuaHlDUXJrU2pqaVU5azU4YURhSWZNLVFTYURydWxhaFZhaUZ1cktHY2FsWHY5alBOZWVKSU1PNjVZUDhCcWx6WUNtdWgwSlRMSi1uNV85VHdIUTROdFhJYlVPRWt5X3dnRzNRd2RETzVyclRHQnM2ZHBDMUVTTmlZYjNjQktfcXA4QVhrWXNzN2ktMVU?oc=5",
       "pubDate": "2027-01-01T00:31:36.000Z"
-    },
-    {
-      "id": "declarations-declaration du premier ministre -1",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "Google News · France/UE",
-      "perspective": "Déclarations FR/UE",
-      "kind": "aggregator",
-      "lang": "fr-FR",
-      "isDeclaration": true,
-      "titre": "Déclaration du premier ministre Carney sur les droits de douane américains prévus dans le secteur automobile - www.pm.gc.ca",
-      "resume": "Déclaration du premier ministre Carney sur les droits de douane américains prévus dans le secteur automobile &nbsp;&nbsp; www.pm.gc.ca",
-      "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZzJYczFPckN0QzRnVFBsN1ljN2xkYVdYTUJiYnUtOGIwNVBud3FXSzhfYlVEdm1kdWNDcXV2N0I2azdJWDE5Z3dla3VRMU8zRmVaVG5SeVRwdURSZzNLWWtVdVBmMjljdzl1QVlQaklrNkh0TTFCcGY3MXNOSWdyeVhIR200NkJ1aG82UFVlenpJZjZKNm1xZkxVbjVPTlFpT21SeUpuMjFhWFZCci1ib1RKSnRiY0dJ?oc=5",
-      "pubDate": "2027-01-01T00:26:57.000Z"
-    },
-    {
-      "id": "declarations-astronomers reveal best places t-2",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Astronomers reveal best places to watch solar eclipses in 2027",
-      "resume": "Various phases of the eclipse will be observable across South America and Africa, as well as over the Pacific and Atlantic oceans",
-      "lien": "https://tass.com/science/2243509",
-      "pubDate": "2027-01-01T00:06:01.000Z"
     },
     {
       "id": "sante-lifelong smoking ban for under 1-1",
@@ -312,7 +410,7 @@
       "pubDate": "2027-01-01T00:03:29.000Z"
     },
     {
-      "id": "chine_asie-beyond phishing what the maybank-1",
+      "id": "chine_asie-beyond phishing what the maybank-2",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP Asia",
@@ -326,7 +424,7 @@
       "pubDate": "2027-01-01T00:00:16.000Z"
     },
     {
-      "id": "monde-us stocks close out year with wo-0",
+      "id": "monde-us stocks close out year with wo-2",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "SCMP World",
@@ -354,10 +452,10 @@
       "pubDate": "2026-12-31T23:53:06.000Z"
     },
     {
-      "id": "monde-trump raises us auto tariffs on -1",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "BBC World",
+      "id": "economie-trump raises us auto tariffs on -0",
+      "topicKey": "economie",
+      "topicLabel": "Économie",
+      "source": "BBC Business",
       "perspective": "UK / Monde",
       "kind": "public",
       "lang": "en-US",
@@ -396,7 +494,7 @@
       "pubDate": "2026-12-31T23:30:08.000Z"
     },
     {
-      "id": "declarations-iran s foreign minister says cou-1",
+      "id": "declarations-iran s foreign minister says cou-0",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "Google News · Dirigeants",
@@ -408,34 +506,6 @@
       "resume": "Iran’s foreign minister says country is primed for more war in 2027 &nbsp;&nbsp; The Washington Post",
       "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNT2ZZeGJxTEd1MG11Y2d2TnFtUGY2ZUdWdk05OEVqUHEwVlZiQWtGLXNwMjN2X1FrT1Fvd0V5dk9xemo4cmdVX1d5VElHTm0wZng2Z0FDam5yUU5jVU1oMDl4cE9oX3RzT1lzMXZSN0s1cXNtZ2tzUFI5RXdZNGh4MFBrU21jSktZbmo4d05TZ0lhTnZSX0ZqQUZpUEZualFnOFMxcDZGSUNkbkR6?oc=5",
       "pubDate": "2026-12-31T23:30:00.000Z"
-    },
-    {
-      "id": "declarations-russian troops liberate 321 popu-3",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Russian troops liberate 321 populated areas in 2026",
-      "resume": "By the end of 2026, major cities were also liberated, including Konstantinovka, Dobropolye, Gulyaypole, and Orekhov",
-      "lien": "https://tass.com/politics/2243991",
-      "pubDate": "2026-12-31T23:14:00.000Z"
-    },
-    {
-      "id": "declarations-poll reveals 43 of russians beli-4",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Poll reveals 43% of Russians believe midnight New Year wishes come true",
-      "resume": "Nine in ten Russians polled observe their own family or personal New Year&#039;s traditions",
-      "lien": "https://tass.com/society/2243507",
-      "pubDate": "2026-12-31T23:05:00.000Z"
     },
     {
       "id": "economie-japan s yen may finally rebound -2",
@@ -452,7 +522,7 @@
       "pubDate": "2026-12-31T23:00:15.000Z"
     },
     {
-      "id": "monde-trump raises canada auto tariffs-1",
+      "id": "monde-trump raises canada auto tariffs-3",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "SCMP World",
@@ -494,21 +564,7 @@
       "pubDate": "2026-12-31T22:48:10.000Z"
     },
     {
-      "id": "declarations-tajikistan assumes chairmanship -5",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Tajikistan assumes chairmanship of CSTO",
-      "resume": "During its chairmanship, Tajikistan intends to step up efforts to combat terrorism, extremism, drug trafficking, and transnational crime",
-      "lien": "https://tass.com/world/2243503",
-      "pubDate": "2026-12-31T22:30:00.000Z"
-    },
-    {
-      "id": "monde-trump taps epa chief zeldin as a-2",
+      "id": "monde-trump taps epa chief zeldin as a-4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "SCMP World",
@@ -606,7 +662,7 @@
       "pubDate": "2026-12-31T21:46:27.000Z"
     },
     {
-      "id": "monde-india is happy to manufacture fo-3",
+      "id": "monde-india is happy to manufacture fo-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "SCMP World",
@@ -646,20 +702,6 @@
       "resume": "Le Front pour la refondation de la nation (FRN) et le gouvernement de la République démocratique du Congo ont annoncé ce jeudi 31 décembre, dans un communiqué, un accord pour un cessez-le-feu d'une durée d'un mois « renouvelable par accord…",
       "lien": "https://www.rfi.fr/fr/afrique/20261231-est-de-la-rdc-le-frn-et-kinshasa-annoncent-l-entr%C3%A9e-en-vigueur-d-une-pause-humanitaire-d-un-mois",
       "pubDate": "2026-12-31T21:25:01.000Z"
-    },
-    {
-      "id": "monde-france s macron defends his reco-4",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "SCMP World",
-      "perspective": "Asie / International",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "France’s Macron defends his record in last New Year speech: ‘history shall judge’",
-      "resume": "French President Emmanuel Macron said on Thursday history would judge his ⁠presidency, using his final New Year’s ⁠speech to analyse 10 years marked ⁠by some wins and even more setbacks. “Time shall pass, history shall judge,” Macron told…",
-      "lien": "https://www.scmp.com/news/world/europe/article/3380001/frances-macron-defends-his-record-last-new-year-speech-history-shall-judge",
-      "pubDate": "2026-12-31T21:15:29.000Z"
     },
     {
       "id": "monde-cuba un dialogue respectueux est-2",
@@ -732,25 +774,11 @@
       "pubDate": "2026-12-31T20:39:45.000Z"
     },
     {
-      "id": "declarations-statement from jim byron preside-4",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "Google News · Dirigeants",
-      "perspective": "Interviews & propos",
-      "kind": "aggregator",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "STATEMENT FROM JIM BYRON PRESIDENT AND CEO OF THE RICHARD NIXON FOUNDATION - Richard Nixon Foundation",
-      "resume": "STATEMENT FROM JIM BYRON PRESIDENT AND CEO OF THE RICHARD NIXON FOUNDATION &nbsp;&nbsp; Richard Nixon Foundation",
-      "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQOF9fSGpTRnNWVnlFNlNETDliV2d1bncydkNFWEtOT3ZWYzdNYkZNazhjcTVucHdlYTYtYXVVVm43M0Nac2M4dGUwaHoyMkJIUl9HWks3VzViZ1ptZ0toSUF4WEYzUmlXWFRLb1l1SkRXbmRJYU02V0w3dXZLcjZQNlhCSlRKLTc2Q2stZEoyVDE1eEtza1dFbUJzODk0alNQeUhiTERsa3o1eTU3UVZMVkxwdklQZw?oc=5",
-      "pubDate": "2026-12-31T20:19:49.000Z"
-    },
-    {
-      "id": "monde-russia and ukraine exchange more-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "BBC World",
-      "perspective": "UK / Monde",
+      "id": "russie_eurasie-russia and ukraine exchange more-0",
+      "topicKey": "russie_eurasie",
+      "topicLabel": "Russie & Eurasie",
+      "source": "BBC Europe",
+      "perspective": "UK / Europe",
       "kind": "public",
       "lang": "en-US",
       "isDeclaration": false,
@@ -816,7 +844,7 @@
       "pubDate": "2026-12-31T19:24:54.000Z"
     },
     {
-      "id": "declarations-derniers v ux d emmanuel macron -2",
+      "id": "declarations-derniers v ux d emmanuel macron -1",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "Google News · France/UE",
@@ -942,16 +970,16 @@
       "pubDate": "2026-12-31T17:30:02.000Z"
     },
     {
-      "id": "monde-world welcomes 2027 with firewor-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "SCMP World",
-      "perspective": "Asie / International",
+      "id": "chine_asie-world welcomes 2027 with firewor-4",
+      "topicKey": "chine_asie",
+      "topicLabel": "Chine & Asie",
+      "source": "SCMP Asia",
+      "perspective": "Asie-Pacifique",
       "kind": "independent",
       "lang": "en-US",
       "isDeclaration": false,
       "titre": "World welcomes 2027 with fireworks and fanfare",
-      "resume": "New Zealand and Australia welcomed 2027 with spectacular fireworks, kicking off New Year’s celebrations around the globe amid heightened security and hopes for a more peaceful year. Fireworks in Auckland showcased the city’s iconic Sky…",
+      "resume": "From Australia to South Korea and beyond, crowds rang in 2027 with spectacular fireworks, the pealing of bells, plenty of merriment and hopes for a more peaceful year. New Zealand and Australia were among the first to kick off global New…",
       "lien": "https://www.scmp.com/news/world/article/3379995/fireworks-australia-and-new-zealand-world-welcomes-2027",
       "pubDate": "2026-12-31T17:29:24.000Z"
     },
@@ -1026,7 +1054,7 @@
       "pubDate": "2026-12-31T17:00:08.000Z"
     },
     {
-      "id": "environnement-what s up january 2027 skywatchi-0",
+      "id": "environnement-what s up january 2027 skywatchi-1",
       "topicKey": "environnement",
       "topicLabel": "Environnement",
       "source": "NASA Breaking",
@@ -1222,7 +1250,7 @@
       "pubDate": "2026-12-31T15:39:17.000Z"
     },
     {
-      "id": "environnement-artemis iii sls short stack roll-1",
+      "id": "environnement-artemis iii sls short stack roll-2",
       "topicKey": "environnement",
       "topicLabel": "Environnement",
       "source": "NASA Breaking",
@@ -1278,7 +1306,7 @@
       "pubDate": "2026-12-31T15:30:29.000Z"
     },
     {
-      "id": "economie-why has the us banned chinese ca-0",
+      "id": "economie-why has the us banned chinese ca-1",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "BBC Business",
@@ -1600,7 +1628,7 @@
       "pubDate": "2026-12-31T12:45:48.000Z"
     },
     {
-      "id": "economie-from gucci to lululemon how a bo-1",
+      "id": "economie-from gucci to lululemon how a bo-2",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "BBC Business",
@@ -1654,34 +1682,6 @@
       "resume": "L’avalanche aurait frappé un village dimanche, mais une coupure des communications a retardé la transmission aux autorités indiennes. Cette région himalayenne est en proie à une intense tempête hivernale, qui avait déjà causé 30 morts.",
       "lien": "https://www.lemonde.fr/planete/article/2026/12/31/avalanche-dans-le-cachemire-au-moins-65-personnes-sont-mortes-selon-le-ministre-des-sciences-indien_6826978_3244.html",
       "pubDate": "2026-12-31T11:46:59.000Z"
-    },
-    {
-      "id": "chine_asie-why unrest in bangladesh over ha-4",
-      "topicKey": "chine_asie",
-      "topicLabel": "Chine & Asie",
-      "source": "SCMP Asia",
-      "perspective": "Asie-Pacifique",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Why unrest in Bangladesh over Hasina’s failed return may hurt its garment sector",
-      "resume": "Political unrest in Bangladesh following ousted leader Sheikh Hasina’s failed bid to re-enter the country could undermine international confidence in its garment industry just as India stands to gain greater access to Western markets…",
-      "lien": "https://www.scmp.com/week-asia/economics/article/3379968/why-unrest-bangladesh-over-hasinas-failed-return-may-hurt-its-garment-sector",
-      "pubDate": "2026-12-31T11:30:15.000Z"
-    },
-    {
-      "id": "tech-china issues second urgent alert-2",
-      "topicKey": "tech",
-      "topicLabel": "Tech & sciences",
-      "source": "SCMP Tech",
-      "perspective": "Asie / Tech",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "China issues second urgent alert in 3 days over AI hackers draining corporate accounts",
-      "resume": "China’s technology and industry regulator has warned that hackers are using artificial intelligence tools to drain corporate accounts through direct bank-payment links, marking Beijing’s second urgent alert on the threat in three days.…",
-      "lien": "https://www.scmp.com/tech/tech-trends/article/3379964/china-issues-second-urgent-alert-three-days-over-ai-hackers-draining-corporate-accounts",
-      "pubDate": "2026-12-31T11:30:09.000Z"
     }
   ]
 }
