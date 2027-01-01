@@ -1,10 +1,178 @@
 {
-  "generatedAt": "2027-01-01T00:45:41.636Z",
+  "generatedAt": "2027-01-01T01:57:52.832Z",
   "count": 120,
-  "sourcesCount": 31,
+  "sourcesCount": 30,
   "items": [
     {
-      "id": "monde-kenya aid cuts deepen refugee hu-0",
+      "id": "economie-washington augmente les droits d-0",
+      "topicKey": "economie",
+      "topicLabel": "Économie",
+      "source": "Le Monde Éco",
+      "perspective": "France / UE",
+      "kind": "independent",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Washington augmente les droits de douane sur les voitures provenant du Canada, Ottawa dénonce des mesures « injustifiées »",
+      "resume": "Un autre décret présidentiel met en place un taux réduit à 10 % pour les constructeurs qui entameraient des démarches pour augmenter ou créer des capacités de production aux Etats-Unis, avant la fin de l’année 2027.",
+      "lien": "https://www.lemonde.fr/international/article/2027/01/01/washington-augmente-les-droits-de-douane-sur-les-voitures-provenant-du-canada-ottawa-denonce-des-mesures-injustifiees_6827143_3210.html",
+      "pubDate": "2027-01-01T01:56:56.000Z"
+    },
+    {
+      "id": "monde-at least 60 dead after avalanche-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "BBC World",
+      "perspective": "UK / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "At least 60 dead after avalanche buries Kashmir village",
+      "resume": "The recovery of bodies \"is proving difficult\" because of extreme weather conditions, a minister has said.",
+      "lien": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+      "pubDate": "2027-01-01T01:43:18.000Z"
+    },
+    {
+      "id": "sante-why your hangover might feel esp-0",
+      "topicKey": "sante",
+      "topicLabel": "Santé",
+      "source": "BBC Health",
+      "perspective": "UK / Santé",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Why your hangover might feel especially bad - and food swaps to try today",
+      "resume": "Dr Andrew Scholey of the Alcohol Hangover Research Group advises what to eat after a heavy night.",
+      "lien": "https://www.bbc.co.uk/news/articles/cq23jm3lde5vo?at_medium=RSS&at_campaign=rss",
+      "pubDate": "2027-01-01T01:43:13.000Z"
+    },
+    {
+      "id": "monde-trump announces 15 percent tarif-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Trump announces 15 percent tariff on copper imports to US",
+      "resume": "White House says tariff will take effect from Friday and double to 30 percent in January 2028.",
+      "lien": "https://www.aljazeera.com/economy/2027/1/1/trump-announces-15-percent-tariff-on-copper-imports-to-us?traffic_source=rss",
+      "pubDate": "2027-01-01T01:41:26.000Z"
+    },
+    {
+      "id": "monde-nigeria recalls un ambassador ov-1",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Nigeria recalls UN ambassador over Cuba remarks",
+      "resume": "Abuja distances itself from comments attributed to Jimoh Ibrahim condemning US attacks on Cuba.",
+      "lien": "https://www.aljazeera.com/news/2027/1/1/nigeria-recalls-un-ambassador-over-cuba-remarks?traffic_source=rss",
+      "pubDate": "2027-01-01T01:34:18.000Z"
+    },
+    {
+      "id": "tech-cyberattaques en serie contre le-0",
+      "topicKey": "tech",
+      "topicLabel": "Tech & sciences",
+      "source": "Le Monde Pixels",
+      "perspective": "France / UE",
+      "kind": "independent",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Cyberattaques en série contre les services publics : le gouvernement annonce une réunion de crise lundi",
+      "resume": "En réaction à ces intrusions répétées, qui peuvent mener à des vols de données personnelles, l’exécutif a décidé d’interrompre certains services numériques, « le temps de corriger les failles et d’empêcher la propagation de l’attaque ».",
+      "lien": "https://www.lemonde.fr/pixels/article/2027/01/01/cyberattaques-en-serie-contre-les-services-publics-le-gouvernement-annonce-une-reunion-de-crise-lundi_6827110_4408996.html",
+      "pubDate": "2027-01-01T01:32:30.000Z"
+    },
+    {
+      "id": "declarations-kyrgyzstan assumes presidency in-0",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Kyrgyzstan assumes presidency in Eurasian Economic Union",
+      "resume": "Within the EAEU, Kyrgyzstan will raise the issues that concern the republic, namely energy development",
+      "lien": "https://tass.com/economy/2243515",
+      "pubDate": "2027-01-01T01:11:00.000Z"
+    },
+    {
+      "id": "monde-actor kiefer sutherland facing c-4",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "BBC World",
+      "perspective": "UK / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
+      "resume": "Sutherland has previously denied the allegations, arguing he was acting in self-defence in the Hollywood incident.",
+      "lien": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo?at_medium=RSS&at_campaign=rss",
+      "pubDate": "2027-01-01T01:08:55.000Z"
+    },
+    {
+      "id": "monde-european leaders address war eco-2",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "European leaders address war, economic challenges in New Year messages",
+      "resume": "From Ukraine to Italy, leaders call for greater security and reflect on the financial pressures facing households.",
+      "lien": "https://www.aljazeera.com/news/2027/1/1/european-leaders-address-war-economic-challenges-in-new-year-messages?traffic_source=rss",
+      "pubDate": "2027-01-01T01:05:39.000Z"
+    },
+    {
+      "id": "tech-capex trend will chinese tech gi-0",
+      "topicKey": "tech",
+      "topicLabel": "Tech & sciences",
+      "source": "SCMP Tech",
+      "perspective": "Asie / Tech",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Capex trend: Will Chinese tech giants keep going with their massive AI spending in 2027?",
+      "resume": "Chinese tech giants’ massive spending spree on artificial intelligence – estimated by global equity research firm Bernstein to be US$174 billion in 2026 – is expected to reach a turning point in 2027, as uncertainty over how strictly the…",
+      "lien": "https://www.scmp.com/tech/big-tech/article/3379653/capex-trend-will-chinese-tech-giants-keep-going-their-massive-ai-spending-2027",
+      "pubDate": "2027-01-01T01:00:12.000Z"
+    },
+    {
+      "id": "declarations-iran s foreign minister says cou-0",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "Google News · Dirigeants",
+      "perspective": "Interviews & propos",
+      "kind": "aggregator",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Iran’s foreign minister says country is primed for more war in 2027 - The Washington Post",
+      "resume": "Iran’s foreign minister says country is primed for more war in 2027 &nbsp;&nbsp; The Washington Post",
+      "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNT2ZZeGJxTEd1MG11Y2d2TnFtUGY2ZUdWdk05OEVqUHEwVlZiQWtGLXNwMjN2X1FrT1Fvd0V5dk9xemo4cmdVX1d5VElHTm0wZng2Z0FDam5yUU5jVU1oMDl4cE9oX3RzT1lzMXZSN0s1cXNtZ2tzUFI5RXdZNGh4MFBrU21jSktZbmo4d05TZ0lhTnZSX0ZqQUZpUEZualFnOFMxcDZGSUNkbkR6?oc=5",
+      "pubDate": "2027-01-01T00:59:33.000Z"
+    },
+    {
+      "id": "monde-betting on the cuba strike what -3",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Betting on the Cuba strike: What we know",
+      "resume": "US enacts new law banning bets on wars as Polymarket traders again reap profits minutes after Cuba attack.",
+      "lien": "https://www.aljazeera.com/news/2027/1/1/betting-on-the-cuba-strike-what-we-know?traffic_source=rss",
+      "pubDate": "2027-01-01T00:58:06.000Z"
+    },
+    {
+      "id": "monde-kenya aid cuts deepen refugee hu-4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -18,7 +186,7 @@
       "pubDate": "2027-01-01T00:32:37.000Z"
     },
     {
-      "id": "declarations-statement by prime minister carn-5",
+      "id": "declarations-statement by prime minister carn-4",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "Google News · Dirigeants",
@@ -29,7 +197,7 @@
       "titre": "Statement by Prime Minister Carney on proposed U.S. auto tariffs - Prime Minister of Canada",
       "resume": "Statement by Prime Minister Carney on proposed U.S. auto tariffs &nbsp;&nbsp; Prime Minister of Canada",
       "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUEgtLUNvU21qMloyamY5eTcyeHhBekVuaHlDUXJrU2pqaVU5azU4YURhSWZNLVFTYURydWxhaFZhaUZ1cktHY2FsWHY5alBOZWVKSU1PNjVZUDhCcWx6WUNtdWgwSlRMSi1uNV85VHdIUTROdFhJYlVPRWt5X3dnRzNRd2RETzVyclRHQnM2ZHBDMUVTTmlZYjNjQktfcXA4QVhrWXNzN2ktMVU?oc=5",
-      "pubDate": "2027-01-01T00:29:06.000Z"
+      "pubDate": "2027-01-01T00:31:36.000Z"
     },
     {
       "id": "declarations-declaration du premier ministre -1",
@@ -46,7 +214,7 @@
       "pubDate": "2027-01-01T00:26:57.000Z"
     },
     {
-      "id": "monde-us raises tariffs on canadian au-1",
+      "id": "monde-us raises tariffs on canadian au-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -60,35 +228,7 @@
       "pubDate": "2027-01-01T00:17:15.000Z"
     },
     {
-      "id": "monde-iranian foreign minister says te-2",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Iranian foreign minister says Tehran ‘ready for war’ as US mulls next steps",
-      "resume": "Regional diplomatic efforts are intensifying amid fears of renewed hostilities between the US and Iran.",
-      "lien": "https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps?traffic_source=rss",
-      "pubDate": "2027-01-01T00:16:17.000Z"
-    },
-    {
-      "id": "monde-danes brave icy north sea for ne-3",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Danes brave icy North Sea for New Year’s Eve swim",
-      "resume": "Thousands gathered in Sondervig on Denmark&#039;s west coast for an annual New Year&#039;s Eve swim in the icy North Sea.",
-      "lien": "https://www.aljazeera.com/video/newsfeed/2027/1/1/danes-brave-icy-north-sea-for-new-years-eve-swim?traffic_source=rss",
-      "pubDate": "2027-01-01T00:06:57.000Z"
-    },
-    {
-      "id": "declarations-astronomers reveal best places t-0",
+      "id": "declarations-astronomers reveal best places t-1",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -102,7 +242,7 @@
       "pubDate": "2027-01-01T00:06:01.000Z"
     },
     {
-      "id": "sante-lifelong smoking ban for under 1-0",
+      "id": "sante-lifelong smoking ban for under 1-1",
       "topicKey": "sante",
       "topicLabel": "Santé",
       "source": "BBC Health",
@@ -128,20 +268,6 @@
       "resume": "A cyberattack on Maybank Singapore in which security checks were bypassed to transfer money out of customers’ accounts has raised fresh concerns about the evolving nature of bank breaches as cybercriminals gain access to increasingly…",
       "lien": "https://www.scmp.com/week-asia/economics/article/3379948/beyond-phishing-what-maybank-singapore-cyberattack-reveals-about-banking-risks",
       "pubDate": "2027-01-01T00:00:16.000Z"
-    },
-    {
-      "id": "monde-iran war live tehran warns of im-4",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Iran war live: Tehran warns of ‘immediate’ response as Trump mulls strikes",
-      "resume": "Iran warns of an “immediate and unlimited response” to any aggression, rejecting the idea of a limited war.",
-      "lien": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes?traffic_source=rss",
-      "pubDate": "2027-01-01T00:00:00.000Z"
     },
     {
       "id": "monde-us stocks close out year with wo-0",
@@ -172,7 +298,7 @@
       "pubDate": "2026-12-31T23:53:06.000Z"
     },
     {
-      "id": "monde-trump raises us auto tariffs on -0",
+      "id": "monde-trump raises us auto tariffs on -1",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "BBC World",
@@ -184,20 +310,6 @@
       "resume": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
       "lien": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
       "pubDate": "2026-12-31T23:49:15.000Z"
-    },
-    {
-      "id": "monde-china s xi urges taiwanese to su-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "China’s Xi urges Taiwanese to support ‘reunification’ in New Year address",
-      "resume": "Xi’s call comes days after Trump suggested Taiwan was part of China, raising concerns in Taipei over US policy.",
-      "lien": "https://www.aljazeera.com/news/2026/12/31/chinas-xi-urges-taiwanese-to-support-reunification-in-new-year-address?traffic_source=rss",
-      "pubDate": "2026-12-31T23:47:25.000Z"
     },
     {
       "id": "monde-australie ukraine france les ima-1",
@@ -228,21 +340,7 @@
       "pubDate": "2026-12-31T23:30:08.000Z"
     },
     {
-      "id": "declarations-iran s foreign minister says cou-0",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "Google News · Dirigeants",
-      "perspective": "Interviews & propos",
-      "kind": "aggregator",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Iran’s foreign minister says country is primed for more war in 2027 - The Washington Post",
-      "resume": "Iran’s foreign minister says country is primed for more war in 2027 &nbsp;&nbsp; The Washington Post",
-      "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNT2ZZeGJxTEd1MG11Y2d2TnFtUGY2ZUdWdk05OEVqUHEwVlZiQWtGLXNwMjN2X1FrT1Fvd0V5dk9xemo4cmdVX1d5VElHTm0wZng2Z0FDam5yUU5jVU1oMDl4cE9oX3RzT1lzMXZSN0s1cXNtZ2tzUFI5RXdZNGh4MFBrU21jSktZbmo4d05TZ0lhTnZSX0ZqQUZpUEZualFnOFMxcDZGSUNkbkR6?oc=5",
-      "pubDate": "2026-12-31T23:30:00.000Z"
-    },
-    {
-      "id": "declarations-russian troops liberate 321 popu-1",
+      "id": "declarations-russian troops liberate 321 popu-2",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -256,7 +354,7 @@
       "pubDate": "2026-12-31T23:14:00.000Z"
     },
     {
-      "id": "declarations-poll reveals 43 of russians beli-2",
+      "id": "declarations-poll reveals 43 of russians beli-3",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -326,7 +424,7 @@
       "pubDate": "2026-12-31T22:48:10.000Z"
     },
     {
-      "id": "declarations-tajikistan assumes chairmanship -3",
+      "id": "declarations-tajikistan assumes chairmanship -4",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -396,7 +494,7 @@
       "pubDate": "2026-12-31T22:04:50.000Z"
     },
     {
-      "id": "declarations-europe bans russian liquefied na-4",
+      "id": "declarations-europe bans russian liquefied na-5",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -438,7 +536,7 @@
       "pubDate": "2026-12-31T21:46:37.000Z"
     },
     {
-      "id": "monde-trump says us working to get str-2",
+      "id": "monde-trump says us working to get str-3",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "BBC World",
@@ -522,7 +620,7 @@
       "pubDate": "2026-12-31T21:12:12.000Z"
     },
     {
-      "id": "monde-the toughest year for cubans bbc-1",
+      "id": "monde-the toughest year for cubans bbc-2",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "BBC World",
@@ -534,20 +632,6 @@
       "resume": "The BBC's Will Grant reports from the streets of Havana, Cuba, where tensions remain high following US strikes.",
       "lien": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss",
       "pubDate": "2026-12-31T21:09:02.000Z"
-    },
-    {
-      "id": "declarations-factbox new year holidays in rus-5",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "FACTBOX: New Year holidays in Russia",
-      "resume": "TASS has prepared a report on how the dates of New Year celebrations and New Year holidays have changed in Russia",
-      "lien": "https://tass.com/society/2243497",
-      "pubDate": "2026-12-31T21:01:00.000Z"
     },
     {
       "id": "economie-que valent les v xea tements cha-0",
@@ -760,20 +844,6 @@
       "pubDate": "2026-12-31T18:00:02.000Z"
     },
     {
-      "id": "monde-at least 31 dead and dozens miss-3",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "BBC World",
-      "perspective": "UK / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
-      "resume": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.",
-      "lien": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
-      "pubDate": "2026-12-31T17:53:40.000Z"
-    },
-    {
       "id": "declarations-statement from ntsb chairwoman j-1",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
@@ -788,7 +858,7 @@
       "pubDate": "2026-12-31T17:52:32.000Z"
     },
     {
-      "id": "tech-cyberattaque du site de l assemb-0",
+      "id": "tech-cyberattaque du site de l assemb-1",
       "topicKey": "tech",
       "topicLabel": "Tech & sciences",
       "source": "Le Monde Pixels",
@@ -830,7 +900,7 @@
       "pubDate": "2026-12-31T17:29:24.000Z"
     },
     {
-      "id": "economie-polemique chez kering apres la d-0",
+      "id": "economie-polemique chez kering apres la d-1",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "Le Monde Éco",
@@ -844,7 +914,7 @@
       "pubDate": "2026-12-31T17:23:02.000Z"
     },
     {
-      "id": "declarations-meetings are not work says south-4",
+      "id": "declarations-meetings are not work says south-5",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "Google News · Dirigeants",
@@ -886,7 +956,7 @@
       "pubDate": "2026-12-31T17:03:58.000Z"
     },
     {
-      "id": "economie-les africains qui ont marque l a-1",
+      "id": "economie-les africains qui ont marque l a-2",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "Le Monde Éco",
@@ -1054,7 +1124,7 @@
       "pubDate": "2026-12-31T16:02:08.000Z"
     },
     {
-      "id": "economie-happyvore specialiste des alimen-2",
+      "id": "economie-happyvore specialiste des alimen-3",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "Le Monde Éco",
@@ -1208,7 +1278,7 @@
       "pubDate": "2026-12-31T15:09:04.000Z"
     },
     {
-      "id": "economie-donald trump interdit les transf-3",
+      "id": "economie-donald trump interdit les transf-4",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "Le Monde Éco",
@@ -1222,7 +1292,7 @@
       "pubDate": "2026-12-31T15:00:00.000Z"
     },
     {
-      "id": "economie-ce qui change le 1 janvier pour -4",
+      "id": "economie-ce qui change le 1 janvier pour -5",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "Le Monde Éco",
@@ -1250,7 +1320,7 @@
       "pubDate": "2026-12-31T15:00:00.000Z"
     },
     {
-      "id": "tech-france titres la plateforme susp-1",
+      "id": "tech-france titres la plateforme susp-2",
       "topicKey": "tech",
       "topicLabel": "Tech & sciences",
       "source": "Le Monde Pixels",
@@ -1290,20 +1360,6 @@
       "resume": "Wildlife groups hopeful that return of birds almost hunted to extinction will be followed by evidence of breeding Wildlife groups in Florida are increasingly hopeful that the return of a stable population of flamingos in the state – after…",
       "lien": "https://www.theguardian.com/us-news/2026/dec/31/flamingos-florida-breeding",
       "pubDate": "2026-12-31T14:43:00.000Z"
-    },
-    {
-      "id": "economie-donald trump signe une loi inter-5",
-      "topicKey": "economie",
-      "topicLabel": "Économie",
-      "source": "Le Monde Éco",
-      "perspective": "France / UE",
-      "kind": "independent",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Donald Trump signe une loi interdisant l’importation et la vente de voitures de plusieurs pays, dont la Chine, aux Etats-Unis pendant au moins quinze ans",
-      "resume": "Le projet de loi avait été adopté par le Congrès américain le 17 décembre, après le scandale impliquant le géant des semi-conducteurs Nvidia. Il fait suite à une réglementation de l’ex-président Joe Biden.",
-      "lien": "https://www.lemonde.fr/economie/article/2026/12/31/donald-trump-signe-une-loi-interdisant-l-importation-et-la-vente-de-voitures-de-plusieurs-pays-dont-la-chine-aux-etats-unis-pendant-au-moins-quinze-ans_6826993_3234.html",
-      "pubDate": "2026-12-31T14:37:45.000Z"
     },
     {
       "id": "chine_asie-what do the us military s 2026 a-3",
@@ -1362,7 +1418,7 @@
       "pubDate": "2026-12-31T13:57:44.000Z"
     },
     {
-      "id": "tech-rice of electronics faces mixed -0",
+      "id": "tech-rice of electronics faces mixed -1",
       "topicKey": "tech",
       "topicLabel": "Tech & sciences",
       "source": "SCMP Tech",
@@ -1502,20 +1558,6 @@
       "pubDate": "2026-12-31T12:45:48.000Z"
     },
     {
-      "id": "monde-iran warns it is locked and load-4",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "BBC World",
-      "perspective": "UK / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
-      "resume": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday.",
-      "lien": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
-      "pubDate": "2026-12-31T12:33:17.000Z"
-    },
-    {
       "id": "chine_asie-pla activity around taiwan dropp-5",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
@@ -1600,7 +1642,7 @@
       "pubDate": "2026-12-31T11:30:15.000Z"
     },
     {
-      "id": "tech-china issues second urgent alert-1",
+      "id": "tech-china issues second urgent alert-2",
       "topicKey": "tech",
       "topicLabel": "Tech & sciences",
       "source": "SCMP Tech",
@@ -1628,7 +1670,7 @@
       "pubDate": "2026-12-31T11:13:35.000Z"
     },
     {
-      "id": "tech-le site des impots ferme jusqu a-2",
+      "id": "tech-le site des impots ferme jusqu a-3",
       "topicKey": "tech",
       "topicLabel": "Tech & sciences",
       "source": "Le Monde Pixels",
@@ -1640,48 +1682,6 @@
       "resume": "Mercredi, Sébastien Lecornu avait prévenu que la population française devrait « encore accepter ces interruptions temporaires », estimant qu’elles permettaient « d’éviter des dégâts bien plus importants ».",
       "lien": "https://www.lemonde.fr/pixels/article/2026/12/31/cyberattaques-le-site-des-impots-ferme-jusqu-au-4-janvier-a-titre-preventif_6826975_4408996.html",
       "pubDate": "2026-12-31T11:13:33.000Z"
-    },
-    {
-      "id": "russie_eurasie-tour bus crashes in turkey killi-1",
-      "topicKey": "russie_eurasie",
-      "topicLabel": "Russie & Eurasie",
-      "source": "BBC Europe",
-      "perspective": "UK / Europe",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Tour bus crashes in Turkey, killing 23 and injuring 25",
-      "resume": "The vehicle had been travelling to Georgia for new year's celebrations before it plunged 50m down a slope.",
-      "lien": "https://www.bbc.co.uk/news/articles/cxg55q0zp831o?at_medium=RSS&at_campaign=rss",
-      "pubDate": "2026-12-31T11:08:35.000Z"
-    },
-    {
-      "id": "sante-new year flu surge possible afte-1",
-      "topicKey": "sante",
-      "topicLabel": "Santé",
-      "source": "BBC Health",
-      "perspective": "UK / Santé",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "New year flu surge possible after Christmas meet-ups, despite fall in cases",
-      "resume": "Fewer people were in hospital with flu last week in England but cases could pick up again after the festive celebrations, say experts.",
-      "lien": "https://www.bbc.co.uk/news/articles/cqx220kzwj7ro?at_medium=RSS&at_campaign=rss",
-      "pubDate": "2026-12-31T10:50:55.000Z"
-    },
-    {
-      "id": "sante-le syndicat samu urgences de fra-2",
-      "topicKey": "sante",
-      "topicLabel": "Santé",
-      "source": "France Info Santé",
-      "perspective": "France / UE",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Le syndicat Samu-Urgences de France appelle &#xE0; la gr&#xE8;ve &#xE0; partir du 4 janvier pour obtenir plus de moyens",
-      "resume": "Dans un communiqu&#xE9;, le syndicat d'urgentistes d&#xE9;nonce une \"crise de trop\" et \"l'absence de r&#xE9;ponses\" du gouvernement. Il estim&#xE9; que \"la qualit&#xE9;, la s&#xE9;curit&#xE9; comme la continuit&#xE9; des soins sont…",
-      "lien": "https://www.franceinfo.fr/sante/hopital/urgences-et-samu/le-syndicat-samu-urgences-de-france-appelle-les-urgentistes-a-la-greve-a-partir-du-4-janvier-pour-obtenir-plus-de-moyens_8351060.html#xtor=RSS-3-%5Bsante%5D",
-      "pubDate": "2026-12-31T10:44:19.000Z"
     }
   ]
 }
