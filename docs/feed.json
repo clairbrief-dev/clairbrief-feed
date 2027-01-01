@@ -1,10 +1,136 @@
 {
-  "generatedAt": "2027-01-01T19:38:49.565Z",
+  "generatedAt": "2027-01-01T20:30:32.739Z",
   "count": 120,
   "sourcesCount": 29,
   "items": [
     {
-      "id": "monde-jerusalem daily israeli army veh-0",
+      "id": "monde-au royaume uni une loi pionniere-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "France 24",
+      "perspective": "France / Int.",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Au Royaume-Uni, une loi pionnière entre en vigueur pour une génération sans tabac",
+      "resume": "À partir du 1er janvier, les Britanniques nés après 2008 ne pourront plus acheter de tabac. Une mesure pionnière en Europe pour empêcher l'entrée dans le tabagisme de toute une génération.",
+      "lien": "https://www.france24.com/fr/europe/20270101-au-royaume-uni-une-loi-pionni%C3%A8re-entre-en-vigueur-pour-une-g%C3%A9n%C3%A9ration-sans-tabac",
+      "pubDate": "2027-01-01T20:15:15.000Z"
+    },
+    {
+      "id": "declarations-india pakistan exchange lists of-0",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "India, Pakistan exchange lists of prisoners, nuclear facilities",
+      "resume": "In particular, India provided the names of 375 civilian prisoners and 50 fishermen being held in custody on its territory",
+      "lien": "https://tass.com/world/2244135",
+      "pubDate": "2027-01-01T20:10:24.000Z"
+    },
+    {
+      "id": "monde-israeli attacks kill 18 palestin-3",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "BBC World",
+      "perspective": "UK / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
+      "resume": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
+      "lien": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+      "pubDate": "2027-01-01T20:09:27.000Z"
+    },
+    {
+      "id": "monde-le royaume uni annonce le retrai-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "France Info Monde",
+      "perspective": "France / UE",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Le Royaume-Uni annonce le retrait de son personnel diplomatique en Iran",
+      "resume": "Il s'agit d'une mesure de \"pr&#xE9;caution\", a fait savoir, vendredi, le minist&#xE8;re des Affaires &#xE9;trang&#xE8;res britannique.",
+      "lien": "https://www.franceinfo.fr/monde/iran/le-royaume-uni-annonce-le-retrait-de-son-personnel-diplomatique-en-iran_8352869.html#xtor=RSS-3-%5Bmonde%5D",
+      "pubDate": "2027-01-01T20:05:37.000Z"
+    },
+    {
+      "id": "monde-thousands take part in dutch new-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Thousands take part in Dutch new year dive into sea",
+      "resume": "More than 10,000 people have welcomed the new year by diving into the North Sea as part of an annual tradition.",
+      "lien": "https://www.aljazeera.com/video/newsfeed/2027/1/1/thousands-take-part-in-dutch-new-year-dive-into-sea?traffic_source=rss",
+      "pubDate": "2027-01-01T20:00:43.000Z"
+    },
+    {
+      "id": "monde-ethiopia s pm accuses unnamed ex-1",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Ethiopia’s PM accuses unnamed ‘external parties’ of exploiting Sudan war",
+      "resume": "Khartoum has accused Ethiopia of attacking Sudan through the paramilitary RSF - an accusation Addis Ababa rejects.",
+      "lien": "https://www.aljazeera.com/news/2027/1/1/ethiopias-pm-accuses-unnamed-external-parties-of-exploiting-sudan-war?traffic_source=rss",
+      "pubDate": "2027-01-01T19:59:05.000Z"
+    },
+    {
+      "id": "declarations-finland joins nato s air surveil-1",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Finland joins NATO’s air surveillance system — news outlet",
+      "resume": "According to Yle, Finland now has access to NATO&#039;s shared air situation data, collected by radars, sensors, satellites, and AWACS surveillance aircraft",
+      "lien": "https://tass.com/world/2244133",
+      "pubDate": "2027-01-01T19:43:33.000Z"
+    },
+    {
+      "id": "monde-temoignage ils ont tout d xe9 tr-1",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "France Info Monde",
+      "perspective": "France / UE",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "TEMOIGNAGE. \"Ils ont tout d&#xE9;truit en trois heures\", d&#xE9;nonce une propri&#xE9;taire des Yvelines apr&#xE8;s le saccage de ses logements lou&#xE9;s pour le Nouvel An",
+      "resume": "Pr&#xE8;s de 150&#xA0;personnes se sont retrouv&#xE9;es dans ses trois appartements mitoyens &#xE0; Jouy-en-Josas (Yvelines) le soir du r&#xE9;veillon. Du mobilier a &#xE9;t&#xE9; jet&#xE9; par les fen&#xEA;tres, dans cette soir&#xE9;e qui…",
+      "lien": "https://www.franceinfo.fr/monde/nouvel-an-2026/temoignage-ils-ont-tout-detruit-en-trois-heures-denonce-une-proprietaire-des-yvelines-apres-le-saccage-de-ses-logements-loues-pour-le-nouvel-an_8352836.html#xtor=RSS-3-%5Bmonde%5D",
+      "pubDate": "2027-01-01T19:41:48.000Z"
+    },
+    {
+      "id": "culture-le realisateur romolo guerrieri -0",
+      "topicKey": "culture",
+      "topicLabel": "Culture",
+      "source": "Le Monde Culture",
+      "perspective": "France / UE",
+      "kind": "independent",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Le réalisateur Romolo Guerrieri, artisan majeur du cinéma de genre italien, est mort",
+      "resume": "Entre 1961 et 1984, le cinéaste romain avait signé plus d’une quinzaine de westerns, « giallo » et films policiers. Il s’est éteint le 31 décembre 2026, à l’âge de 95 ans.",
+      "lien": "https://www.lemonde.fr/disparitions/article/2027/01/01/le-realisateur-romolo-guerrieri-artisan-majeur-du-cinema-de-genre-italien-est-mort_6827339_3382.html",
+      "pubDate": "2027-01-01T19:41:32.000Z"
+    },
+    {
+      "id": "monde-jerusalem daily israeli army veh-2",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -18,7 +144,7 @@
       "pubDate": "2027-01-01T19:23:44.000Z"
     },
     {
-      "id": "monde-venezuelan opposition leader mac-1",
+      "id": "monde-venezuelan opposition leader mac-3",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -46,7 +172,7 @@
       "pubDate": "2027-01-01T19:10:11.000Z"
     },
     {
-      "id": "declarations-uk evacuates its diplomats from -0",
+      "id": "declarations-uk evacuates its diplomats from -2",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -60,7 +186,7 @@
       "pubDate": "2027-01-01T19:08:03.000Z"
     },
     {
-      "id": "declarations-trump to hold second cabinet mee-1",
+      "id": "declarations-trump to hold second cabinet mee-3",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -130,7 +256,7 @@
       "pubDate": "2027-01-01T19:00:02.000Z"
     },
     {
-      "id": "declarations-us dropped 16 bombs on havana po-2",
+      "id": "declarations-us dropped 16 bombs on havana po-4",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -158,7 +284,7 @@
       "pubDate": "2027-01-01T18:38:47.000Z"
     },
     {
-      "id": "monde-what might happen if the global -2",
+      "id": "monde-what might happen if the global -4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -228,7 +354,7 @@
       "pubDate": "2027-01-01T18:19:16.000Z"
     },
     {
-      "id": "monde-government accuses houthis of sh-3",
+      "id": "monde-government accuses houthis of sh-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -298,7 +424,7 @@
       "pubDate": "2027-01-01T17:59:13.000Z"
     },
     {
-      "id": "monde-senegal diomaye faye evoque le p-0",
+      "id": "monde-senegal diomaye faye evoque le p-1",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France 24",
@@ -340,7 +466,7 @@
       "pubDate": "2027-01-01T17:51:16.000Z"
     },
     {
-      "id": "monde-retro 2026 nos correspondants ra-1",
+      "id": "monde-retro 2026 nos correspondants ra-2",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France 24",
@@ -352,20 +478,6 @@
       "resume": "🌍 Quels événements ont marqué nos correspondants en 2026 ? Pour le dernier Journal de l’Afrique de l’année, ils nous en racontent. Du pape Léon XIV au Cameroun à Ebola en RDC, jusqu’aux premiers JOJ africains à Dakar...",
       "lien": "https://www.france24.com/fr/vid%C3%A9o/20270101-retro-2026-nos-correspondants-racontent-leur-%C3%A9v%C3%A9nement-marquant-de-l-ann%C3%A9e",
       "pubDate": "2027-01-01T17:45:48.000Z"
-    },
-    {
-      "id": "monde-cuba relying on china to develop-4",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Cuba relying on China to develop drones, US intel assessment claims",
-      "resume": "The new report reveals Havana&#039;s growing military ties with Beijing amid growing questions over the US attack.",
-      "lien": "https://www.aljazeera.com/news/2027/1/1/cuba-relying-on-china-to-develop-drones-us-intel-assessment-claims-report?traffic_source=rss",
-      "pubDate": "2027-01-01T17:42:13.000Z"
     },
     {
       "id": "monde-kashmir villagers tell bbc they -0",
@@ -396,20 +508,6 @@
       "pubDate": "2027-01-01T17:34:10.000Z"
     },
     {
-      "id": "monde-rescues continue as 72 die in tw-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Rescues continue as 72 die in two avalanches in Indian-administered Kashmir",
-      "resume": "Many people remain missing after avalanches left Gund Gul Sheikh and Abdulahan villages cut off.",
-      "lien": "https://www.aljazeera.com/news/2027/1/1/rescues-continue-as-72-die-in-two-avalanches-in-indian-administered-kashmir?traffic_source=rss",
-      "pubDate": "2027-01-01T17:33:51.000Z"
-    },
-    {
       "id": "sante-the guardian view on early onset-1",
       "topicKey": "sante",
       "topicLabel": "Santé",
@@ -438,20 +536,6 @@
       "pubDate": "2027-01-01T17:24:55.000Z"
     },
     {
-      "id": "declarations-alternative for germany criticiz-4",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Alternative for Germany criticizes Merz’s New Year’s address, calling on him to step down",
-      "resume": "According to him, if the German chancellor \"had a conscience,\" he would use the start of the new year \"to resign.\"",
-      "lien": "https://tass.com/world/2244121",
-      "pubDate": "2027-01-01T17:22:44.000Z"
-    },
-    {
       "id": "monde-hacker pour proteger martha root-4",
       "topicKey": "monde",
       "topicLabel": "Monde",
@@ -466,7 +550,7 @@
       "pubDate": "2027-01-01T17:20:17.000Z"
     },
     {
-      "id": "monde-cuba reconna xee t avoir fabriqu-0",
+      "id": "monde-cuba reconna xee t avoir fabriqu-2",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France Info Monde",
@@ -478,20 +562,6 @@
       "resume": "\"Nous ne travaillons pas avec un armement offensif\", a assur&#xE9; le directeur de l'entreprise militaire industrielle Granma, situ&#xE9;e dans le quartier Casablanca de La Havane, vendredi, lors d'une visite ouverte &#xE0; la presse.",
       "lien": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/cuba-reconnait-la-fabrication-de-drones-defensifs-sur-les-installations-bombardees-par-les-etats-unis_8352701.html#xtor=RSS-3-%5Bmonde%5D",
       "pubDate": "2027-01-01T17:15:45.000Z"
-    },
-    {
-      "id": "declarations-russia to keep in mind france s -5",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Russia to keep in mind France’s potential use of Dutch air bases for nuclear deterrence",
-      "resume": "Such scenarios, combined with potential future steps and the potential use of Dutch air bases by French aircraft, are certainly being taken into account in Moscow in further strategic planning,\" he said",
-      "lien": "https://tass.com/world/2244117",
-      "pubDate": "2027-01-01T17:14:13.000Z"
     },
     {
       "id": "monde-inside havana shipyard targeted -1",
@@ -522,7 +592,7 @@
       "pubDate": "2027-01-01T17:01:02.000Z"
     },
     {
-      "id": "culture-un apero avec sabrina ouazani je-0",
+      "id": "culture-un apero avec sabrina ouazani je-1",
       "topicKey": "culture",
       "topicLabel": "Culture",
       "source": "Le Monde Culture",
@@ -578,7 +648,7 @@
       "pubDate": "2027-01-01T16:50:02.000Z"
     },
     {
-      "id": "monde-avalanches dans le cachemire ind-2",
+      "id": "monde-avalanches dans le cachemire ind-3",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France 24",
@@ -606,7 +676,7 @@
       "pubDate": "2027-01-01T16:35:00.000Z"
     },
     {
-      "id": "monde-blocage des financements commiss-1",
+      "id": "monde-blocage des financements commiss-3",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France Info Monde",
@@ -634,7 +704,7 @@
       "pubDate": "2027-01-01T16:30:02.000Z"
     },
     {
-      "id": "monde-ue entree en vigueur de l interd-3",
+      "id": "monde-ue entree en vigueur de l interd-4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France 24",
@@ -660,20 +730,6 @@
       "resume": "La France a c&#xE9;l&#xE9;br&#xE9; le Nouvel An avec espoir apr&#xE8;s une ann&#xE9;e 2026 marqu&#xE9;e par les conflits, la flamb&#xE9;e des prix de l'&#xE9;nergie, les inqui&#xE9;tudes suscit&#xE9;es par l'intelligence artificielle, et…",
       "lien": "https://www.franceinfo.fr/culture/noel-fetes-de-fin-annees/la-france-fete-le-nouvel-an_8352674.html#xtor=RSS-3-%5Bculture%5D",
       "pubDate": "2027-01-01T16:24:12.000Z"
-    },
-    {
-      "id": "monde-israeli attacks kill 18 palestin-3",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "BBC World",
-      "perspective": "UK / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
-      "resume": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
-      "lien": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
-      "pubDate": "2027-01-01T16:22:45.000Z"
     },
     {
       "id": "tech-meet the nsa 039 s top secret hi-2",
@@ -760,7 +816,7 @@
       "pubDate": "2027-01-01T16:00:08.000Z"
     },
     {
-      "id": "culture-joan miro artiste affranchi des -1",
+      "id": "culture-joan miro artiste affranchi des -2",
       "topicKey": "culture",
       "topicLabel": "Culture",
       "source": "Le Monde Culture",
@@ -802,7 +858,7 @@
       "pubDate": "2027-01-01T15:49:59.000Z"
     },
     {
-      "id": "monde-guerre en ukraine une treve de n-4",
+      "id": "monde-guerre en ukraine une treve de n-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France 24",
@@ -872,7 +928,7 @@
       "pubDate": "2027-01-01T15:15:04.000Z"
     },
     {
-      "id": "monde-que les conflits se r xe8 glent -3",
+      "id": "monde-que les conflits se r xe8 glent -5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France Info Monde",
@@ -942,21 +998,7 @@
       "pubDate": "2027-01-01T15:00:08.000Z"
     },
     {
-      "id": "monde-l iran d xe9 ment avoir fourni d-4",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "France Info Monde",
-      "perspective": "France / UE",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "L'Iran d&#xE9;ment avoir fourni des armes &#xE0; Cuba apr&#xE8;s des accusations am&#xE9;ricaines",
-      "resume": "Les Etats-Unis \"ont dit que les Cubains ont re&#xE7;u des drones et des armes offensives de la part de l'Iran. C'est un mensonge &#xE9;hont&#xE9;\", a affirm&#xE9; le porte-parole du minist&#xE8;re iranien des Affaires &#xE9;trang&#xE8;res…",
-      "lien": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/l-iran-dement-avoir-fourni-des-armes-a-cuba-apres-des-accusations-americaines_8352536.html#xtor=RSS-3-%5Bmonde%5D",
-      "pubDate": "2027-01-01T14:58:22.000Z"
-    },
-    {
-      "id": "monde-nous allons voir si c est effica-2",
+      "id": "monde-nous allons voir si c est effica-4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France Info Monde",
@@ -968,20 +1010,6 @@
       "resume": "TikTok, Instagram et Snapchat sont d&#xE9;sormais interdits aux moins de 15 ans en Gr&#xE8;ce. Le pays compte faire appliquer cette loi gr&#xE2;ce &#xE0; une application de v&#xE9;rification d'&#xE2;ge.",
       "lien": "https://www.franceinfo.fr/internet/reseaux-sociaux/nous-allons-voir-si-c-est-efficace-la-grece-devient-le-premier-pays-europeen-a-interdire-les-reseaux-sociaux-au-moins-de-15-ans_8352503.html#xtor=RSS-3-%5Bmonde%5D",
       "pubDate": "2027-01-01T14:56:30.000Z"
-    },
-    {
-      "id": "monde-frappes am xe9 ricaines xe0 cuba-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "France Info Monde",
-      "perspective": "France / UE",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Frappes am&#xE9;ricaines &#xE0; Cuba&#xA0;: quelle est cette loi anticommuniste datant de la guerre froide et ressuscit&#xE9;e par Donald Trump ?",
-      "resume": "Mise en application une premi&#xE8;re fois en 1954, cette loi a &#xE9;t&#xE9; exhum&#xE9;e par le chef d'Etat am&#xE9;ricain jeudi dans la foul&#xE9;e de l'attaque qu'il a lui-m&#xEA;me ordonn&#xE9;e afin d'identifier tout individu affiler…",
-      "lien": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/frappes-americaines-a-cuba-quelle-est-cette-loi-anticommuniste-datant-de-la-guerre-froide-et-ressuscitee-par-donald-trump_8352383.html#xtor=RSS-3-%5Bmonde%5D",
-      "pubDate": "2027-01-01T14:33:53.000Z"
     },
     {
       "id": "monde-la remise en cause de l espace s-3",
@@ -1020,8 +1048,8 @@
       "kind": "aggregator",
       "lang": "fr-FR",
       "isDeclaration": true,
-      "titre": "Déclaration du premier ministre Carney à l’occasion du 80e anniversaire de la citoyenneté canadienne - www.pm.gc.ca",
-      "resume": "Déclaration du premier ministre Carney à l’occasion du 80e anniversaire de la citoyenneté canadienne &nbsp;&nbsp; www.pm.gc.ca",
+      "titre": "Déclaration du premier ministre Carney à l’occasion du 80e anniversaire de la citoyenneté canadienne - Premier ministre du Canada",
+      "resume": "Déclaration du premier ministre Carney à l’occasion du 80e anniversaire de la citoyenneté canadienne &nbsp;&nbsp; Premier ministre du Canada",
       "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNN25vbFdnVE1xZGdMTE5hdWxvWFRhMnA3aTBRSng3LW1Ec09kR0JKWHZJUUVFanI0d2VzOXQ4bXFSdlBROXhzNk5xNUZ5R3NySE1LamFhZzVXUVd2SEc1WU9JbVRfVWlnOC1OdTFCYU1NZDBOX0pFbFhkTDU4ck5JMFNJRGJEQzNrVDNpNkNZZkVDTkVDRnBVcXA1Y0U1aWNra1NKSGVsMVI0REpkY016b2dyUQ?oc=5",
       "pubDate": "2027-01-01T14:04:23.000Z"
     },
@@ -1094,20 +1122,6 @@
       "resume": "Depuis juillet 2026, des patientes ayant subi une « fausse couche » sont reçues dans une consultation spécialisée, pour leur éviter un passage aux urgences en maternité. La prise en charge se fait dans un cadre plus adapté, avec un suivi…",
       "lien": "https://www.lemonde.fr/sante/article/2027/01/01/a-lyon-l-hopital-de-la-croix-rousse-instaure-un-parcours-de-soins-specifique-pour-les-interruptions-spontanees-de-grossesse_6827311_1651302.html",
       "pubDate": "2027-01-01T14:00:04.000Z"
-    },
-    {
-      "id": "monde-nigeria lagos accueille 2027 ent-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "France 24",
-      "perspective": "France / Int.",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Nigéria : Lagos accueille 2027 entre festivités et enjeux électoraux",
-      "resume": "🇳🇬 À Lagos, les habitants accueillent 2027 sous les feux d’artifice. Mais l’année s’ouvre sur une présidentielle et des législatives prévues le 16 janvier. Après des années difficiles, les Nigérians espèrent un avenir meilleur.",
-      "lien": "https://www.france24.com/fr/vid%C3%A9o/20270101-nig%C3%A9ria-lagos-accueille-2027-entre-festivit%C3%A9s-et-enjeux-%C3%A9lectoraux",
-      "pubDate": "2027-01-01T13:54:47.000Z"
     },
     {
       "id": "culture-louie perez co founder of la bam-0",
@@ -1446,7 +1460,7 @@
       "pubDate": "2027-01-01T10:36:02.000Z"
     },
     {
-      "id": "culture-musiques afro caribeennes nos co-2",
+      "id": "culture-musiques afro caribeennes nos co-3",
       "topicKey": "culture",
       "topicLabel": "Culture",
       "source": "Le Monde Culture",
@@ -1668,20 +1682,6 @@
       "resume": "L'ann&#xE9;e 2027 d&#xE9;marre sur une nouvelle hausse des cours du brut sur le march&#xE9; international.",
       "lien": "https://www.franceinfo.fr/replay-radio/le-brief-eco/les-cours-du-petrole-repartent-a-la-hausse-face-aux-craintes-de-nouvelles-frappes-americaines-sur-l-iran_8324919.html#xtor=RSS-3-%5Beconomie%5D",
       "pubDate": "2027-01-01T07:51:34.000Z"
-    },
-    {
-      "id": "sante-effets biologiques sant xe9 ment-2",
-      "topicKey": "sante",
-      "topicLabel": "Santé",
-      "source": "France Info Santé",
-      "perspective": "France / UE",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Effets biologiques, sant&#xE9; mentale, consommation &#xE0; long terme... Quels sont vraiment les bienfaits du \"dry january\" ?",
-      "resume": "Lanc&#xE9; au Royaume-Uni en 2013 puis en 2020 en France, le d&#xE9;fi du mois de janvier sans alcool a fait l'objet d'une vingtaine d'&#xE9;tudes scientifiques.",
-      "lien": "https://www.franceinfo.fr/replay-radio/le-vrai-du-faux/effets-biologiques-sante-mentale-consommation-a-long-terme-quels-sont-vraiment-les-bienfaits-du-dry-january_8314506.html#xtor=RSS-3-%5Bsante%5D",
-      "pubDate": "2027-01-01T07:22:45.000Z"
     }
   ]
 }
