@@ -1,8 +1,246 @@
 {
-  "generatedAt": "2027-01-01T17:31:34.548Z",
+  "generatedAt": "2027-01-01T18:36:31.540Z",
   "count": 120,
-  "sourcesCount": 30,
+  "sourcesCount": 29,
   "items": [
+    {
+      "id": "economie-la circulation des trains pertur-1",
+      "topicKey": "economie",
+      "topicLabel": "Économie",
+      "source": "France Info Éco",
+      "perspective": "France / UE",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "La circulation des trains perturb&#xE9;e dans quasiment toutes les r&#xE9;gions et des foyers priv&#xE9;s d'&#xE9;lectricit&#xE9;, en raison de la temp&#xEA;te Eric",
+      "resume": "La temp&#xEA;te Eric, qui a touch&#xE9; les c&#xF4;tes fran&#xE7;aises vendredi matin, a provoqu&#xE9; le placement de d&#xE9;partements en vigilance orange. Parmi eux, la Gironde et les Landes passeront ce soir en vigilance rouge…",
+      "lien": "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/tempetes/la-circulation-des-trains-perturbee-dans-quasiment-toutes-les-regions-en-raison-de-la-tempete-eric_8311656.html#xtor=RSS-3-%5Beconomie%5D",
+      "pubDate": "2027-01-01T18:33:51.000Z"
+    },
+    {
+      "id": "chine_asie-kashmir avalanches kill at least-1",
+      "topicKey": "chine_asie",
+      "topicLabel": "Chine & Asie",
+      "source": "BBC Asia",
+      "perspective": "UK / Asie",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Kashmir avalanches kill at least 72 people",
+      "resume": "The death toll is expected to go up as rescue operations continue at the remote village in Indian-administered Kashmir.",
+      "lien": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+      "pubDate": "2027-01-01T18:29:39.000Z"
+    },
+    {
+      "id": "monde-routes coupees trains annules pa-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "RFI",
+      "perspective": "Francophonie / Monde",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Routes coupées, trains annulés, pannes de courant: la tempête Éric perturbe le début d'année en France",
+      "resume": "La France débute l'année 2027 sous de fortes intempéries avec la tempête Éric, qui balaie vendredi 1er janvier une grande partie du pays, notamment sa façade ouest, accompagnée de vents violents, de fortes pluies et de chutes de neige en…",
+      "lien": "https://www.rfi.fr/fr/france/20270101-routes-coup%C3%A9es-trains-annul%C3%A9s-pannes-de-courant-la-temp%C3%AAte-%C3%A9ric-perturbe-le-d%C3%A9but-d-ann%C3%A9e-en-france",
+      "pubDate": "2027-01-01T18:28:10.000Z"
+    },
+    {
+      "id": "environnement-le cachemire indien sous le choc-0",
+      "topicKey": "environnement",
+      "topicLabel": "Environnement",
+      "source": "Le Monde Planète",
+      "perspective": "France / UE",
+      "kind": "independent",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Le Cachemire indien sous le choc des avalanches les plus meurtrières survenues en vingt ans",
+      "resume": "Plusieurs villages isolés ont été frappés par une série d’avalanches ces derniers jours dans la vallée de Gurez, faisant au moins 72 morts. La région himalayenne connaît depuis le 25 décembre sa pire tempête hivernale depuis plus d’un…",
+      "lien": "https://www.lemonde.fr/planete/article/2027/01/01/le-cachemire-indien-sous-le-choc-des-avalanches-les-plus-meurtrieres-survenues-en-vingt-ans_6827335_3244.html",
+      "pubDate": "2027-01-01T18:19:16.000Z"
+    },
+    {
+      "id": "monde-government accuses houthis of sh-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Government accuses Houthis of shelling mosque in Yemen’s Taiz",
+      "resume": "Yemen’s army says it has launched a counterattack in Mashraa and Hadnan, in the mountains overlooking Taiz.",
+      "lien": "https://www.aljazeera.com/news/2027/1/1/government-accuses-houthis-of-shelling-mosque-in-yemens-taiz?traffic_source=rss",
+      "pubDate": "2027-01-01T18:19:04.000Z"
+    },
+    {
+      "id": "economie-le trafic du rer b reprend samed-0",
+      "topicKey": "economie",
+      "topicLabel": "Économie",
+      "source": "Le Monde Éco",
+      "perspective": "France / UE",
+      "kind": "independent",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Le trafic du RER B reprend samedi au sud de Paris après deux semaines d’interruption à la suite d’un incendie",
+      "resume": "« Après quatorze jours sans train entre Antony et Le Guichet, je vous annonce que la ligne B rouvre samedi matin », avec « un service normal », a déclaré à des journalistes Yann Gérard, directeur du RER B.",
+      "lien": "https://www.lemonde.fr/economie/article/2027/01/01/le-trafic-du-rer-b-reprend-samedi-au-sud-de-paris-apres-deux-semaines-d-interruption-a-la-suite-d-un-incendie_6827334_3234.html",
+      "pubDate": "2027-01-01T18:03:57.000Z"
+    },
+    {
+      "id": "tech-google raises pixel 11 prices by-0",
+      "topicKey": "tech",
+      "topicLabel": "Tech & sciences",
+      "source": "The Verge",
+      "perspective": "US / Tech",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Google raises Pixel 11 prices by up to $350",
+      "resume": "Google has raised prices across its Pixel 11 lineup, with the 512GB model going from $1,019 to $1,099, as spotted earlier by Tom's Guide and Droid Life. The price increases impact the Pixel 11 Pro models the most, as the price of the base…",
+      "lien": "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike",
+      "pubDate": "2027-01-01T18:03:32.000Z"
+    },
+    {
+      "id": "monde-chine les defis de xi jinping en-2",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "RFI",
+      "perspective": "Francophonie / Monde",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Chine: les défis de Xi Jinping en 2027 avant de viser un quatrième mandat",
+      "resume": "Cela fait 15 ans qu'il dirige la Chine... Et Xi Jinping compte bien rempiler pour cinq ans de plus. D'ailleurs, dans ses vœux de fin d'année, il a donné rendez-vous aux Chinois à l'automne 2027 pour le 21e congrès du Parti communiste.…",
+      "lien": "https://www.rfi.fr/fr/podcasts/l-asie-en-mouvement/20270101-chine-les-d%C3%A9fis-de-xi-jinping-en-2027-avant-de-viser-un-quatri%C3%A8me-mandat",
+      "pubDate": "2027-01-01T17:59:13.000Z"
+    },
+    {
+      "id": "monde-senegal diomaye faye evoque le p-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "France 24",
+      "perspective": "France / Int.",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Sénégal : Diomaye Faye évoque le prêt du FMI dans son message à la Nation",
+      "resume": "🇸🇳 Bassirou Diomaye Faye espère une année 2027 \"moins rude\" pour le Sénégal. Après une année de tensions autour de la dette, le président salue l’obtention d’un prêt du FMI. Selon lui, cet accord lève l’incertitude sur les finances du…",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20270101-s%C3%A9n%C3%A9gal-diomaye-faye-%C3%A9voque-le-pr%C3%AAt-du-fmi-dans-son-message-%C3%A0-la-nation",
+      "pubDate": "2027-01-01T17:58:07.000Z"
+    },
+    {
+      "id": "monde-cuba and nicaragua depending on -0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "SCMP World",
+      "perspective": "Asie / International",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Cuba and Nicaragua depending on China for drone systems, US intelligence says",
+      "resume": "Cuba is relying heavily on China to develop military drone systems, part of an effort to defend against potential US military action, according to a declassified US intelligence assessment released on Friday as the White House sought to…",
+      "lien": "https://www.scmp.com/news/world/americas/article/3380098/cuba-and-nicaragua-depending-china-drone-systems-us-intelligence-says",
+      "pubDate": "2027-01-01T17:57:19.000Z"
+    },
+    {
+      "id": "environnement-en direct tempete eric la girond-1",
+      "topicKey": "environnement",
+      "topicLabel": "Environnement",
+      "source": "Le Monde Planète",
+      "perspective": "France / UE",
+      "kind": "independent",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "EN DIRECT, tempête Eric : la Gironde et les Landes sont passés en vigilance rouge pluie-inondation ; des craintes autour des déplacements des vacanciers en montagne",
+      "resume": "La tempête touche vendredi plus des deux tiers de la France hexagonale : une soixantaine de départements sont placés en vigilance orange, voire rouge pour les Landes et la Gironde. 400 000 foyers étaient privés d’électricité en France à 15…",
+      "lien": "https://www.lemonde.fr/planete/live/2027/01/01/en-direct-tempete-eric-la-gironde-et-les-landes-sont-passes-en-vigilance-rouge-pluie-inondation-des-craintes-autour-des-deplacements-des-vacanciers-en-montagne_6827295_3244.html",
+      "pubDate": "2027-01-01T17:51:16.000Z"
+    },
+    {
+      "id": "monde-retro 2026 nos correspondants ra-1",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "France 24",
+      "perspective": "France / Int.",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Retro 2026 : nos correspondants racontent leur événement marquant de l'année",
+      "resume": "🌍 Quels événements ont marqué nos correspondants en 2026 ? Pour le dernier Journal de l’Afrique de l’année, ils nous en racontent. Du pape Léon XIV au Cameroun à Ebola en RDC, jusqu’aux premiers JOJ africains à Dakar...",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20270101-retro-2026-nos-correspondants-racontent-leur-%C3%A9v%C3%A9nement-marquant-de-l-ann%C3%A9e",
+      "pubDate": "2027-01-01T17:45:48.000Z"
+    },
+    {
+      "id": "monde-cuba relying on china to develop-1",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Cuba relying on China to develop drones, US intel assessment claims",
+      "resume": "The new report reveals Havana&#039;s growing military ties with Beijing amid growing questions over the US attack.",
+      "lien": "https://www.aljazeera.com/news/2027/1/1/cuba-relying-on-china-to-develop-drones-us-intel-assessment-claims-report?traffic_source=rss",
+      "pubDate": "2027-01-01T17:42:13.000Z"
+    },
+    {
+      "id": "monde-kashmir villagers tell bbc they -1",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "BBC World",
+      "perspective": "UK / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+      "resume": "Local people were left to search for survivors on their own as mobile networks were down and roads blocked.",
+      "lien": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
+      "pubDate": "2027-01-01T17:37:50.000Z"
+    },
+    {
+      "id": "monde-inflation au portugal on ne s in-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Courrier Int.",
+      "perspective": "Presse internationale",
+      "kind": "independent",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Inflation : au Portugal, on ne s’invite plus autant à dîner qu’avant",
+      "resume": "La flambée des prix alimentaires contribue à éroder une tradition bien ancrée au Portugal, celle de recevoir chez soi. Au-delà des considérations économiques, les chercheurs s’interrogent sur les ressorts et les conséquences de ce recul de…",
+      "lien": "https://www.courrierinternational.com/article/societe-inflation-au-portugal-on-ne-s-invite-plus-autant-a-diner-qu-avant_290535",
+      "pubDate": "2027-01-01T17:34:10.000Z"
+    },
+    {
+      "id": "monde-rescues continue as 72 die in tw-2",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Rescues continue as 72 die in two avalanches in Indian-administered Kashmir",
+      "resume": "Many people remain missing after avalanches left Gund Gul Sheikh and Abdulahan villages cut off.",
+      "lien": "https://www.aljazeera.com/news/2027/1/1/rescues-continue-as-72-die-in-two-avalanches-in-indian-administered-kashmir?traffic_source=rss",
+      "pubDate": "2027-01-01T17:33:51.000Z"
+    },
+    {
+      "id": "monde-arthur sales joueur du mamelodi -5",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "RFI",
+      "perspective": "Francophonie / Monde",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Arthur Sales, joueur du Mamelodi Sundowns, est mort deux semaines après un choc violent à l'entraînement",
+      "resume": "Le club de football sud-africain du Mamelodi Sundowns se retrouve encore endeuillé. Il a annoncé, vendredi 1er janvier 2027, la mort d'Arthur Sales, qui était hospitalisé depuis deux semaines après un violent choc à la tête lors d'une…",
+      "lien": "https://www.rfi.fr/fr/afrique-foot/20270101-arthur-sales-joueur-du-mamelodi-sundowns-est-mort-deux-semaines-apr%C3%A8s-un-choc-violent-%C3%A0-l-entra%C3%AEnement",
+      "pubDate": "2027-01-01T17:30:39.000Z"
+    },
     {
       "id": "sante-the guardian view on early onset-1",
       "topicKey": "sante",
@@ -18,7 +256,21 @@
       "pubDate": "2027-01-01T17:30:25.000Z"
     },
     {
-      "id": "declarations-alternative for germany criticiz-0",
+      "id": "monde-mort de louie perez cofondateur -1",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "RFI",
+      "perspective": "Francophonie / Monde",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Mort de Louie Pérez, cofondateur de Los Lobos",
+      "resume": "Louie Pérez, membre fondateur, auteur-compositeur et multi-instrumentiste du groupe Los Lobos, est mort le jeudi 31 décembre 2026, à 73 ans, des suites d'un accident vasculaire cérébral. Le groupe a annoncé sa disparition sur son compte X.",
+      "lien": "https://www.rfi.fr/fr/musique/20270101-mort-de-louie-p%C3%A9rez-cofondateur-de-los-lobos",
+      "pubDate": "2027-01-01T17:24:55.000Z"
+    },
+    {
+      "id": "declarations-alternative for germany criticiz-1",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -30,6 +282,20 @@
       "resume": "According to him, if the German chancellor \"had a conscience,\" he would use the start of the new year \"to resign.\"",
       "lien": "https://tass.com/world/2244121",
       "pubDate": "2027-01-01T17:22:44.000Z"
+    },
+    {
+      "id": "monde-hacker pour proteger martha root-3",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "RFI",
+      "perspective": "Francophonie / Monde",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Hacker pour protéger: Martha Root, la hackeuse allemande déguisée en Power Ranger",
+      "resume": "Martha Root fait partie des hackeurs et hackeuses dits « éthiques », c'est-à-dire des pirates informatiques qui mettent leurs compétences au service de la protection d'autrui. Le 30 décembre, l'Allemande a expliqué avoir infiltré et…",
+      "lien": "https://www.rfi.fr/fr/europe/20270101-hacker-pour-prot%C3%A9ger-martha-root-la-hackeuse-allemande-d%C3%A9guis%C3%A9e-en-power-ranger",
+      "pubDate": "2027-01-01T17:20:17.000Z"
     },
     {
       "id": "monde-cuba reconna xee t avoir fabriqu-0",
@@ -46,7 +312,7 @@
       "pubDate": "2027-01-01T17:15:45.000Z"
     },
     {
-      "id": "declarations-russia to keep in mind france s -1",
+      "id": "declarations-russia to keep in mind france s -2",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -60,7 +326,7 @@
       "pubDate": "2027-01-01T17:14:13.000Z"
     },
     {
-      "id": "monde-new year floods and landslides h-0",
+      "id": "monde-new year floods and landslides h-3",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -74,21 +340,7 @@
       "pubDate": "2027-01-01T17:11:11.000Z"
     },
     {
-      "id": "economie-la circulation des trains pertur-1",
-      "topicKey": "economie",
-      "topicLabel": "Économie",
-      "source": "France Info Éco",
-      "perspective": "France / UE",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "La circulation des trains perturb&#xE9;e dans quasiment toutes les r&#xE9;gions et des foyers priv&#xE9;s d'&#xE9;lectricit&#xE9;, en raison de la temp&#xEA;te Eric",
-      "resume": "La temp&#xEA;te Eric, qui a touch&#xE9; les c&#xF4;tes fran&#xE7;aises vendredi matin, a provoqu&#xE9; le placement de d&#xE9;partements en vigilance orange. Parmi eux, la Gironde et les Landes passeront ce soir en vigilance rouge…",
-      "lien": "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/tempetes/la-circulation-des-trains-perturbee-dans-quasiment-toutes-les-regions-en-raison-de-la-tempete-eric_8311656.html#xtor=RSS-3-%5Beconomie%5D",
-      "pubDate": "2027-01-01T17:07:30.000Z"
-    },
-    {
-      "id": "monde-two palestinian children injured-1",
+      "id": "monde-two palestinian children injured-4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -102,7 +354,7 @@
       "pubDate": "2027-01-01T17:06:40.000Z"
     },
     {
-      "id": "declarations-stubb made mistake by labeling r-2",
+      "id": "declarations-stubb made mistake by labeling r-3",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -128,6 +380,20 @@
       "resume": "Different cells respond differently, and we don't know what mediates the effect.",
       "lien": "https://arstechnica.com/science/2027/01/bacterial-debris-can-reset-cells-internal-clocks/",
       "pubDate": "2027-01-01T17:01:02.000Z"
+    },
+    {
+      "id": "monde-l iran resserre son blocus sur l-4",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "RFI",
+      "perspective": "Francophonie / Monde",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "L'Iran resserre son blocus sur le détroit d'Ormuz contre les navires transitant par Israël",
+      "resume": "Il n'y a « rien d'imminent » concernant une éventuelle reprise de la guerre contre l'Iran, assure Donald Trump. Mais le président américain prévient : Téhéran « se comporte mal ». Le pensionnaire de la Maison Blanche fait notamment…",
+      "lien": "https://www.rfi.fr/fr/moyen-orient/20270101-l-iran-resserre-son-blocus-sur-le-d%C3%A9troit-d-ormuz-contre-les-navires-transitant-par-isra%C3%ABl",
+      "pubDate": "2027-01-01T17:00:08.000Z"
     },
     {
       "id": "culture-un apero avec sabrina ouazani je-0",
@@ -158,7 +424,7 @@
       "pubDate": "2027-01-01T16:57:34.000Z"
     },
     {
-      "id": "tech-anthropic says it unintentionall-0",
+      "id": "tech-anthropic says it unintentionall-1",
       "topicKey": "tech",
       "topicLabel": "Tech & sciences",
       "source": "The Verge",
@@ -186,7 +452,7 @@
       "pubDate": "2027-01-01T16:50:02.000Z"
     },
     {
-      "id": "monde-israeli tanks advance in souther-2",
+      "id": "monde-israeli tanks advance in souther-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -198,6 +464,34 @@
       "resume": "Israeli tanks advanced into the Wadi al-Raqad area of Daraa on the first day of 2027",
       "lien": "https://www.aljazeera.com/video/newsfeed/2027/1/1/israeli-tanks-advance-in-southern-syria-on-first-day-of-2027?traffic_source=rss",
       "pubDate": "2027-01-01T16:47:45.000Z"
+    },
+    {
+      "id": "monde-avalanches dans le cachemire ind-2",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "France 24",
+      "perspective": "France / Int.",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Avalanches dans le Cachemire indien : plus de 70 morts et une dizaine de disparus",
+      "resume": "Les recherches continuent pour retrouver d'éventuels survivants dans le Cachemire indien, où des chutes de neige historiques ont provoqué des avalanches faisant au moins 72 morts, alors que dix personnes sont toujours portées disparues…",
+      "lien": "https://www.france24.com/fr/asie-pacifique/20270101-avalanches-dans-le-cachemire-indien-plus-de-70-morts-et-une-dizaine-de-disparus",
+      "pubDate": "2027-01-01T16:36:14.000Z"
+    },
+    {
+      "id": "declarations-david protein ceo says diet tren-2",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "Google News · Dirigeants",
+      "perspective": "Interviews & propos",
+      "kind": "aggregator",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "David Protein CEO says ‘diet trends are over’ because of GLP-1s: ‘What’s next is really hard to predict’ - Fortune",
+      "resume": "David Protein CEO says ‘diet trends are over’ because of GLP-1s: ‘What’s next is really hard to predict’ &nbsp;&nbsp; Fortune",
+      "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOOE5QUldUWVo3Zll1eWNtSktFUGZlYVc5dWxjeW9qZGZ3Mnc1cWYtM0UtcDhoN2U3cXhhM05hZXJ4amd4akxVclp1MDlhTzNneUphWlRISHJLZ1p5Zi1IQlBudUxPUjczZEJvXzd6ZVdLM0l6LVJNa1VBaVFvdk5lOGdmbGZKQVFCSmdQTWFWbjJHR1BWeGhmZFhLRlNTSWc?oc=5",
+      "pubDate": "2027-01-01T16:35:00.000Z"
     },
     {
       "id": "monde-blocage des financements commiss-1",
@@ -214,20 +508,6 @@
       "pubDate": "2027-01-01T16:31:35.000Z"
     },
     {
-      "id": "monde-chinese astronauts ring in 2027 -3",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Chinese astronauts ring in 2027 from orbit",
-      "resume": "China’s three astronauts aboard the Tiangong Space Station welcomed 2027 from 400km above Earth.",
-      "lien": "https://www.aljazeera.com/video/newsfeed/2027/1/1/chinese-astronauts-ring-in-2027-from-orbit?traffic_source=rss",
-      "pubDate": "2027-01-01T16:30:47.000Z"
-    },
-    {
       "id": "culture-ambient muzak musique d ameublem-2",
       "topicKey": "culture",
       "topicLabel": "Culture",
@@ -240,6 +520,20 @@
       "resume": "Pendant ces vacances, nous explorons les r&#xE9;volutions technologiques qui ont transform&#xE9; les musiques populaires. Aujourd'hui, l'industrialisation de la musique qui apaise.",
       "lien": "https://www.franceinfo.fr/replay-radio/ces-chansons-qui-font-l-actu/ambient-muzak-musique-d-ameublement-le-reve-d-une-musique-du-quotidien_8314512.html#xtor=RSS-3-%5Bculture%5D",
       "pubDate": "2027-01-01T16:30:02.000Z"
+    },
+    {
+      "id": "monde-ue entree en vigueur de l interd-3",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "France 24",
+      "perspective": "France / Int.",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "UE : entrée en vigueur de l'interdiction d'importer du GNL russe",
+      "resume": "L'Union européenne a cessé depuis vendredi de se fournir en gaz naturel liquéfié (GNL) auprès de la Russie, une mesure visant à priver le Kremlin d'une manne financière majeure dans sa guerre contre l'Ukraine.",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20270101-ue-entr%C3%A9e-en-vigueur-de-l-interdiction-d-importer-du-gnl-russe",
+      "pubDate": "2027-01-01T16:28:20.000Z"
     },
     {
       "id": "culture-la france f xea te le nouvel an-3",
@@ -284,7 +578,7 @@
       "pubDate": "2027-01-01T16:21:15.000Z"
     },
     {
-      "id": "monde-faire le menage chez soi c est a-0",
+      "id": "monde-faire le menage chez soi c est a-1",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Courrier Int.",
@@ -340,7 +634,7 @@
       "pubDate": "2027-01-01T16:10:52.000Z"
     },
     {
-      "id": "declarations-houthis report 11 fatalities in -3",
+      "id": "declarations-houthis report 11 fatalities in -4",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -352,20 +646,6 @@
       "resume": "According to its information, the airstrike targeted residential buildings intended for factory workers and their families",
       "lien": "https://tass.com/world/2244115",
       "pubDate": "2027-01-01T16:07:53.000Z"
-    },
-    {
-      "id": "monde-franklin expedition wreck dives -4",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Franklin expedition wreck dives paused: What it means for the mystery",
-      "resume": "Canada has paused dives on the lost Arctic ships as storms and thinning ice threaten the wrecks.",
-      "lien": "https://www.aljazeera.com/features/longform/2027/1/1/franklin-expedition-wreck-dives-paused-what-it-means-for-the-mystery?traffic_source=rss",
-      "pubDate": "2027-01-01T16:00:13.000Z"
     },
     {
       "id": "tech-nous appelons meta tiktok snapch-0",
@@ -396,7 +676,7 @@
       "pubDate": "2027-01-01T16:00:03.000Z"
     },
     {
-      "id": "economie-au zimbabwe le pari risque de la-0",
+      "id": "economie-au zimbabwe le pari risque de la-1",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "Le Monde Éco",
@@ -405,12 +685,12 @@
       "lang": "fr-FR",
       "isDeclaration": false,
       "titre": "Au Zimbabwe, le pari risqué de la transformation locale de lithium",
-      "resume": "L’embargo zimbabwéen sur les exportations de concentré de lithium entre en vigueur le 1er janvier. Alors qu’il est destiné à inciter les industriels à produire du sulfate de lithium, davantage valorisé, la majorité d’entre eux n’en ont pas…",
+      "resume": "L’embargo zimbabwéen sur les exportations de concentré de lithium entre en vigueur le 1ᵉʳ janvier. Alors qu’il est destiné à inciter les industriels à produire du sulfate de lithium, davantage valorisé, ces derniers, pour la plupart, n’en…",
       "lien": "https://www.lemonde.fr/afrique/article/2027/01/01/au-zimbabwe-le-pari-risque-de-la-transformation-locale-de-lithium_6827319_3212.html",
       "pubDate": "2027-01-01T15:58:04.000Z"
     },
     {
-      "id": "environnement-tempete eric les images de son p-0",
+      "id": "environnement-tempete eric les images de son p-2",
       "topicKey": "environnement",
       "topicLabel": "Environnement",
       "source": "Le Monde Planète",
@@ -421,24 +701,10 @@
       "titre": "Tempête Eric : les images de son passage sur les côtes bretonnes",
       "resume": "Dans la nuit du Nouvel An, la tempête Eric s’est abattue sur les côtes françaises. A la mi-journée, des rafales atteignant 140 km/h ont été relevées.",
       "lien": "https://www.lemonde.fr/videos/video/2027/01/01/tempete-eric-les-images-de-son-passage-sur-les-cotes-bretonnes_6827318_1669088.html",
-      "pubDate": "2027-01-01T15:50:03.000Z"
+      "pubDate": "2027-01-01T15:49:59.000Z"
     },
     {
-      "id": "monde-lame duck trump and a democrat c-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Lame-duck Trump and a Democrat Congress: What to watch in 2027 US politics",
-      "resume": "Al Jazeera examines what to expect in the year ahead as the US girds for a new era in politics and looks ahead to 2028.",
-      "lien": "https://www.aljazeera.com/news/2027/1/1/lame-duck-trump-and-a-democrat-congress-what-to-watch-in-2027-us-politics?traffic_source=rss",
-      "pubDate": "2027-01-01T15:48:31.000Z"
-    },
-    {
-      "id": "declarations-trump calls on representatives o-4",
+      "id": "declarations-trump calls on representatives o-5",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -452,7 +718,7 @@
       "pubDate": "2027-01-01T15:39:08.000Z"
     },
     {
-      "id": "monde-guerre en ukraine une treve de n-0",
+      "id": "monde-guerre en ukraine une treve de n-4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France 24",
@@ -494,7 +760,7 @@
       "pubDate": "2027-01-01T15:29:05.000Z"
     },
     {
-      "id": "monde-pourquoi l ia mise sur l estheti-1",
+      "id": "monde-pourquoi l ia mise sur l estheti-2",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Courrier Int.",
@@ -534,20 +800,6 @@
       "resume": "Incendie de Crans-Montana : « Vous avez droit à la vérité » et « à la justice », affirme le président suisse aux proches des victimes &nbsp;&nbsp; l'Opinion",
       "lien": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOaExIWGhZS1JqT2pyOTlMckthMlE0LXpZYmVfYWhvVG9QbjBscXVzUVVwYXc1b3RGTE1HNlZXcXhsVVRGcXZqY1o4aHZlbzFldWYxQ252eGhKVzFMZTRQODFtejd2dXllYW1uZmREZ3NqVW81VTJYZk10MUM2NnlFU3E5ZXRoZFZOeGlpVFBHQ0cyX09vbi1zV0IzT3liOEkzV2JHVjlVdVNOazJzZDJickN5SWpNRFNOWGpyNUxmLU1UQ1VWTHdiRF9aV3ladDI2XzlVeXMyOE5JQ01kck80czdfZ1hDbm5QRmlHbVI2OUltUQ?oc=5",
       "pubDate": "2027-01-01T15:15:04.000Z"
-    },
-    {
-      "id": "declarations-next five years may be worst in -5",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Next five years may be worst in Fifth Republic’s history — French PM",
-      "resume": "Commenting on the upcoming end of Emmanuel Macron’s presidential term, Lecornu opined that France knows what it is losing, \"but we do not know what we will gain.\"",
-      "lien": "https://tass.com/world/2244111",
-      "pubDate": "2027-01-01T15:11:19.000Z"
     },
     {
       "id": "monde-que les conflits se r xe8 glent -3",
@@ -606,21 +858,7 @@
       "pubDate": "2027-01-01T15:00:22.000Z"
     },
     {
-      "id": "monde-retrospective 2026 can 2025 joj -3",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "RFI",
-      "perspective": "Francophonie / Monde",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Rétrospective 2026: CAN 2025, JOJ... une année exceptionnelle pour le sport sénégalais",
-      "resume": "Après des mois d’incertitude, le Tribunal arbitral du sport a décidé en novembre d’annuler la décision de la Confédération africaine de football et de rendre le titre aux Lions de la Teranga, victorieux sur le terrain en janvier dernier.…",
-      "lien": "https://www.rfi.fr/fr/sports/20270101-r%C3%A9trospective-2026-can-2025-joj-une-ann%C3%A9e-exceptionnelle-pour-le-sport-s%C3%A9n%C3%A9galais",
-      "pubDate": "2027-01-01T15:00:15.000Z"
-    },
-    {
-      "id": "economie-la france a l heure du declassem-1",
+      "id": "economie-la france a l heure du declassem-2",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "Le Monde Éco",
@@ -676,7 +914,7 @@
       "pubDate": "2027-01-01T14:33:53.000Z"
     },
     {
-      "id": "monde-la remise en cause de l espace s-2",
+      "id": "monde-la remise en cause de l espace s-3",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Courrier Int.",
@@ -746,7 +984,7 @@
       "pubDate": "2027-01-01T14:00:20.000Z"
     },
     {
-      "id": "monde-ice detainee speaks jacky liang -0",
+      "id": "monde-ice detainee speaks jacky liang -1",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "SCMP World",
@@ -760,7 +998,7 @@
       "pubDate": "2027-01-01T14:00:17.000Z"
     },
     {
-      "id": "economie-travailleurs des plateformes fau-2",
+      "id": "economie-travailleurs des plateformes fau-3",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "Le Monde Éco",
@@ -788,21 +1026,7 @@
       "pubDate": "2027-01-01T14:00:04.000Z"
     },
     {
-      "id": "monde-le guide pour detecter les image-4",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "RFI",
-      "perspective": "Francophonie / Monde",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Le guide pour détecter les images générées par intelligence artificielle",
-      "resume": "Elles sont toujours plus réalistes, faciles à fabriquer et de plus en plus difficiles à repérer. Les images générées par intelligence artificielle sont désormais omniprésentes sur les réseaux sociaux. Guerres, catastrophes naturelles,…",
-      "lien": "https://www.rfi.fr/fr/podcasts/les-dessous-de-l-infox-la-chronique/20270101-le-guide-pour-d%C3%A9tecter-les-images-g%C3%A9n%C3%A9r%C3%A9es-par-intelligence-artificielle",
-      "pubDate": "2027-01-01T13:58:09.000Z"
-    },
-    {
-      "id": "monde-nigeria lagos accueille 2027 ent-1",
+      "id": "monde-nigeria lagos accueille 2027 ent-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France 24",
@@ -814,20 +1038,6 @@
       "resume": "🇳🇬 À Lagos, les habitants accueillent 2027 sous les feux d’artifice. Mais l’année s’ouvre sur une présidentielle et des législatives prévues le 16 janvier. Après des années difficiles, les Nigérians espèrent un avenir meilleur.",
       "lien": "https://www.france24.com/fr/vid%C3%A9o/20270101-nig%C3%A9ria-lagos-accueille-2027-entre-festivit%C3%A9s-et-enjeux-%C3%A9lectoraux",
       "pubDate": "2027-01-01T13:54:47.000Z"
-    },
-    {
-      "id": "monde-guerre en ukraine une treve du n-0",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "RFI",
-      "perspective": "Francophonie / Monde",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Guerre en Ukraine: une trêve du Nouvel An fragile et des accusations de violations sur la ligne de front",
-      "resume": "Le cessez-le-feu du Nouvel An entre Moscou et Kiev semble globalement tenir ce vendredi 1er janvier, malgré les accusations russes de violations sur la ligne de front et des attaques de drones et des bombardements dénoncés par l'armée…",
-      "lien": "https://www.rfi.fr/fr/europe/20270101-guerre-en-ukraine-une-tr%C3%AAve-du-nouvel-an-fragile-et-des-accusations-de-violations-sur-la-ligne-de-front",
-      "pubDate": "2027-01-01T13:53:16.000Z"
     },
     {
       "id": "culture-louie perez co founder of la bam-0",
@@ -844,49 +1054,7 @@
       "pubDate": "2027-01-01T13:48:33.000Z"
     },
     {
-      "id": "monde-l entree d israel au conseil d a-1",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "RFI",
-      "perspective": "Francophonie / Monde",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "L'entrée d'Israël au Conseil d'administration de l'Unicef est «inacceptable», fustige Médecins sans frontières",
-      "resume": "Alors que l'armée israélienne continue de frapper dans la bande de Gaza, Israël fait son entrée au Conseil d'administration de l'Unicef, le fonds des Nations unies pour l'enfance. Un changement qui fait réagir, notamment les ONG…",
-      "lien": "https://www.rfi.fr/fr/moyen-orient/20270101-l-entr%C3%A9e-d-isra%C3%ABl-au-conseil-d-administration-de-l-unicef-est-inacceptable-fustige-m%C3%A9decins-sans-fronti%C3%A8res",
-      "pubDate": "2027-01-01T13:43:58.000Z"
-    },
-    {
-      "id": "environnement-en direct la tempete eric quitte-1",
-      "topicKey": "environnement",
-      "topicLabel": "Environnement",
-      "source": "Le Monde Planète",
-      "perspective": "France / UE",
-      "kind": "independent",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "EN DIRECT, la tempête Eric quitte la Bretagne et se dirige vers l’est ; des craintes autour des déplacements des vacanciers en montagne",
-      "resume": "La tempête touche vendredi plus des deux tiers de la France hexagonale : une soixantaine de départements sont placés en vigilance orange, voire rouge pour les Landes et la Gironde. 400 000 foyers étaient privés d’électricité en France à 15…",
-      "lien": "https://www.lemonde.fr/planete/live/2027/01/01/en-direct-tempete-eric-la-prefecture-de-gironde-appelle-a-la-plus-grande-vigilance-face-aux-risques-de-pluie-inondations-mais-aussi-de-vent-de-crues-et-de-vagues-submersion_6827295_3244.html",
-      "pubDate": "2027-01-01T13:40:34.000Z"
-    },
-    {
-      "id": "monde-royaume uni une loi pionniere po-2",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "France 24",
-      "perspective": "France / Int.",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Royaume-Uni : une loi pionnière pour une génération sans tabac",
-      "resume": "Une loi pionnière visant à créer progressivement une génération sans tabac au Royaume-Uni, en interdisant à vie la vente de cigarettes aux personnes nées après 2008, entre en vigueur vendredi, une première en Europe.",
-      "lien": "https://www.france24.com/fr/vid%C3%A9o/20270101-royaume-uni-une-loi-pionni%C3%A8re-pour-une-g%C3%A9n%C3%A9ration-sans-tabac",
-      "pubDate": "2027-01-01T13:27:18.000Z"
-    },
-    {
-      "id": "tech-what to expect at ces 2027-3",
+      "id": "tech-what to expect at ces 2027-4",
       "topicKey": "tech",
       "topicLabel": "Tech & sciences",
       "source": "The Verge",
@@ -900,21 +1068,7 @@
       "pubDate": "2027-01-01T13:25:37.000Z"
     },
     {
-      "id": "monde-tempete eric 52 000 foyers sont -3",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "France 24",
-      "perspective": "France / Int.",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Tempête Éric : 52.000 foyers sont privés d'électricité, selon Enedis",
-      "resume": "La France compte 52.000 foyers \"privés d'électricité en raison du passage de la tempête Éric qui traverse le pays avec des vents violents\", essentiellement dans le Nord-Ouest du pays, a annoncé vendredi Enedis.",
-      "lien": "https://www.france24.com/fr/vid%C3%A9o/20270101-temp%C3%AAte-%C3%A9ric-52-000-foyers-sont-priv%C3%A9s-d-%C3%A9lectricit%C3%A9-selon-enedis",
-      "pubDate": "2027-01-01T13:24:19.000Z"
-    },
-    {
-      "id": "monde-j ai pris un bain de foret et re-3",
+      "id": "monde-j ai pris un bain de foret et re-4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Courrier Int.",
@@ -928,35 +1082,7 @@
       "pubDate": "2027-01-01T13:21:11.000Z"
     },
     {
-      "id": "monde-haiti plus de 300 militaires ivo-4",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "France 24",
-      "perspective": "France / Int.",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Haïti : plus de 300 militaires ivoiriens arrivés pour lutter contre les gangs",
-      "resume": "Un premier contingent de plus de 300 militaires ivoiriens est arrivé jeudi en Haïti pour rejoindre la Force de répression des gangs soutenue par l'ONU, a annoncé le Bureau d'appui des Nations unies en Haïti (UNSOH). Roromme Chantal, ancien…",
-      "lien": "https://www.france24.com/fr/vid%C3%A9o/20270101-ha%C3%AFti-plus-de-300-militaires-ivoiriens-arriv%C3%A9s-pour-lutter-contre-les-gangs",
-      "pubDate": "2027-01-01T13:12:54.000Z"
-    },
-    {
-      "id": "monde-kashmir villagers tell bbc they -1",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "BBC World",
-      "perspective": "UK / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
-      "resume": "Local people were left to search for survivors on their own as mobile networks were down and roads blocked.",
-      "lien": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
-      "pubDate": "2027-01-01T13:10:09.000Z"
-    },
-    {
-      "id": "monde-ukraine to get first swedish com-1",
+      "id": "monde-ukraine to get first swedish com-2",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "SCMP World",
@@ -968,6 +1094,20 @@
       "resume": "Ukrainian President Volodymyr Zelensky said his country is set to receive its first Gripen fighter jets from Sweden in February, in his New Year’s address. The aircraft are capable of shooting down the Russian glide bombs that are causing…",
       "lien": "https://www.scmp.com/news/world/europe/article/3380090/ukraine-get-first-swedish-combat-jets-february",
       "pubDate": "2027-01-01T13:01:00.000Z"
+    },
+    {
+      "id": "economie-nuclear plant could be built in -1",
+      "topicKey": "economie",
+      "topicLabel": "Économie",
+      "source": "The Guardian Business",
+      "perspective": "UK / Monde",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Nuclear plant could be built in south Wales without UK government signoff",
+      "resume": "Untested area of devolved planning laws in Wales means plans for ‘micro’ plant are under way despite safety concerns A “micro” nuclear energy plant could be built in south Wales without UK government permission under an untested area of…",
+      "lien": "https://www.theguardian.com/environment/2027/jan/01/nuclear-plant-could-be-built-in-south-wales-without-uk-government-signoff",
+      "pubDate": "2027-01-01T13:00:20.000Z"
     },
     {
       "id": "tech-strange prehistoric squid was th-3",
@@ -984,21 +1124,7 @@
       "pubDate": "2027-01-01T13:00:00.000Z"
     },
     {
-      "id": "monde-gaza 15 morts dont deux enfants -5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "France 24",
-      "perspective": "France / Int.",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Gaza : 15 morts dont deux enfants dans des frappes et tirs israéliens",
-      "resume": "Noga Tarnopolsky décrypte la situation en direct de Jérusalem.",
-      "lien": "https://www.france24.com/fr/vid%C3%A9o/20270101-gaza-15-morts-dont-deux-enfants-dans-des-frappes-et-tirs-isra%C3%A9liens",
-      "pubDate": "2027-01-01T12:47:04.000Z"
-    },
-    {
-      "id": "monde-que s est il vraiment passe dans-4",
+      "id": "monde-que s est il vraiment passe dans-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Courrier Int.",
@@ -1012,7 +1138,7 @@
       "pubDate": "2027-01-01T12:38:01.000Z"
     },
     {
-      "id": "economie-l ue bannit le gnl russe un emba-3",
+      "id": "economie-l ue bannit le gnl russe un emba-4",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "Le Monde Éco",
@@ -1082,20 +1208,6 @@
       "pubDate": "2027-01-01T12:19:15.000Z"
     },
     {
-      "id": "monde-les weutiir les caleches de daka-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Courrier Int.",
-      "perspective": "Presse internationale",
-      "kind": "independent",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Les “weutiir”, les calèches de Dakar qui “résistent à la modernité”",
-      "resume": "Dans la région de Dakar, on les appelle les « weutiir », déformation wolof de « voiture ». Malgré la hausse du coût de la vie, ce transport hippomobile résiste face aux “taxis-clandos” et aux motos “Jakarta”. Entre héritage colonial,…",
-      "lien": "https://www.courrierinternational.com/article/senegal-les-weutiir-les-caleches-de-dakar-qui-resistent-a-la-modernite_293915",
-      "pubDate": "2027-01-01T12:09:13.000Z"
-    },
-    {
       "id": "tech-physical ai s big year came with-4",
       "topicKey": "tech",
       "topicLabel": "Tech & sciences",
@@ -1124,21 +1236,7 @@
       "pubDate": "2027-01-01T12:00:19.000Z"
     },
     {
-      "id": "chine_asie-more than 40 dead and dozens mis-1",
-      "topicKey": "chine_asie",
-      "topicLabel": "Chine & Asie",
-      "source": "BBC Asia",
-      "perspective": "UK / Asie",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "More than 40 dead and dozens missing in Kashmir avalanche that buried village",
-      "resume": "The death toll is expected to go up as rescue operations continue at the remote village in Indian-administered Kashmir.",
-      "lien": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
-      "pubDate": "2027-01-01T11:53:42.000Z"
-    },
-    {
-      "id": "monde-germany mulls ban after firework-2",
+      "id": "monde-germany mulls ban after firework-3",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "SCMP World",
@@ -1166,7 +1264,7 @@
       "pubDate": "2027-01-01T11:47:07.000Z"
     },
     {
-      "id": "economie-en 2026 tesla et les marques chi-4",
+      "id": "economie-en 2026 tesla et les marques chi-5",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "Le Monde Éco",
@@ -1222,7 +1320,7 @@
       "pubDate": "2027-01-01T11:05:47.000Z"
     },
     {
-      "id": "economie-pimlico plumbers used workaround-2",
+      "id": "economie-pimlico plumbers used workaround-4",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "The Guardian Business",
@@ -1264,7 +1362,7 @@
       "pubDate": "2027-01-01T10:43:50.000Z"
     },
     {
-      "id": "declarations-raul castro says cuba will overc-4",
+      "id": "declarations-raul castro says cuba will overc-3",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "Google News · Dirigeants",
@@ -1320,24 +1418,10 @@
       "pubDate": "2027-01-01T10:18:05.000Z"
     },
     {
-      "id": "monde-france les v ux d emmanuel macro-2",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "RFI",
-      "perspective": "Francophonie / Monde",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "France: les vœux d'Emmanuel Macron suscitent les critiques de la classe politique",
-      "resume": "Pour ses derniers voeux, suivi par près de 9,5 millions de téléspectateurs, Emmanuel Macron a fait court, onze minutes face aux Français dans un plan fixe, avec un ton grave, et presque nostalgique sur la fin. Usé par dix ans de pouvoir,…",
-      "lien": "https://www.rfi.fr/fr/france/20270101-france-les-v%C5%93ux-d-emmanuel-macron-suscitent-les-critiques-de-la-classe-politique",
-      "pubDate": "2027-01-01T10:15:47.000Z"
-    },
-    {
-      "id": "economie-tempete eric des trains a l arre-5",
-      "topicKey": "economie",
-      "topicLabel": "Économie",
-      "source": "Le Monde Éco",
+      "id": "environnement-tempete eric des trains a l arre-5",
+      "topicKey": "environnement",
+      "topicLabel": "Environnement",
+      "source": "Le Monde Planète",
       "perspective": "France / UE",
       "kind": "independent",
       "lang": "fr-FR",
@@ -1390,20 +1474,6 @@
       "pubDate": "2027-01-01T09:40:46.000Z"
     },
     {
-      "id": "monde-venezuela six mois apres les sei-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "RFI",
-      "perspective": "Francophonie / Monde",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Venezuela: six mois après les séismes, un quotidien marqué par la précarité et l'interminable recherche des morts",
-      "resume": "Sur la côte caraïbe du Venezuela, six mois après le double tremblement de terre qui a secoué l’État de La Guaira, la vie reste très compliquée pour de nombreuses victimes. Les fêtes de fin d’année n’ont fait que raviver une douleur…",
-      "lien": "https://www.rfi.fr/fr/am%C3%A9riques/20270101-venezuela-six-mois-apr%C3%A8s-les-s%C3%A9ismes-de-la-guaira-une-vie-pr%C3%A9caire-et-la-recherche-des-morts",
-      "pubDate": "2027-01-01T09:27:29.000Z"
-    },
-    {
       "id": "chine_asie-how royal authority became centr-1",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
@@ -1432,7 +1502,7 @@
       "pubDate": "2027-01-01T09:00:16.000Z"
     },
     {
-      "id": "economie-subsidiary of veterinary group u-4",
+      "id": "economie-subsidiary of veterinary group u-5",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "The Guardian Business",
@@ -1544,20 +1614,6 @@
       "pubDate": "2027-01-01T08:00:10.000Z"
     },
     {
-      "id": "environnement-des crues a la secheresse le gra-5",
-      "topicKey": "environnement",
-      "topicLabel": "Environnement",
-      "source": "Le Monde Planète",
-      "perspective": "France / UE",
-      "kind": "independent",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Des crues à la sécheresse, le grand écart hydrologique de la France en 2026 : « Trouver de si forts contrastes est impossible sans changement climatique »",
-      "resume": "Après un hiver 2025-2026 marqué par des inondations d’ampleur, la France a subi une sécheresse longue et intense. Un revirement lourd de conséquences pour les terres agricoles et pour les habitations soumises aux mouvements de terrain.",
-      "lien": "https://www.lemonde.fr/planete/article/2027/01/01/des-crues-a-la-secheresse-le-grand-ecart-hydrologique-de-la-france-en-2026-trouver-de-si-forts-contrastes-est-impossible-sans-changement-climatique_6827286_3244.html",
-      "pubDate": "2027-01-01T08:00:02.000Z"
-    },
-    {
       "id": "economie-les cours du p xe9 trole reparte-3",
       "topicKey": "economie",
       "topicLabel": "Économie",
@@ -1626,62 +1682,6 @@
       "resume": "Les polémiques autour de l’autrice de la saga « Harry Potter » et les prises de position de l’acteur de « L’Inspecteur Harry » n’ont pas empêché le succès de la nouvelle série autour du jeune sorcier ou les louanges qui ont suivi la mort…",
       "lien": "https://www.lemonde.fr/idees/article/2027/01/01/dans-le-cas-de-j-k-rowling-comme-dans-celui-de-clint-eastwood-le-public-acclame-leur-uvre-et-se-fiche-de-leurs-mots-polemiques_6827283_3232.html",
       "pubDate": "2027-01-01T07:00:07.000Z"
-    },
-    {
-      "id": "tech-l espace en 2026 xe7 a dit quoi-0",
-      "topicKey": "tech",
-      "topicLabel": "Tech & sciences",
-      "source": "France Info Sciences",
-      "perspective": "France / UE",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "L'espace en 2026, &#xE7;a dit quoi ?",
-      "resume": "Ce 1er&#xA0;janvier, bye-bye la terre, focus sur les actualit&#xE9;s spatiales qui ont marqu&#xE9; l'ann&#xE9;e. Mission de Sophie Adenot sur la Station Spatiale Internationale, Sonde Voyager au confins du syst&#xE8;me solaire et…",
-      "lien": "https://www.franceinfo.fr/replay-radio/ca-dit-quoi/l-espace-en-2026-ca-dit-quoi_8344703.html#xtor=RSS-3-%5Bsciences%5D",
-      "pubDate": "2027-01-01T07:00:02.000Z"
-    },
-    {
-      "id": "economie-gr xe2 ce xe0 un nouveau calcul -4",
-      "topicKey": "economie",
-      "topicLabel": "Économie",
-      "source": "France Info Éco",
-      "perspective": "France / UE",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Gr&#xE2;ce &#xE0; un nouveau calcul du DPE, environ 300&#xA0;000 logements ne sont plus consid&#xE9;r&#xE9;s comme des passoires &#xE9;nerg&#xE9;tiques &#xE0; partir du 1er janvier",
-      "resume": "Les habitations chauff&#xE9;es &#xE0; l'&#xE9;lectricit&#xE9; seront avantag&#xE9;es par ces nouvelles modalit&#xE9;s.",
-      "lien": "https://www.franceinfo.fr/economie/immobilier/immobilier-indigne/grace-a-un-nouveau-calcul-du-dpe-environ-300-000-logements-ne-sont-plus-consideres-comme-des-passoires-energetiques-a-partir-du-1er-janvier_8351684.html#xtor=RSS-3-%5Beconomie%5D",
-      "pubDate": "2027-01-01T06:46:02.000Z"
-    },
-    {
-      "id": "tech-cyberattaques des hackeurs provo-3",
-      "topicKey": "tech",
-      "topicLabel": "Tech & sciences",
-      "source": "Le Monde Pixels",
-      "perspective": "France / UE",
-      "kind": "independent",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Cyberattaques : des hackeurs provoquent le ministre de l’intérieur, Laurent Nuñez, en piratant le site de la ville de Bourges",
-      "resume": "« Salut Laurent Nuñez, c’est ici que tu as grandi ? », pouvait-on lire pendant plusieurs heures sur la page d’accueil du site, dans un message s’adressant directement au ministre.",
-      "lien": "https://www.lemonde.fr/pixels/article/2027/01/01/cyberattaques-des-hackeurs-interpellent-le-ministre-de-l-interieur-en-piratant-le-site-de-la-ville-de-bourges_6827280_4408996.html",
-      "pubDate": "2027-01-01T06:45:06.000Z"
-    },
-    {
-      "id": "monde-zheng qinwen s ai start up inves-3",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "SCMP World",
-      "perspective": "Asie / International",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Zheng Qinwen’s AI start-up investment; IShowSpeed visits Malaysia: SCMP’s 7 highlights",
-      "resume": "We have selected seven stories from this week’s news across Hong Kong, mainland China, the wider Asia region and beyond that resonated with our readers and shed light on topical issues. If you would like to see more of our reporting,…",
-      "lien": "https://www.scmp.com/news/world/article/3380037/zheng-qinwens-ai-start-investment-ishowspeed-visits-malaysia-scmps-7-highlights",
-      "pubDate": "2027-01-01T06:41:29.000Z"
     }
   ]
 }
