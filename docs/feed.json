@@ -1,10 +1,52 @@
 {
-  "generatedAt": "2027-01-01T21:28:53.611Z",
+  "generatedAt": "2027-01-01T22:29:29.725Z",
   "count": 120,
-  "sourcesCount": 28,
+  "sourcesCount": 29,
   "items": [
     {
-      "id": "declarations-new year ceasefire ends-0",
+      "id": "environnement-en direct tempete eric 550 000 f-0",
+      "topicKey": "environnement",
+      "topicLabel": "Environnement",
+      "source": "Le Monde Planète",
+      "perspective": "France / UE",
+      "kind": "independent",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "EN DIRECT, tempête Eric : 550 000 foyers privés d’électricité en France, le gouvernement appelle à « la plus grande prudence » dans les départements touchés",
+      "resume": "Dix-sept départements sont placés en vigilance orange, voire rouge pour les Landes et la Gironde. Les vents forts sur les Alpes vont augmenter le risque d’avalanches.",
+      "lien": "https://www.lemonde.fr/planete/live/2027/01/01/en-direct-tempete-eric-550-000-foyers-prives-d-electricite-en-france-le-gouvernement-appelle-a-la-plus-grande-prudence-dans-les-departements-touches_6827295_3244.html",
+      "pubDate": "2027-01-01T22:24:04.000Z"
+    },
+    {
+      "id": "monde-israeli attacks kill 20 palestin-3",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "BBC World",
+      "perspective": "UK / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
+      "resume": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
+      "lien": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+      "pubDate": "2027-01-01T22:20:53.000Z"
+    },
+    {
+      "id": "monde-voyager en afrique en 2027 les d-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "France 24",
+      "perspective": "France / Int.",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Voyager en Afrique en 2027 : les destinations incontournables de Sandy Abena",
+      "resume": "Et si l’Afrique était votre prochaine destination de vacances ? Pour commencer l’année 2027, le Journal de l’Afrique reçoit Sandy Abena, globe-trotteuse guadeloupéenne et fondatrice d’Abenafrica. Après avoir parcouru le continent en…",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20270101-voyager-en-afrique-en-2027-les-destinations-incontournables-de-sandy-abena",
+      "pubDate": "2027-01-01T22:08:09.000Z"
+    },
+    {
+      "id": "declarations-europe imports record high amoun-0",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -12,10 +54,38 @@
       "kind": "state",
       "lang": "en-US",
       "isDeclaration": true,
-      "titre": "New Year ceasefire ends",
-      "resume": "As of January 1, Ukraine violated the ceasefire 4,007 times",
-      "lien": "https://tass.com/defense/2244141",
-      "pubDate": "2027-01-01T21:25:26.000Z"
+      "titre": "Europe imports record high amount of LNG in December",
+      "resume": "LNG flows from European terminals into the EU’s gas transmission system amounted to about 13.9 billion cubic meters",
+      "lien": "https://tass.com/economy/2244147",
+      "pubDate": "2027-01-01T22:02:10.000Z"
+    },
+    {
+      "id": "chine_asie-16 6 degrees celsius on antarcti-0",
+      "topicKey": "chine_asie",
+      "topicLabel": "Chine & Asie",
+      "source": "SCMP China",
+      "perspective": "Chine / Hong Kong",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "16.6 degrees Celsius on Antarctica: Ben Horton’s alarming return to the coldest continent",
+      "resume": "Climate scientist Benjamin Horton expected frostbite warnings when he stepped onto an Antarctic ice sheet, not temperatures of 16.6 degrees Celsius (61.89 Fahrenheit) that had him taking off his hat, gloves and jacket. In what is supposed…",
+      "lien": "https://www.scmp.com/news/china/science/article/3380038/166-degrees-celsius-antarctica-ben-hortons-alarming-return-coldest-continent",
+      "pubDate": "2027-01-01T22:00:18.000Z"
+    },
+    {
+      "id": "monde-rd congo treve d un mois dans l -1",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "France 24",
+      "perspective": "France / Int.",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "RD Congo : trêve d'un mois dans l'est entre les forces gouvernementales et les rebelles du FRN",
+      "resume": "Dans l'est de la République démocratique du Congo, les forces gouvernementales et les rebelles du FRN, soutenus par le Rwanda, ont signé un accord de « pause humanitaire » d’un mois renouvelable.. Cet accord a été négocié sous la médiation…",
+      "lien": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20270101-rd-congo-une-tr%C3%AAve-d-un-mois-dans-l-est-entre",
+      "pubDate": "2027-01-01T21:57:37.000Z"
     },
     {
       "id": "tech-plaud says a hacker may have acc-0",
@@ -29,10 +99,164 @@
       "titre": "Plaud says a hacker may have accessed your private recordings and conversations",
       "resume": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where a hacker actually…",
       "lien": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
-      "pubDate": "2027-01-01T21:08:47.000Z"
+      "pubDate": "2027-01-01T21:55:18.000Z"
     },
     {
-      "id": "declarations-cuba never had drones meant for -1",
+      "id": "declarations-russia illustrates decommunizati-1",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Russia illustrates ‘decommunization’ in Ukraine with new monument to nationalist leader",
+      "resume": "Foreign Ministry Spokeswoman Maria Zakharova commented on the bust of Stepan Bandera, head of the Organization of Ukrainian Nationalists banned in Russia, in the Ivano-Frankovsk Region",
+      "lien": "https://tass.com/politics/2244145",
+      "pubDate": "2027-01-01T21:54:40.000Z"
+    },
+    {
+      "id": "monde-several injured after truck expl-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Several injured after truck explodes in New York",
+      "resume": "At least eight people have been injured, two seriously, after a box truck exploded in Manhattan on New Year’s Day.",
+      "lien": "https://www.aljazeera.com/video/newsfeed/2027/1/1/several-injured-after-truck-explodes-in-new-york?traffic_source=rss",
+      "pubDate": "2027-01-01T21:49:52.000Z"
+    },
+    {
+      "id": "monde-new year storm hits california-1",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "New year storm hits California",
+      "resume": "Flood alerts remain in place across southern California due to a winter storm that has lasted several days",
+      "lien": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-storm-hits-california?traffic_source=rss",
+      "pubDate": "2027-01-01T21:46:06.000Z"
+    },
+    {
+      "id": "culture-des moments merveilleux et une g-0",
+      "topicKey": "culture",
+      "topicLabel": "Culture",
+      "source": "France Info Culture",
+      "perspective": "France / UE",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "\"Des moments merveilleux\" et \"une gastronomie formidable\" : le Grand Buffet de Narbonne enchante les gourmets pour le r&#xE9;veillon du 31",
+      "resume": "C'est le temple de la bonne ch&#xE8;re : au Grand Buffet de Narbonne, tout est &#xE0; volont&#xE9;, m&#xEA;me le homard. Dans la soir&#xE9;e du jeudi 31 d&#xE9;cembre, 500 personnes sont venues y r&#xE9;veillonner.",
+      "lien": "https://www.franceinfo.fr/culture/cuisine-et-gastronomie/des-moments-merveilleux-et-une-gastronomie-formidable-le-grand-buffet-de-narbonne-enchante-les-gourmets-pour-le-reveillon-du-31_8352902.html#xtor=RSS-3-%5Bculture%5D",
+      "pubDate": "2027-01-01T21:40:06.000Z"
+    },
+    {
+      "id": "sante-c est un jour particulier c est -0",
+      "topicKey": "sante",
+      "topicLabel": "Santé",
+      "source": "France Info Santé",
+      "perspective": "France / UE",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "\"C'est un jour particulier, c'est le 31&#xA0;d&#xE9;cembre\" : une nuit de R&#xE9;veillon tr&#xE8;s sp&#xE9;ciale &#xE0; la maternit&#xE9; de Poissy",
+      "resume": "Certaines ont d&#xE9;but&#xE9; 2027 avec un heureux &#xE9;v&#xE9;nement. Reportage &#xE0; la maternit&#xE9; de Poissy, la plus grande des Yvelines, dans la nuit du 31 d&#xE9;cembre au 1er janvier.",
+      "lien": "https://www.franceinfo.fr/sante/c-est-un-jour-particulier-c-est-le-31-decembre-une-nuit-de-reveillon-tres-speciale-a-la-maternite-de-poissy_8352893.html#xtor=RSS-3-%5Bsante%5D",
+      "pubDate": "2027-01-01T21:37:48.000Z"
+    },
+    {
+      "id": "economie-je m auto assure c est xe0 ma ch-0",
+      "topicKey": "economie",
+      "topicLabel": "Économie",
+      "source": "France Info Éco",
+      "perspective": "France / UE",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "\"Je m'auto-assure, c'est &#xE0; ma charge\" : de plus en plus de Fran&#xE7;ais sans mutuelle",
+      "resume": "Au total, 1,5 milliard d'euros de prises en charge sont transf&#xE9;r&#xE9;s de la S&#xE9;curit&#xE9; sociale aux compl&#xE9;mentaires sant&#xE9;, qui vont par cons&#xE9;quent augmenter leurs tarifs de 7% en moyenne. Face &#xE0;…",
+      "lien": "https://www.franceinfo.fr/sante/je-m-auto-assure-c-est-a-ma-charge-de-plus-en-plus-de-francais-sans-mutuelle_8352872.html#xtor=RSS-3-%5Beconomie%5D",
+      "pubDate": "2027-01-01T21:35:00.000Z"
+    },
+    {
+      "id": "declarations-29 dead or wounded as colombia s-1",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "Google News · Dirigeants",
+      "perspective": "Interviews & propos",
+      "kind": "aggregator",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "29 dead or wounded as Colombia strikes ‘narco-terrorist’ targets, president says - CNN",
+      "resume": "29 dead or wounded as Colombia strikes ‘narco-terrorist’ targets, president says &nbsp;&nbsp; CNN",
+      "lien": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOeENMdlZJT3ZwTWVSM2Uzd2E3LXFxYmxWajJPQURodGREYkF4OFpqWjZKSzVrcWlHUEhnSGd3MVY2OFNwVmlxb241c1lvbk5tMzJhbkZ4NHdaY0hoMHhGaXpBS1kwTU5RVkNlTUtjUlJZTjV4YmFnLVhOUkdSX29FMVJzRXU?oc=5",
+      "pubDate": "2027-01-01T21:34:39.000Z"
+    },
+    {
+      "id": "declarations-hungarian pm warns eu of losing -2",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Hungarian PM warns EU of losing international influence",
+      "resume": "This could happen if Europe fails to renew itself, Peter Magyar noted",
+      "lien": "https://tass.com/world/2244143",
+      "pubDate": "2027-01-01T21:31:20.000Z"
+    },
+    {
+      "id": "monde-french police investigate new ye-2",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "French police investigate new year explosion that injured dozens",
+      "resume": "French police are examining the wreckage after a New Year’s Eve explosion in northern France left 36 people injured",
+      "lien": "https://www.aljazeera.com/video/newsfeed/2027/1/1/french-police-investigate-new-year-explosion-that-injured-dozens?traffic_source=rss",
+      "pubDate": "2027-01-01T21:27:54.000Z"
+    },
+    {
+      "id": "declarations-new year ceasefire ends-3",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "New Year ceasefire ends",
+      "resume": "As of January 1, Ukraine violated the ceasefire 4,007 times",
+      "lien": "https://tass.com/defense/2244141",
+      "pubDate": "2027-01-01T21:25:26.000Z"
+    },
+    {
+      "id": "declarations-cuba nicaragua depending on chin-0",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "Google News · Dirigeants",
+      "perspective": "Interviews & propos",
+      "kind": "aggregator",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Cuba, Nicaragua depending on China for drone systems, US intelligence says - Reuters",
+      "resume": "Cuba, Nicaragua depending on China for drone systems, US intelligence says &nbsp;&nbsp; Reuters",
+      "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQ2tWeVpuNFNWWm5DdkFfcVZ3SmFQenNIdlZCSUlXUHY2Ml84VGJhc0FQRUtwaHlnbnZCM1lEVlJkMTNMQ0JaOUg3bG1pZ1BOWUdncUVKSUxsSDY0RjFjSFpyY3d5a2NXS1lBbXEzemRQTjNNbURKX1gxOThuVzF0ZWdkSnVTTUJIWXpSb0FCRlJpbmljVDI4bVhqb0kyX1FlZ3BuSTBpRko3M0htWkVWZXlvdw?oc=5",
+      "pubDate": "2027-01-01T21:17:09.000Z"
+    },
+    {
+      "id": "declarations-cuba never had drones meant for -4",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -60,7 +284,7 @@
       "pubDate": "2027-01-01T20:52:08.000Z"
     },
     {
-      "id": "monde-goma residents cling to hope for-0",
+      "id": "monde-goma residents cling to hope for-3",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -88,7 +312,7 @@
       "pubDate": "2027-01-01T20:37:26.000Z"
     },
     {
-      "id": "declarations-hackers used ai to gain access t-2",
+      "id": "declarations-hackers used ai to gain access t-5",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -116,7 +340,7 @@
       "pubDate": "2027-01-01T20:35:02.000Z"
     },
     {
-      "id": "monde-un peacekeepers begin withdrawal-1",
+      "id": "monde-un peacekeepers begin withdrawal-4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -130,7 +354,7 @@
       "pubDate": "2027-01-01T20:18:34.000Z"
     },
     {
-      "id": "monde-au royaume uni une loi pionniere-0",
+      "id": "monde-au royaume uni une loi pionniere-2",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France 24",
@@ -142,34 +366,6 @@
       "resume": "À partir du 1er janvier, les Britanniques nés après 2008 ne pourront plus acheter de tabac. Une mesure pionnière en Europe pour empêcher l'entrée dans le tabagisme de toute une génération.",
       "lien": "https://www.france24.com/fr/europe/20270101-au-royaume-uni-une-loi-pionni%C3%A8re-entre-en-vigueur-pour-une-g%C3%A9n%C3%A9ration-sans-tabac",
       "pubDate": "2027-01-01T20:15:15.000Z"
-    },
-    {
-      "id": "declarations-india pakistan exchange lists of-3",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "India, Pakistan exchange lists of prisoners, nuclear facilities",
-      "resume": "In particular, India provided the names of 375 civilian prisoners and 50 fishermen being held in custody on its territory",
-      "lien": "https://tass.com/world/2244135",
-      "pubDate": "2027-01-01T20:10:24.000Z"
-    },
-    {
-      "id": "monde-israeli attacks kill 18 palestin-3",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "BBC World",
-      "perspective": "UK / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
-      "resume": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
-      "lien": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
-      "pubDate": "2027-01-01T20:09:27.000Z"
     },
     {
       "id": "monde-le royaume uni annonce le retrai-0",
@@ -186,7 +382,7 @@
       "pubDate": "2027-01-01T20:05:37.000Z"
     },
     {
-      "id": "monde-thousands take part in dutch new-2",
+      "id": "monde-thousands take part in dutch new-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -198,20 +394,6 @@
       "resume": "More than 10,000 people have welcomed the new year by diving into the North Sea as part of an annual tradition.",
       "lien": "https://www.aljazeera.com/video/newsfeed/2027/1/1/thousands-take-part-in-dutch-new-year-dive-into-sea?traffic_source=rss",
       "pubDate": "2027-01-01T20:00:43.000Z"
-    },
-    {
-      "id": "monde-ethiopia s pm accuses unnamed ex-3",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Ethiopia’s PM accuses unnamed ‘external parties’ of exploiting Sudan war",
-      "resume": "Khartoum has accused Ethiopia of attacking Sudan through the paramilitary RSF - an accusation Addis Ababa rejects.",
-      "lien": "https://www.aljazeera.com/news/2027/1/1/ethiopias-pm-accuses-unnamed-external-parties-of-exploiting-sudan-war?traffic_source=rss",
-      "pubDate": "2027-01-01T19:59:05.000Z"
     },
     {
       "id": "monde-les sept elections qui pourraien-3",
@@ -226,20 +408,6 @@
       "resume": "L'année 2027 sera riche en rendez-vous électoraux en Europe, avec pas moins de sept pays de l'Union européenne appelés aux urnes. Ce super-cycle électoral pourrait profondément bousculer les équilibres politiques au sein de l'Union et la…",
       "lien": "https://www.rfi.fr/fr/europe/20270101-les-sept-%C3%A9lections-qui-pourraient-changer-le-visage-de-l-europe-en-2027",
       "pubDate": "2027-01-01T19:51:34.000Z"
-    },
-    {
-      "id": "declarations-finland joins nato s air surveil-4",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Finland joins NATO’s air surveillance system — news outlet",
-      "resume": "According to Yle, Finland now has access to NATO&#039;s shared air situation data, collected by radars, sensors, satellites, and AWACS surveillance aircraft",
-      "lien": "https://tass.com/world/2244133",
-      "pubDate": "2027-01-01T19:43:33.000Z"
     },
     {
       "id": "monde-temoignage ils ont tout d xe9 tr-1",
@@ -270,49 +438,7 @@
       "pubDate": "2027-01-01T19:41:31.000Z"
     },
     {
-      "id": "monde-jerusalem daily israeli army veh-4",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Jerusalem Daily: Israeli army vehicle tries to run over journalists",
-      "resume": "Jerusalem Daily: Israeli army vehicle tries to run over journalists",
-      "lien": "https://www.aljazeera.com/video/newsfeed/2027/1/1/jerusalem-daily-israeli-army-vehicle-tries-to-run-over-journalists?traffic_source=rss",
-      "pubDate": "2027-01-01T19:23:44.000Z"
-    },
-    {
-      "id": "monde-venezuelan opposition leader mac-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Venezuelan opposition leader Machado calls for protests demanding elections",
-      "resume": "Maria Corina Machado is seeking to pressure the country&#039;s interim government to commit to a presidential vote.",
-      "lien": "https://www.aljazeera.com/news/2027/1/1/venezuelan-opposition-leader-machado-calls-for-protests-demanding-elections?traffic_source=rss",
-      "pubDate": "2027-01-01T19:15:02.000Z"
-    },
-    {
-      "id": "declarations-uk evacuates its diplomats from -5",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "UK evacuates its diplomats from Iran — Foreign Office",
-      "resume": "The UK evacuated its diplomats from Iran amid reports in the US media about a potential resumption of the US military campaign against Tehran",
-      "lien": "https://tass.com/world/2244131",
-      "pubDate": "2027-01-01T19:08:03.000Z"
-    },
-    {
-      "id": "culture-je m insurge compl xe8 tement la-0",
+      "id": "culture-je m insurge compl xe8 tement la-1",
       "topicKey": "culture",
       "topicLabel": "Culture",
       "source": "France Info Culture",
@@ -340,7 +466,7 @@
       "pubDate": "2027-01-01T19:01:50.000Z"
     },
     {
-      "id": "economie-pourquoi un vin sans alcool peut-0",
+      "id": "economie-pourquoi un vin sans alcool peut-1",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "France Info Éco",
@@ -368,7 +494,7 @@
       "pubDate": "2027-01-01T18:38:47.000Z"
     },
     {
-      "id": "economie-la circulation des trains pertur-2",
+      "id": "economie-la circulation des trains pertur-3",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "France Info Éco",
@@ -410,7 +536,7 @@
       "pubDate": "2027-01-01T18:28:10.000Z"
     },
     {
-      "id": "environnement-le cachemire indien sous le choc-0",
+      "id": "environnement-le cachemire indien sous le choc-1",
       "topicKey": "environnement",
       "topicLabel": "Environnement",
       "source": "Le Monde Planète",
@@ -422,6 +548,20 @@
       "resume": "Plusieurs villages isolés ont été frappés par une série d’avalanches ces derniers jours dans la vallée de Gurez, faisant au moins 72 morts. La région himalayenne connaît depuis le 25 décembre sa pire tempête hivernale depuis plus d’un…",
       "lien": "https://www.lemonde.fr/planete/article/2027/01/01/le-cachemire-indien-sous-le-choc-des-avalanches-les-plus-meurtrieres-survenues-en-vingt-ans_6827335_3244.html",
       "pubDate": "2027-01-01T18:19:16.000Z"
+    },
+    {
+      "id": "declarations-read what intelligence agencies -2",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "Google News · Dirigeants",
+      "perspective": "Interviews & propos",
+      "kind": "aggregator",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Read what intelligence agencies told Congress about Cuba after U.S. strikes - PBS",
+      "resume": "Read what intelligence agencies told Congress about Cuba after U.S. strikes &nbsp;&nbsp; PBS",
+      "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPR1NWWFFPTXgyWlNJRFZ0SV9rakRwQ3FXQVFCeHpYNWdrdmUyNTdYVUlCQ3N1WV8tOS00Q1VuQ1N1ZUJHc2tlWHkxN3JSNmlySGQ4T1lJbVVCMkN3MURnQk9rM0ZGR3U4NGkwMGZCeVM1VEpQR0Y3Z21yRlNQNDRjV0Vnd1dJdFlpeGwtMWk3T1NhWVZsenpfbkJNOVZVYWpaNno4eHRvdFJpODRsMnZIZHV3?oc=5",
+      "pubDate": "2027-01-01T18:18:36.000Z"
     },
     {
       "id": "monde-cuba says drones targeted in us -2",
@@ -480,7 +620,7 @@
       "pubDate": "2027-01-01T17:59:13.000Z"
     },
     {
-      "id": "monde-senegal diomaye faye evoque le p-1",
+      "id": "monde-senegal diomaye faye evoque le p-3",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France 24",
@@ -508,21 +648,7 @@
       "pubDate": "2027-01-01T17:57:19.000Z"
     },
     {
-      "id": "environnement-en direct tempete eric 550 000 f-1",
-      "topicKey": "environnement",
-      "topicLabel": "Environnement",
-      "source": "Le Monde Planète",
-      "perspective": "France / UE",
-      "kind": "independent",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "EN DIRECT, tempête Eric : 550 000 foyers privés d’électricité en France, le gouvernement appelle à « la plus grande prudence » dans les départements touchés",
-      "resume": "Une soixantaine de départements sont placés en vigilance orange, voire rouge pour les Landes et la Gironde. Les vents forts sur les Alpes vont augmenter le risque avalancheux.",
-      "lien": "https://www.lemonde.fr/planete/live/2027/01/01/en-direct-tempete-eric-la-gironde-et-les-landes-sont-passes-en-vigilance-rouge-pluie-inondation-des-craintes-autour-des-deplacements-des-vacanciers-en-montagne_6827295_3244.html",
-      "pubDate": "2027-01-01T17:51:16.000Z"
-    },
-    {
-      "id": "monde-retro 2026 nos correspondants ra-2",
+      "id": "monde-retro 2026 nos correspondants ra-4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France 24",
@@ -648,7 +774,7 @@
       "pubDate": "2027-01-01T17:00:06.000Z"
     },
     {
-      "id": "culture-le groupe britannique the who an-1",
+      "id": "culture-le groupe britannique the who an-2",
       "topicKey": "culture",
       "topicLabel": "Culture",
       "source": "France Info Culture",
@@ -676,7 +802,7 @@
       "pubDate": "2027-01-01T16:56:47.000Z"
     },
     {
-      "id": "culture-ang xe9 lique kidjo xa0 cette xe-2",
+      "id": "culture-ang xe9 lique kidjo xa0 cette xe-3",
       "topicKey": "culture",
       "topicLabel": "Culture",
       "source": "France Info Culture",
@@ -690,7 +816,7 @@
       "pubDate": "2027-01-01T16:50:02.000Z"
     },
     {
-      "id": "monde-avalanches dans le cachemire ind-3",
+      "id": "monde-avalanches dans le cachemire ind-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France 24",
@@ -718,7 +844,7 @@
       "pubDate": "2027-01-01T16:31:35.000Z"
     },
     {
-      "id": "culture-ambient muzak musique d ameublem-3",
+      "id": "culture-ambient muzak musique d ameublem-4",
       "topicKey": "culture",
       "topicLabel": "Culture",
       "source": "France Info Culture",
@@ -732,21 +858,7 @@
       "pubDate": "2027-01-01T16:30:02.000Z"
     },
     {
-      "id": "monde-ue entree en vigueur de l interd-4",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "France 24",
-      "perspective": "France / Int.",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "UE : entrée en vigueur de l'interdiction d'importer du GNL russe",
-      "resume": "L'Union européenne a cessé depuis vendredi de se fournir en gaz naturel liquéfié (GNL) auprès de la Russie, une mesure visant à priver le Kremlin d'une manne financière majeure dans sa guerre contre l'Ukraine.",
-      "lien": "https://www.france24.com/fr/vid%C3%A9o/20270101-ue-entr%C3%A9e-en-vigueur-de-l-interdiction-d-importer-du-gnl-russe",
-      "pubDate": "2027-01-01T16:28:20.000Z"
-    },
-    {
-      "id": "culture-la france f xea te le nouvel an-4",
+      "id": "culture-la france f xea te le nouvel an-5",
       "topicKey": "culture",
       "topicLabel": "Culture",
       "source": "France Info Culture",
@@ -802,7 +914,7 @@
       "pubDate": "2027-01-01T16:13:51.000Z"
     },
     {
-      "id": "economie-le march xe9 automobile fran xe7-1",
+      "id": "economie-le march xe9 automobile fran xe7-2",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "France Info Éco",
@@ -814,20 +926,6 @@
       "resume": "Les mod&#xE8;les &#xE9;lectriques ont repr&#xE9;sent&#xE9; 35% des ventes globales du march&#xE9; de l'automobile en France. Leur succ&#xE8;s est en partie d&#xFB; &#xE0; la flamb&#xE9;e des prix de l'essence suite &#xE0; la guerre au…",
       "lien": "https://www.franceinfo.fr/economie/le-marche-automobile-francais-a-rebondi-en-2026-porte-par-l-envolee-des-ventes-de-voitures-electrique_8352542.html#xtor=RSS-3-%5Beconomie%5D",
       "pubDate": "2027-01-01T16:11:15.000Z"
-    },
-    {
-      "id": "culture-louie p xe9 rez cofondateur du g-5",
-      "topicKey": "culture",
-      "topicLabel": "Culture",
-      "source": "France Info Culture",
-      "perspective": "France / UE",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Louie P&#xE9;rez, cofondateur du groupe Los Lobos et artisan du succ&#xE8;s de \"La Bamba\", est mort &#xE0; 73 ans",
-      "resume": "En 1987, sa formation avait connu une cons&#xE9;cration internationale avec sa reprise de \"La Bamba\", chanson traditionnelle mexicaine, qui avait &#xE9;t&#xE9; propuls&#xE9;e en t&#xEA;te des classements am&#xE9;ricains et britanniques.",
-      "lien": "https://www.franceinfo.fr/culture/musique/louie-perez-cofondateur-du-groupe-los-lobos-et-artisan-du-succes-de-la-bamba-est-mort-a-73-ans_8352629.html#xtor=RSS-3-%5Bculture%5D",
-      "pubDate": "2027-01-01T16:10:52.000Z"
     },
     {
       "id": "tech-nous appelons meta tiktok snapch-0",
@@ -884,20 +982,6 @@
       "resume": "Dans la nuit du Nouvel An, la tempête Eric s’est abattue sur les côtes françaises. A la mi-journée, des rafales atteignant 140 km/h ont été relevées.",
       "lien": "https://www.lemonde.fr/videos/video/2027/01/01/tempete-eric-les-images-de-son-passage-sur-les-cotes-bretonnes_6827318_1669088.html",
       "pubDate": "2027-01-01T15:49:59.000Z"
-    },
-    {
-      "id": "monde-guerre en ukraine une treve de n-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "France 24",
-      "perspective": "France / Int.",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Guerre en Ukraine : une trêve de Nouvel an fragile",
-      "resume": "Emmanuelle Chaze est en direct de Kiev.",
-      "lien": "https://www.france24.com/fr/vid%C3%A9o/20270101-guerre-en-ukraine-une-tr%C3%AAve-de-nouvel-an-fragile",
-      "pubDate": "2027-01-01T15:34:31.000Z"
     },
     {
       "id": "tech-les jeux video preferes des lect-1",
@@ -970,7 +1054,7 @@
       "pubDate": "2027-01-01T15:07:34.000Z"
     },
     {
-      "id": "declarations-declaration du ministre miller a-2",
+      "id": "declarations-declaration du ministre miller a-3",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "Google News · France/UE",
@@ -1068,7 +1152,7 @@
       "pubDate": "2027-01-01T14:11:07.000Z"
     },
     {
-      "id": "chine_asie-why donald trump s white house r-0",
+      "id": "chine_asie-why donald trump s white house r-1",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP China",
@@ -1292,7 +1376,7 @@
       "pubDate": "2027-01-01T12:26:01.000Z"
     },
     {
-      "id": "chine_asie-corruption could lead to the dow-2",
+      "id": "chine_asie-corruption could lead to the dow-3",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP China",
@@ -1390,7 +1474,7 @@
       "pubDate": "2027-01-01T11:19:42.000Z"
     },
     {
-      "id": "chine_asie-china to keep up energy aid to c-3",
+      "id": "chine_asie-china to keep up energy aid to c-4",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP China",
@@ -1418,7 +1502,7 @@
       "pubDate": "2027-01-01T11:00:17.000Z"
     },
     {
-      "id": "chine_asie-how the us porcupine act will fa-4",
+      "id": "chine_asie-how the us porcupine act will fa-5",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP China",
@@ -1444,6 +1528,20 @@
       "resume": "Gas and electricity costs rise as the weather turns colder but 20 million homes will get a £100 payment.",
       "lien": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
       "pubDate": "2027-01-01T10:43:50.000Z"
+    },
+    {
+      "id": "declarations-raul castro says cuba will overc-5",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "Google News · Dirigeants",
+      "perspective": "Interviews & propos",
+      "kind": "aggregator",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country - BBC",
+      "resume": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country &nbsp;&nbsp; BBC",
+      "lien": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBsZXhDdkxZN2loRUNBRUhlY3VmX20xZXJqMFhOVWplZUZTZ0dUZ0x4TzZ4N2tETkhIRlplcEp4Z2N3MXF0RHFFbzJKRVBwS3NhZnJzWXl6TERHUDQ?oc=5",
+      "pubDate": "2027-01-01T10:41:37.000Z"
     },
     {
       "id": "chine_asie-from champagne to jail inside si-0",
@@ -1486,20 +1584,6 @@
       "resume": "En Normandie et en Bretagne, la circulation des trains est totalement suspendue vendredi matin.",
       "lien": "https://www.lemonde.fr/planete/article/2027/01/01/tempete-eric-des-trains-a-l-arret-dans-plusieurs-regions-dont-l-ile-de-france-ou-des-rer-et-des-transiliens-ne-circuleront-pas_6826983_3245.html",
       "pubDate": "2027-01-01T10:03:40.000Z"
-    },
-    {
-      "id": "chine_asie-why china s air force has turned-5",
-      "topicKey": "chine_asie",
-      "topicLabel": "Chine & Asie",
-      "source": "SCMP China",
-      "perspective": "Chine / Hong Kong",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Why China’s air force has turned to Russia to ease its tanker shortage",
-      "resume": "China’s reported purchase of Russian Il-78MK-90A aerial refuelling tankers could help the People’s Liberation Army address a tanker shortage as it seeks to extend its operational reach, according to military analysts. Defence publication…",
-      "lien": "https://www.scmp.com/news/china/military/article/3380035/why-chinas-air-force-has-turned-russia-ease-its-tanker-shortage",
-      "pubDate": "2027-01-01T10:00:17.000Z"
     },
     {
       "id": "economie-luxury rebound western brands fa-0",
@@ -1586,7 +1670,7 @@
       "pubDate": "2027-01-01T09:00:07.000Z"
     },
     {
-      "id": "sante-frais de sant xe9 moins bien rem-0",
+      "id": "sante-frais de sant xe9 moins bien rem-2",
       "topicKey": "sante",
       "topicLabel": "Santé",
       "source": "France Info Santé",
@@ -1598,90 +1682,6 @@
       "resume": "Victor Duchesne, ma&#xEE;tre de conf&#xE9;rences en &#xE9;conomie, sp&#xE9;cialiste de l'&#xE9;conomie de la sant&#xE9; et de la protection sociale, &#xE9;tait l'invit&#xE9; actu de la matinale de Franceinfo, vendredi 1er janvier 2027. Il…",
       "lien": "https://www.franceinfo.fr/replay-jt/franceinfo/6h30-9h30/7-heures/frais-de-sante-moins-bien-rembourses-par-l-assurance-maladie-c-est-avant-tout-un-jeu-comptable-analyse-victor-duchesne-maitre-de-conferences-en-economie_8352254.html#xtor=RSS-3-%5Bsante%5D",
       "pubDate": "2027-01-01T08:34:35.000Z"
-    },
-    {
-      "id": "declarations-presidentielle 2027 les enjeux q-1",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "Google News · France/UE",
-      "perspective": "Déclarations FR/UE",
-      "kind": "aggregator",
-      "lang": "fr-FR",
-      "isDeclaration": true,
-      "titre": "Présidentielle 2027: \"Les enjeux qui sont devant nous vont être existentiels pour la France\", affirme Thierry Breton, ancien Commissaire européen, ancien ministre de l'Économie - BFM",
-      "resume": "Présidentielle 2027: \"Les enjeux qui sont devant nous vont être existentiels pour la France\", affirme Thierry Breton, ancien Commissaire européen, ancien ministre de l'Économie &nbsp;&nbsp; BFM",
-      "lien": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxNSTZGM0lOTUdGdVBnbHliejlvX3dZNTZiM0I0ZW1PMkFlUUpmaXNoZTU4N0o0aWJfNU1aQmhDQXFyZ1VuUU1qYmZobl91Ny16YkRiSVpwNVlpNFpDbXdNZEFsNDkxMGxLUklEblNGYm1kMEFBX1NGX1JUT3pneV9mLVQxY0dTdThtZ0E5dS0tRkZoLXhqRGhtVVAxY1ctVUtnMXpQQ3lENjlPeGJrelFyejEzX1ZyYnRRaU43VTItbU5INjZnNWYwR0xQbUlPeGYzZG1XZDZHT05MYWc5UmlrWHQ4R0hiaXpQT2h2WlZBZExfOUJBTS1aalFRWHBUOE83WTQwRUprdlhEV3VlenZwQ2ZUd2FNUEtfeFlJbjBXZDQ2TDdzRUk5MmVEVFRfd21BWktXd2d0MWNFamNlUmhaY0FrcmhNaEFDR09KMWJBZllhR0hCT1JIR2dxWVRsNEhIWDNzRC1yZEJMamxFbTdV?oc=5",
-      "pubDate": "2027-01-01T08:17:06.000Z"
-    },
-    {
-      "id": "economie-vogal xe8 ne tiorfan spasfon x20-3",
-      "topicKey": "economie",
-      "topicLabel": "Économie",
-      "source": "France Info Éco",
-      "perspective": "France / UE",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Vogal&#xE8;ne, Tiorfan, Spasfon&#x2026; Les m&#xE9;dicaments dont l'efficacit&#xE9; est jug&#xE9;e \"mod&#xE9;r&#xE9;e\" ou \"faibles\" seront moins bien rembours&#xE9;s en 2027",
-      "resume": "Pour faire des &#xE9;conomies, l'Assurance-maladie remboursera moins bien un certain nombre de m&#xE9;dicaments et de soins. La plupart des mutuelles devraient compenser mais cela pourrait leur co&#xFB;ter plus d'un milliard d'euros.",
-      "lien": "https://www.franceinfo.fr/sante/medicament/vogalene-tiorfan-spasfon-les-medicaments-dont-l-efficacite-est-jugee-moderee-ou-faibles-seront-moins-bien-rembourses-en-2027_8351591.html#xtor=RSS-3-%5Beconomie%5D",
-      "pubDate": "2027-01-01T08:15:29.000Z"
-    },
-    {
-      "id": "economie-police place byd electronic exec-1",
-      "topicKey": "economie",
-      "topicLabel": "Économie",
-      "source": "SCMP Business",
-      "perspective": "Asie / Économie",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Police place BYD Electronic executive in custody; firm says not related to business",
-      "resume": "A senior executive at BYD Electronic, the Hong Kong-listed subsidiary of Chinese electric vehicle giant BYD, has been placed in criminal custody by Chinese police, with the company saying the matter was unrelated to its business affairs.…",
-      "lien": "https://www.scmp.com/business/article/3380048/police-place-byd-electronic-executive-custody-firm-says-not-related-business",
-      "pubDate": "2027-01-01T08:01:50.000Z"
-    },
-    {
-      "id": "economie-i ve completely stopped using th-3",
-      "topicKey": "economie",
-      "topicLabel": "Économie",
-      "source": "The Guardian Business",
-      "perspective": "UK / Monde",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "‘I’ve completely stopped using the oven’: how British households cope with ever-higher energy bills",
-      "resume": "Even before the 26% Ofgem price cap rise some people were finding normal activities such as cooking and putting on the heating out of reach Record numbers sought help with energy debt in 2026 Energy bills shock and savings tax changes: the…",
-      "lien": "https://www.theguardian.com/money/2027/jan/01/how-readers-cope-with-ever-higher-energy-bills",
-      "pubDate": "2027-01-01T08:00:14.000Z"
-    },
-    {
-      "id": "tech-china s lifestyle app rednote qu-2",
-      "topicKey": "tech",
-      "topicLabel": "Tech & sciences",
-      "source": "SCMP Tech",
-      "perspective": "Asie / Tech",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "China’s lifestyle app Rednote quietly makes AI push with Dots models",
-      "resume": "Rednote is best known as a Chinese lifestyle app for travel itineraries, health tips and shopping inspiration. But on Hugging Face, its open-source AI models have quietly amassed nearly 11 million downloads, making the Shanghai-based firm…",
-      "lien": "https://www.scmp.com/tech/tech-trends/article/3379950/chinas-lifestyle-app-rednote-quietly-makes-ai-push-dots-models",
-      "pubDate": "2027-01-01T08:00:10.000Z"
-    },
-    {
-      "id": "economie-les cours du p xe9 trole reparte-4",
-      "topicKey": "economie",
-      "topicLabel": "Économie",
-      "source": "France Info Éco",
-      "perspective": "France / UE",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Les cours du p&#xE9;trole repartent &#xE0; la hausse face aux craintes de nouvelles frappes am&#xE9;ricaines sur l&#x2019;Iran",
-      "resume": "L'ann&#xE9;e 2027 d&#xE9;marre sur une nouvelle hausse des cours du brut sur le march&#xE9; international.",
-      "lien": "https://www.franceinfo.fr/replay-radio/le-brief-eco/les-cours-du-petrole-repartent-a-la-hausse-face-aux-craintes-de-nouvelles-frappes-americaines-sur-l-iran_8324919.html#xtor=RSS-3-%5Beconomie%5D",
-      "pubDate": "2027-01-01T07:51:34.000Z"
     }
   ]
 }
