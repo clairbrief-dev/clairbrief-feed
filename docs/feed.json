@@ -1,10 +1,206 @@
 {
-  "generatedAt": "2027-01-01T16:39:24.861Z",
+  "generatedAt": "2027-01-01T17:31:34.548Z",
   "count": 120,
   "sourcesCount": 30,
   "items": [
     {
-      "id": "monde-blocage des financements commiss-0",
+      "id": "sante-the guardian view on early onset-1",
+      "topicKey": "sante",
+      "topicLabel": "Santé",
+      "source": "The Guardian Health",
+      "perspective": "UK / Santé",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "The Guardian view on early-onset cancer: a medical mystery and a societal wake-up call",
+      "resume": "Over the holiday period, the Guardian leader column is looking ahead at the themes of 2027. Today we look at why some cancers are rising faster in younger adults and what governments can do to reverse this worrying trend It is one of the…",
+      "lien": "https://www.theguardian.com/commentisfree/2027/jan/01/the-guardian-view-on-early-onset-cancer-a-medical-mystery-and-a-societal-wake-up-call",
+      "pubDate": "2027-01-01T17:30:25.000Z"
+    },
+    {
+      "id": "declarations-alternative for germany criticiz-0",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Alternative for Germany criticizes Merz’s New Year’s address, calling on him to step down",
+      "resume": "According to him, if the German chancellor \"had a conscience,\" he would use the start of the new year \"to resign.\"",
+      "lien": "https://tass.com/world/2244121",
+      "pubDate": "2027-01-01T17:22:44.000Z"
+    },
+    {
+      "id": "monde-cuba reconna xee t avoir fabriqu-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "France Info Monde",
+      "perspective": "France / UE",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Cuba reconna&#xEE;t avoir fabriqu&#xE9; des drones \"d&#xE9;fensifs\" sur les installations bombard&#xE9;es par les Etats-Unis",
+      "resume": "\"Nous ne travaillons pas avec un armement offensif\", a assur&#xE9; le directeur de l'entreprise militaire industrielle Granma, situ&#xE9;e dans le quartier Casablanca de La Havane, vendredi, lors d'une visite ouverte &#xE0; la presse.",
+      "lien": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/cuba-reconnait-la-fabrication-de-drones-defensifs-sur-les-installations-bombardees-par-les-etats-unis_8352701.html#xtor=RSS-3-%5Bmonde%5D",
+      "pubDate": "2027-01-01T17:15:45.000Z"
+    },
+    {
+      "id": "declarations-russia to keep in mind france s -1",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Russia to keep in mind France’s potential use of Dutch air bases for nuclear deterrence",
+      "resume": "Such scenarios, combined with potential future steps and the potential use of Dutch air bases by French aircraft, are certainly being taken into account in Moscow in further strategic planning,\" he said",
+      "lien": "https://tass.com/world/2244117",
+      "pubDate": "2027-01-01T17:14:13.000Z"
+    },
+    {
+      "id": "monde-new year floods and landslides h-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "New Year floods and landslides hit Indonesia",
+      "resume": "Floods and landslides have affected at least six provinces in Indonesia, with at least five people killed",
+      "lien": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-floods-and-landslides-hit-indonesia?traffic_source=rss",
+      "pubDate": "2027-01-01T17:11:11.000Z"
+    },
+    {
+      "id": "economie-la circulation des trains pertur-1",
+      "topicKey": "economie",
+      "topicLabel": "Économie",
+      "source": "France Info Éco",
+      "perspective": "France / UE",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "La circulation des trains perturb&#xE9;e dans quasiment toutes les r&#xE9;gions et des foyers priv&#xE9;s d'&#xE9;lectricit&#xE9;, en raison de la temp&#xEA;te Eric",
+      "resume": "La temp&#xEA;te Eric, qui a touch&#xE9; les c&#xF4;tes fran&#xE7;aises vendredi matin, a provoqu&#xE9; le placement de d&#xE9;partements en vigilance orange. Parmi eux, la Gironde et les Landes passeront ce soir en vigilance rouge…",
+      "lien": "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/tempetes/la-circulation-des-trains-perturbee-dans-quasiment-toutes-les-regions-en-raison-de-la-tempete-eric_8311656.html#xtor=RSS-3-%5Beconomie%5D",
+      "pubDate": "2027-01-01T17:07:30.000Z"
+    },
+    {
+      "id": "monde-two palestinian children injured-1",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Two Palestinian children injured during Israeli settler attack in West Bank",
+      "resume": "Palestine Red Crescent Society says small children sustained injuries after being pepper-sprayed by Israeli settlers.",
+      "lien": "https://www.aljazeera.com/news/2027/1/1/two-palestinian-children-injured-during-israeli-settler-attack-in-west-bank?traffic_source=rss",
+      "pubDate": "2027-01-01T17:06:40.000Z"
+    },
+    {
+      "id": "declarations-stubb made mistake by labeling r-2",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Stubb made mistake by labeling Russia ‘threat to Finland’ — politician",
+      "resume": "Mema stressed that it was Helsinki that abandoned its neutrality in relations with Moscow by joining NATO, and that the country’s security has, in fact, diminished since joining the alliance",
+      "lien": "https://tass.com/world/2244119",
+      "pubDate": "2027-01-01T17:04:48.000Z"
+    },
+    {
+      "id": "tech-bacterial debris can reset cells-0",
+      "topicKey": "tech",
+      "topicLabel": "Tech & sciences",
+      "source": "Ars Technica",
+      "perspective": "US / Tech",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Bacterial debris can reset cells&#039; internal clocks",
+      "resume": "Different cells respond differently, and we don't know what mediates the effect.",
+      "lien": "https://arstechnica.com/science/2027/01/bacterial-debris-can-reset-cells-internal-clocks/",
+      "pubDate": "2027-01-01T17:01:02.000Z"
+    },
+    {
+      "id": "culture-un apero avec sabrina ouazani je-0",
+      "topicKey": "culture",
+      "topicLabel": "Culture",
+      "source": "Le Monde Culture",
+      "perspective": "France / UE",
+      "kind": "independent",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Un apéro avec Sabrina Ouazani : « Je me suis toujours battue pour sortir des cases »",
+      "resume": "Chaque semaine, « L’Epoque » paie son coup. L’actrice originaire de La Courneuve, en Seine-Saint-Denis, revient sur son riche parcours depuis le début de sa carrière, à 13 ans. La prochaine étape : une pièce, « Hier encore », au théâtre…",
+      "lien": "https://www.lemonde.fr/m-perso/article/2027/01/01/un-apero-avec-sabrina-ouazani-je-me-suis-toujours-battue-pour-sortir-des-cases_6827330_4497916.html",
+      "pubDate": "2027-01-01T17:00:06.000Z"
+    },
+    {
+      "id": "culture-le groupe britannique the who an-0",
+      "topicKey": "culture",
+      "topicLabel": "Culture",
+      "source": "France Info Culture",
+      "perspective": "France / UE",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Le groupe britannique The Who annonce la sortie d'un album en 2027",
+      "resume": "Cette annonce intervient plus d'un an apr&#xE8;s la tourn&#xE9;e d'adieu nord-am&#xE9;ricaine du groupe, baptis&#xE9;e \"The Song Is Over\", qui s'&#xE9;tait achev&#xE9;e le 1er&#xA0;octobre 2025 en Californie.",
+      "lien": "https://www.franceinfo.fr/culture/musique/le-groupe-britannique-the-who-annonce-la-sortie-d-un-album-en-2027_8352707.html#xtor=RSS-3-%5Bculture%5D",
+      "pubDate": "2027-01-01T16:57:34.000Z"
+    },
+    {
+      "id": "tech-anthropic says it unintentionall-0",
+      "topicKey": "tech",
+      "topicLabel": "Tech & sciences",
+      "source": "The Verge",
+      "perspective": "US / Tech",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+      "resume": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that \"Sift doesn't need all this data, and…",
+      "lien": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+      "pubDate": "2027-01-01T16:56:47.000Z"
+    },
+    {
+      "id": "culture-ang xe9 lique kidjo xa0 cette xe-1",
+      "topicKey": "culture",
+      "topicLabel": "Culture",
+      "source": "France Info Culture",
+      "perspective": "France / UE",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Ang&#xE9;lique Kidjo&#xA0;: \"Cette &#xE9;toile sur Hollywood Boulevard est pour mes parents et pour les femmes du monde entier\"",
+      "resume": "L'autrice, compositrice et interpr&#xE8;te b&#xE9;ninoise Ang&#xE9;lique Kidjo est l'invit&#xE9;e exceptionnelle, toute cette semaine du Monde d'&#xC9;lodie, &#xE0; l'occasion de la sortie de son album \"Hope!!\" et de ses concerts en…",
+      "lien": "https://www.franceinfo.fr/replay-radio/le-monde-d-elodie/angelique-kidjo-cette-etoile-sur-hollywood-boulevard-est-pour-mes-parents-et-pour-les-femmes-du-monde-entier_8314497.html#xtor=RSS-3-%5Bculture%5D",
+      "pubDate": "2027-01-01T16:50:02.000Z"
+    },
+    {
+      "id": "monde-israeli tanks advance in souther-2",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Israeli tanks advance in southern Syria on first day of 2027",
+      "resume": "Israeli tanks advanced into the Wadi al-Raqad area of Daraa on the first day of 2027",
+      "lien": "https://www.aljazeera.com/video/newsfeed/2027/1/1/israeli-tanks-advance-in-southern-syria-on-first-day-of-2027?traffic_source=rss",
+      "pubDate": "2027-01-01T16:47:45.000Z"
+    },
+    {
+      "id": "monde-blocage des financements commiss-1",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France Info Monde",
@@ -18,7 +214,21 @@
       "pubDate": "2027-01-01T16:31:35.000Z"
     },
     {
-      "id": "culture-ambient muzak musique d ameublem-0",
+      "id": "monde-chinese astronauts ring in 2027 -3",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Chinese astronauts ring in 2027 from orbit",
+      "resume": "China’s three astronauts aboard the Tiangong Space Station welcomed 2027 from 400km above Earth.",
+      "lien": "https://www.aljazeera.com/video/newsfeed/2027/1/1/chinese-astronauts-ring-in-2027-from-orbit?traffic_source=rss",
+      "pubDate": "2027-01-01T16:30:47.000Z"
+    },
+    {
+      "id": "culture-ambient muzak musique d ameublem-2",
       "topicKey": "culture",
       "topicLabel": "Culture",
       "source": "France Info Culture",
@@ -32,7 +242,7 @@
       "pubDate": "2027-01-01T16:30:02.000Z"
     },
     {
-      "id": "culture-la france f xea te le nouvel an-1",
+      "id": "culture-la france f xea te le nouvel an-3",
       "topicKey": "culture",
       "topicLabel": "Culture",
       "source": "France Info Culture",
@@ -60,7 +270,7 @@
       "pubDate": "2027-01-01T16:22:45.000Z"
     },
     {
-      "id": "tech-meet the nsa 039 s top secret hi-0",
+      "id": "tech-meet the nsa 039 s top secret hi-1",
       "topicKey": "tech",
       "topicLabel": "Tech & sciences",
       "source": "Ars Technica",
@@ -88,7 +298,7 @@
       "pubDate": "2027-01-01T16:17:08.000Z"
     },
     {
-      "id": "sante-ct scans on asymptomatic patient-1",
+      "id": "sante-ct scans on asymptomatic patient-2",
       "topicKey": "sante",
       "topicLabel": "Santé",
       "source": "The Guardian Health",
@@ -116,7 +326,7 @@
       "pubDate": "2027-01-01T16:11:15.000Z"
     },
     {
-      "id": "culture-louie p xe9 rez cofondateur du g-2",
+      "id": "culture-louie p xe9 rez cofondateur du g-4",
       "topicKey": "culture",
       "topicLabel": "Culture",
       "source": "France Info Culture",
@@ -130,7 +340,7 @@
       "pubDate": "2027-01-01T16:10:52.000Z"
     },
     {
-      "id": "declarations-houthis report 11 fatalities in -0",
+      "id": "declarations-houthis report 11 fatalities in -3",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -144,7 +354,7 @@
       "pubDate": "2027-01-01T16:07:53.000Z"
     },
     {
-      "id": "monde-franklin expedition wreck dives -0",
+      "id": "monde-franklin expedition wreck dives -4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -172,7 +382,7 @@
       "pubDate": "2027-01-01T16:00:08.000Z"
     },
     {
-      "id": "culture-joan miro artiste affranchi des -0",
+      "id": "culture-joan miro artiste affranchi des -1",
       "topicKey": "culture",
       "topicLabel": "Culture",
       "source": "Le Monde Culture",
@@ -195,9 +405,9 @@
       "lang": "fr-FR",
       "isDeclaration": false,
       "titre": "Au Zimbabwe, le pari risqué de la transformation locale de lithium",
-      "resume": "L’embargo zimbabwéen sur les exportations de concentré de lithium entre en vigueur le 1ᵉʳ janvier. Destiné à inciter les industriels à produire du sulfate de lithium, davantage valorisé, la majorité d’entre eux n’en ont pas encore les…",
+      "resume": "L’embargo zimbabwéen sur les exportations de concentré de lithium entre en vigueur le 1er janvier. Alors qu’il est destiné à inciter les industriels à produire du sulfate de lithium, davantage valorisé, la majorité d’entre eux n’en ont pas…",
       "lien": "https://www.lemonde.fr/afrique/article/2027/01/01/au-zimbabwe-le-pari-risque-de-la-transformation-locale-de-lithium_6827319_3212.html",
-      "pubDate": "2027-01-01T15:58:05.000Z"
+      "pubDate": "2027-01-01T15:58:04.000Z"
     },
     {
       "id": "environnement-tempete eric les images de son p-0",
@@ -214,7 +424,7 @@
       "pubDate": "2027-01-01T15:50:03.000Z"
     },
     {
-      "id": "monde-lame duck trump and a democrat c-1",
+      "id": "monde-lame duck trump and a democrat c-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -228,21 +438,7 @@
       "pubDate": "2027-01-01T15:48:31.000Z"
     },
     {
-      "id": "monde-kashmiri man mourns 28 family me-2",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Kashmiri man mourns 28 family members killed in avalanche",
-      "resume": "At least 73 people are feared dead after avalanches hit Indian-administered Kashmir’s Gurez Valley.",
-      "lien": "https://www.aljazeera.com/video/newsfeed/2027/1/1/1-1-sv-gurez-avalanche-family-loss?traffic_source=rss",
-      "pubDate": "2027-01-01T15:42:13.000Z"
-    },
-    {
-      "id": "declarations-trump calls on representatives o-1",
+      "id": "declarations-trump calls on representatives o-4",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -270,20 +466,6 @@
       "pubDate": "2027-01-01T15:34:31.000Z"
     },
     {
-      "id": "monde-cuba s castro makes first addres-3",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Cuba’s Castro makes first address since US attack",
-      "resume": "Castro stepped down as Communist Party leader in 2021 but remains influential in Cuba&#039;s political sphere.",
-      "lien": "https://www.aljazeera.com/news/2027/1/1/cubas-castro-makes-first-address-since-us-attack?traffic_source=rss",
-      "pubDate": "2027-01-01T15:30:23.000Z"
-    },
-    {
       "id": "tech-les jeux video preferes des lect-1",
       "topicKey": "tech",
       "topicLabel": "Tech & sciences",
@@ -298,7 +480,7 @@
       "pubDate": "2027-01-01T15:30:11.000Z"
     },
     {
-      "id": "culture-rock fran xe7 ais xa0 cinq group-3",
+      "id": "culture-rock fran xe7 ais xa0 cinq group-5",
       "topicKey": "culture",
       "topicLabel": "Culture",
       "source": "France Info Culture",
@@ -310,20 +492,6 @@
       "resume": "En marge de l'industrie musicale, ils ont sorti un premier album remarquable en 2026. Entre rock vintage, postpunk, britpop ou hybridation inclassable, tour d'horizon des p&#xE9;pites d'une sc&#xE8;ne rock hexagonale alternative, mais…",
       "lien": "https://www.franceinfo.fr/culture/musique/rock-francais-cinq-groupes-prometteurs-a-ecouter-ou-a-voir-en-concert-en-2027_8339717.html#xtor=RSS-3-%5Bculture%5D",
       "pubDate": "2027-01-01T15:29:05.000Z"
-    },
-    {
-      "id": "culture-un chef russe un ballet dans l a-4",
-      "topicKey": "culture",
-      "topicLabel": "Culture",
-      "source": "France Info Culture",
-      "perspective": "France / UE",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Un chef russe, un ballet dans l'Acad&#xE9;mie des sciences, les Petites Chanteuses de Vienne&#x2026; Voici dix instantan&#xE9;s marquants du prestigieux concert du Nouvel An 2027 &#xE0; Vienne",
-      "resume": "Joyeux et enchanteur&#xA0;: le rendez-vous du Musikverein a tenu ses promesses ce vendredi 1er&#xA0;janvier, malgr&#xE9; la controverse qui l'a pr&#xE9;c&#xE9;d&#xE9;.",
-      "lien": "https://www.franceinfo.fr/culture/musique/un-chef-russe-un-ballet-dans-l-academie-des-sciences-les-petites-chanteuses-de-vienne-voici-dix-instantanes-marquants-du-prestigieux-concert-du-nouvel-an-2027-a-vienne_8352389.html#xtor=RSS-3-%5Bculture%5D",
-      "pubDate": "2027-01-01T15:24:13.000Z"
     },
     {
       "id": "monde-pourquoi l ia mise sur l estheti-1",
@@ -368,35 +536,7 @@
       "pubDate": "2027-01-01T15:15:04.000Z"
     },
     {
-      "id": "monde-tens of thousands rally in istan-4",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Tens of thousands rally in Istanbul in support of Palestine",
-      "resume": "Fourth New Year&#039;s Day rally in Turkiye calls for end to Israel&#039;s genocidal war in Gaza.",
-      "lien": "https://www.aljazeera.com/news/2027/1/1/tens-of-thousands-rally-in-istanbul-in-support-of-palestine?traffic_source=rss",
-      "pubDate": "2027-01-01T15:14:24.000Z"
-    },
-    {
-      "id": "economie-la circulation des trains pertur-1",
-      "topicKey": "economie",
-      "topicLabel": "Économie",
-      "source": "France Info Éco",
-      "perspective": "France / UE",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "La circulation des trains perturb&#xE9;e dans presque toutes les r&#xE9;gions et de nombreux foyers priv&#xE9;s d'&#xE9;lectricit&#xE9;, en raison de la temp&#xEA;te Eric",
-      "resume": "Seules l'Occitanie et la r&#xE9;gion Provence-Alpes-C&#xF4;te d'Azur sont pour l'instant &#xE9;pargn&#xE9;es par les restrictions de circulation sur le r&#xE9;seau ferroviaire. Des coupures d'&#xE9;lectricit&#xE9; sont &#xE9;galement…",
-      "lien": "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/tempetes/la-circulation-des-trains-perturbee-dans-quasiment-toutes-les-regions-en-raison-de-la-tempete-eric_8311656.html#xtor=RSS-3-%5Beconomie%5D",
-      "pubDate": "2027-01-01T15:11:28.000Z"
-    },
-    {
-      "id": "declarations-next five years may be worst in -2",
+      "id": "declarations-next five years may be worst in -5",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -410,7 +550,7 @@
       "pubDate": "2027-01-01T15:11:19.000Z"
     },
     {
-      "id": "monde-que les conflits se r xe8 glent -2",
+      "id": "monde-que les conflits se r xe8 glent -3",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France Info Monde",
@@ -424,7 +564,21 @@
       "pubDate": "2027-01-01T15:07:34.000Z"
     },
     {
-      "id": "economie-sunshine saturday britons holida-1",
+      "id": "declarations-declaration du ministre miller a-3",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "Google News · France/UE",
+      "perspective": "Déclarations FR/UE",
+      "kind": "aggregator",
+      "lang": "fr-FR",
+      "isDeclaration": true,
+      "titre": "Déclaration du ministre Miller à l’occasion du Nouvel An 2027 et du lancement des célébrations de Canada 160 - Canada.ca",
+      "resume": "Déclaration du ministre Miller à l’occasion du Nouvel An 2027 et du lancement des célébrations de Canada 160 &nbsp;&nbsp; Canada.ca",
+      "lien": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOVlpxcWIwbEI3bzZPcU95dnk0VHg1RndGYWNhQk1sQ0hnc0FLQ3p2Q1NsbXVKcEI5ZE1oWlE4Yzh0TUxVbVdxVG1MeDVjUnFwTFpwS1I0Ync2REgyWkd6b3VnelVtemNEY1hUSnZMVnVzSWQxbjJmelJBVVhQYVRfZVN1UkhQS3FLVFFsMnRPMFI1TVFpVGJqdUhCMHRxZ3V3bFFrUENtaFFiMlF3R0Z0VlNmTTZQbHF0T3U2Tm9Vd0FVaXBxbERlWEZrSXdkYTUxLVVWbHJCLXQwb2dKUm5USDc3WVZxVkg1UVl4WXh1QWtYLUxrMEVKSV9LN2t0MndUd2Fqa3Nn?oc=5",
+      "pubDate": "2027-01-01T15:02:40.000Z"
+    },
+    {
+      "id": "economie-sunshine saturday britons holida-0",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "The Guardian Business",
@@ -480,7 +634,7 @@
       "pubDate": "2027-01-01T15:00:08.000Z"
     },
     {
-      "id": "monde-l iran d xe9 ment avoir fourni d-3",
+      "id": "monde-l iran d xe9 ment avoir fourni d-4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France Info Monde",
@@ -494,21 +648,7 @@
       "pubDate": "2027-01-01T14:58:22.000Z"
     },
     {
-      "id": "monde-chaos erupts during netherlands -5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Chaos erupts during Netherlands’ first NYE under fireworks ban",
-      "resume": "Dozens were arrested in Rotterdam on NYE as people attacked police with fireworks.",
-      "lien": "https://www.aljazeera.com/video/newsfeed/2027/1/1/chaos-erupts-during-netherlands-first-nye-under-fireworks-ban?traffic_source=rss",
-      "pubDate": "2027-01-01T14:57:25.000Z"
-    },
-    {
-      "id": "monde-nous allons voir si c est effica-1",
+      "id": "monde-nous allons voir si c est effica-2",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France Info Monde",
@@ -522,21 +662,7 @@
       "pubDate": "2027-01-01T14:56:30.000Z"
     },
     {
-      "id": "declarations-ukrainian aggression kills 14 ch-3",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Ukrainian aggression kills 14 children in DPR over year — ombudswoman",
-      "resume": "According to information from the DPR Department for Documenting Ukrainian War Crimes, 88 children were injured during this period",
-      "lien": "https://tass.com/emergencies/2244109",
-      "pubDate": "2027-01-01T14:38:03.000Z"
-    },
-    {
-      "id": "monde-frappes am xe9 ricaines xe0 cuba-4",
+      "id": "monde-frappes am xe9 ricaines xe0 cuba-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France Info Monde",
@@ -548,20 +674,6 @@
       "resume": "Mise en application une premi&#xE8;re fois en 1954, cette loi a &#xE9;t&#xE9; exhum&#xE9;e par le chef d'Etat am&#xE9;ricain jeudi dans la foul&#xE9;e de l'attaque qu'il a lui-m&#xEA;me ordonn&#xE9;e afin d'identifier tout individu affiler…",
       "lien": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/frappes-americaines-a-cuba-quelle-est-cette-loi-anticommuniste-datant-de-la-guerre-froide-et-ressuscitee-par-donald-trump_8352383.html#xtor=RSS-3-%5Bmonde%5D",
       "pubDate": "2027-01-01T14:33:53.000Z"
-    },
-    {
-      "id": "declarations-army reveals number of lebanese -4",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Army reveals number of Lebanese troops injured in clashes with protesters in Beirut",
-      "resume": "The Lebanese army command warned that it will take firm action against the organizers of the unrest",
-      "lien": "https://tass.com/world/2244107",
-      "pubDate": "2027-01-01T14:18:26.000Z"
     },
     {
       "id": "monde-la remise en cause de l espace s-2",
@@ -578,7 +690,7 @@
       "pubDate": "2027-01-01T14:17:08.000Z"
     },
     {
-      "id": "tech-disney rings in the new year wit-1",
+      "id": "tech-disney rings in the new year wit-2",
       "topicKey": "tech",
       "topicLabel": "Tech & sciences",
       "source": "Ars Technica",
@@ -606,20 +718,6 @@
       "pubDate": "2027-01-01T14:04:23.000Z"
     },
     {
-      "id": "monde-a gaza des frappes isra xe9 lien-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "France Info Monde",
-      "perspective": "France / UE",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "A Gaza, des frappes isra&#xE9;liennes font au moins 15&#xA0;morts, dont deux enfants",
-      "resume": "\"Les gens &#xE9;taient en train de c&#xE9;l&#xE9;brer l'ann&#xE9;e 2027, pendant que nous la marquions dans le sang\", a d&#xE9;clar&#xE9; un membre d'une famille endeuill&#xE9;e.",
-      "lien": "https://www.franceinfo.fr/monde/proche-orient/israel-palestine/a-gaza-des-frappes-israeliennes-font-15-morts-dont-deux-enfants_8352491.html#xtor=RSS-3-%5Bmonde%5D",
-      "pubDate": "2027-01-01T14:01:17.000Z"
-    },
-    {
       "id": "chine_asie-why donald trump s white house r-0",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
@@ -634,7 +732,7 @@
       "pubDate": "2027-01-01T14:00:26.000Z"
     },
     {
-      "id": "sante-ballet without barriers how smar-2",
+      "id": "sante-ballet without barriers how smar-3",
       "topicKey": "sante",
       "topicLabel": "Santé",
       "source": "The Guardian Health",
@@ -760,21 +858,7 @@
       "pubDate": "2027-01-01T13:43:58.000Z"
     },
     {
-      "id": "declarations-three men injured in grenade exp-5",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Three men injured in grenade explosion in Kiev — police",
-      "resume": "The injured have been hospitalized, and investigators are working at the scene",
-      "lien": "https://tass.com/emergencies/2244105",
-      "pubDate": "2027-01-01T13:43:48.000Z"
-    },
-    {
-      "id": "environnement-en direct tempete eric 400 000 f-1",
+      "id": "environnement-en direct la tempete eric quitte-1",
       "topicKey": "environnement",
       "topicLabel": "Environnement",
       "source": "Le Monde Planète",
@@ -782,8 +866,8 @@
       "kind": "independent",
       "lang": "fr-FR",
       "isDeclaration": false,
-      "titre": "EN DIRECT, tempête Eric : 400 000 foyers étaient privés d’électricité en France à 15 heures, selon Enedis ; la tempête quitte la Bretagne et se dirige vers l’Est",
-      "resume": "La tempête touche vendredi plus des deux tiers de la France hexagonale : 60 départements sont placés en vigilance orange, voire rouge pour les Landes et la Gironde. La pluie et le vent fort pourraient provoquer des inondations et des…",
+      "titre": "EN DIRECT, la tempête Eric quitte la Bretagne et se dirige vers l’est ; des craintes autour des déplacements des vacanciers en montagne",
+      "resume": "La tempête touche vendredi plus des deux tiers de la France hexagonale : une soixantaine de départements sont placés en vigilance orange, voire rouge pour les Landes et la Gironde. 400 000 foyers étaient privés d’électricité en France à 15…",
       "lien": "https://www.lemonde.fr/planete/live/2027/01/01/en-direct-tempete-eric-la-prefecture-de-gironde-appelle-a-la-plus-grande-vigilance-face-aux-risques-de-pluie-inondations-mais-aussi-de-vent-de-crues-et-de-vagues-submersion_6827295_3244.html",
       "pubDate": "2027-01-01T13:40:34.000Z"
     },
@@ -802,7 +886,7 @@
       "pubDate": "2027-01-01T13:27:18.000Z"
     },
     {
-      "id": "tech-what to expect at ces 2027-2",
+      "id": "tech-what to expect at ces 2027-3",
       "topicKey": "tech",
       "topicLabel": "Tech & sciences",
       "source": "The Verge",
@@ -858,7 +942,7 @@
       "pubDate": "2027-01-01T13:12:54.000Z"
     },
     {
-      "id": "monde-news of kashmir avalanche did no-1",
+      "id": "monde-kashmir villagers tell bbc they -1",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "BBC World",
@@ -866,8 +950,8 @@
       "kind": "public",
       "lang": "en-US",
       "isDeclaration": false,
-      "titre": "News of Kashmir avalanche did not reach outside world for days, locals tell BBC",
-      "resume": "Villagers say they were left to search for survivors on their own as mobile networks were down and roads blocked.",
+      "titre": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+      "resume": "Local people were left to search for survivors on their own as mobile networks were down and roads blocked.",
       "lien": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
       "pubDate": "2027-01-01T13:10:09.000Z"
     },
@@ -886,7 +970,7 @@
       "pubDate": "2027-01-01T13:01:00.000Z"
     },
     {
-      "id": "tech-strange prehistoric squid was th-2",
+      "id": "tech-strange prehistoric squid was th-3",
       "topicKey": "tech",
       "topicLabel": "Tech & sciences",
       "source": "Ars Technica",
@@ -1012,7 +1096,7 @@
       "pubDate": "2027-01-01T12:09:13.000Z"
     },
     {
-      "id": "tech-physical ai s big year came with-3",
+      "id": "tech-physical ai s big year came with-4",
       "topicKey": "tech",
       "topicLabel": "Tech & sciences",
       "source": "Ars Technica",
@@ -1026,7 +1110,7 @@
       "pubDate": "2027-01-01T12:00:59.000Z"
     },
     {
-      "id": "sante-we demand accountability how a w-3",
+      "id": "sante-we demand accountability how a w-4",
       "topicKey": "sante",
       "topicLabel": "Santé",
       "source": "The Guardian Health",
@@ -1096,21 +1180,7 @@
       "pubDate": "2027-01-01T11:45:00.000Z"
     },
     {
-      "id": "culture-la ville nous appartient the pit-5",
-      "topicKey": "culture",
-      "topicLabel": "Culture",
-      "source": "France Info Culture",
-      "perspective": "France / UE",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "\"La ville nous appartient\", \"The Pitt\", \"Neuromancien\"&#x2026; Quelles s&#xE9;ries vous attendent en janvier&#xA0;2027&#xA0;?",
-      "resume": "De Hugh Laurie &#xE0; Jamie Dornan, en passant par C&#xE9;cile de France et Simon Abkarian&#xA0;: un casting cinq &#xE9;toiles, des enqu&#xEA;tes, Mussolini qui prend le pouvoir et de la grande science-fiction dans notre s&#xE9;lection…",
-      "lien": "https://www.franceinfo.fr/culture/series/la-ville-nous-appartient-the-pitt-neuromancien-quelles-series-vous-attendent-en-janvier-2027_8348663.html#xtor=RSS-3-%5Bculture%5D",
-      "pubDate": "2027-01-01T11:36:52.000Z"
-    },
-    {
-      "id": "sante-death of doctor jailed by china -4",
+      "id": "sante-death of doctor jailed by china -5",
       "topicKey": "sante",
       "topicLabel": "Santé",
       "source": "The Guardian Health",
@@ -1194,7 +1264,7 @@
       "pubDate": "2027-01-01T10:43:50.000Z"
     },
     {
-      "id": "declarations-raul castro says cuba will overc-3",
+      "id": "declarations-raul castro says cuba will overc-4",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "Google News · Dirigeants",
@@ -1236,7 +1306,7 @@
       "pubDate": "2027-01-01T10:36:02.000Z"
     },
     {
-      "id": "culture-musiques afro caribeennes nos co-1",
+      "id": "culture-musiques afro caribeennes nos co-2",
       "topicKey": "culture",
       "topicLabel": "Culture",
       "source": "Le Monde Culture",
@@ -1328,7 +1398,7 @@
       "kind": "public",
       "lang": "fr-FR",
       "isDeclaration": false,
-      "titre": "Venezuela: six mois après les séismes de La Guaira, une vie précaire et toujours la recherche des morts",
+      "titre": "Venezuela: six mois après les séismes, un quotidien marqué par la précarité et l'interminable recherche des morts",
       "resume": "Sur la côte caraïbe du Venezuela, six mois après le double tremblement de terre qui a secoué l’État de La Guaira, la vie reste très compliquée pour de nombreuses victimes. Les fêtes de fin d’année n’ont fait que raviver une douleur…",
       "lien": "https://www.rfi.fr/fr/am%C3%A9riques/20270101-venezuela-six-mois-apr%C3%A8s-les-s%C3%A9ismes-de-la-guaira-une-vie-pr%C3%A9caire-et-la-recherche-des-morts",
       "pubDate": "2027-01-01T09:27:29.000Z"
@@ -1359,20 +1429,6 @@
       "titre": "Réduire le tabac en même temps que l’alcool, un duo gagnant",
       "resume": "Le Défi de janvier et le Dry January sont une invitation à faire une pause dans sa consommation d’alcool. Et, pour un plus grand bénéfice encore, l’occasion de réduire le tabac, le mélange des deux produits démultipliant leur nocivité.",
       "lien": "https://www.lemonde.fr/sciences/article/2027/01/01/reduire-le-tabac-en-meme-temps-que-l-alcool-un-duo-gagnant_6827292_1650684.html",
-      "pubDate": "2027-01-01T09:00:16.000Z"
-    },
-    {
-      "id": "sante-young men are you under pressure-5",
-      "topicKey": "sante",
-      "topicLabel": "Santé",
-      "source": "The Guardian Health",
-      "perspective": "UK / Santé",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Young men: are you under pressure over your fitness and appearance?",
-      "resume": "How do you feel about the way you look? Are you taking steps to try to change it? We would like to hear from you As we enter the new year, we again face the annual push to lose weight, join the gym and get fit. There has long been an…",
-      "lien": "https://www.theguardian.com/society/2027/jan/01/young-men-pressure-fitness-appearance-diet-looksmaxxing",
       "pubDate": "2027-01-01T09:00:16.000Z"
     },
     {
@@ -1558,7 +1614,7 @@
       "pubDate": "2027-01-01T07:01:23.000Z"
     },
     {
-      "id": "culture-dans le cas de j k rowling comme-2",
+      "id": "culture-dans le cas de j k rowling comme-3",
       "topicKey": "culture",
       "topicLabel": "Culture",
       "source": "Le Monde Culture",
@@ -1626,62 +1682,6 @@
       "resume": "We have selected seven stories from this week’s news across Hong Kong, mainland China, the wider Asia region and beyond that resonated with our readers and shed light on topical issues. If you would like to see more of our reporting,…",
       "lien": "https://www.scmp.com/news/world/article/3380037/zheng-qinwens-ai-start-investment-ishowspeed-visits-malaysia-scmps-7-highlights",
       "pubDate": "2027-01-01T06:41:29.000Z"
-    },
-    {
-      "id": "economie-hong kong expects more rate rise-2",
-      "topicKey": "economie",
-      "topicLabel": "Économie",
-      "source": "SCMP Business",
-      "perspective": "Asie / Économie",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Hong Kong expects more rate rises in 2027, cost of funding to get higher: analysts",
-      "resume": "Hong Kong commercial banks could increase interest rates again in 2027, while the US Federal Reserve is expected to press ahead with an interest-rate increase of up to half a percentage point this year, which is set to raise the city’s…",
-      "lien": "https://www.scmp.com/business/article/3380026/hong-kong-expects-more-rate-rises-2027-cost-funding-get-higher-analysts",
-      "pubDate": "2027-01-01T06:30:09.000Z"
-    },
-    {
-      "id": "economie-au japon les machines xe0 pince -5",
-      "topicKey": "economie",
-      "topicLabel": "Économie",
-      "source": "France Info Éco",
-      "perspective": "France / UE",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Au Japon, les machines &#xE0; pince des salles d&#x2019;arcade permettent d&#xE9;sormais de gagner de la nourriture",
-      "resume": "Face &#xE0; la baisse du pouvoir d&#x2019;achat, les Japonais sont de plus en plus nombreux &#xE0; fr&#xE9;quenter les salles d&#x2019;arcade pour tenter de gagner des produits alimentaires pour quelques centimes d&#x2019;euro.",
-      "lien": "https://www.franceinfo.fr/replay-radio/bientot-chez-vous/au-japon-les-machines-a-pince-des-salles-d-arcade-permettent-desormais-de-gagner-de-la-nourriture_8324916.html#xtor=RSS-3-%5Beconomie%5D",
-      "pubDate": "2027-01-01T06:25:55.000Z"
-    },
-    {
-      "id": "chine_asie-rescuers search for avalanche su-2",
-      "topicKey": "chine_asie",
-      "topicLabel": "Chine & Asie",
-      "source": "SCMP Asia",
-      "perspective": "Asie-Pacifique",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Rescuers search for avalanche survivors in Kashmir where dozens are feared dead",
-      "resume": "Rescuers were searching through thick layers of snow Friday for survivors and bodies, a day after authorities in Indian-controlled Kashmir said at least 65 people were feared dead in an avalanche that buried a remote Himalayan village.…",
-      "lien": "https://www.scmp.com/news/asia/south-asia/article/3380034/rescuers-search-avalanche-survivors-kashmir-where-dozens-are-feared-dead",
-      "pubDate": "2027-01-01T06:18:54.000Z"
-    },
-    {
-      "id": "sante-ce qui change le 1er janvier pou-4",
-      "topicKey": "sante",
-      "topicLabel": "Santé",
-      "source": "Le Monde Santé",
-      "perspective": "France / UE",
-      "kind": "independent",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Ce qui change le 1er janvier pour le budget des ménages",
-      "resume": "Smic, retraites, prix des timbres, frais de santé, impôts, prime de naissance, aides au logement : la nouvelle année s’accompagne, comme toujours, d’une ribambelle de changements touchant aux finances personnelles.",
-      "lien": "https://www.lemonde.fr/argent/article/2027/01/01/ce-qui-change-le-1er-janvier-pour-le-budget-des-menages_6064885_1657008.html",
-      "pubDate": "2027-01-01T06:16:43.000Z"
     }
   ]
 }
