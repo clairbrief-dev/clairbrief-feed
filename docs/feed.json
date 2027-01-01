@@ -1,10 +1,444 @@
 {
-  "generatedAt": "2027-01-01T06:57:58.520Z",
+  "generatedAt": "2027-01-01T08:11:24.811Z",
   "count": 120,
-  "sourcesCount": 30,
+  "sourcesCount": 31,
   "items": [
     {
-      "id": "economie-gr xe2 ce xe0 un nouveau calcul -0",
+      "id": "declarations-collective fortunes of 500 wealt-0",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Collective fortunes of 500 wealthiest people rise by $617 bln in 2026 — agency",
+      "resume": "Bloomberg points out that 2026 \"was a year that saw the creation of history’s first trillionaire\"",
+      "lien": "https://tass.com/economy/2244025",
+      "pubDate": "2027-01-01T08:04:37.000Z"
+    },
+    {
+      "id": "economie-police place byd electronic exec-0",
+      "topicKey": "economie",
+      "topicLabel": "Économie",
+      "source": "SCMP Business",
+      "perspective": "Asie / Économie",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Police place BYD Electronic executive in custody; firm says not related to business",
+      "resume": "A senior executive at BYD Electronic, the Hong Kong-listed subsidiary of Chinese electric vehicle giant BYD, has been placed in criminal custody by Chinese police, with the company saying the matter was unrelated to its business affairs.…",
+      "lien": "https://www.scmp.com/business/article/3380048/police-place-byd-electronic-executive-custody-firm-says-not-related-business",
+      "pubDate": "2027-01-01T08:01:50.000Z"
+    },
+    {
+      "id": "tech-china s lifestyle app rednote qu-0",
+      "topicKey": "tech",
+      "topicLabel": "Tech & sciences",
+      "source": "SCMP Tech",
+      "perspective": "Asie / Tech",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "China’s lifestyle app Rednote quietly makes AI push with Dots models",
+      "resume": "Rednote is best known as a Chinese lifestyle app for travel itineraries, health tips and shopping inspiration. But on Hugging Face, its open-source AI models have quietly amassed nearly 11 million downloads, making the Shanghai-based firm…",
+      "lien": "https://www.scmp.com/tech/tech-trends/article/3379950/chinas-lifestyle-app-rednote-quietly-makes-ai-push-dots-models",
+      "pubDate": "2027-01-01T08:00:10.000Z"
+    },
+    {
+      "id": "environnement-des crues a la secheresse le gra-0",
+      "topicKey": "environnement",
+      "topicLabel": "Environnement",
+      "source": "Le Monde Planète",
+      "perspective": "France / UE",
+      "kind": "independent",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Des crues à la sécheresse, le grand écart hydrologique de la France en 2026 : « Trouver de si forts contrastes est impossible sans changement climatique »",
+      "resume": "Après un hiver 2025-2026 marqué par des inondations d’ampleur, la France a subi une sécheresse longue et intense. Un revirement lourd de conséquences pour les terres agricoles et pour les habitations soumises aux mouvements de terrain.",
+      "lien": "https://www.lemonde.fr/planete/article/2027/01/01/des-crues-a-la-secheresse-le-grand-ecart-hydrologique-de-la-france-en-2026-trouver-de-si-forts-contrastes-est-impossible-sans-changement-climatique_6827286_3244.html",
+      "pubDate": "2027-01-01T08:00:06.000Z"
+    },
+    {
+      "id": "monde-reportage xc7 a nous para xee tr-3",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "France Info Monde",
+      "perspective": "France / UE",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "REPORTAGE. \"&#xC7;a nous para&#xEE;trait &#xE9;trange d'aller en bo&#xEE;te de nuit\"&#xA0;: &#xE0; Crans-Montana, un r&#xE9;veillon entre festivit&#xE9;s et recueillement, un an apr&#xE8;s l'incendie meurtrier",
+      "resume": "Un an apr&#xE8;s le drame du Constellation, qui a fait 41 morts et 115 bless&#xE9;s, la station de ski suisse a retrouv&#xE9; son effervescence hivernale. Mais entre les hommages aux victimes et l'envie de c&#xE9;l&#xE9;brer la nouvelle…",
+      "lien": "https://www.franceinfo.fr/faits-divers/incendie-dans-un-bar-de-crans-montana-en-suisse/reportage-ca-nous-paraitrait-etrange-d-aller-en-boite-de-nuit-a-crans-montana-un-reveillon-entre-festivites-et-recueillement-un-an-apres-l-incendie-meurtrier_8351915.html#xtor=RSS-3-%5Bmonde%5D",
+      "pubDate": "2027-01-01T07:56:23.000Z"
+    },
+    {
+      "id": "monde-en direct la treve se poursuit e-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "France 24",
+      "perspective": "France / Int.",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "En direct : la trêve se poursuit en Ukraine, les Russes n'ont quasiment pas progressé en 2026",
+      "resume": "Selon une analyse par l'AFP des données de l'Institut pour l'étude de la guerre (ISW), les Russes n'ont quasiment pas progressé en 2026 sur le territoire ukrainien. Entrée en vigueur mercredi, la trêve du Nouvel An, qui a permis de faire…",
+      "lien": "https://www.france24.com/fr/europe/20270101-en-direct-la-tr%C3%AAve-se-pousuit-en-ukraine-les-russes-n-ont-quasiment-pas-progress%C3%A9-en-2026",
+      "pubDate": "2027-01-01T07:52:07.000Z"
+    },
+    {
+      "id": "economie-les cours du p xe9 trole reparte-0",
+      "topicKey": "economie",
+      "topicLabel": "Économie",
+      "source": "France Info Éco",
+      "perspective": "France / UE",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Les cours du p&#xE9;trole repartent &#xE0; la hausse face aux craintes de nouvelles frappes am&#xE9;ricaines sur l&#x2019;Iran",
+      "resume": "L'ann&#xE9;e 2027 d&#xE9;marre sur une nouvelle hausse des cours du brut sur le march&#xE9; international.",
+      "lien": "https://www.franceinfo.fr/replay-radio/le-brief-eco/les-cours-du-petrole-repartent-a-la-hausse-face-aux-craintes-de-nouvelles-frappes-americaines-sur-l-iran_8324919.html#xtor=RSS-3-%5Beconomie%5D",
+      "pubDate": "2027-01-01T07:51:34.000Z"
+    },
+    {
+      "id": "monde-more than 30 dead and dozens mis-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "BBC World",
+      "perspective": "UK / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "More than 30 dead and dozens missing in Kashmir avalanche that buried village",
+      "resume": "The death toll is expected to go up as rescue operations at the remote village in Gurez valley enter the second day.",
+      "lien": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+      "pubDate": "2027-01-01T07:50:49.000Z"
+    },
+    {
+      "id": "monde-trump says us working to get str-3",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "BBC World",
+      "perspective": "UK / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Trump says US working to get stranded Americans out of Cuba",
+      "resume": "The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this.",
+      "lien": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+      "pubDate": "2027-01-01T07:43:07.000Z"
+    },
+    {
+      "id": "monde-l union europeenne met fin a ses-4",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "RFI",
+      "perspective": "Francophonie / Monde",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "L'Union européenne met fin à ses importations de gaz naturel liquéfié russe",
+      "resume": "Pour certains, c’est une décision qui intervient bien trop tard, pour d’autres, elle est précipitée: depuis ce vendredi 1er janvier, l’Union européenne (UE) n’importe plus de gaz naturel liquéfié russe, dont l’Europe était extrêmement…",
+      "lien": "https://www.rfi.fr/fr/europe/20270101-l-union-europ%C3%A9enne-met-fin-%C3%A0-ses-importations-de-gaz-naturel-liqu%C3%A9fi%C3%A9-russe",
+      "pubDate": "2027-01-01T07:40:20.000Z"
+    },
+    {
+      "id": "monde-au moins trois personnes tu xe9 -0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "France Info Monde",
+      "perspective": "France / UE",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Au moins trois personnes tu&#xE9;es lors de violations par Moscou de la tr&#xEA;ve de Nouvel An, selon Kiev",
+      "resume": "L'Etat-major ukrainien a cependant pr&#xE9;cis&#xE9; que la Russie n'a pas lanc&#xE9; de missiles, de bombes a&#xE9;riennes, ni men&#xE9; \"d'attaques massives de drones\" durant la tr&#xEA;ve.",
+      "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/au-moins-trois-personnes-tuees-lors-de-violations-par-moscou-de-la-treve-de-nouvel-an-selon-kiev_8352242.html#xtor=RSS-3-%5Bmonde%5D",
+      "pubDate": "2027-01-01T07:31:28.000Z"
+    },
+    {
+      "id": "environnement-secheresse comment les sols et l-1",
+      "topicKey": "environnement",
+      "topicLabel": "Environnement",
+      "source": "Le Monde Planète",
+      "perspective": "France / UE",
+      "kind": "independent",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Sécheresse : comment les sols et les cours d’eau de votre région ont-ils traversé la crise de 2026 ?",
+      "resume": "« Le Monde » vous propose de visualiser les extrêmes hydrologiques rencontrés au cours de l’année 2026, caractérisée par le passage de crues d’ampleur à un étiage brutal et sévère.",
+      "lien": "https://www.lemonde.fr/planete/article/2027/01/01/secheresse-comment-les-sols-et-les-cours-d-eau-de-votre-region-ont-ils-traverse-la-crise-de-2026_6827285_3244.html",
+      "pubDate": "2027-01-01T07:30:12.000Z"
+    },
+    {
+      "id": "declarations-in new year address raul castro -1",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "In New Year address, Raul Castro says Cuba to overcome all obstacles",
+      "resume": "The Army General is confident that a better 2027 is possible",
+      "lien": "https://tass.com/world/2244023",
+      "pubDate": "2027-01-01T07:28:48.000Z"
+    },
+    {
+      "id": "sante-effets biologiques sant xe9 ment-0",
+      "topicKey": "sante",
+      "topicLabel": "Santé",
+      "source": "France Info Santé",
+      "perspective": "France / UE",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Effets biologiques, sant&#xE9; mentale, consommation &#xE0; long terme... Quels sont vraiment les bienfaits du \"dry january\" ?",
+      "resume": "Lanc&#xE9; au Royaume-Uni en 2013 puis en 2020 en France, le d&#xE9;fi du mois de janvier sans alcool a fait l'objet d'une vingtaine d'&#xE9;tudes scientifiques.",
+      "lien": "https://www.franceinfo.fr/replay-radio/le-vrai-du-faux/effets-biologiques-sante-mentale-consommation-a-long-terme-quels-sont-vraiment-les-bienfaits-du-dry-january_8314506.html#xtor=RSS-3-%5Bsante%5D",
+      "pubDate": "2027-01-01T07:22:45.000Z"
+    },
+    {
+      "id": "culture-video visionnez le traditionnel -0",
+      "topicKey": "culture",
+      "topicLabel": "Culture",
+      "source": "France Info Culture",
+      "perspective": "France / UE",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "VIDEO. Visionnez le traditionnel feu d'artifice du Nouvel An sur les Champs-Elys&#xE9;es, &#xE0; Paris",
+      "resume": "Le bouquet final du feu d'artifice a rendu hommage &#xE0; l'artiste DJ Mehdi, disparu il y a quinze ans, en diffusant son titre \"Signatune\", l'un des hymnes de la French Touch.",
+      "lien": "https://www.franceinfo.fr/culture/video-visionnez-le-traditionnel-feu-d-artifice-du-nouvel-an-sur-les-champs-elysees-a-paris_8352233.html#xtor=RSS-3-%5Bculture%5D",
+      "pubDate": "2027-01-01T07:22:35.000Z"
+    },
+    {
+      "id": "monde-wembanyama makes san antonio spu-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Wembanyama makes San Antonio Spurs history in win over Charlotte Hornets",
+      "resume": "Two-time NBA All-Star Wembanyama was devastating at the rim against the Hornets, throwing down half a dozen dunks.",
+      "lien": "https://www.aljazeera.com/sports/2027/1/1/victor-wembanyama-san-antonio-spurs-charlotte-hornets-nba-basketball?traffic_source=rss",
+      "pubDate": "2027-01-01T07:19:03.000Z"
+    },
+    {
+      "id": "economie-ce qui change le 1 janvier pour -0",
+      "topicKey": "economie",
+      "topicLabel": "Économie",
+      "source": "Le Monde Éco",
+      "perspective": "France / UE",
+      "kind": "independent",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Ce qui change le 1ᵉʳ janvier pour votre budget : gel des APL, hausse du prix du gaz et du passe Navigo, nouvelles règles du cumul emploi-retraite...",
+      "resume": "La définition des impayés de loyer se durcit, une cellule de régularisation fiscale est ouverte par Bercy et certains soins médicaux seront moins remboursés.",
+      "lien": "https://www.lemonde.fr/argent/article/2027/01/01/ce-qui-change-le-1-janvier-pour-votre-budget-gel-des-apl-hausse-du-prix-du-gaz-et-du-passe-navigo-nouvelles-regles-du-cumul-emploi-retraite_6826996_1657008.html",
+      "pubDate": "2027-01-01T07:18:57.000Z"
+    },
+    {
+      "id": "monde-tout quitter pour vivre dans un -0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Courrier Int.",
+      "perspective": "Presse internationale",
+      "kind": "independent",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Tout quitter pour vivre dans un autre pays, mais à quel prix ?",
+      "resume": "Une maison au bord d’un lac suédois, un studio zurichois, un village grec : des Européens racontent au “Times”, à “Die Zeit” et à “Omrop Fryslân”, la chaîne publique de la Frise néerlandaise, ce que leur a coûté leur installation. Et pas…",
+      "lien": "https://www.courrierinternational.com/article/temoignages-tout-quitter-pour-vivre-dans-un-autre-pays-mais-a-quel-prix_294438",
+      "pubDate": "2027-01-01T07:16:07.000Z"
+    },
+    {
+      "id": "monde-ukraine russie une tr xea ve fra-1",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "France Info Monde",
+      "perspective": "France / UE",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Ukraine / Russie : une tr&#xEA;ve fragile",
+      "resume": "La tr&#xEA;ve, conclue entre l'Ukraine et la Russie pour le Nouvel An sous la pression des &#xC9;tats-Unis, a &#xE9;t&#xE9; globalement respect&#xE9;e, mais elle est d&#xE9;j&#xE0; fragilis&#xE9;e. Des drones russes ont frapp&#xE9; la…",
+      "lien": "https://www.franceinfo.fr/replay-jt/franceinfo/21h-minuit/23-heures/ukraine-russie-une-treve-fragile_8352230.html#xtor=RSS-3-%5Bmonde%5D",
+      "pubDate": "2027-01-01T07:11:44.000Z"
+    },
+    {
+      "id": "monde-eisenkot is carrying on netanyah-1",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Eisenkot is carrying on Netanyahu’s settlement project",
+      "resume": "Israel’s allies are rewarding a change in leadership without demanding a change in policy towards Palestinians.",
+      "lien": "https://www.aljazeera.com/opinions/2027/1/1/eisenkot-is-carrying-on-netanyahus-settlement-project?traffic_source=rss",
+      "pubDate": "2027-01-01T07:10:41.000Z"
+    },
+    {
+      "id": "monde-as sudan war shifts to ethiopian-2",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "As Sudan war shifts to Ethiopian border, fears of a wider conflict mount",
+      "resume": "Sudan said it has evidence of the RSF launching drone attacks from Ethiopia, raising fears of a larger conflict.",
+      "lien": "https://www.aljazeera.com/news/2027/1/1/as-sudan-war-shifts-to-ethiopian-border-fears-of-a-wider-conflict-mount?traffic_source=rss",
+      "pubDate": "2027-01-01T07:10:27.000Z"
+    },
+    {
+      "id": "monde-reportage nous vivons dans une p-2",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "France Info Monde",
+      "perspective": "France / UE",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "REPORTAGE. \"Nous vivons dans une prison\"&#xA0;: une semaine apr&#xE8;s les frappes am&#xE9;ricaines sur Cuba, des habitants &#xE9;puis&#xE9;s par leurs conditions de vie",
+      "resume": "&#xC0; Cuba, le r&#xE9;veillon du 31&#xA0;d&#xE9;cembre a eu un go&#xFB;t amer apr&#xE8;s une ann&#xE9;e 2026 particuli&#xE8;rement difficile, marqu&#xE9;e par les p&#xE9;nuries et les coupures d&#x2019;&#xE9;lectricit&#xE9;,…",
+      "lien": "https://www.franceinfo.fr/monde/cuba/reportage-nous-vivons-dans-une-prison-une-semaine-apres-les-frappes-americaines-sur-cuba-des-habitants-epuises-par-leurs-conditions-de-vie_8352209.html#xtor=RSS-3-%5Bmonde%5D",
+      "pubDate": "2027-01-01T07:09:20.000Z"
+    },
+    {
+      "id": "monde-nigerian capital welcomes 2027 w-3",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Nigerian capital welcomes 2027 with first New Year fireworks",
+      "resume": "Nigeria’s capital Abuja welcomed 2027 with its first ever official New Year fireworks show.",
+      "lien": "https://www.aljazeera.com/video/newsfeed/2027/1/1/nigerian-capital-welcomes-2027-with-first-new-year-fireworks?traffic_source=rss",
+      "pubDate": "2027-01-01T07:08:24.000Z"
+    },
+    {
+      "id": "monde-latin america s failure to stand-4",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Latin America’s failure to stand together on Cuba emboldens Trump",
+      "resume": "By acquiescing to US military interventionism, Latin American governments are putting their own sovereignty at risk.",
+      "lien": "https://www.aljazeera.com/opinions/2027/1/1/latin-americas-failure-to-stand-together-on-cuba-emboldens-trump?traffic_source=rss",
+      "pubDate": "2027-01-01T07:06:38.000Z"
+    },
+    {
+      "id": "monde-tous unis par le meme drame un a-1",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "France 24",
+      "perspective": "France / Int.",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "\"Tous unis par le même drame\" : un an après l'incendie, Crans-Montana entre larmes et recueillement",
+      "resume": "Un an après le tragique incendie du bar Le Constellation à Crans-Montana, familles endeuillées, proches des victimes et habitants de la station de ski suisse ont vécu une Saint-Sylvestre particulière, entre recueillement et besoin de se…",
+      "lien": "https://www.france24.com/fr/europe/20270101-tous-unis-par-le-m%C3%AAme-drame-un-an-apr%C3%A8s-l-incendie-crans-montana-entre-larmes-et-recueillement",
+      "pubDate": "2027-01-01T07:06:33.000Z"
+    },
+    {
+      "id": "monde-iraqi pm s rift with key shia al-5",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Iraqi PM’s rift with key Shia alliance deepens amid disarmament push",
+      "resume": "Ali al-Zaidi&#039;s efforts to curb Iranian influence are straining relations with the parties that backed his appointment.",
+      "lien": "https://www.aljazeera.com/news/2027/1/1/disarmament-drive-deepens-rift-between-iraqi-pm-and-dominant-shia-alliance?traffic_source=rss",
+      "pubDate": "2027-01-01T07:04:16.000Z"
+    },
+    {
+      "id": "sante-la france a des chances de compt-1",
+      "topicKey": "sante",
+      "topicLabel": "Santé",
+      "source": "France Info Santé",
+      "perspective": "France / UE",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "La France a des chances de compter 160 000 centenaires en 2070, comment expliquer cette explosion de la long&#xE9;vit&#xE9; ?",
+      "resume": "La France recense aujourd'hui 37 000 centenaires, contre 8 000 au d&#xE9;but des ann&#xE9;es 2000. Progr&#xE8;s de la m&#xE9;decine, alimentation, lien social, plusieurs facteurs expliquent cette long&#xE9;vit&#xE9;.",
+      "lien": "https://www.franceinfo.fr/replay-radio/le-tour-de-la-question/la-france-a-des-chances-de-compter-160-000-centenaires-en-2070-comment-expliquer-cette-explosion-de-la-longevite_8352176.html#xtor=RSS-3-%5Bsante%5D",
+      "pubDate": "2027-01-01T07:01:23.000Z"
+    },
+    {
+      "id": "chine_asie-death of doctor arrested over po-0",
+      "topicKey": "chine_asie",
+      "topicLabel": "Chine & Asie",
+      "source": "SCMP China",
+      "perspective": "Chine / Hong Kong",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Death of doctor arrested over ‘poison’ liquor post revives rule-of-law debate in China",
+      "resume": "Tan Qindong, a former Chinese anaesthesiologist whose arrest over a social media post sparked nationwide discussions on the limits of police power and free speech, died on Monday. He was 47. Tan’s wife, Liu Xuan, wrote on social media on…",
+      "lien": "https://www.scmp.com/news/china/politics/article/3380027/death-doctor-arrested-over-poison-liquor-post-revives-rule-law-debate-china",
+      "pubDate": "2027-01-01T07:00:14.000Z"
+    },
+    {
+      "id": "culture-dans le cas de j k rowling comme-0",
+      "topicKey": "culture",
+      "topicLabel": "Culture",
+      "source": "Le Monde Culture",
+      "perspective": "France / UE",
+      "kind": "independent",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "« Dans le cas de J. K. Rowling comme dans celui de Clint Eastwood, le public acclame leur œuvre et se fiche de leurs mots polémiques »",
+      "resume": "Les polémiques autour de l’autrice de la saga « Harry Potter » et les prises de position de l’acteur de « L’Inspecteur Harry » n’ont pas empêché le succès de la nouvelle série autour du jeune sorcier ou les louanges qui ont suivi la mort…",
+      "lien": "https://www.lemonde.fr/idees/article/2027/01/01/dans-le-cas-de-j-k-rowling-comme-dans-celui-de-clint-eastwood-le-public-acclame-leur-uvre-et-se-fiche-de-leurs-mots-polemiques_6827283_3232.html",
+      "pubDate": "2027-01-01T07:00:12.000Z"
+    },
+    {
+      "id": "tech-l espace en 2026 xe7 a dit quoi-0",
+      "topicKey": "tech",
+      "topicLabel": "Tech & sciences",
+      "source": "France Info Sciences",
+      "perspective": "France / UE",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "L'espace en 2026, &#xE7;a dit quoi ?",
+      "resume": "Ce 1er&#xA0;janvier, bye-bye la terre, focus sur les actualit&#xE9;s spatiales qui ont marqu&#xE9; l'ann&#xE9;e. Mission de Sophie Adenot sur la Station Spatiale Internationale, Sonde Voyager au confins du syst&#xE8;me solaire et…",
+      "lien": "https://www.franceinfo.fr/replay-radio/ca-dit-quoi/l-espace-en-2026-ca-dit-quoi_8344703.html#xtor=RSS-3-%5Bsciences%5D",
+      "pubDate": "2027-01-01T07:00:02.000Z"
+    },
+    {
+      "id": "monde-lors de ses v ux du nouvel an le-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "RFI",
+      "perspective": "Francophonie / Monde",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Lors de ses vœux du Nouvel An, le président chinois Xi Jinping affiche sa confiance",
+      "resume": "À l’aube d’une année décisive pour son avenir politique, Xi Jinping affiche sa confiance. Dans ses vœux du Nouvel An, le président chinois a vanté la résistance de son économie et les prouesses technologiques du pays. Avec en ligne de…",
+      "lien": "https://www.rfi.fr/fr/asie-pacifique/20270101-lors-de-ses-v%C5%93ux-du-nouvel-an-le-pr%C3%A9sident-chinois-xi-jinping-affiche-sa-confiance",
+      "pubDate": "2027-01-01T06:56:53.000Z"
+    },
+    {
+      "id": "economie-gr xe2 ce xe0 un nouveau calcul -1",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "France Info Éco",
@@ -18,7 +452,7 @@
       "pubDate": "2027-01-01T06:46:02.000Z"
     },
     {
-      "id": "tech-cyberattaques des hackeurs inter-0",
+      "id": "tech-cyberattaques des hackeurs provo-0",
       "topicKey": "tech",
       "topicLabel": "Tech & sciences",
       "source": "Le Monde Pixels",
@@ -26,13 +460,13 @@
       "kind": "independent",
       "lang": "fr-FR",
       "isDeclaration": false,
-      "titre": "Cyberattaques : des hackeurs interpellent le ministre de l’intérieur en piratant le site de la ville de Bourges",
-      "resume": "« Salut Laurent Nuñez, c’est ici que tu as grandi ? », pouvait-on lire pendant plusieurs heures sur la page d’accueil du site, dans un message s’adressant directement au ministre de l’Intérieur.",
+      "titre": "Cyberattaques : des hackeurs provoquent le ministre de l’intérieur, Laurent Nuñez, en piratant le site de la ville de Bourges",
+      "resume": "« Salut Laurent Nuñez, c’est ici que tu as grandi ? », pouvait-on lire pendant plusieurs heures sur la page d’accueil du site, dans un message s’adressant directement au ministre.",
       "lien": "https://www.lemonde.fr/pixels/article/2027/01/01/cyberattaques-des-hackeurs-interpellent-le-ministre-de-l-interieur-en-piratant-le-site-de-la-ville-de-bourges_6827280_4408996.html",
-      "pubDate": "2027-01-01T06:45:08.000Z"
+      "pubDate": "2027-01-01T06:45:06.000Z"
     },
     {
-      "id": "monde-en 2027 une election presidentie-0",
+      "id": "monde-en 2027 une election presidentie-2",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France 24",
@@ -60,21 +494,7 @@
       "pubDate": "2027-01-01T06:41:29.000Z"
     },
     {
-      "id": "monde-reportage xc7 a nous para xee tr-0",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "France Info Monde",
-      "perspective": "France / UE",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "REPORTAGE. \"&#xC7;a nous para&#xEE;trait &#xE9;trange d'aller en bo&#xEE;te de nuit\"&#xA0;: &#xE0; Crans-Montana, un r&#xE9;veillon entre festivit&#xE9;s et recueillement, un an apr&#xE8;s l'incendie meurtrier",
-      "resume": "Un an apr&#xE8;s le drame du Constellation, qui a fait 41 morts et 115 bless&#xE9;s, la station de ski suisse a retrouv&#xE9; son effervescence hivernale. Mais entre les hommages aux victimes et l'envie de c&#xE9;l&#xE9;brer la nouvelle…",
-      "lien": "https://www.franceinfo.fr/faits-divers/incendie-dans-un-bar-de-crans-montana-en-suisse/reportage-ca-nous-paraitrait-etrange-d-aller-en-boite-de-nuit-a-crans-montana-un-reveillon-entre-festivites-et-recueillement-un-an-apres-l-incendie-meurtrier_8351915.html#xtor=RSS-3-%5Bmonde%5D",
-      "pubDate": "2027-01-01T06:33:37.000Z"
-    },
-    {
-      "id": "economie-hong kong expects more rate rise-0",
+      "id": "economie-hong kong expects more rate rise-1",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "SCMP Business",
@@ -88,7 +508,7 @@
       "pubDate": "2027-01-01T06:30:09.000Z"
     },
     {
-      "id": "monde-la lituanie prend la presidence -0",
+      "id": "monde-la lituanie prend la presidence -2",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "RFI",
@@ -102,7 +522,7 @@
       "pubDate": "2027-01-01T06:27:20.000Z"
     },
     {
-      "id": "economie-au japon les machines xe0 pince -1",
+      "id": "economie-au japon les machines xe0 pince -2",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "France Info Éco",
@@ -116,7 +536,7 @@
       "pubDate": "2027-01-01T06:25:55.000Z"
     },
     {
-      "id": "monde-reportage c est magique le nouve-2",
+      "id": "monde-reportage c est magique le nouve-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France Info Monde",
@@ -130,7 +550,7 @@
       "pubDate": "2027-01-01T06:23:10.000Z"
     },
     {
-      "id": "declarations-trump says no imminent plans to -0",
+      "id": "declarations-trump says no imminent plans to -2",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -158,7 +578,7 @@
       "pubDate": "2027-01-01T06:18:54.000Z"
     },
     {
-      "id": "economie-ce qui change le 1er janvier pou-0",
+      "id": "economie-ce qui change le 1er janvier pou-1",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "Le Monde Éco",
@@ -169,10 +589,10 @@
       "titre": "Ce qui change le 1er janvier pour le budget des ménages",
       "resume": "Smic, retraites, prix des timbres, frais de santé, impôts, prime de naissance, aides au logement : la nouvelle année s’accompagne, comme toujours, d’une ribambelle de changements touchant aux finances personnelles.",
       "lien": "https://www.lemonde.fr/argent/article/2027/01/01/ce-qui-change-le-1er-janvier-pour-le-budget-des-menages_6064885_1657008.html",
-      "pubDate": "2027-01-01T06:16:45.000Z"
+      "pubDate": "2027-01-01T06:16:43.000Z"
     },
     {
-      "id": "culture-je pense qu on peut xea tre fier-0",
+      "id": "culture-je pense qu on peut xea tre fier-1",
       "topicKey": "culture",
       "topicLabel": "Culture",
       "source": "France Info Culture",
@@ -186,7 +606,7 @@
       "pubDate": "2027-01-01T06:12:35.000Z"
     },
     {
-      "id": "culture-election pr xe9 sidentielle coup-1",
+      "id": "culture-election pr xe9 sidentielle coup-2",
       "topicKey": "culture",
       "topicLabel": "Culture",
       "source": "France Info Culture",
@@ -200,7 +620,7 @@
       "pubDate": "2027-01-01T06:04:13.000Z"
     },
     {
-      "id": "declarations-trump expects castro family to l-1",
+      "id": "declarations-trump expects castro family to l-3",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -212,34 +632,6 @@
       "resume": "The US president provided no further details",
       "lien": "https://tass.com/world/2244017",
       "pubDate": "2027-01-01T06:03:58.000Z"
-    },
-    {
-      "id": "monde-jj gabriel 16 year old sensation-0",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "JJ Gabriel, 16-year-old sensation, joins Real Madrid after Man United exit",
-      "resume": "Gabriel, tipped a future superstar, is expected to join Real Madrid&#039;s reserve team, which plays in the third division.",
-      "lien": "https://www.aljazeera.com/sports/2027/1/1/jj-gabriel-manchester-united-real-madrid-transfer-sign-football?traffic_source=rss",
-      "pubDate": "2027-01-01T06:02:08.000Z"
-    },
-    {
-      "id": "monde-putin hails war effort as russia-1",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Putin hails war effort as Russians wish for peace",
-      "resume": "Russian President Vladimir Putin has thanked the public for supporting the war in Ukraine and vowed victory.",
-      "lien": "https://www.aljazeera.com/video/newsfeed/2027/1/1/putin-hails-war-effort-as-russians-wish-for-peace?traffic_source=rss",
-      "pubDate": "2027-01-01T06:01:15.000Z"
     },
     {
       "id": "sante-more than 1 000 under fives with-0",
@@ -256,7 +648,7 @@
       "pubDate": "2027-01-01T06:00:13.000Z"
     },
     {
-      "id": "economie-yanis varoufakis economiste impo-1",
+      "id": "economie-yanis varoufakis economiste impo-2",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "Le Monde Éco",
@@ -270,7 +662,7 @@
       "pubDate": "2027-01-01T06:00:06.000Z"
     },
     {
-      "id": "culture-je regarde le monde a travers le-0",
+      "id": "culture-je regarde le monde a travers le-1",
       "topicKey": "culture",
       "topicLabel": "Culture",
       "source": "Le Monde Culture",
@@ -281,24 +673,10 @@
       "titre": "« Je regarde le monde à travers les fenêtres plutôt qu’à travers les écrans » : pour le musicien Jonny Greenwood, une beauté après l’autre",
       "resume": "Deux albums de l’Anglais ont marqué 2026, conçus avec les Israéliens Shye Ben Tzur et Dudu Tassa, autour de rythmes indiens et moyen-orientaux.",
       "lien": "https://www.lemonde.fr/culture/article/2027/01/01/je-regarde-le-monde-a-travers-les-fenetres-plutot-qu-a-travers-les-ecrans-pour-le-musicien-jonny-greenwood-une-beaute-apres-l-autre_6827276_3246.html",
-      "pubDate": "2027-01-01T06:00:03.000Z"
+      "pubDate": "2027-01-01T06:00:01.000Z"
     },
     {
-      "id": "monde-photos world welcomes 2027 with -2",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Photos: World welcomes 2027 with fireworks, music and tradition",
-      "resume": "From Auckland and Sydney to Hong Kong, Istanbul, Berlin, London and New York, people are welcoming 2027 with fireworks.",
-      "lien": "https://www.aljazeera.com/gallery/2027/1/1/photos-world-welcomes-2027-with-fireworks-music-and-tradition?traffic_source=rss",
-      "pubDate": "2027-01-01T05:59:38.000Z"
-    },
-    {
-      "id": "declarations-advertising on telegram youtube -2",
+      "id": "declarations-advertising on telegram youtube -4",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -312,7 +690,7 @@
       "pubDate": "2027-01-01T05:59:20.000Z"
     },
     {
-      "id": "declarations-decree on localization of russia-3",
+      "id": "declarations-decree on localization of russia-5",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -326,7 +704,7 @@
       "pubDate": "2027-01-01T05:58:54.000Z"
     },
     {
-      "id": "monde-ces rendez vous immanquables qui-3",
+      "id": "monde-ces rendez vous immanquables qui-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "RFI",
@@ -340,21 +718,7 @@
       "pubDate": "2027-01-01T05:56:01.000Z"
     },
     {
-      "id": "monde-ukraine s zelenskyy urges countr-3",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Ukraine’s Zelenskyy urges country to stand strong against Russia",
-      "resume": "Ukraine President Volodymyr Zelenskyy urged Ukrainians to keep up the fight against Russia&#039;s invasion.",
-      "lien": "https://www.aljazeera.com/video/newsfeed/2027/1/1/ukraines-zelenskyy-urges-country-to-stand-strong-against-russia?traffic_source=rss",
-      "pubDate": "2027-01-01T05:54:42.000Z"
-    },
-    {
-      "id": "economie-enqu xca te aviation et climat x-2",
+      "id": "economie-enqu xca te aviation et climat x-3",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "France Info Éco",
@@ -368,7 +732,7 @@
       "pubDate": "2027-01-01T05:45:16.000Z"
     },
     {
-      "id": "monde-etats unis malgre les renoncemen-2",
+      "id": "monde-etats unis malgre les renoncemen-3",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "RFI",
@@ -382,7 +746,7 @@
       "pubDate": "2027-01-01T05:37:04.000Z"
     },
     {
-      "id": "culture-la collectionnite une manie bien-1",
+      "id": "culture-la collectionnite une manie bien-2",
       "topicKey": "culture",
       "topicLabel": "Culture",
       "source": "Le Monde Culture",
@@ -396,7 +760,7 @@
       "pubDate": "2027-01-01T05:30:10.000Z"
     },
     {
-      "id": "environnement-tempete eric vents forts pluies -1",
+      "id": "environnement-tempete eric des vents violents -4",
       "topicKey": "environnement",
       "topicLabel": "Environnement",
       "source": "Le Monde Planète",
@@ -404,27 +768,13 @@
       "kind": "independent",
       "lang": "fr-FR",
       "isDeclaration": false,
-      "titre": "Tempête Eric : vents forts, pluies et inondations attendus le jour de l’An sur une grande partie de la France",
+      "titre": "Tempête Eric : des vents violents et de fortes précipitations attendus sur une grande partie de la France",
       "resume": "Météo-France a placé vendredi 52 départements en vigilance orange vent et sept en vigilance orange pluie-inondation, des Landes à la Somme, de la Bretagne à l’Alsace. Cinq départements des Alpes ont été placés en vigilance orange neige et…",
       "lien": "https://www.lemonde.fr/planete/article/2027/01/01/tempete-eric-vents-forts-pluies-et-inondations-attendus-le-jour-de-l-an-sur-une-grande-partie-de-la-france_6827242_3244.html",
       "pubDate": "2027-01-01T05:29:34.000Z"
     },
     {
-      "id": "monde-tesla showcases humanoids amid g-4",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Tesla showcases humanoids amid growing fears over AI-related job losseds",
-      "resume": "Tesla showcases humanoid robots amid growing fears over AI-related job losses.",
-      "lien": "https://www.aljazeera.com/video/newsfeed/2027/1/1/tesla-showcases-humanoids-amid-growing-fears-over-ai-related-job-losseds?traffic_source=rss",
-      "pubDate": "2027-01-01T05:17:12.000Z"
-    },
-    {
-      "id": "economie-what are the 5 hong kong ipos hi-1",
+      "id": "economie-what are the 5 hong kong ipos hi-2",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "SCMP Business",
@@ -452,21 +802,7 @@
       "pubDate": "2027-01-01T05:05:00.000Z"
     },
     {
-      "id": "monde-biggest sporting events of 2027 -5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Biggest sporting events of 2027: AFCON, Cricket World Cup and more",
-      "resume": "From the FIFA Women&#039;s World Cup to the World Athletics Championships, Al Jazeera picks the key tournaments to watch.",
-      "lien": "https://www.aljazeera.com/sports/2027/1/1/biggest-sporting-events-of-2027-afcon-cricket-world-cup-and-more?traffic_source=rss",
-      "pubDate": "2027-01-01T05:00:35.000Z"
-    },
-    {
-      "id": "economie-what s the next step for hong ko-2",
+      "id": "economie-what s the next step for hong ko-3",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "SCMP Business",
@@ -494,7 +830,7 @@
       "pubDate": "2027-01-01T05:00:11.000Z"
     },
     {
-      "id": "culture-il se demarque de beaucoup d aut-2",
+      "id": "culture-il se demarque de beaucoup d aut-3",
       "topicKey": "culture",
       "topicLabel": "Culture",
       "source": "Le Monde Culture",
@@ -536,7 +872,7 @@
       "pubDate": "2027-01-01T05:00:09.000Z"
     },
     {
-      "id": "economie-chez airbus il ne fait pas bon p-3",
+      "id": "economie-chez airbus il ne fait pas bon p-4",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "France Info Éco",
@@ -550,7 +886,7 @@
       "pubDate": "2027-01-01T05:00:05.000Z"
     },
     {
-      "id": "sante-pr xe8 s de deux grandes enseign-0",
+      "id": "sante-pr xe8 s de deux grandes enseign-2",
       "topicKey": "sante",
       "topicLabel": "Santé",
       "source": "France Info Santé",
@@ -564,7 +900,7 @@
       "pubDate": "2027-01-01T05:00:05.000Z"
     },
     {
-      "id": "culture-ce qu il faut savoir sur le conc-2",
+      "id": "culture-ce qu il faut savoir sur le conc-3",
       "topicKey": "culture",
       "topicLabel": "Culture",
       "source": "France Info Culture",
@@ -578,7 +914,7 @@
       "pubDate": "2027-01-01T05:00:04.000Z"
     },
     {
-      "id": "culture-tourn xe9 e oasis nouveau star w-3",
+      "id": "culture-tourn xe9 e oasis nouveau star w-4",
       "topicKey": "culture",
       "topicLabel": "Culture",
       "source": "France Info Culture",
@@ -606,21 +942,7 @@
       "pubDate": "2027-01-01T05:00:00.000Z"
     },
     {
-      "id": "monde-trump exclut l afrique du sud et-4",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "RFI",
-      "perspective": "Francophonie / Monde",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Trump exclut l’Afrique du Sud et le Rwanda d’un accord commercial préférentiel avec les États-Unis",
-      "resume": "À compter du 1er janvier 2027, l’Afrique du Sud et le Rwanda perdent leur accès préférentiel au marché américain dans le cadre de l’AGOA, un dispositif commercial destiné à soutenir les exportations des pays africains. Une décision de…",
-      "lien": "https://www.rfi.fr/fr/%C3%A9conomie/20270101-trump-exclut-l-afrique-du-sud-et-le-rwanda-d-un-accord-commercial-pr%C3%A9f%C3%A9rentiel-avec-les-%C3%A9tats-unis",
-      "pubDate": "2027-01-01T04:58:26.000Z"
-    },
-    {
-      "id": "monde-un an apres crans montana les ci-1",
+      "id": "monde-un an apres crans montana les ci-2",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Courrier Int.",
@@ -634,7 +956,7 @@
       "pubDate": "2027-01-01T04:31:06.000Z"
     },
     {
-      "id": "monde-l iran se dit pret a une reprise-2",
+      "id": "monde-l iran se dit pret a une reprise-3",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Courrier Int.",
@@ -662,7 +984,7 @@
       "pubDate": "2027-01-01T04:26:31.000Z"
     },
     {
-      "id": "monde-clint eastwood l homme qui ne vo-3",
+      "id": "monde-clint eastwood l homme qui ne vo-4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Courrier Int.",
@@ -676,7 +998,7 @@
       "pubDate": "2027-01-01T04:22:08.000Z"
     },
     {
-      "id": "monde-la vie des gens a change les nor-4",
+      "id": "monde-les nord coreens decouvrent le p-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Courrier Int.",
@@ -684,10 +1006,10 @@
       "kind": "independent",
       "lang": "fr-FR",
       "isDeclaration": false,
-      "titre": "“La vie des gens a changé” : les Nord-Coréens découvrent le plaisir de posséder une voiture",
+      "titre": "Les Nord-Coréens découvrent le plaisir de posséder une voiture : “La vie des gens a changé”",
       "resume": "En 2024, Pyongyang a ouvert l’accès aux voitures privées pour tous les citoyens, mettant fin à la restriction stricte dont elles faisaient l’objet. Même si la voiture reste hors de portée pour la plupart des habitants, les classes aisées…",
       "lien": "https://www.courrierinternational.com/article/automobile-la-vie-des-gens-a-change-les-nord-coreens-decouvrent-le-plaisir-de-posseder-une-voiture_286987",
-      "pubDate": "2027-01-01T04:17:05.000Z"
+      "pubDate": "2027-01-01T04:17:00.000Z"
     },
     {
       "id": "economie-trump raises us auto tariffs on -0",
@@ -704,20 +1026,6 @@
       "pubDate": "2027-01-01T04:10:27.000Z"
     },
     {
-      "id": "monde-les vignerons francais levent le-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Courrier Int.",
-      "perspective": "Presse internationale",
-      "kind": "independent",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Les vignerons français lèvent leur verre au “French January”",
-      "resume": "L’association professionnelle Vin & Société a décidé de lancer une initiative pour contrer le “Dry January”, qui invite à s’abstenir de boissons alcoolisées durant le premier mois de l’année. Le “French January” engage une petite guerre de…",
-      "lien": "https://www.courrierinternational.com/article/vu-du-royaume-uni-les-vignerons-francais-levent-leur-verre-au-french-january_296182",
-      "pubDate": "2027-01-01T04:08:10.000Z"
-    },
-    {
       "id": "monde-beginning of the end for smoking-2",
       "topicKey": "monde",
       "topicLabel": "Monde",
@@ -732,7 +1040,7 @@
       "pubDate": "2027-01-01T04:03:42.000Z"
     },
     {
-      "id": "chine_asie-what is the arts body china s fi-0",
+      "id": "chine_asie-what is the arts body china s fi-1",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP China",
@@ -746,7 +1054,7 @@
       "pubDate": "2027-01-01T04:00:17.000Z"
     },
     {
-      "id": "economie-pour lutter contre la fraude fis-2",
+      "id": "economie-pour lutter contre la fraude fis-3",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "Le Monde Éco",
@@ -760,7 +1068,7 @@
       "pubDate": "2027-01-01T04:00:08.000Z"
     },
     {
-      "id": "economie-le calendrier des jours feries e-3",
+      "id": "economie-le calendrier des jours feries e-4",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "Le Monde Éco",
@@ -800,6 +1108,20 @@
       "resume": "Australia’s former finance minister has questioned whether a plane actually hit the Pentagon during the September 11, 2001 attacks on the United States, in comments released Friday quickly disavowed by the country’s ex-leader. Nick…",
       "lien": "https://www.scmp.com/news/asia/australasia/article/3380013/australian-ex-minister-questions-whether-plane-hit-pentagon-9/11",
       "pubDate": "2027-01-01T03:12:06.000Z"
+    },
+    {
+      "id": "declarations-taiwan president says taiwan is -1",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "Google News · Dirigeants",
+      "perspective": "Interviews & propos",
+      "kind": "aggregator",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Taiwan president says 'Taiwan is Taiwan, China is China' after Trump remark - Reuters",
+      "resume": "Taiwan president says 'Taiwan is Taiwan, China is China' after Trump remark &nbsp;&nbsp; Reuters",
+      "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTDZCcE5xVUNPV21kOU5SQTRNYi1iejhrTGhXbm9uVEt5VWEtV0ktVTNvV1hzbGg4d0pxR0hSTFNTbVZJOGgtWHpuLTJHU2pWUHNUR3RCYkt5eEVEekY4N0lLTlBHNjlRWTd4WmRyZkhTQWRzMHVjTV9nMk9tRTVDcUpTRk5qMFNsTGpXNHRXQUJRaHFjVkk1cUtucTFJV1gzZ2dmd01BaEk4cVFzSEFWRkw2RE5BaTk5YU5uRQ?oc=5",
+      "pubDate": "2027-01-01T03:05:02.000Z"
     },
     {
       "id": "environnement-nasa applauds president trump si-2",
@@ -844,18 +1166,18 @@
       "pubDate": "2027-01-01T02:52:11.000Z"
     },
     {
-      "id": "declarations-taiwan president says taiwan is -1",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "Google News · Dirigeants",
-      "perspective": "Interviews & propos",
-      "kind": "aggregator",
+      "id": "culture-poker player pilot and part time-0",
+      "topicKey": "culture",
+      "topicLabel": "Culture",
+      "source": "BBC Culture",
+      "perspective": "UK / Culture",
+      "kind": "public",
       "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Taiwan President Says 'Taiwan Is Taiwan, China Is China' After Trump Remark - U.S. News & World Report",
-      "resume": "Taiwan President Says 'Taiwan Is Taiwan, China Is China' After Trump Remark &nbsp;&nbsp; U.S. News & World Report",
-      "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOUGZPWklYbVZRdGVJTDkxVGRaWDV0RGF2ZXFVelU1T2dGRHl6Y2E1Q2tNRUpBcEY4MzVqQVQzZDZUZk9EMUdzS3ZOZjktVkY4RDZiX21zWkF6TmZPVTdtdmJyQWY1NzRRYU1rR1VEaE1KMnVaZERrd212YVNFd091d0pwQWxoZ2RsenNTR1g2OGxPSUE4cTRRUVA4cWduUXZVM0JTVHQtOTNtd0NaemNBMWVLYi0zdlRLOFYzRXRrZGh6V1JM?oc=5",
-      "pubDate": "2027-01-01T02:05:00.000Z"
+      "isDeclaration": false,
+      "titre": "Poker player, pilot and part-time wrestler among new Traitors contestants",
+      "resume": "The 23 contestants also include a political assistant, an A&E nurse, a bus driver, a farmer and a primary school teacher.",
+      "lien": "https://www.bbc.co.uk/news/articles/cxlyyqglyr4jo?at_medium=RSS&at_campaign=rss",
+      "pubDate": "2027-01-01T02:07:11.000Z"
     },
     {
       "id": "declarations-le president taiwanais affirme q-3",
@@ -886,7 +1208,7 @@
       "pubDate": "2027-01-01T02:01:57.000Z"
     },
     {
-      "id": "chine_asie-taiwan question and tech rivalry-1",
+      "id": "chine_asie-taiwan question and tech rivalry-2",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP China",
@@ -900,7 +1222,7 @@
       "pubDate": "2027-01-01T02:00:35.000Z"
     },
     {
-      "id": "economie-rich chinese expected to increas-3",
+      "id": "economie-rich chinese expected to increas-4",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "SCMP Business",
@@ -914,7 +1236,7 @@
       "pubDate": "2027-01-01T02:00:26.000Z"
     },
     {
-      "id": "economie-washington augmente les droits d-4",
+      "id": "economie-washington augmente les droits d-5",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "Le Monde Éco",
@@ -926,20 +1248,6 @@
       "resume": "Un autre décret présidentiel met en place un taux réduit à 10 % pour les constructeurs qui entameraient des démarches pour augmenter ou créer des capacités de production aux Etats-Unis, avant la fin de l’année 2027.",
       "lien": "https://www.lemonde.fr/international/article/2027/01/01/washington-augmente-les-droits-de-douane-sur-les-voitures-provenant-du-canada-ottawa-denonce-des-mesures-injustifiees_6827143_3210.html",
       "pubDate": "2027-01-01T01:56:56.000Z"
-    },
-    {
-      "id": "monde-at least 60 dead after avalanche-0",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "BBC World",
-      "perspective": "UK / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "At least 60 dead after avalanche buries Kashmir village",
-      "resume": "The recovery of bodies \"is proving difficult\" because of extreme weather conditions, a minister has said.",
-      "lien": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
-      "pubDate": "2027-01-01T01:43:18.000Z"
     },
     {
       "id": "sante-why your hangover might feel esp-0",
@@ -954,6 +1262,20 @@
       "resume": "Dr Andrew Scholey of the Alcohol Hangover Research Group advises what to eat after a heavy night.",
       "lien": "https://www.bbc.co.uk/news/articles/cq23jm3lde5vo?at_medium=RSS&at_campaign=rss",
       "pubDate": "2027-01-01T01:43:13.000Z"
+    },
+    {
+      "id": "declarations-macron says history will judge h-0",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "Google News · Dirigeants",
+      "perspective": "Interviews & propos",
+      "kind": "aggregator",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Macron says 'history will judge' his 10 years as president in last New Year's Eve address - PBS",
+      "resume": "Macron says 'history will judge' his 10 years as president in last New Year's Eve address &nbsp;&nbsp; PBS",
+      "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQR1pLZXJxZUNTUFI3V2xVMWxkMnJ6UjJWVjg3QUppcGpVVTYzQlhHSzZweUlRVDI2QS1iR2pDU1h3OEVyTW9KdzZ6Z3I5VFZNeFFqMUU1Nnp1ZlB3Vk1pREhoOTVEdXY5YnJlSUJVeFpUdk16dk83YlhHOWFpZGFBXzNlRV9ha0I3YV9uanVBdWJqR1RRbHNxVC1CQnNKZmltTDJoT3RaaV9FSTRNbmtsa0pjU0kwb0pMWFNZYmVB?oc=5",
+      "pubDate": "2027-01-01T01:37:12.000Z"
     },
     {
       "id": "tech-cyberattaques en serie contre le-1",
@@ -984,7 +1306,7 @@
       "pubDate": "2027-01-01T01:08:55.000Z"
     },
     {
-      "id": "tech-capex trend will chinese tech gi-0",
+      "id": "tech-capex trend will chinese tech gi-1",
       "topicKey": "tech",
       "topicLabel": "Tech & sciences",
       "source": "SCMP Tech",
@@ -998,7 +1320,7 @@
       "pubDate": "2027-01-01T01:00:12.000Z"
     },
     {
-      "id": "monde-la tempete eric deferle sur la f-1",
+      "id": "monde-la tempete eric deferle sur la f-3",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France 24",
@@ -1040,21 +1362,7 @@
       "pubDate": "2027-01-01T00:00:16.000Z"
     },
     {
-      "id": "monde-australie ukraine france les ima-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "RFI",
-      "perspective": "Francophonie / Monde",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Australie, Ukraine, France... Les images des célébrations du Nouvel An dans le monde",
-      "resume": "Des premières célébrations dans le Pacifique aux derniers coups de minuit sur le continent américain, la planète bascule progressivement en 2027. Feux d'artifice et rassemblements populaires : au fil des fuseaux horaires, les pays…",
-      "lien": "https://www.rfi.fr/fr/monde/20261231-australie-ukraine-france-les-images-des-c%C3%A9l%C3%A9brations-du-nouvel-an-dans-le-monde",
-      "pubDate": "2026-12-31T23:35:20.000Z"
-    },
-    {
-      "id": "economie-golden hour hkgx chairman says e-4",
+      "id": "economie-golden hour hkgx chairman says e-5",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "SCMP Business",
@@ -1068,7 +1376,7 @@
       "pubDate": "2026-12-31T23:30:08.000Z"
     },
     {
-      "id": "declarations-iran s foreign minister says cou-2",
+      "id": "declarations-iran s foreign minister says cou-4",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "Google News · Dirigeants",
@@ -1080,20 +1388,6 @@
       "resume": "Iran’s foreign minister says country is primed for more war in 2027 &nbsp;&nbsp; The Washington Post",
       "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNT2ZZeGJxTEd1MG11Y2d2TnFtUGY2ZUdWdk05OEVqUHEwVlZiQWtGLXNwMjN2X1FrT1Fvd0V5dk9xemo4cmdVX1d5VElHTm0wZng2Z0FDam5yUU5jVU1oMDl4cE9oX3RzT1lzMXZSN0s1cXNtZ2tzUFI5RXdZNGh4MFBrU21jSktZbmo4d05TZ0lhTnZSX0ZqQUZpUEZualFnOFMxcDZGSUNkbkR6?oc=5",
       "pubDate": "2026-12-31T23:30:00.000Z"
-    },
-    {
-      "id": "economie-japan s yen may finally rebound -5",
-      "topicKey": "economie",
-      "topicLabel": "Économie",
-      "source": "SCMP Business",
-      "perspective": "Asie / Économie",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Japan’s yen may finally rebound in 2027, but the US dollar could make it a bumpy ride",
-      "resume": "After losing more than 3.5 per cent against the US dollar in 2026, the Japanese yen could stage a recovery in 2027, according to analysts, although a hawkish US Federal Reserve and sustained strength in the American currency could keep it…",
-      "lien": "https://www.scmp.com/economy/policy/article/3379939/japans-yen-may-finally-rebound-2027-us-dollar-could-make-it-bumpy-ride",
-      "pubDate": "2026-12-31T23:00:15.000Z"
     },
     {
       "id": "tech-2026 s biggest power play-2",
@@ -1124,7 +1418,7 @@
       "pubDate": "2026-12-31T22:48:10.000Z"
     },
     {
-      "id": "monde-nouvel echange de 350 prisonnier-2",
+      "id": "monde-nouvel echange de 350 prisonnier-4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France 24",
@@ -1138,7 +1432,7 @@
       "pubDate": "2026-12-31T22:05:03.000Z"
     },
     {
-      "id": "chine_asie-the future of ai is in china say-2",
+      "id": "chine_asie-the future of ai is in china say-3",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP China",
@@ -1152,7 +1446,7 @@
       "pubDate": "2026-12-31T22:00:18.000Z"
     },
     {
-      "id": "monde-retrospective de 2026 nos corres-3",
+      "id": "monde-retrospective de 2026 nos corres-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France 24",
@@ -1164,20 +1458,6 @@
       "resume": "A l'occasion du dernier journal de l'Afrique de l'année, nos correspondants nous racontent l'évènement qui les a marqués en 2026. De la visite historique du Pape Léon XIV au Cameroun en passant par la nouvelle épidémie Ebola déclarée en RD…",
       "lien": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261231-r%C3%A9trospective-de-2026-nos-correspondants-nous-racontent-leur-%C3%A9v%C3%A8nement-marquant-de-l-ann%C3%A9e",
       "pubDate": "2026-12-31T21:46:37.000Z"
-    },
-    {
-      "id": "monde-trump says us working to get str-3",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "BBC World",
-      "perspective": "UK / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Trump says US working to get stranded Americans out of Cuba",
-      "resume": "The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this.",
-      "lien": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
-      "pubDate": "2026-12-31T21:46:27.000Z"
     },
     {
       "id": "chine_asie-india is happy to manufacture fo-5",
@@ -1194,20 +1474,6 @@
       "pubDate": "2026-12-31T21:30:08.000Z"
     },
     {
-      "id": "monde-on se sent menac xe9 personne ne-4",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "France Info Monde",
-      "perspective": "France / UE",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "\"On se sent menac&#xE9;, personne ne dort plus\" : un 31 d&#xE9;cembre aux c&#xF4;t&#xE9;s des Cubains inquiets",
-      "resume": "Une &#xE9;quipe de France T&#xE9;l&#xE9;visons est arriv&#xE9;e &#xE0; Cuba ce jeudi 31 d&#xE9;cembre, &#xE0; la veille du 68e anniversaire de la r&#xE9;volution. L&#x2019;&#xEE;le est toujours sous pression am&#xE9;ricaine.",
-      "lien": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/on-se-sent-menace-personne-ne-dort-plus-un-31-decembre-aux-cotes-des-cubains-inquiets_8351819.html#xtor=RSS-3-%5Bmonde%5D",
-      "pubDate": "2026-12-31T21:26:26.000Z"
-    },
-    {
       "id": "monde-est de la rdc le frn et kinshasa-1",
       "topicKey": "monde",
       "topicLabel": "Monde",
@@ -1220,20 +1486,6 @@
       "resume": "Le Front pour la refondation de la nation (FRN) et le gouvernement de la République démocratique du Congo ont annoncé ce jeudi 31 décembre, dans un communiqué, un accord pour un cessez-le-feu d'une durée d'un mois « renouvelable par accord…",
       "lien": "https://www.rfi.fr/fr/afrique/20261231-est-de-la-rdc-le-frn-et-kinshasa-annoncent-l-entr%C3%A9e-en-vigueur-d-une-pause-humanitaire-d-un-mois",
       "pubDate": "2026-12-31T21:25:01.000Z"
-    },
-    {
-      "id": "monde-cuba un dialogue respectueux est-4",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "France 24",
-      "perspective": "France / Int.",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Cuba : un \"dialogue respectueux\" est possible avec les États-Unis, assure le président Diaz-Canel",
-      "resume": "Un \"dialogue respectueux\" avec les États-Unis est \"possible\" pour aborder les \"différends\" avec Cuba, a assuré le président Miguel Diaz-Canel jeudi.",
-      "lien": "https://www.france24.com/fr/am%C3%A9riques/20261231-cuba-dialogue-respectueux-possible-%C3%A9tats-unis-assure-pr%C3%A9sident-diaz-canel",
-      "pubDate": "2026-12-31T21:12:12.000Z"
     },
     {
       "id": "monde-the toughest year for cubans bbc-2",
@@ -1250,7 +1502,7 @@
       "pubDate": "2026-12-31T21:09:02.000Z"
     },
     {
-      "id": "economie-que valent les v xea tements cha-4",
+      "id": "economie-que valent les v xea tements cha-5",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "France Info Éco",
@@ -1264,21 +1516,7 @@
       "pubDate": "2026-12-31T21:00:41.000Z"
     },
     {
-      "id": "monde-russie et si boire un caf xe9 xe-3",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "France Info Monde",
-      "perspective": "France / UE",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Russie : et si boire un caf&#xE9; &#xE9;tait un geste politique ?",
-      "resume": "\"La r&#xE9;volte du caf&#xE9;\", le nom donn&#xE9; par certains &#xE0; ce mode d&#x2019;expression apparu en Russie. Quelques internautes postent des vid&#xE9;os pour commenter le go&#xFB;t de leur caf&#xE9;, mais derri&#xE8;re la tasse on…",
-      "lien": "https://www.franceinfo.fr/monde/russie/russie-et-si-boire-un-cafe-etait-un-geste-politique_8351639.html#xtor=RSS-3-%5Bmonde%5D",
-      "pubDate": "2026-12-31T21:00:02.000Z"
-    },
-    {
-      "id": "chine_asie-trump signs car ban nasa space b-3",
+      "id": "chine_asie-trump signs car ban nasa space b-4",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP China",
@@ -1320,21 +1558,7 @@
       "pubDate": "2026-12-31T20:15:31.000Z"
     },
     {
-      "id": "monde-bilan appel xe0 l unit xe9 souti-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "France Info Monde",
-      "perspective": "France / UE",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Bilan, appel &#xE0; l'unit&#xE9;, soutien &#xE0; l'Ukraine... Ce qu'il faut retenir des derniers v&#x153;ux du Nouvel An d'Emmanuel Macron",
-      "resume": "Lors de ses traditionnels v&#x153;ux du Nouvel An, Emmanuel Macron a admis n'avoir \"pas tout r&#xE9;ussi\" en dix ans &#xE0; l'Elys&#xE9;e. Avant de quitter le pouvoir, il a lanc&#xE9; un appel &#xE0; l'unit&#xE9;, &#xE0; la paix et &#xE0;…",
-      "lien": "https://www.franceinfo.fr/politique/emmanuel-macron/bilan-appel-a-l-unite-soutien-a-l-ukraine-ce-qu-il-faut-retenir-des-derniers-v-ux-du-nouvel-an-d-emmanuel-macron_8351798.html#xtor=RSS-3-%5Bmonde%5D",
-      "pubDate": "2026-12-31T20:07:54.000Z"
-    },
-    {
-      "id": "chine_asie-5 years on chinese graduate s ki-4",
+      "id": "chine_asie-5 years on chinese graduate s ki-5",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP China",
@@ -1346,20 +1570,6 @@
       "resume": "Li Rong still pictures her son’s smiling, youthful face as it was when she last saw him before he left China to study in the United States. Nowadays, when she hears about his classmates’ weddings, she thinks about how he might have been…",
       "lien": "https://www.scmp.com/news/us/article/3379999/i-often-dream-him-5-years-chinese-graduates-killing-chicago-still-unresolved",
       "pubDate": "2026-12-31T20:03:41.000Z"
-    },
-    {
-      "id": "culture-nouvel an 2027 xa0 tour du monde-5",
-      "topicKey": "culture",
-      "topicLabel": "Culture",
-      "source": "France Info Culture",
-      "perspective": "France / UE",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Nouvel An 2027&#xA0;: tour du monde des premi&#xE8;res c&#xE9;l&#xE9;brations",
-      "resume": "Alors que la France s'appr&#xEA;te &#xE0; passer en 2027, d&#xE9;couvrez les plus beaux passages &#xE0; la nouvelle ann&#xE9;e. &#xC0; Sydney, en Australie, un million de personnes se sont r&#xE9;unies au pied de l'Op&#xE9;ra pour assister…",
-      "lien": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/nouvel-an-2027-tour-du-monde-des-premieres-celebrations_8351795.html#xtor=RSS-3-%5Bculture%5D",
-      "pubDate": "2026-12-31T20:00:52.000Z"
     },
     {
       "id": "tech-what made california storms bad -0",
@@ -1390,7 +1600,7 @@
       "pubDate": "2026-12-31T19:18:15.000Z"
     },
     {
-      "id": "culture-nick park shirley ballas and lan-1",
+      "id": "culture-nick park shirley ballas and lan-3",
       "topicKey": "culture",
       "topicLabel": "Culture",
       "source": "BBC Culture",
@@ -1404,7 +1614,21 @@
       "pubDate": "2026-12-31T18:12:13.000Z"
     },
     {
-      "id": "declarations-statement from ntsb chairwoman j-0",
+      "id": "economie-end of the payphone bt to scrap -3",
+      "topicKey": "economie",
+      "topicLabel": "Économie",
+      "source": "The Guardian Business",
+      "perspective": "UK / Monde",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "End of the payphone? BT to scrap charges at all 10,000 UK phone boxes",
+      "resume": "Telecoms group pledges to upgrade and preserve its remaining kiosks as part of efforts to keep communities connected BT has announced that it will make UK mobile and landline calls free from all of its phone boxes in 2027. Calls from 90%…",
+      "lien": "https://www.theguardian.com/business/2026/dec/31/bt-to-scrap-charges-at-all-its-uk-phone-boxes",
+      "pubDate": "2026-12-31T18:09:38.000Z"
+    },
+    {
+      "id": "declarations-statement from ntsb chairwoman j-2",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "Google News · Dirigeants",
@@ -1446,242 +1670,18 @@
       "pubDate": "2026-12-31T17:30:02.000Z"
     },
     {
-      "id": "economie-polemique chez kering apres la d-5",
+      "id": "economie-trump signs aviation safety legi-5",
       "topicKey": "economie",
       "topicLabel": "Économie",
-      "source": "Le Monde Éco",
-      "perspective": "France / UE",
-      "kind": "independent",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Polémique chez Kering après la diffusion d’une vidéo où Luca de Meo traite ses clients de « vaches à lait » et de « fous »",
-      "resume": "Le directeur général du groupe de luxe Kering a présenté ses excuses dans une vidéo sur LinkedIn après que plusieurs extraits d’une assemblée interne, où il qualifie ses clients de « vaches » à lait et de « fous », ont été publiés.",
-      "lien": "https://www.lemonde.fr/economie/video/2026/12/31/polemique-chez-kering-apres-la-diffusion-d-une-video-ou-luca-de-meo-traite-ses-clients-de-vaches-a-lait-et-de-fous_6827008_3234.html",
-      "pubDate": "2026-12-31T17:23:02.000Z"
-    },
-    {
-      "id": "declarations-meetings are not work says south-5",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "Google News · Dirigeants",
-      "perspective": "Interviews & propos",
-      "kind": "aggregator",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Meetings are not work, says Southwest CEO—he blocked his calendar every p.m., Wednesday to Friday - Fortune",
-      "resume": "Meetings are not work, says Southwest CEO—he blocked his calendar every p.m., Wednesday to Friday &nbsp;&nbsp; Fortune",
-      "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQYVFxNFJXckhtanlpZndyV09uVFc0VTcxN1p6anpVZ1lRRWlSb0V1ekd2M05GMFl6ZXpCUUpBdXVrWkdETVNoTlI2YnoyWl93RV9KeGVfb0prMlI0eHlxeURaS1R3VjJwUVFzUTNXZE92aElsckk0WWJpSmZUQXlrOERMNm9KUmlZYVJWTWpqQjhtWEwtWEtpbV9jR0N5QkF1SGdRb2t6RHc2WlJQNndNdXh5a2RyRkFIUVhfT01XNk8zNUtONkFJbklxeGFOa0RZeDZMWXN3?oc=5",
-      "pubDate": "2026-12-31T17:23:00.000Z"
-    },
-    {
-      "id": "culture-actor sues over grand theft auto-0",
-      "topicKey": "culture",
-      "topicLabel": "Culture",
-      "source": "BBC Culture",
-      "perspective": "UK / Culture",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Actor sues over Grand Theft Auto 6 character's resemblance to him",
-      "resume": "George Anthony Richardson says images of Boobie Ike are \"substantially\" similar to his own likeness.",
-      "lien": "https://www.bbc.co.uk/news/articles/cj3vv9nvnk5go?at_medium=RSS&at_campaign=rss",
-      "pubDate": "2026-12-31T17:09:13.000Z"
-    },
-    {
-      "id": "sante-cold health alert across england-5",
-      "topicKey": "sante",
-      "topicLabel": "Santé",
-      "source": "The Guardian Health",
-      "perspective": "UK / Santé",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Cold health alert across England as Storm Eric to bring snow and high winds to UK",
-      "resume": "Met Office issues yellow weather warnings for snow in parts of England and Wales and ice in Scotland Snow and gales of more than 80mph are forecast to sweep across parts of the UK on New Year’s Day as authorities warn of extra pressure on…",
-      "lien": "https://www.theguardian.com/uk-news/2026/dec/31/storm-eric-yellow-weather-warning-snow-cold-health-alert-england-met-office",
-      "pubDate": "2026-12-31T17:03:58.000Z"
-    },
-    {
-      "id": "sante-les africains qui ont marque l a-1",
-      "topicKey": "sante",
-      "topicLabel": "Santé",
-      "source": "Le Monde Santé",
-      "perspective": "France / UE",
-      "kind": "independent",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Les Africains qui ont marqué l’année 2026 : Fatima Ezzahra El-Mansouri, Aliko Dangote, Cheba Warda, Moussa Kaka…",
-      "resume": "Soignants en première ligne contre Ebola, militants, journalistes emprisonnés, Prix Nobel, sportifs ou encore artistes… En 2026, ils se sont distingués, par leurs succès ou leurs excès, et ont fait la une de l’actualité africaine.",
-      "lien": "https://www.lemonde.fr/international/article/2026/12/31/les-africains-qui-ont-marque-l-annee-2026-fatima-ezzahra-el-mansouri-aliko-dangote-cheba-warda-moussa-kaka_6827006_3210.html",
-      "pubDate": "2026-12-31T17:00:10.000Z"
-    },
-    {
-      "id": "environnement-what s up january 2027 skywatchi-3",
-      "topicKey": "environnement",
-      "topicLabel": "Environnement",
-      "source": "NASA Breaking",
-      "perspective": "Espace / Climat",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "What’s Up: January 2027 Skywatching Tips from NASA",
-      "resume": "A Supermoon, a Meteor Shower, and a Comet Find Venus near the crescent Moon, catch the Quadrantid meteor shower, and explore two craters on the year’s closest full Moon. Then, look for comet Encke! Skywatching Highlights Transcript Venus…",
-      "lien": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa/",
-      "pubDate": "2026-12-31T17:00:05.000Z"
-    },
-    {
-      "id": "environnement-la tempete eric va balayer une g-2",
-      "topicKey": "environnement",
-      "topicLabel": "Environnement",
-      "source": "Le Monde Planète",
-      "perspective": "France / UE",
-      "kind": "independent",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "La tempête Eric va balayer une grande partie de la France, 63 départements placés en vigilance orange vendredi pour vent ou pluie-inondation",
-      "resume": "Les premières rafales sont attendues pour vendredi « au lever du jour, sur l’ouest du pays », tandis que des pluies importantes devraient s’abattre sur le Sud-Ouest vers la mi-journée, selon Météo-France.",
-      "lien": "https://www.lemonde.fr/planete/article/2026/12/31/la-tempete-eric-va-balayer-une-grande-partie-de-la-france-63-departements-places-en-vigilance-orange-vendredi-pour-vent-ou-pluie-inondation_6826948_3245.html",
-      "pubDate": "2026-12-31T16:30:55.000Z"
-    },
-    {
-      "id": "sante-reportage je remplis la piste en-1",
-      "topicKey": "sante",
-      "topicLabel": "Santé",
-      "source": "France Info Santé",
-      "perspective": "France / UE",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "REPORTAGE. \"Je remplis la piste en une minute\"&#xA0;: &#xE0; 82&#xA0;ans, DJ Gloria fait danser les seniors en Su&#xE8;de",
-      "resume": "Cette octog&#xE9;naire fait carton plein pour le plaisir des plus de 50&#xA0;ans qui ne demandent qu'&#xE0; s'appr&#xEA;ter et passer un moment festif. Franceinfo s'est rendu &#xE0; l'une de ses soir&#xE9;es qui a rassembl&#xE9; plus de…",
-      "lien": "https://www.franceinfo.fr/monde/europe/reportage-je-remplis-la-piste-en-une-minute-a-82-ans-dj-gloria-fait-danser-les-seniors-en-suede_8351354.html#xtor=RSS-3-%5Bsante%5D",
-      "pubDate": "2026-12-31T16:02:08.000Z"
-    },
-    {
-      "id": "economie-matignon demande xe0 l administr-5",
-      "topicKey": "economie",
-      "topicLabel": "Économie",
-      "source": "France Info Éco",
-      "perspective": "France / UE",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Matignon demande &#xE0; l'administration fiscale de la \"bienveillance\", pour les contribuables concern&#xE9;s par la taxation r&#xE9;troactive des indemnit&#xE9;s de licenciement",
-      "resume": "Cette taxation, qui s'appliquera en 2027, concerne environ 40&#xA0;000 personnes sur plus de 800&#xA0;000 qui per&#xE7;oivent une indemnit&#xE9; de rupture.",
-      "lien": "https://www.franceinfo.fr/economie/budget/le-premier-ministre-demande-a-l-administration-fiscale-de-la-bienveillance-pour-les-contribuables-concernes-par-la-taxation-retroactive-des-indemnites-de-licenciement_8351564.html#xtor=RSS-3-%5Beconomie%5D",
-      "pubDate": "2026-12-31T15:42:00.000Z"
-    },
-    {
-      "id": "environnement-artemis iii sls short stack roll-4",
-      "topicKey": "environnement",
-      "topicLabel": "Environnement",
-      "source": "NASA Breaking",
-      "perspective": "Espace / Climat",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Artemis III SLS Short Stack Rolls Out",
-      "resume": "NASA’s Artemis III SLS (Space Launch System) rocket is seen in this Dec. 28, 2026, photo in its short stack configuration as it rolls out of the Vehicle Assembly Building to Launch Complex 39B at NASA’s Kennedy Space Center in Florida. The…",
-      "lien": "https://www.nasa.gov/image-article/artemis-iii-sls-short-stack-rolls-out/",
-      "pubDate": "2026-12-31T15:38:20.000Z"
-    },
-    {
-      "id": "economie-why has the us banned chinese ca-1",
-      "topicKey": "economie",
-      "topicLabel": "Économie",
-      "source": "BBC Business",
-      "perspective": "UK / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Why has the US banned Chinese cars?",
-      "resume": "Are Chinese cars more advanced than those made in the US or do state subsidies make them cheaper?",
-      "lien": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss",
-      "pubDate": "2026-12-31T15:16:36.000Z"
-    },
-    {
-      "id": "sante-deux nouvelles maladies rares se-2",
-      "topicKey": "sante",
-      "topicLabel": "Santé",
-      "source": "Le Monde Santé",
-      "perspective": "France / UE",
-      "kind": "independent",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Deux nouvelles maladies rares seront recherchées lors des dépistages à la naissance en France à partir de septembre 2027",
-      "resume": "Le déficit en biotinidase et la galactosémie, deux maladies métaboliques rares, s’ajoutent aux seize autres recherchées par prélèvement sanguin à la naissance en France.",
-      "lien": "https://www.lemonde.fr/sante/article/2026/12/31/deux-nouvelles-maladies-rares-seront-recherchees-lors-des-depistages-a-la-naissance-en-france-a-partir-de-septembre-2027_6826999_1651302.html",
-      "pubDate": "2026-12-31T15:09:04.000Z"
-    },
-    {
-      "id": "environnement-ce qui change le 1 janvier pour -3",
-      "topicKey": "environnement",
-      "topicLabel": "Environnement",
-      "source": "Le Monde Planète",
-      "perspective": "France / UE",
-      "kind": "independent",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Ce qui change le 1ᵉʳ janvier pour votre budget : gel des APL, hausse du prix du gaz et du passe Navigo, nouvelles règles du cumul emploi-retraite...",
-      "resume": "La définition des impayés de loyer se durcit, une cellule de régularisation fiscale est ouverte par Bercy et certains soins médicaux seront moins remboursés.",
-      "lien": "https://www.lemonde.fr/argent/article/2026/12/31/ce-qui-change-le-1-janvier-pour-votre-budget-gel-des-apl-hausse-du-prix-du-gaz-et-du-passe-navigo-nouvelles-regles-du-cumul-emploi-retraite_6826996_1657007.html",
-      "pubDate": "2026-12-31T15:00:00.000Z"
-    },
-    {
-      "id": "sante-en guyane le centre hospitalier -3",
-      "topicKey": "sante",
-      "topicLabel": "Santé",
-      "source": "Le Monde Santé",
-      "perspective": "France / UE",
-      "kind": "independent",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "En Guyane, le centre hospitalier universitaire enfin opérationnel, mais déjà sous pression budgétaire",
-      "resume": "Dix-huit mois après la convention passée entre l’hôpital de Cayenne et l’université de Guyane, la fusion des trois établissements hospitaliers du territoire, vendredi 1ᵉʳ janvier, marque l’ultime étape de la création du CHU, entité…",
-      "lien": "https://www.lemonde.fr/societe/article/2026/12/31/en-guyane-le-centre-hospitalier-universitaire-enfin-operationnel-mais-deja-sous-pression-budgetaire_6826997_3224.html",
-      "pubDate": "2026-12-31T15:00:00.000Z"
-    },
-    {
-      "id": "tech-france titres la plateforme susp-3",
-      "topicKey": "tech",
-      "topicLabel": "Tech & sciences",
-      "source": "Le Monde Pixels",
-      "perspective": "France / UE",
-      "kind": "independent",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "France Titres : la plateforme suspendue à la suite d’un nouveau piratage, le ministère de l’intérieur enquête sur une fuite de données",
-      "resume": "Dans un échantillon mis en ligne par le pirate présumé, « Le Monde » a pu constater la présence de photographies de cartes d’identité, ainsi que des possibles données personnelles de demandeurs de permis de conduire, dont des adresses…",
-      "lien": "https://www.lemonde.fr/pixels/article/2026/12/31/france-titres-la-plateforme-suspendue-apres-avoir-ete-visee-par-un-nouveau-piratage-le-ministere-de-l-interieur-enquete-sur-une-fuite-de-donnees_6826994_4408996.html",
-      "pubDate": "2026-12-31T14:58:43.000Z"
-    },
-    {
-      "id": "culture-reform says it would sell channe-5",
-      "topicKey": "culture",
-      "topicLabel": "Culture",
-      "source": "BBC Culture",
-      "perspective": "UK / Culture",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Reform says it would sell Channel 4 to help fund stripped back BBC",
-      "resume": "Nigel Farage's party wants to abolish the licence fee and stop government plans to charge every household an annual £150.",
-      "lien": "https://www.bbc.co.uk/news/articles/cm788e8ppjjxo?at_medium=RSS&at_campaign=rss",
-      "pubDate": "2026-12-31T14:57:33.000Z"
-    },
-    {
-      "id": "environnement-conservationists optimistic flor-1",
-      "topicKey": "environnement",
-      "topicLabel": "Environnement",
-      "source": "The Guardian Env.",
+      "source": "The Guardian Business",
       "perspective": "UK / Monde",
       "kind": "independent",
       "lang": "en-US",
       "isDeclaration": false,
-      "titre": "Conservationists optimistic Florida flamingos can flourish after long absence",
-      "resume": "Wildlife groups hopeful that return of birds almost hunted to extinction will be followed by evidence of breeding Wildlife groups in Florida are increasingly hopeful that the return of a stable population of flamingos in the state – after…",
-      "lien": "https://www.theguardian.com/us-news/2026/dec/31/flamingos-florida-breeding",
-      "pubDate": "2026-12-31T14:43:00.000Z"
+      "titre": "Trump signs aviation safety legislation spurred by deadly 2025 midair collision in Washington DC",
+      "resume": "Rotor Act establishes office to coordinate FAA and defense department, and requires use of aircraft location systems Donald Trump has signed aviation safety legislation that addresses safety concerns and recommendations made by…",
+      "lien": "https://www.theguardian.com/us-news/2026/dec/31/trumps-signs-aviation-safety-legislation",
+      "pubDate": "2026-12-31T17:24:38.000Z"
     }
   ]
 }
