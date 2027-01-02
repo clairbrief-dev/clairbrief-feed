@@ -1,10 +1,262 @@
 {
-  "generatedAt": "2027-01-02T04:40:04.862Z",
+  "generatedAt": "2027-01-02T05:36:30.325Z",
   "count": 120,
-  "sourcesCount": 28,
+  "sourcesCount": 29,
   "items": [
     {
-      "id": "declarations-us readies for possible new stri-0",
+      "id": "chine_asie-what we know so far about us and-0",
+      "topicKey": "chine_asie",
+      "topicLabel": "Chine & Asie",
+      "source": "SCMP China",
+      "perspective": "Chine / Hong Kong",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "What we know so far about US and Israel’s fresh strikes on Iran",
+      "resume": "US President Donald Trump has opened 2027 with major strikes on Iran. As the world ushered in a new year, Trump sent shock waves around the globe by joining Israel in launching a fresh round of massive air strikes on Iran. Less than 24…",
+      "lien": "https://www.scmp.com/news/china/diplomacy/article/3380110/what-we-know-so-far-about-us-and-israels-fresh-strikes-iran",
+      "pubDate": "2027-01-02T05:36:03.000Z"
+    },
+    {
+      "id": "declarations-iranian supreme leader s represe-0",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Iranian supreme leader’s representative killed in renewed US-Israeli strikes — TV",
+      "resume": "The TV channel gave no details of the politician’s death",
+      "lien": "https://tass.com/world/2244257",
+      "pubDate": "2027-01-02T05:32:40.000Z"
+    },
+    {
+      "id": "culture-muriel robin je joue ma peau sur-0",
+      "topicKey": "culture",
+      "topicLabel": "Culture",
+      "source": "Le Monde Culture",
+      "perspective": "France / UE",
+      "kind": "independent",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Muriel Robin : « Je joue ma peau sur chaque réplique »",
+      "resume": "Dans un entretien au « Monde », l’actrice et humoriste explique pourquoi, dans son nouveau spectacle, intitulé « Infiniment Robin », elle a décidé de parler d’elle sans chercher le rire à tout prix, et comment elle a choisi ses nouveaux…",
+      "lien": "https://www.lemonde.fr/culture/article/2027/01/02/muriel-robin-je-joue-ma-peau-sur-chaque-replique_6827456_3246.html",
+      "pubDate": "2027-01-02T05:30:09.000Z"
+    },
+    {
+      "id": "economie-pourquoi les cours des cryptomon-0",
+      "topicKey": "economie",
+      "topicLabel": "Économie",
+      "source": "Le Monde Éco",
+      "perspective": "France / UE",
+      "kind": "independent",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Pourquoi les cours des cryptomonnaies ont plongé en 2026",
+      "resume": "Inquiétudes autour du chiffrement cryptographique, échec de la dérégulation américaine, concurrence de l’intelligence artificielle et scandales de piratage ont fait chuter la valeur des jetons numériques. Alors même qu’ils n’avaient cessé…",
+      "lien": "https://www.lemonde.fr/economie/article/2027/01/02/pourquoi-les-cours-des-cryptomonnaies-ont-plonge-en-2026_6827455_3234.html",
+      "pubDate": "2027-01-02T05:30:04.000Z"
+    },
+    {
+      "id": "culture-traitors series 5 reviews a deli-0",
+      "topicKey": "culture",
+      "topicLabel": "Culture",
+      "source": "BBC Culture",
+      "perspective": "UK / Culture",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Traitors series 5 reviews: 'A delightfully chaotic start' but is novelty 'wearing off'?",
+      "resume": "The opener of the latest series has attracted positive reviews from critics.",
+      "lien": "https://www.bbc.co.uk/news/articles/c90kk3nxrxl5o?at_medium=RSS&at_campaign=rss",
+      "pubDate": "2027-01-02T05:27:29.000Z"
+    },
+    {
+      "id": "economie-nouriel roubini economiste que p-1",
+      "topicKey": "economie",
+      "topicLabel": "Économie",
+      "source": "Le Monde Éco",
+      "perspective": "France / UE",
+      "kind": "independent",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Nouriel Roubini, économiste : « Que penserait Marx de l’IA ? Deux de ses célèbres idées nous offrent des indices »",
+      "resume": "Dans une tribune au « Monde », l’Américain connu pour avoir prédit la grande crise de 2008, explique que, pour échapper à la menace d’un effondrement dû à un chômage technologique massif, une distribution à tous les citoyens d’une part de…",
+      "lien": "https://www.lemonde.fr/idees/article/2027/01/02/nouriel-roubini-economiste-que-penserait-marx-de-l-ia-deux-de-ses-celebres-idees-nous-offrent-des-indices_6827454_3232.html",
+      "pubDate": "2027-01-02T05:25:09.000Z"
+    },
+    {
+      "id": "economie-thomas piketty une egalisation d-2",
+      "topicKey": "economie",
+      "topicLabel": "Économie",
+      "source": "Le Monde Éco",
+      "perspective": "France / UE",
+      "kind": "independent",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Thomas Piketty : « Une égalisation des revenus entre les femmes et les hommes reviendrait simplement à mettre la réalité pratique en accord avec le droit »",
+      "resume": "Dans le but de rapprocher les revenus de deux conjoints après impôt, l’économiste propose, dans sa chronique au « Monde », de mettre en place un système de quotient conjugal égalitaire afin que chaque partenaire perçoive le même salaire…",
+      "lien": "https://www.lemonde.fr/la-chronique-de-thomas-piketty/article/2027/01/02/thomas-piketty-une-egalisation-des-revenus-entre-les-femmes-et-les-hommes-reviendrait-simplement-a-mettre-la-realite-pratique-en-accord-avec-le-droit_6827453_6649149.html",
+      "pubDate": "2027-01-02T05:20:13.000Z"
+    },
+    {
+      "id": "economie-le transfert sans frais un atout-3",
+      "topicKey": "economie",
+      "topicLabel": "Économie",
+      "source": "Le Monde Éco",
+      "perspective": "France / UE",
+      "kind": "independent",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Le transfert sans frais, un atout-clé du PER à exploiter",
+      "resume": "Passé cinq ans d’immobilisation, chaque plan d’épargne-retraite peut être échangé contre une formule plus compétitive sans rien payer. Une démarche éclairée s’impose toutefois pour profiter pleinement de cet atout concurrentiel.",
+      "lien": "https://www.lemonde.fr/argent/article/2027/01/02/le-transfert-sans-frais-un-atout-cle-du-per-a-exploiter_6827450_1657007.html",
+      "pubDate": "2027-01-02T05:00:28.000Z"
+    },
+    {
+      "id": "culture-des ruines de grozny aux bombes -1",
+      "topicKey": "culture",
+      "topicLabel": "Culture",
+      "source": "Le Monde Culture",
+      "perspective": "France / UE",
+      "kind": "independent",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Des ruines de Grozny aux bombes sur Beyrouth, les victimes oubliées du reporter de guerre Stanley Greene",
+      "resume": "Mort en 2017 à l’âge de 68 ans, le reporter américain Stanley Greene est une légende du photojournalisme. Une vaste rétrospective lui est consacrée à Tours.",
+      "lien": "https://www.lemonde.fr/m-le-mag/article/2027/01/02/des-ruines-de-grozny-aux-bombes-sur-beyrouth-les-victimes-oubliees-du-reporter-de-guerre-stanley-greene_6827449_4500055.html",
+      "pubDate": "2027-01-02T05:00:27.000Z"
+    },
+    {
+      "id": "economie-china s li shufu becomes second -0",
+      "topicKey": "economie",
+      "topicLabel": "Économie",
+      "source": "SCMP Business",
+      "perspective": "Asie / Économie",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "China’s Li Shufu becomes second automotive magnate to own a satellite constellation",
+      "resume": "With last month’s launch of 12 satellites, Geely Holding Group chairman Li Shufu has become the second automotive magnate to own a satellite constellation, pressing ahead with his goal to build an international business empire with “a…",
+      "lien": "https://www.scmp.com/business/china-evs/article/3380063/chinas-li-shufu-becomes-second-automotive-magnate-own-satellite-constellation",
+      "pubDate": "2027-01-02T05:00:12.000Z"
+    },
+    {
+      "id": "environnement-a salindres l usine chimique sol-0",
+      "topicKey": "environnement",
+      "topicLabel": "Environnement",
+      "source": "Le Monde Planète",
+      "perspective": "France / UE",
+      "kind": "independent",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "A Salindres, l’usine chimique Solvay, fermée en 2025, continue de polluer massivement les eaux aux PFAS",
+      "resume": "Le géant de la chimie renâcle, pour des raisons de coût, à appliquer les mesures prescrites par l’Etat visant à mettre fin à ses rejets illégaux sur son site du Gard. Selon les informations du « Monde », des enquêtes ont été ouvertes par…",
+      "lien": "https://www.lemonde.fr/planete/article/2027/01/02/a-salindres-l-usine-chimique-solvay-fermee-en-2025-continue-de-polluer-massivement-les-eaux-aux-pfas_6827446_3244.html",
+      "pubDate": "2027-01-02T05:00:11.000Z"
+    },
+    {
+      "id": "tech-le nautile peut aussi fabriquer -0",
+      "topicKey": "tech",
+      "topicLabel": "Tech & sciences",
+      "source": "France Info Sciences",
+      "perspective": "France / UE",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Le nautile peut aussi fabriquer des perles",
+      "resume": "Il aura fallu attendre 300 ans pour en avoir la confirmation, mais oui, le nautile peut fabriquer des perles ! Ce cousin de la pieuvre est le seul c&#xE9;phalopode au monde &#xE0; poss&#xE9;der une coquille et il est d&#xE9;j&#xE0; victime…",
+      "lien": "https://www.franceinfo.fr/sciences/le-nautile-peut-aussi-fabriquer-des-perles_8351480.html#xtor=RSS-3-%5Bsciences%5D",
+      "pubDate": "2027-01-02T05:00:04.000Z"
+    },
+    {
+      "id": "culture-you can see everything the last -0",
+      "topicKey": "culture",
+      "topicLabel": "Culture",
+      "source": "France Info Culture",
+      "perspective": "France / UE",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "\"You Can See Everything\", \"The Last Pickpocket in New&#xA0;York\", \"Les C&#x153;urs affam&#xE9;s\"... Quels sont les films &#xE0; voir (ou pas) cette semaine au cin&#xE9;ma&#xA0;?",
+      "resume": "D&#xE9;couvrez les critiques de notre s&#xE9;lection des films sortis en salles le mercredi 30&#xA0;d&#xE9;cembre&#xA0;2026.",
+      "lien": "https://www.franceinfo.fr/culture/cinema/sorties-de-films/you-can-see-everything-the-last-pickpocket-in-new-york-les-c-urs-affames-quels-sont-les-films-a-voir-ou-pas-cette-semaine-au-cinema_8350331.html#xtor=RSS-3-%5Bculture%5D",
+      "pubDate": "2027-01-02T05:00:03.000Z"
+    },
+    {
+      "id": "culture-le fils id xe9 al xa0 hirokazu k-1",
+      "topicKey": "culture",
+      "topicLabel": "Culture",
+      "source": "France Info Culture",
+      "perspective": "France / UE",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "\"Le Fils id&#xE9;al\"&#xA0;: Hirokazu Kore-eda s'empare de l'IA pour parler de ce qui fait de nous des humains",
+      "resume": "Le r&#xE9;alisateur japonais de 63&#xA0;ans signe un film magnifique dans lequel il questionne notre humanit&#xE9; en mettant en sc&#xE8;ne un enfant robot dans une famille endeuill&#xE9;e.",
+      "lien": "https://www.franceinfo.fr/culture/cinema/sorties-de-films/le-fils-ideal-hirokazu-kore-eda-s-empare-de-l-ia-pour-parler-de-ce-qui-fait-de-nous-des-humains_8349704.html#xtor=RSS-3-%5Bculture%5D",
+      "pubDate": "2027-01-02T05:00:02.000Z"
+    },
+    {
+      "id": "declarations-president trump says us israel h-3",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "Google News · Dirigeants",
+      "perspective": "Interviews & propos",
+      "kind": "aggregator",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "President Trump says US, Israel have launched joint campaign against Iran - ABC7 New York",
+      "resume": "President Trump says US, Israel have launched joint campaign against Iran &nbsp;&nbsp; ABC7 New York",
+      "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPM1R6SFl2UGttcUR0RkszR0NLT3ZvSFp0TWhJdnRIU0M0dG12a2RHalVzeXZCUTU1aHg2Y3Jwc1JKNmJsVTRsVXVVMTZGM2E5UFBiNkpQYWowUjlycy13R1VFSUFHS0JnVjluU09PTDBScVJNVWpmYkNVbkNIT29Wem9FU19ZSlFvZnV3Qlk0eFc4TVloejRlSkI3U0lTMXlwd0MzSDQ1ZGJIdVZCTjNZ?oc=5",
+      "pubDate": "2027-01-02T04:50:58.000Z"
+    },
+    {
+      "id": "monde-les etats unis et israel lancent-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Courrier Int.",
+      "perspective": "Presse internationale",
+      "kind": "independent",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Les États-Unis et Israël lancent une attaque conjointe contre l’Iran, “ravivant une guerre coûteuse”",
+      "resume": "Après des mois de tensions et d’échecs diplomatiques, les États-Unis et Israël ont lancé une nouvelle offensive contre Téhéran, dernier acte d’un conflit impopulaire, comme le souligne une partie de la presse. La république islamique a…",
+      "lien": "https://www.courrierinternational.com/article/moyen-orient-les-etats-unis-et-israel-lancent-une-attaque-conjointe-contre-l-iran-ravivant-une-guerre-couteuse_299247",
+      "pubDate": "2027-01-02T04:37:30.000Z"
+    },
+    {
+      "id": "monde-le train cette bulle intemporell-1",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Courrier Int.",
+      "perspective": "Presse internationale",
+      "kind": "independent",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Le train, cette bulle intemporelle plombée par les retards",
+      "resume": "Victime d’un gros retard, le chroniqueur hongrois Sandor Zsigmond Papp transforme pour le journal “Nepszava” son agacement en réflexion anthropologique et nostalgique sur son moyen de transport favori. Chaque semaine, “Courrier…",
+      "lien": "https://www.courrierinternational.com/article/la-pilule-philosophique-le-train-cette-bulle-intemporelle-plombee-par-les-retards_295980",
+      "pubDate": "2027-01-02T04:37:08.000Z"
+    },
+    {
+      "id": "monde-us and israel attack iran again -0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "US and Israel attack Iran again: What we know so far",
+      "resume": "Israel reportedly tried to kill Iran&#039;s supreme leader as Tehran fires missiles and Gulf states brace for attacks.",
+      "lien": "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far?traffic_source=rss",
+      "pubDate": "2027-01-02T04:35:53.000Z"
+    },
+    {
+      "id": "declarations-us readies for possible new stri-1",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -18,7 +270,21 @@
       "pubDate": "2027-01-02T04:35:05.000Z"
     },
     {
-      "id": "environnement-dans le gard les riverains de l -0",
+      "id": "monde-j ai donne une deuxieme chance a-2",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Courrier Int.",
+      "perspective": "Presse internationale",
+      "kind": "independent",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "J’ai donné une deuxième chance à la crème caramel (et une troisième, et une…)",
+      "resume": "La chroniqueuse du “Spectator” gardait un mauvais souvenir du dessert découvert durant de lointaines vacances en France – “Je ne sais pas sous quelle emprise se trouvaient ces Français” – mais a eu une épiphanie plusieurs années plus tard.…",
+      "lien": "https://www.courrierinternational.com/article/le-courrier-des-recettes-j-ai-donne-une-deuxieme-chance-a-la-creme-caramel-et-une-troisieme-et-une_292438",
+      "pubDate": "2027-01-02T04:31:03.000Z"
+    },
+    {
+      "id": "environnement-dans le gard les riverains de l -1",
       "topicKey": "environnement",
       "topicLabel": "Environnement",
       "source": "Le Monde Planète",
@@ -32,7 +298,7 @@
       "pubDate": "2027-01-02T04:30:17.000Z"
     },
     {
-      "id": "declarations-iran requests un security counci-1",
+      "id": "declarations-iran requests un security counci-2",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -46,7 +312,7 @@
       "pubDate": "2027-01-02T04:29:57.000Z"
     },
     {
-      "id": "declarations-live updates u s israel launch n-3",
+      "id": "declarations-live updates u s israel launch n-1",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "Google News · Dirigeants",
@@ -60,7 +326,7 @@
       "pubDate": "2027-01-02T04:27:37.000Z"
     },
     {
-      "id": "declarations-us congress must rein trump in o-2",
+      "id": "declarations-us congress must rein trump in o-3",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -74,7 +340,7 @@
       "pubDate": "2027-01-02T04:25:01.000Z"
     },
     {
-      "id": "monde-les microseries chinoises un suc-1",
+      "id": "monde-les microseries chinoises un suc-4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Courrier Int.",
@@ -88,7 +354,7 @@
       "pubDate": "2027-01-02T04:24:12.000Z"
     },
     {
-      "id": "declarations-israel believes iran s supreme l-3",
+      "id": "declarations-israel believes iran s supreme l-4",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -116,7 +382,7 @@
       "pubDate": "2027-01-02T04:19:59.000Z"
     },
     {
-      "id": "monde-plateaux repas en avion d ou vie-2",
+      "id": "monde-plateaux repas en avion d ou vie-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Courrier Int.",
@@ -130,7 +396,7 @@
       "pubDate": "2027-01-02T04:17:09.000Z"
     },
     {
-      "id": "declarations-president trump says us israel l-2",
+      "id": "declarations-president trump says us israel l-4",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "Google News · Dirigeants",
@@ -144,21 +410,7 @@
       "pubDate": "2027-01-02T04:11:59.000Z"
     },
     {
-      "id": "monde-vivre sur l ile de tristan da cu-3",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Courrier Int.",
-      "perspective": "Presse internationale",
-      "kind": "independent",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Vivre sur l’île de Tristan da Cunha, au milieu de nulle part",
-      "resume": "C’est l’île habitée la plus isolée du monde. À mi-chemin entre l’Afrique et l’Amérique du Sud, les 220 habitants de Tristan da Cunha y mènent une vie austère basée sur la solidarité, le sens du bien commun et de la débrouille. Kelly Green…",
-      "lien": "https://www.courrierinternational.com/long-format/reportage-vivre-sur-l-ile-de-tristan-da-cunha-au-milieu-de-nulle-part_292093",
-      "pubDate": "2027-01-02T04:08:07.000Z"
-    },
-    {
-      "id": "declarations-iran to strike opponents and the-4",
+      "id": "declarations-iran to strike opponents and the-5",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -172,7 +424,7 @@
       "pubDate": "2027-01-02T04:07:06.000Z"
     },
     {
-      "id": "monde-eyewitness captures moment us is-0",
+      "id": "monde-eyewitness captures moment us is-1",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -184,20 +436,6 @@
       "resume": "Eyewitness footage from Iran’s northeastern city of Mashhad captures the moment US-Israeli strike hits Iran.",
       "lien": "https://www.aljazeera.com/video/newsfeed/2027/1/2/eyewitness-captures-moment-us-israel-strike-hits-iran?traffic_source=rss",
       "pubDate": "2027-01-02T04:03:12.000Z"
-    },
-    {
-      "id": "declarations-trump says uninterested in furth-5",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Trump says uninterested in further negotiations with Iran",
-      "resume": "The US president added that he does not seek to reach a deal with Iran",
-      "lien": "https://tass.com/world/2244239",
-      "pubDate": "2027-01-02T04:01:59.000Z"
     },
     {
       "id": "chine_asie-as india s military modernisatio-1",
@@ -214,7 +452,7 @@
       "pubDate": "2027-01-02T04:00:27.000Z"
     },
     {
-      "id": "chine_asie-china s teachers law overhaul vo-0",
+      "id": "chine_asie-china s teachers law overhaul vo-1",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP China",
@@ -228,7 +466,7 @@
       "pubDate": "2027-01-02T04:00:19.000Z"
     },
     {
-      "id": "culture-nos conseils de documentaires a -0",
+      "id": "culture-nos conseils de documentaires a -2",
       "topicKey": "culture",
       "topicLabel": "Culture",
       "source": "Le Monde Culture",
@@ -256,7 +494,7 @@
       "pubDate": "2027-01-02T03:55:26.000Z"
     },
     {
-      "id": "monde-us israel strikes target iran s -1",
+      "id": "monde-us israel strikes target iran s -2",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -264,24 +502,10 @@
       "kind": "public",
       "lang": "en-US",
       "isDeclaration": false,
-      "titre": "US-Israel strikes target Iran’s supreme leader and other officials: Reports",
+      "titre": "US-Israel strikes target Iran’s supreme leader and other officials",
       "resume": "Iran’s former chief nuclear negotiator Saeed Jalili is killed in renewed US-Israeli attack.",
       "lien": "https://www.aljazeera.com/news/2027/1/2/us-israel-strikes-target-irans-supreme-leader-and-other-officials-reports?traffic_source=rss",
       "pubDate": "2027-01-02T03:52:07.000Z"
-    },
-    {
-      "id": "declarations-president trump says us israel h-5",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "Google News · Dirigeants",
-      "perspective": "Interviews & propos",
-      "kind": "aggregator",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "President Trump says US, Israel have launched joint campaign against Iran - 6abc Philadelphia",
-      "resume": "President Trump says US, Israel have launched joint campaign against Iran &nbsp;&nbsp; 6abc Philadelphia",
-      "lien": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9JWFR6V1ZSbkhUUFFvcWdveHB1S0h3bkQ5ajNxUnRHbG1JNENPMl9qVlRHeV9MRURHZE1PR1FDX2laNFFPbnZqTWVvMzI?oc=5",
-      "pubDate": "2027-01-02T03:24:17.000Z"
     },
     {
       "id": "declarations-rep mfume s statement on donald -0",
@@ -298,7 +522,7 @@
       "pubDate": "2027-01-02T02:53:11.000Z"
     },
     {
-      "id": "monde-explosions rock baghdad s green -2",
+      "id": "monde-explosions rock baghdad s green -3",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -312,7 +536,7 @@
       "pubDate": "2027-01-02T02:47:19.000Z"
     },
     {
-      "id": "monde-brighton vs manchester united pr-3",
+      "id": "monde-brighton vs manchester united pr-4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -340,7 +564,7 @@
       "pubDate": "2027-01-02T02:33:52.000Z"
     },
     {
-      "id": "declarations-taiwan vice president made rare -1",
+      "id": "declarations-taiwan vice president made rare -2",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "Google News · Dirigeants",
@@ -354,7 +578,7 @@
       "pubDate": "2027-01-02T02:06:02.000Z"
     },
     {
-      "id": "monde-france reels as unprecedented st-4",
+      "id": "monde-france reels as unprecedented st-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -382,7 +606,7 @@
       "pubDate": "2027-01-02T02:00:19.000Z"
     },
     {
-      "id": "chine_asie-beijing s south china sea outpos-1",
+      "id": "chine_asie-beijing s south china sea outpos-2",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP China",
@@ -422,20 +646,6 @@
       "resume": "Indian police said on Friday that the death toll from avalanches that have buried Kashmiri mountain villages has risen to 72, with at least 10 people missing, as rescuers battle extreme weather to reach survivors. The Himalayan region has…",
       "lien": "https://www.scmp.com/news/asia/south-asia/article/3380100/avalanches-kill-72-indian-administered-kashmir-troops-battle-storm",
       "pubDate": "2027-01-02T01:41:38.000Z"
-    },
-    {
-      "id": "monde-us media reports israel tried to-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "US Media reports Israel tried to assassinate Iran’s Supreme Leader",
-      "resume": "Fox News and Axios are reporting the latest attacks by Israel on Iran attempted to assassinate Iran’s Supreme Leader.",
-      "lien": "https://www.aljazeera.com/video/newsfeed/2027/1/2/us-media-reports-israel-tried-to-assassinate-irans-supreme-leader?traffic_source=rss",
-      "pubDate": "2027-01-02T01:30:16.000Z"
     },
     {
       "id": "monde-why britain is in no position to-1",
@@ -480,7 +690,7 @@
       "pubDate": "2027-01-02T00:00:23.000Z"
     },
     {
-      "id": "economie-shanghai and hong kong expanding-0",
+      "id": "economie-shanghai and hong kong expanding-1",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "SCMP Business",
@@ -517,7 +727,7 @@
       "lang": "en-US",
       "isDeclaration": false,
       "titre": "US and Israel strike Iran, targeting nuclear site and supreme leader",
-      "resume": "The United States and Israel launched a new round of strikes on Iran on Saturday, targeting the Fordow nuclear facility, the country’s supreme leader and other top officials as explosions rocked Tehran and other cities. Iran responded by…",
+      "resume": "The United States and Israel launched a new round of strikes on Iran on Saturday, targeting the Fordow nuclear facility, the country’s supreme leader and other top officials as explosions rocked Tehran and other cities. The attacks appear…",
       "lien": "https://www.scmp.com/news/us/diplomacy/article/3380099/explosions-reported-iran-including-tehran-tensions-us-spike",
       "pubDate": "2027-01-01T23:20:58.000Z"
     },
@@ -550,7 +760,7 @@
       "pubDate": "2027-01-01T23:01:42.000Z"
     },
     {
-      "id": "environnement-en direct tempete eric 550 000 f-1",
+      "id": "environnement-en direct tempete eric 550 000 f-2",
       "topicKey": "environnement",
       "topicLabel": "Environnement",
       "source": "Le Monde Planète",
@@ -620,7 +830,7 @@
       "pubDate": "2027-01-01T22:08:09.000Z"
     },
     {
-      "id": "chine_asie-16 6 degrees celsius on antarcti-2",
+      "id": "chine_asie-16 6 degrees celsius on antarcti-3",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP China",
@@ -662,7 +872,7 @@
       "pubDate": "2027-01-01T21:55:18.000Z"
     },
     {
-      "id": "culture-des moments merveilleux et une g-0",
+      "id": "culture-des moments merveilleux et une g-2",
       "topicKey": "culture",
       "topicLabel": "Culture",
       "source": "France Info Culture",
@@ -704,7 +914,7 @@
       "pubDate": "2027-01-01T21:35:00.000Z"
     },
     {
-      "id": "declarations-29 dead or wounded as colombia s-4",
+      "id": "declarations-29 dead or wounded as colombia s-5",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "Google News · Dirigeants",
@@ -718,7 +928,7 @@
       "pubDate": "2027-01-01T21:34:39.000Z"
     },
     {
-      "id": "culture-louie perez cofondateur du group-1",
+      "id": "culture-louie perez cofondateur du group-3",
       "topicKey": "culture",
       "topicLabel": "Culture",
       "source": "Le Monde Culture",
@@ -788,7 +998,7 @@
       "pubDate": "2027-01-01T19:41:48.000Z"
     },
     {
-      "id": "culture-le realisateur romolo guerrieri -2",
+      "id": "culture-le realisateur romolo guerrieri -4",
       "topicKey": "culture",
       "topicLabel": "Culture",
       "source": "Le Monde Culture",
@@ -802,7 +1012,7 @@
       "pubDate": "2027-01-01T19:41:31.000Z"
     },
     {
-      "id": "culture-je m insurge compl xe8 tement la-1",
+      "id": "culture-je m insurge compl xe8 tement la-3",
       "topicKey": "culture",
       "topicLabel": "Culture",
       "source": "France Info Culture",
@@ -886,7 +1096,7 @@
       "pubDate": "2027-01-01T18:28:10.000Z"
     },
     {
-      "id": "environnement-le cachemire indien sous le choc-2",
+      "id": "environnement-le cachemire indien sous le choc-3",
       "topicKey": "environnement",
       "topicLabel": "Environnement",
       "source": "Le Monde Planète",
@@ -914,7 +1124,7 @@
       "pubDate": "2027-01-01T18:18:02.000Z"
     },
     {
-      "id": "economie-le trafic du rer b reprend samed-0",
+      "id": "economie-le trafic du rer b reprend samed-4",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "Le Monde Éco",
@@ -984,20 +1194,6 @@
       "pubDate": "2027-01-01T17:37:50.000Z"
     },
     {
-      "id": "monde-inflation au portugal on ne s in-4",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Courrier Int.",
-      "perspective": "Presse internationale",
-      "kind": "independent",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Inflation : au Portugal, on ne s’invite plus autant à dîner qu’avant",
-      "resume": "La flambée des prix alimentaires contribue à éroder une tradition bien ancrée au Portugal, celle de recevoir chez soi. Au-delà des considérations économiques, les chercheurs s’interrogent sur les ressorts et les conséquences de ce recul de…",
-      "lien": "https://www.courrierinternational.com/article/societe-inflation-au-portugal-on-ne-s-invite-plus-autant-a-diner-qu-avant_290535",
-      "pubDate": "2027-01-01T17:34:10.000Z"
-    },
-    {
       "id": "sante-the guardian view on early onset-1",
       "topicKey": "sante",
       "topicLabel": "Santé",
@@ -1054,7 +1250,7 @@
       "pubDate": "2027-01-01T17:01:02.000Z"
     },
     {
-      "id": "culture-un apero avec sabrina ouazani je-3",
+      "id": "culture-un apero avec sabrina ouazani je-5",
       "topicKey": "culture",
       "topicLabel": "Culture",
       "source": "Le Monde Culture",
@@ -1068,7 +1264,7 @@
       "pubDate": "2027-01-01T17:00:06.000Z"
     },
     {
-      "id": "culture-le groupe britannique the who an-2",
+      "id": "culture-le groupe britannique the who an-4",
       "topicKey": "culture",
       "topicLabel": "Culture",
       "source": "France Info Culture",
@@ -1096,7 +1292,7 @@
       "pubDate": "2027-01-01T16:56:47.000Z"
     },
     {
-      "id": "culture-ang xe9 lique kidjo xa0 cette xe-3",
+      "id": "culture-ang xe9 lique kidjo xa0 cette xe-5",
       "topicKey": "culture",
       "topicLabel": "Culture",
       "source": "France Info Culture",
@@ -1124,34 +1320,6 @@
       "pubDate": "2027-01-01T16:31:35.000Z"
     },
     {
-      "id": "culture-ambient muzak musique d ameublem-4",
-      "topicKey": "culture",
-      "topicLabel": "Culture",
-      "source": "France Info Culture",
-      "perspective": "France / UE",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Ambient, muzak, musique d'ameublement... Le r&#xEA;ve d'une musique du quotidien",
-      "resume": "Pendant ces vacances, nous explorons les r&#xE9;volutions technologiques qui ont transform&#xE9; les musiques populaires. Aujourd'hui, l'industrialisation de la musique qui apaise.",
-      "lien": "https://www.franceinfo.fr/replay-radio/ces-chansons-qui-font-l-actu/ambient-muzak-musique-d-ameublement-le-reve-d-une-musique-du-quotidien_8314512.html#xtor=RSS-3-%5Bculture%5D",
-      "pubDate": "2027-01-01T16:30:02.000Z"
-    },
-    {
-      "id": "culture-la france f xea te le nouvel an-5",
-      "topicKey": "culture",
-      "topicLabel": "Culture",
-      "source": "France Info Culture",
-      "perspective": "France / UE",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "La France f&#xEA;te le Nouvel An",
-      "resume": "La France a c&#xE9;l&#xE9;br&#xE9; le Nouvel An avec espoir apr&#xE8;s une ann&#xE9;e 2026 marqu&#xE9;e par les conflits, la flamb&#xE9;e des prix de l'&#xE9;nergie, les inqui&#xE9;tudes suscit&#xE9;es par l'intelligence artificielle, et…",
-      "lien": "https://www.franceinfo.fr/culture/noel-fetes-de-fin-annees/la-france-fete-le-nouvel-an_8352674.html#xtor=RSS-3-%5Bculture%5D",
-      "pubDate": "2027-01-01T16:24:12.000Z"
-    },
-    {
       "id": "tech-meet the nsa 039 s top secret hi-2",
       "topicKey": "tech",
       "topicLabel": "Tech & sciences",
@@ -1164,20 +1332,6 @@
       "resume": "Eileen Buckholtz's new book tells the stories of NSA's computing women from the '60s, '70s, and '80s",
       "lien": "https://arstechnica.com/science/2027/01/meet-the-nsas-top-secret-hidden-figures-the-queens-of-code/",
       "pubDate": "2027-01-01T16:21:15.000Z"
-    },
-    {
-      "id": "monde-faire le menage chez soi c est a-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Courrier Int.",
-      "perspective": "Presse internationale",
-      "kind": "independent",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Faire le ménage chez soi, c’est aussi nettoyer son âme",
-      "resume": "Passer le balai permet de chasser les tracas de la vie et d’apaiser notre esprit, raconte ce chroniqueur hongrois dans “Nepszava”. Chaque semaine, “Courrier international” vous propose un billet qui soulève des interrogations sur notre…",
-      "lien": "https://www.courrierinternational.com/article/resolution-faire-le-menage-chez-soi-c-est-aussi-nettoyer-son-ame_273675_1",
-      "pubDate": "2027-01-01T16:17:08.000Z"
     },
     {
       "id": "sante-ct scans on asymptomatic patient-2",
@@ -1208,7 +1362,7 @@
       "pubDate": "2027-01-01T16:11:15.000Z"
     },
     {
-      "id": "tech-nous appelons meta tiktok snapch-0",
+      "id": "tech-nous appelons meta tiktok snapch-2",
       "topicKey": "tech",
       "topicLabel": "Tech & sciences",
       "source": "Le Monde Pixels",
@@ -1222,21 +1376,7 @@
       "pubDate": "2027-01-01T16:00:08.000Z"
     },
     {
-      "id": "culture-joan miro artiste affranchi des -4",
-      "topicKey": "culture",
-      "topicLabel": "Culture",
-      "source": "Le Monde Culture",
-      "perspective": "France / UE",
-      "kind": "independent",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Joan Miro, artiste affranchi des règles, aux Abattoirs de Toulouse",
-      "resume": "En dépit d’un manque de cohérence et de rigueur historique, l’exposition intéresse surtout par la diversité et la rareté de nombre des œuvres réunies.",
-      "lien": "https://www.lemonde.fr/culture/article/2027/01/01/joan-miro-artiste-affranchi-des-regles-aux-abattoirs-de-toulouse_6827320_3246.html",
-      "pubDate": "2027-01-01T16:00:03.000Z"
-    },
-    {
-      "id": "economie-au zimbabwe le pari risque de la-1",
+      "id": "economie-au zimbabwe le pari risque de la-5",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "Le Monde Éco",
@@ -1250,7 +1390,7 @@
       "pubDate": "2027-01-01T15:58:04.000Z"
     },
     {
-      "id": "environnement-tempete eric les images de son p-3",
+      "id": "environnement-tempete eric les images de son p-4",
       "topicKey": "environnement",
       "topicLabel": "Environnement",
       "source": "Le Monde Planète",
@@ -1264,7 +1404,7 @@
       "pubDate": "2027-01-01T15:49:59.000Z"
     },
     {
-      "id": "tech-les jeux video preferes des lect-1",
+      "id": "tech-les jeux video preferes des lect-3",
       "topicKey": "tech",
       "topicLabel": "Tech & sciences",
       "source": "Le Monde Pixels",
@@ -1320,7 +1460,7 @@
       "pubDate": "2027-01-01T15:07:34.000Z"
     },
     {
-      "id": "declarations-declaration du ministre miller a-4",
+      "id": "declarations-declaration du ministre miller a-5",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "Google News · France/UE",
@@ -1362,20 +1502,6 @@
       "pubDate": "2027-01-01T15:00:22.000Z"
     },
     {
-      "id": "economie-la france a l heure du declassem-2",
-      "topicKey": "economie",
-      "topicLabel": "Économie",
-      "source": "Le Monde Éco",
-      "perspective": "France / UE",
-      "kind": "independent",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "La France à l’heure du déclassement : le procès en impuissance de l’Etat, un « Gulliver enchaîné » sommé d’agir toujours plus",
-      "resume": "« La peur du déclassement français » (8/10). L’impuissance de l’action publique s’est imposée dans le débat public jusqu’à devenir l’un des thèmes centraux de la campagne présidentielle de 2027. Mais si le constat fait consensus, encore…",
-      "lien": "https://www.lemonde.fr/politique/article/2027/01/01/la-france-a-l-heure-du-declassement-le-proces-en-impuissance-de-l-etat-un-gulliver-enchaine-somme-d-agir-toujours-plus_6827315_823448.html",
-      "pubDate": "2027-01-01T15:00:07.000Z"
-    },
-    {
       "id": "monde-nous allons voir si c est effica-4",
       "topicKey": "monde",
       "topicLabel": "Monde",
@@ -1404,7 +1530,7 @@
       "pubDate": "2027-01-01T14:11:07.000Z"
     },
     {
-      "id": "chine_asie-why donald trump s white house r-3",
+      "id": "chine_asie-why donald trump s white house r-4",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP China",
@@ -1446,20 +1572,6 @@
       "pubDate": "2027-01-01T14:00:17.000Z"
     },
     {
-      "id": "economie-travailleurs des plateformes fau-3",
-      "topicKey": "economie",
-      "topicLabel": "Économie",
-      "source": "Le Monde Éco",
-      "perspective": "France / UE",
-      "kind": "independent",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Travailleurs des plateformes : faux départ pour le prélèvement à la source des cotisations sociales qui devait entrer en vigueur au 1ᵉʳ janvier",
-      "resume": "Le précompte des cotisations Urssaf, désormais obligatoire pour les milliers de microentrepreneurs travaillant pour des plateformes, vise à lutter contre la fraude et à sécuriser leurs droits sociaux. Uber, Malt, Etsy ou Airbnb ont annoncé…",
-      "lien": "https://www.lemonde.fr/economie/article/2027/01/01/travailleurs-des-plateformes-faux-depart-pour-le-prelevement-a-la-source-des-cotisations-sociales-qui-devait-entrer-en-vigueur-au-1-janvier_6827309_3234.html",
-      "pubDate": "2027-01-01T14:00:06.000Z"
-    },
-    {
       "id": "sante-a lyon l hopital de la croix rou-0",
       "topicKey": "sante",
       "topicLabel": "Santé",
@@ -1474,7 +1586,7 @@
       "pubDate": "2027-01-01T14:00:04.000Z"
     },
     {
-      "id": "culture-louie perez co founder of la bam-0",
+      "id": "culture-louie perez co founder of la bam-1",
       "topicKey": "culture",
       "topicLabel": "Culture",
       "source": "BBC Culture",
@@ -1544,10 +1656,10 @@
       "pubDate": "2027-01-01T13:00:00.000Z"
     },
     {
-      "id": "economie-l ue bannit le gnl russe un emba-4",
-      "topicKey": "economie",
-      "topicLabel": "Économie",
-      "source": "Le Monde Éco",
+      "id": "environnement-l ue bannit le gnl russe un emba-5",
+      "topicKey": "environnement",
+      "topicLabel": "Environnement",
+      "source": "Le Monde Planète",
       "perspective": "France / UE",
       "kind": "independent",
       "lang": "fr-FR",
@@ -1570,118 +1682,6 @@
       "resume": "For two years after Black Myth: Wukong took the global gaming industry by storm, a big question hung over China’s video game sector: was it a fluke, or could the country produce a second global AAA blockbuster? In the third quarter of…",
       "lien": "https://www.scmp.com/tech/tech-trends/article/3379942/beyond-wukong-how-phantom-blade-zero-caps-record-year-chinese-game-exports",
       "pubDate": "2027-01-01T12:30:12.000Z"
-    },
-    {
-      "id": "tech-us ai models are pulling ahead b-1",
-      "topicKey": "tech",
-      "topicLabel": "Tech & sciences",
-      "source": "SCMP Tech",
-      "perspective": "Asie / Tech",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "US AI models are pulling ahead, but Beijing still has an edge",
-      "resume": "AI models from the US are again pulling ahead of their Chinese counterparts. Two years ago, DeepSeek made headlines around the world when its R1 model matched OpenAI’s o1 on several reasoning tests. By July 2026, the strongest Chinese…",
-      "lien": "https://www.scmp.com/opinion/china-opinion/article/3379798/us-ai-models-are-pulling-ahead-beijing-still-has-edge",
-      "pubDate": "2027-01-01T12:30:06.000Z"
-    },
-    {
-      "id": "sante-au royaume uni une loi interdisa-1",
-      "topicKey": "sante",
-      "topicLabel": "Santé",
-      "source": "Le Monde Santé",
-      "perspective": "France / UE",
-      "kind": "independent",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Au Royaume-Uni, une loi interdisant à vie la vente de cigarettes aux personnes nées à partir de 2009 entre en vigueur",
-      "resume": "Même après avoir fêté leurs 18 ans, ces jeunes adultes n’auront jamais le droit de s’en procurer légalement. Les autorités souhaitent en faire la première génération sans tabac.",
-      "lien": "https://www.lemonde.fr/international/article/2027/01/01/au-royaume-uni-une-loi-interdisant-a-vie-la-vente-de-cigarettes-aux-personnes-nees-a-partir-de-2009-entre-en-vigueur_6827306_3210.html",
-      "pubDate": "2027-01-01T12:26:01.000Z"
-    },
-    {
-      "id": "chine_asie-corruption could lead to the dow-5",
-      "topicKey": "chine_asie",
-      "topicLabel": "Chine & Asie",
-      "source": "SCMP China",
-      "perspective": "Chine / Hong Kong",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Corruption could ‘lead to the downfall of the party’, Chinese leader Xi Jinping warns",
-      "resume": "Chinese President Xi Jinping warned that failing to tackle corruption could derail the economy, trigger social chaos and even threaten the Communist Party’s rule, in a speech made public for the first time on New Year’s Day. It was…",
-      "lien": "https://www.scmp.com/news/china/politics/article/3380086/corruption-could-lead-downfall-party-chinese-leader-xi-jinping-warns",
-      "pubDate": "2027-01-01T12:19:15.000Z"
-    },
-    {
-      "id": "tech-physical ai s big year came with-5",
-      "topicKey": "tech",
-      "topicLabel": "Tech & sciences",
-      "source": "Ars Technica",
-      "perspective": "US / Tech",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Physical AI’s big year came with warning signs of a possible slowdown",
-      "resume": "Physical AI trends to watch are remaking work, war, and robotics supply chains.",
-      "lien": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
-      "pubDate": "2027-01-01T12:00:59.000Z"
-    },
-    {
-      "id": "sante-we demand accountability how a w-4",
-      "topicKey": "sante",
-      "topicLabel": "Santé",
-      "source": "The Guardian Health",
-      "perspective": "UK / Santé",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "‘We demand accountability’: how a wave of lawsuits took on AI chatbots’ harms in 2026",
-      "resume": "Dozens of lawsuits – from individuals, state attorneys general and more – over the last year have alleged chatbots cause real-world harm to people Cheryl Gates was looking for answers. Her 10-year marriage had become strained, and in 2025…",
-      "lien": "https://www.theguardian.com/technology/2027/jan/01/ai-company-chatbot-fights-define-2026-lawsuit",
-      "pubDate": "2027-01-01T12:00:19.000Z"
-    },
-    {
-      "id": "economie-en 2026 tesla et les marques chi-5",
-      "topicKey": "economie",
-      "topicLabel": "Économie",
-      "source": "Le Monde Éco",
-      "perspective": "France / UE",
-      "kind": "independent",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "En 2026, Tesla et les marques chinoises ont profité de la bascule du marché automobile français vers les voitures électriques",
-      "resume": "Les voitures électriques représentent désormais près d’un modèle vendu sur deux. Les constructeurs chinois vont accélérer leurs implantations d’usines en Europe en 2027, face aux quotas d’importation sur leurs voitures hybrides.",
-      "lien": "https://www.lemonde.fr/economie/article/2027/01/01/en-2026-tesla-et-les-marques-chinoises-ont-profite-de-la-bascule-du-marche-automobile-francais-vers-les-voitures-electriques_6827303_3234.html",
-      "pubDate": "2027-01-01T11:45:00.000Z"
-    },
-    {
-      "id": "sante-death of doctor jailed by china -5",
-      "topicKey": "sante",
-      "topicLabel": "Santé",
-      "source": "The Guardian Health",
-      "perspective": "UK / Santé",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Death of doctor jailed by China for criticising traditional medicine sparks grief and anger",
-      "resume": "News of Tan Qindong’s death rekindled outrage about his jailing in a case that epitomised the helplessness of ordinary people The death of a doctor in China has provoked an outpouring of sadness and anger online, years after he was…",
-      "lien": "https://www.theguardian.com/world/2027/jan/01/tan-qindong-death-chinese-doctor-outpouring-sadness-china",
-      "pubDate": "2027-01-01T11:30:16.000Z"
-    },
-    {
-      "id": "culture-lana del rey reveals release dat-2",
-      "topicKey": "culture",
-      "topicLabel": "Culture",
-      "source": "BBC Culture",
-      "perspective": "UK / Culture",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Lana Del Rey reveals release date for two new albums",
-      "resume": "The US star has also shared the tracklists on what will be her first studio albums since 2023.",
-      "lien": "https://www.bbc.co.uk/news/articles/c86229g1n7deo?at_medium=RSS&at_campaign=rss",
-      "pubDate": "2027-01-01T11:19:42.000Z"
     }
   ]
 }
