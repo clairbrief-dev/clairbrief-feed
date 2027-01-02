@@ -1,8 +1,218 @@
 {
-  "generatedAt": "2027-01-02T07:46:46.884Z",
+  "generatedAt": "2027-01-02T08:37:09.293Z",
   "count": 120,
-  "sourcesCount": 30,
+  "sourcesCount": 29,
   "items": [
+    {
+      "id": "declarations-israeli army attacks air defense-0",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Israeli army attacks air defense systems, missile launchers in Iran",
+      "resume": "The airstrikes targeted missile launchers and air defense systems in Iran, the press office of the Israel Defense Forces reported",
+      "lien": "https://tass.com/world/2244285",
+      "pubDate": "2027-01-02T08:35:58.000Z"
+    },
+    {
+      "id": "declarations-iran delivers strike on us fifth-1",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Iran delivers strike on US Fifth Fleet’s infrastructure in Bahrain - Tasnim news agency",
+      "resume": "An attack was also launched on radar and satellite communications in Oman",
+      "lien": "https://tass.com/world/2244277",
+      "pubDate": "2027-01-02T08:31:19.000Z"
+    },
+    {
+      "id": "monde-direct guerre au moyen orient xa-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "France Info Monde",
+      "perspective": "France / UE",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "DIRECT. Guerre au Moyen-Orient&#xA0;: les Etats-Unis ont cibl&#xE9; le Guide supr&#xEA;me iranien, Mojtaba Khamenei, selon Donald Trump",
+      "resume": "Cit&#xE9; par le New York Times, le pr&#xE9;sident am&#xE9;ricain n'a cependant pas pu pr&#xE9;ciser si le dirigeant iranien avait &#xE9;t&#xE9; tu&#xE9; ou non lors de ces frappes conjointes avec Isra&#xEB;l.",
+      "lien": "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/direct-guerre-au-moyen-orient-les-etats-unis-ont-cible-le-guide-supreme-iranien-mojtaba-khamenei-a-declare-donald-trump_8353331.html#xtor=RSS-3-%5Bmonde%5D",
+      "pubDate": "2027-01-02T08:30:09.000Z"
+    },
+    {
+      "id": "economie-food delivery riders deserve pro-0",
+      "topicKey": "economie",
+      "topicLabel": "Économie",
+      "source": "SCMP Business",
+      "perspective": "Asie / Économie",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Food delivery riders deserve proper work protection, not just sympathy",
+      "resume": "When heavy snow fell in Wuhan in mid-December, a video of traffic police helping a delivery rider who had fallen on a slippery road struck a chord. Some netizens urged people to stop ordering food rather than send riders out into the cold.…",
+      "lien": "https://www.scmp.com/opinion/china-opinion/article/3379953/food-delivery-riders-deserve-proper-work-protection-not-just-sympathy",
+      "pubDate": "2027-01-02T08:30:08.000Z"
+    },
+    {
+      "id": "monde-what we know about us and israel-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "BBC World",
+      "perspective": "UK / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "What we know about US and Israel's latest strikes on Iran",
+      "resume": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
+      "lien": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+      "pubDate": "2027-01-02T08:23:17.000Z"
+    },
+    {
+      "id": "monde-tempete eric fin de vigilance ro-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "France 24",
+      "perspective": "France / Int.",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Tempête Éric : fin de vigilance rouge en Gironde et dans les Landes, 13 départements en orange",
+      "resume": "La vigilance rouge pluie-inondation dans les Landes et en Gironde, liée au passage de la tempête Éric, a été levée samedi matin par Météo-France, qui maintient encore 13 départements en vigilance orange.",
+      "lien": "https://www.france24.com/fr/france/20270102-temp%C3%AAte-eric-fin-de-vigilance-rouge-gironde-landes-13-d%C3%A9partements-orange",
+      "pubDate": "2027-01-02T08:19:51.000Z"
+    },
+    {
+      "id": "monde-us israeli strikes hit cities ac-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "US-Israeli strikes hit cities across Iran as casualties mount",
+      "resume": "US-Israeli strikes hit Iranian cities, including residential areas, triggering explosions and air defence activity.",
+      "lien": "https://www.aljazeera.com/video/newsfeed/2027/1/2/us-israeli-strikes-hit-cities-across-iran-as-casualties-mount?traffic_source=rss",
+      "pubDate": "2027-01-02T08:13:06.000Z"
+    },
+    {
+      "id": "monde-january transfer window 2027 tar-1",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "January transfer window 2027: Targets, clubs, dates and more",
+      "resume": "Al Jazeera Sport breaks down the key details of the winter transfer window in the 2026–27 football season.",
+      "lien": "https://www.aljazeera.com/sports/2027/1/2/january-transfer-window-football-player-target-signing-dates?traffic_source=rss",
+      "pubDate": "2027-01-02T08:10:13.000Z"
+    },
+    {
+      "id": "monde-iraq and lebanon is iran s regio-2",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Iraq and Lebanon: Is Iran’s regional influence at a turning point?",
+      "resume": "As Baghdad and Beirut try to bring weapons under state control, how much can Tehran still ask of its armed allies?",
+      "lien": "https://www.aljazeera.com/news/2027/1/2/iraq-and-lebanon-is-irans-regional-influence-at-a-turning-point?traffic_source=rss",
+      "pubDate": "2027-01-02T08:09:05.000Z"
+    },
+    {
+      "id": "monde-sabalenka aims for more control -3",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Sabalenka aims for ‘more control’ of emotions with Federer’s ex-coach",
+      "resume": "Belarusian world number three Sabalenka is preparing to defend her title at the WTA 500 Brisbane International.",
+      "lien": "https://www.aljazeera.com/sports/2027/1/2/sabalenka-brisbane-international-federer-former-coach?traffic_source=rss",
+      "pubDate": "2027-01-02T08:03:20.000Z"
+    },
+    {
+      "id": "monde-who was saeed jalili top iranian-4",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Who was Saeed Jalili, top Iranian official confirmed dead in strikes?",
+      "resume": "Jalili was considered one of the most rigid representatives of conservative politics in Iran.",
+      "lien": "https://www.aljazeera.com/news/2027/1/2/who-was-saeed-jalili-top-iranian-official-confirmed-dead-in-strikes?traffic_source=rss",
+      "pubDate": "2027-01-02T08:01:11.000Z"
+    },
+    {
+      "id": "sante-there s a 70 likelihood of a glo-1",
+      "topicKey": "sante",
+      "topicLabel": "Santé",
+      "source": "The Guardian Health",
+      "perspective": "UK / Santé",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "There’s a 70% likelihood of a global pandemic in the next 25 years. Are we prepared for it? | Devi Sridhar",
+      "resume": "The re-emergence of Mers has raised fears of an imminent Covid-style outbreak – but there are clear lessons we can take from 2021 to get ahead of that Prof Devi Sridhar is chair of global public health at the University of Edinburgh Three…",
+      "lien": "https://www.theguardian.com/commentisfree/2027/jan/02/global-pandemic-prepared-mers-covid-lessons",
+      "pubDate": "2027-01-02T08:00:42.000Z"
+    },
+    {
+      "id": "economie-china s car industry braces for -1",
+      "topicKey": "economie",
+      "topicLabel": "Économie",
+      "source": "SCMP Business",
+      "perspective": "Asie / Économie",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "China’s car industry braces for perilous 2027 with no demand spark in sight",
+      "resume": "China’s car market, battered by narrowing government support and weak consumer interest, will remain stuck in a vicious cycle this year as price competition appears inevitable, according to industry officials and analysts. Deliveries of…",
+      "lien": "https://www.scmp.com/business/china-evs/article/3380064/chinas-car-industry-braces-perilous-2027-no-demand-spark-sight",
+      "pubDate": "2027-01-02T08:00:11.000Z"
+    },
+    {
+      "id": "monde-children among the dead as us is-5",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Children among the dead as US-Israeli strikes hit Iranian homes",
+      "resume": "At least three children have been killed in US-Israeli strikes on Iran, including a 1-year-old boy in Bandar Abbas.",
+      "lien": "https://www.aljazeera.com/video/newsfeed/2027/1/2/children-among-the-dead-as-us-israeli-strikes-hit-iranian-homes?traffic_source=rss",
+      "pubDate": "2027-01-02T07:57:35.000Z"
+    },
+    {
+      "id": "chine_asie-why fresh us israel strikes on i-0",
+      "topicKey": "chine_asie",
+      "topicLabel": "Chine & Asie",
+      "source": "SCMP China",
+      "perspective": "Chine / Hong Kong",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Why fresh US-Israel strikes on Iran risk a forever war under an unreined Trump",
+      "resume": "The US and Israel’s renewed war against Iran has driven an already war-torn Middle East further into chaos at the start of 2027, with one analyst warning of a widening geopolitical confrontation amid fears of an open-ended conflict. The…",
+      "lien": "https://www.scmp.com/news/china/diplomacy/article/3380117/why-fresh-us-israel-strikes-iran-risk-forever-war-under-unreined-trump",
+      "pubDate": "2027-01-02T07:52:26.000Z"
+    },
     {
       "id": "monde-a bangkok un chasseur de serpent-0",
       "topicKey": "monde",
@@ -32,7 +242,7 @@
       "pubDate": "2027-01-02T07:33:08.000Z"
     },
     {
-      "id": "declarations-iaea sees no risks of radioactiv-0",
+      "id": "declarations-iaea sees no risks of radioactiv-2",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -74,21 +284,7 @@
       "pubDate": "2027-01-02T07:21:04.000Z"
     },
     {
-      "id": "monde-what we know about us and israel-0",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "BBC World",
-      "perspective": "UK / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "What we know about US and Israel's latest strikes on Iran",
-      "resume": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
-      "lien": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
-      "pubDate": "2027-01-02T07:20:17.000Z"
-    },
-    {
-      "id": "declarations-russian instructors train over 1-1",
+      "id": "declarations-russian instructors train over 1-3",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -102,7 +298,7 @@
       "pubDate": "2027-01-02T07:19:15.000Z"
     },
     {
-      "id": "declarations-us israel launch major attack on-2",
+      "id": "declarations-us israel launch major attack on-4",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -130,20 +326,6 @@
       "pubDate": "2027-01-02T07:16:00.000Z"
     },
     {
-      "id": "monde-wembanyama shines as spurs win e-0",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Wembanyama shines as Spurs win eight straight, LeBron makes NBA history",
-      "resume": "Wembanyama scores 24 points as Spurs thrash Wizards; LeBron breaks his own league record in 76ers&#039; win over Bucks.",
-      "lien": "https://www.aljazeera.com/sports/2027/1/2/victor-wembanyama-san-antonio-spurs-lebron-james-philadelphia-76ers-nba?traffic_source=rss",
-      "pubDate": "2027-01-02T07:13:47.000Z"
-    },
-    {
       "id": "environnement-en direct tempete eric meteo fra-0",
       "topicKey": "environnement",
       "topicLabel": "Environnement",
@@ -152,13 +334,13 @@
       "kind": "independent",
       "lang": "fr-FR",
       "isDeclaration": false,
-      "titre": "EN DIRECT, tempête Eric : Météo France annonce la fin de la vigilance rouge en Gironde et dans les Landes ; 13 départements restent en orange",
-      "resume": "Cinq blessés, routes et courant coupés, trains annulés ou retardés... La France a commencé l’année 2027 chahutée par la tempête Éric.",
+      "titre": "EN DIRECT, tempête Eric : Météo-France annonce la levée de la vigilance rouge en Gironde et dans les Landes ; 13 départements restent en vigilance orange",
+      "resume": "Cinq blessés, routes et courant coupés, trains annulés ou retardés… La France a commencé l’année 2027 chahutée par la tempête Eric.",
       "lien": "https://www.lemonde.fr/planete/live/2027/01/02/en-direct-tempete-eric-vigilance-rouge-dans-les-landes-et-en-gironde-cinq-blesses-recenses-550-000-foyers-prives-d-electricite-en-france_6827295_3244.html",
       "pubDate": "2027-01-02T07:12:02.000Z"
     },
     {
-      "id": "monde-c est de pire en pire apr xe8 s -0",
+      "id": "monde-c est de pire en pire apr xe8 s -1",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France Info Monde",
@@ -186,20 +368,6 @@
       "pubDate": "2027-01-02T07:03:09.000Z"
     },
     {
-      "id": "monde-condemn loudly act never why the-1",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Condemn loudly, act never: Why the US gets away with striking Cuba",
-      "resume": "China and Russia&#039;s reluctance to challenge Washington is giving Trump a free hand in Latin America.",
-      "lien": "https://www.aljazeera.com/opinions/2027/1/2/condemn-loudly-act-never-why-the-us-gets-away-with-striking-cuba?traffic_source=rss",
-      "pubDate": "2027-01-02T07:00:06.000Z"
-    },
-    {
       "id": "monde-volcans actifs ruines mayas cite-4",
       "topicKey": "monde",
       "topicLabel": "Monde",
@@ -214,21 +382,7 @@
       "pubDate": "2027-01-02T06:55:15.000Z"
     },
     {
-      "id": "monde-trump wants all of latin america-2",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Trump wants all of Latin America to do as he says",
-      "resume": "The bombing of Cuba is the latest attempt to enforce a 200-year-old vision of US dominance over the Americas.",
-      "lien": "https://www.aljazeera.com/opinions/2027/1/2/trump-wants-all-of-latin-america-to-do-as-he-says?traffic_source=rss",
-      "pubDate": "2027-01-02T06:55:13.000Z"
-    },
-    {
-      "id": "declarations-iranian diplomatic mission slams-3",
+      "id": "declarations-iranian diplomatic mission slams-5",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
       "source": "TASS · Officiel",
@@ -312,21 +466,7 @@
       "pubDate": "2027-01-02T06:29:21.000Z"
     },
     {
-      "id": "declarations-air defenses intercept 91 ukrain-4",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Air defenses intercept 91 Ukrainian UAVs over Russian regions at night",
-      "resume": "During the past night, alert air defense capabilities intercepted and destroyed 91 Ukrainian fixed-wing unmanned aerial vehicles",
-      "lien": "https://tass.com/defense/2244265",
-      "pubDate": "2027-01-02T06:28:25.000Z"
-    },
-    {
-      "id": "monde-les etats unis et isra xeb l ont-1",
+      "id": "monde-les etats unis et isra xeb l ont-2",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France Info Monde",
@@ -354,21 +494,7 @@
       "pubDate": "2027-01-02T06:24:51.000Z"
     },
     {
-      "id": "declarations-iran reports destroying three us-5",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Iran reports destroying three US THAAD missile defense systems in Middle East",
-      "resume": "Apart from three THAAD missile defense systems an upgraded US missile defense radar on the Emirati island of Sir Abu Nu’ayr and an American TPS-70 strategic radar in Qatar",
-      "lien": "https://tass.com/world/2244263",
-      "pubDate": "2027-01-02T06:18:23.000Z"
-    },
-    {
-      "id": "economie-escalation upended outlook oil s-0",
+      "id": "economie-escalation upended outlook oil s-2",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "SCMP Business",
@@ -380,20 +506,6 @@
       "resume": "Global oil prices jumped and bitcoin tumbled after fresh US and Israeli strikes on Iran at the start of 2027, jolting energy and risk assets even as observers said the broader impact on China’s economy would likely remain limited. West…",
       "lien": "https://www.scmp.com/economy/china-economy/article/3380113/escalation-upended-outlook-oil-surges-bitcoin-tumbles-after-fresh-us-strikes-iran",
       "pubDate": "2027-01-02T06:17:02.000Z"
-    },
-    {
-      "id": "monde-democrats pledge congressional p-3",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Democrats pledge congressional push against new US-Israeli attacks on Iran",
-      "resume": "Representatives Khanna and Gonzales-Torres to introduce impeachment articles as Congress eyes blocking war funding.",
-      "lien": "https://www.aljazeera.com/news/2027/1/2/democrats-pledge-congressional-push-against-new-us-israeli-attacks-on-iran?traffic_source=rss",
-      "pubDate": "2027-01-02T06:01:19.000Z"
     },
     {
       "id": "tech-china s robotics industry eyes i-0",
@@ -410,20 +522,6 @@
       "pubDate": "2027-01-02T06:00:16.000Z"
     },
     {
-      "id": "monde-mamelodi sundowns arthur sales d-4",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Mamelodi Sundowns’ Arthur Sales dies aged 24 after training-ground injury",
-      "resume": "Sales made his last appearance for Sundowns in their 2-0 defeat by PSG last month at the Intercontinental Cup in Qatar.",
-      "lien": "https://www.aljazeera.com/sports/2027/1/2/mamelodi-sundowns-arthur-sales-brazil-dead-training-ground-injury?traffic_source=rss",
-      "pubDate": "2027-01-02T05:59:33.000Z"
-    },
-    {
       "id": "monde-ukraine russia new year truce en-2",
       "topicKey": "monde",
       "topicLabel": "Monde",
@@ -438,7 +536,7 @@
       "pubDate": "2027-01-02T05:53:52.000Z"
     },
     {
-      "id": "monde-videos tchernobyl l xe9 on march-2",
+      "id": "monde-videos tchernobyl l xe9 on march-3",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France Info Monde",
@@ -466,20 +564,6 @@
       "pubDate": "2027-01-02T05:49:51.000Z"
     },
     {
-      "id": "monde-why did trump attack iran now-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Why did Trump attack Iran now?",
-      "resume": "Al Jazeera’s John Holman examines the possible reasons behind the timing of Trump’s latest strikes on Iran",
-      "lien": "https://www.aljazeera.com/video/newsfeed/2027/1/2/why-did-trump-attack-iran-now?traffic_source=rss",
-      "pubDate": "2027-01-02T05:47:36.000Z"
-    },
-    {
       "id": "declarations-us strikes iran president donald-0",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
@@ -494,7 +578,7 @@
       "pubDate": "2027-01-02T05:46:51.000Z"
     },
     {
-      "id": "chine_asie-what we know so far about us and-0",
+      "id": "chine_asie-what we know so far about us and-1",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP China",
@@ -620,7 +704,7 @@
       "pubDate": "2027-01-02T05:00:27.000Z"
     },
     {
-      "id": "economie-china s li shufu becomes second -1",
+      "id": "economie-china s li shufu becomes second -3",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "SCMP Business",
@@ -760,7 +844,7 @@
       "pubDate": "2027-01-02T04:00:27.000Z"
     },
     {
-      "id": "chine_asie-china s teachers law overhaul vo-1",
+      "id": "chine_asie-china s teachers law overhaul vo-2",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP China",
@@ -872,7 +956,7 @@
       "pubDate": "2027-01-02T02:00:19.000Z"
     },
     {
-      "id": "chine_asie-beijing s south china sea outpos-2",
+      "id": "chine_asie-beijing s south china sea outpos-3",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP China",
@@ -886,7 +970,7 @@
       "pubDate": "2027-01-02T02:00:11.000Z"
     },
     {
-      "id": "monde-assassinats de responsables et a-0",
+      "id": "monde-assassinats de responsables et a-2",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France 24",
@@ -928,7 +1012,7 @@
       "pubDate": "2027-01-02T01:30:06.000Z"
     },
     {
-      "id": "monde-en direct les etats unis et isra-2",
+      "id": "monde-en direct les etats unis et isra-4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France 24",
@@ -936,8 +1020,8 @@
       "kind": "public",
       "lang": "fr-FR",
       "isDeclaration": false,
-      "titre": "🔴 En direct : les États-Unis et Israël frappent à nouveau l'Iran, Téhéran réplique",
-      "resume": "Les États-Unis et Israël ont lancé tôt samedi une série de bombardements contre l'Iran, une attaque \"rarement vue dans l'ère militaire moderne\", selon Donald Trump. Il a affirmé au New York Times que les États-Unis avaient, entre autres,…",
+      "titre": "🔴 En direct : les États-Unis et Israël frappent l'Iran, l'ambassade américaine à Riyad ciblée",
+      "resume": "Les États-Unis et Israël ont lancé tôt samedi une série de frappes sur l'Iran, une attaque \"rarement vue dans l'ère militaire moderne\", selon Donald Trump. Le Guide suprême Mojtaba Khamenei ainsi que le chef des Gardiens de la Révolution…",
       "lien": "https://www.france24.com/fr/moyen-orient/20270102-%F0%9F%94%B4-en-direct-etats-unis-israel-frappent-nouveau-iran-donald-trump-eisenkot-hezbollah",
       "pubDate": "2027-01-02T00:30:07.000Z"
     },
@@ -956,7 +1040,7 @@
       "pubDate": "2027-01-02T00:00:23.000Z"
     },
     {
-      "id": "economie-shanghai and hong kong expanding-2",
+      "id": "economie-shanghai and hong kong expanding-4",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "SCMP Business",
@@ -1054,7 +1138,7 @@
       "pubDate": "2027-01-01T22:19:14.000Z"
     },
     {
-      "id": "monde-voyager en afrique en 2027 les d-3",
+      "id": "monde-voyager en afrique en 2027 les d-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France 24",
@@ -1068,7 +1152,7 @@
       "pubDate": "2027-01-01T22:08:09.000Z"
     },
     {
-      "id": "chine_asie-16 6 degrees celsius on antarcti-3",
+      "id": "chine_asie-16 6 degrees celsius on antarcti-4",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP China",
@@ -1080,20 +1164,6 @@
       "resume": "Climate scientist Benjamin Horton expected frostbite warnings when he stepped onto an Antarctic ice sheet, not temperatures of 16.6 degrees Celsius (61.89 Fahrenheit) that had him taking off his hat, gloves and jacket. In what is supposed…",
       "lien": "https://www.scmp.com/news/china/science/article/3380038/166-degrees-celsius-antarctica-ben-hortons-alarming-return-coldest-continent",
       "pubDate": "2027-01-01T22:00:18.000Z"
-    },
-    {
-      "id": "monde-rd congo treve d un mois dans l -4",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "France 24",
-      "perspective": "France / Int.",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "RD Congo : trêve d'un mois dans l'est entre les forces gouvernementales et les rebelles du FRN",
-      "resume": "Dans l'est de la République démocratique du Congo, les forces gouvernementales et les rebelles du FRN, soutenus par le Rwanda, ont signé un accord de « pause humanitaire » d’un mois renouvelable.. Cet accord a été négocié sous la médiation…",
-      "lien": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20270101-rd-congo-une-tr%C3%AAve-d-un-mois-dans-l-est-entre",
-      "pubDate": "2027-01-01T21:57:37.000Z"
     },
     {
       "id": "tech-plaud says a hacker may have acc-0",
@@ -1180,21 +1250,7 @@
       "pubDate": "2027-01-01T20:35:02.000Z"
     },
     {
-      "id": "monde-au royaume uni une loi pionniere-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "France 24",
-      "perspective": "France / Int.",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Au Royaume-Uni, une loi pionnière entre en vigueur pour une génération sans tabac",
-      "resume": "À partir du 1er janvier, les Britanniques nés après 2008 ne pourront plus acheter de tabac. Une mesure pionnière en Europe pour empêcher l'entrée dans le tabagisme de toute une génération.",
-      "lien": "https://www.france24.com/fr/europe/20270101-au-royaume-uni-une-loi-pionni%C3%A8re-entre-en-vigueur-pour-une-g%C3%A9n%C3%A9ration-sans-tabac",
-      "pubDate": "2027-01-01T20:15:15.000Z"
-    },
-    {
-      "id": "monde-le royaume uni annonce le retrai-3",
+      "id": "monde-le royaume uni annonce le retrai-4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France Info Monde",
@@ -1208,7 +1264,7 @@
       "pubDate": "2027-01-01T20:05:37.000Z"
     },
     {
-      "id": "monde-temoignage ils ont tout d xe9 tr-4",
+      "id": "monde-temoignage ils ont tout d xe9 tr-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France Info Monde",
@@ -1390,7 +1446,7 @@
       "pubDate": "2027-01-01T17:37:50.000Z"
     },
     {
-      "id": "sante-the guardian view on early onset-1",
+      "id": "sante-the guardian view on early onset-2",
       "topicKey": "sante",
       "topicLabel": "Santé",
       "source": "The Guardian Health",
@@ -1402,20 +1458,6 @@
       "resume": "Over the holiday period, the Guardian leader column is looking ahead at the themes of 2027. Today we look at why some cancers are rising faster in younger adults and what governments can do to reverse this worrying trend It is one of the…",
       "lien": "https://www.theguardian.com/commentisfree/2027/jan/01/the-guardian-view-on-early-onset-cancer-a-medical-mystery-and-a-societal-wake-up-call",
       "pubDate": "2027-01-01T17:30:25.000Z"
-    },
-    {
-      "id": "monde-cuba reconna xee t avoir fabriqu-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "France Info Monde",
-      "perspective": "France / UE",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Cuba reconna&#xEE;t avoir fabriqu&#xE9; des drones \"d&#xE9;fensifs\" sur les installations bombard&#xE9;es par les Etats-Unis",
-      "resume": "\"Nous ne travaillons pas avec un armement offensif\", a assur&#xE9; le directeur de l'entreprise militaire industrielle Granma, situ&#xE9;e dans le quartier Casablanca de La Havane, vendredi, lors d'une visite ouverte &#xE0; la presse.",
-      "lien": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/cuba-reconnait-la-fabrication-de-drones-defensifs-sur-les-installations-bombardees-par-les-etats-unis_8352701.html#xtor=RSS-3-%5Bmonde%5D",
-      "pubDate": "2027-01-01T17:15:45.000Z"
     },
     {
       "id": "tech-bacterial debris can reset cells-1",
@@ -1474,7 +1516,7 @@
       "pubDate": "2027-01-01T16:21:15.000Z"
     },
     {
-      "id": "sante-ct scans on asymptomatic patient-2",
+      "id": "sante-ct scans on asymptomatic patient-3",
       "topicKey": "sante",
       "topicLabel": "Santé",
       "source": "The Guardian Health",
@@ -1628,7 +1670,7 @@
       "pubDate": "2027-01-01T14:11:07.000Z"
     },
     {
-      "id": "chine_asie-why donald trump s white house r-4",
+      "id": "chine_asie-why donald trump s white house r-5",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP China",
@@ -1640,48 +1682,6 @@
       "resume": "In early December, as Donald Trump rolled out the red carpet for visiting world leaders and welcomed Xi Jinping to a private dinner at the Trump Doral club in Miami, changes were already rippling through his administration and inner…",
       "lien": "https://www.scmp.com/news/china/diplomacy/article/3380036/why-donald-trumps-white-house-revolving-door-expected-keep-spinning",
       "pubDate": "2027-01-01T14:00:26.000Z"
-    },
-    {
-      "id": "sante-ballet without barriers how smar-3",
-      "topicKey": "sante",
-      "topicLabel": "Santé",
-      "source": "The Guardian Health",
-      "perspective": "UK / Santé",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Ballet without barriers: how smart fashion is evolving for dancers in wheelchairs",
-      "resume": "Tutus used to get caught in the wheels of Suzie Birchwood’s chair. Now costumes fitted with electrodes are freeing her to dance without fear Suzie Birchwood has spent years mastering classical ballet from her wheelchair, learning to use…",
-      "lien": "https://www.theguardian.com/stage/2027/jan/01/ballet-without-barriers-smart-fashion-evolving-wheelchair-dancers",
-      "pubDate": "2027-01-01T14:00:20.000Z"
-    },
-    {
-      "id": "chine_asie-ice detainee speaks jacky liang -5",
-      "topicKey": "chine_asie",
-      "topicLabel": "Chine & Asie",
-      "source": "SCMP China",
-      "perspective": "Chine / Hong Kong",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "ICE detainee speaks, Jacky Liang funeral, Labubu under fire: 7 US-China relations reads",
-      "resume": "We have selected seven of the most interesting and important news stories covering US-China relations from the past few weeks. If you would like to see more of our reporting, please consider subscribing. 1. US, China extend Busan trade…",
-      "lien": "https://www.scmp.com/news/china/diplomacy/article/3379472/ice-detainee-speaks-jacky-liang-funeral-labubu-under-fire-7-us-china-relations-reads",
-      "pubDate": "2027-01-01T14:00:17.000Z"
-    },
-    {
-      "id": "sante-a lyon l hopital de la croix rou-0",
-      "topicKey": "sante",
-      "topicLabel": "Santé",
-      "source": "Le Monde Santé",
-      "perspective": "France / UE",
-      "kind": "independent",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "A Lyon, l’hôpital de la Croix-Rousse instaure un parcours de soins spécifique pour les interruptions spontanées de grossesse",
-      "resume": "Depuis juillet 2026, des patientes ayant subi une « fausse couche » sont reçues dans une consultation spécialisée, pour leur éviter un passage aux urgences en maternité. La prise en charge se fait dans un cadre plus adapté, avec un suivi…",
-      "lien": "https://www.lemonde.fr/sante/article/2027/01/01/a-lyon-l-hopital-de-la-croix-rousse-instaure-un-parcours-de-soins-specifique-pour-les-interruptions-spontanees-de-grossesse_6827311_1651302.html",
-      "pubDate": "2027-01-01T14:00:04.000Z"
     }
   ]
 }
