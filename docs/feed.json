@@ -1,50 +1,8 @@
 {
-  "generatedAt": "2027-01-02T11:27:00.777Z",
+  "generatedAt": "2027-01-02T12:36:35.124Z",
   "count": 120,
-  "sourcesCount": 28,
+  "sourcesCount": 29,
   "items": [
-    {
-      "id": "declarations-eight people killed and wounded -0",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Eight people killed and wounded in strike on petrochemical plant in Iran",
-      "resume": "The Shazand petrochemical facility was targeted in the strike, he said, cited by the Iranian state TV and radio company",
-      "lien": "https://tass.com/world/2244365",
-      "pubDate": "2027-01-02T11:24:00.000Z"
-    },
-    {
-      "id": "declarations-dana gas suspends gas production-1",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Dana Gas suspends gas production in Iraq",
-      "resume": "As a result of this involuntary measure, the Kurdish autonomous region has already lost 3,000 MW of electricity generated from natural gas supplies from Dana Gas, the ministry noted",
-      "lien": "https://tass.com/economy/2244363",
-      "pubDate": "2027-01-02T11:22:27.000Z"
-    },
-    {
-      "id": "monde-direct guerre au moyen orient xa-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "France Info Monde",
-      "perspective": "France / UE",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "DIRECT. Guerre au Moyen-Orient&#xA0;: des explosions entendues dans le centre de Riyad, en Arabie saoudite, l'Iran riposte aux nouvelles frappes isra&#xE9;lo-am&#xE9;ricaines",
-      "resume": "En Irak, l'ambassade am&#xE9;ricaine &#xE0; Bagdad a &#xE9;t&#xE9; frapp&#xE9;e par des drones, tandis qu'un ressortissant indien a &#xE9;t&#xE9; tu&#xE9; par des d&#xE9;bris apr&#xE8;s l'interception d'un missile &#xE0; Duba&#xEF;, selon…",
-      "lien": "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/direct-guerre-au-moyen-orient-les-etats-unis-ont-cible-le-guide-supreme-iranien-mojtaba-khamenei-a-declare-donald-trump_8353331.html#xtor=RSS-3-%5Bmonde%5D",
-      "pubDate": "2027-01-02T11:21:00.000Z"
-    },
     {
       "id": "monde-what we know about us and israel-0",
       "topicKey": "monde",
@@ -57,10 +15,346 @@
       "titre": "What we know about US and Israel's latest strikes on Iran",
       "resume": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
       "lien": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
-      "pubDate": "2027-01-02T11:13:58.000Z"
+      "pubDate": "2027-01-02T12:31:31.000Z"
     },
     {
-      "id": "monde-cuba iran le nouveau congres dem-0",
+      "id": "monde-guerre en iran des frappes massi-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "France 24",
+      "perspective": "France / Int.",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Guerre en Iran : des frappes massives des États-Unis et Israël",
+      "resume": "🔴 Israël et les États-Unis ont lancé une attaque massive contre l'Iran ce samedi 2 janvier, à 1 h 30 (heure locale). Les derniers développements ⬆️",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20270102-guerre-en-iran-des-frappes-massives-des-%C3%A9tats-unis-et-isra%C3%ABl",
+      "pubDate": "2027-01-02T12:29:02.000Z"
+    },
+    {
+      "id": "chine_asie-what is the mother of all bombs -0",
+      "topicKey": "chine_asie",
+      "topicLabel": "Chine & Asie",
+      "source": "SCMP China",
+      "perspective": "Chine / Hong Kong",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "What is the ‘mother of all bombs’? US unleashes massive weapon over Iranian island",
+      "resume": "The US dropped the most powerful non-nuclear bomb in its arsenal – a nearly 10-tonne bomb nicknamed the “mother of all bombs”, or Moab – on an Iranian island in a fresh wave of strikes against Iran on Friday. A mushroom cloud rose from the…",
+      "lien": "https://www.scmp.com/news/china/military/article/3380128/what-mother-all-bombs-us-unleashes-massive-weapon-over-iranian-island",
+      "pubDate": "2027-01-02T12:08:19.000Z"
+    },
+    {
+      "id": "monde-photos aftermath of us israeli s-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Photos: Aftermath of US-Israeli strikes on Iran",
+      "resume": "Explosions in Tehran, Mashhad and Isfahan provoke fears of escalation as Iran vows retaliation for new attacks.",
+      "lien": "https://www.aljazeera.com/gallery/2027/1/2/photos-aftermath-of-us-israeli-strikes-on-iran?traffic_source=rss",
+      "pubDate": "2027-01-02T12:08:01.000Z"
+    },
+    {
+      "id": "environnement-en direct tempete eric de la nor-0",
+      "topicKey": "environnement",
+      "topicLabel": "Environnement",
+      "source": "Le Monde Planète",
+      "perspective": "France / UE",
+      "kind": "independent",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "EN DIRECT, tempête Eric : de la Normandie à l’Auvergne en passant par le Grand Est, encore 290 000 foyers privés d’électricité à la mi-journée",
+      "resume": "Treize départements étaient encore en vigilance orange samedi matin en raison de la tempête qui balaie la France depuis vingt-quatre heures.",
+      "lien": "https://www.lemonde.fr/planete/live/2027/01/02/en-direct-tempete-eric-de-la-normandie-a-l-auvergne-en-passant-par-le-grand-est-encore-290-000-foyers-prives-d-electricite-a-la-mi-journee_6827295_3244.html",
+      "pubDate": "2027-01-02T12:06:33.000Z"
+    },
+    {
+      "id": "russie_eurasie-russia condemns renewed u s isra-0",
+      "topicKey": "russie_eurasie",
+      "topicLabel": "Russie & Eurasie",
+      "source": "The Moscow Times",
+      "perspective": "Russie / Indépendant",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Russia Condemns Renewed U.S.-Israeli Strikes on Iran",
+      "resume": "The Foreign Ministry called the attacks an “unprovoked act of aggression” and expressed solidarity with the leadership and people of Iran.",
+      "lien": "https://www.themoscowtimes.com/2027/01/02/russia-condemns-renewed-us-israeli-strikes-on-iran-a812652",
+      "pubDate": "2027-01-02T12:05:33.000Z"
+    },
+    {
+      "id": "declarations-iran says supreme leader khamene-0",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Iran says Supreme Leader Khamenei alive after US-Israeli strikes — Guardian newspaper",
+      "resume": "The paper said it had no confirmation of these reports from independent sources",
+      "lien": "https://tass.com/world/2244403",
+      "pubDate": "2027-01-02T12:05:21.000Z"
+    },
+    {
+      "id": "declarations-bitcoin lost more than 6 amid st-1",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Bitcoin lost more than 6% amid strikes on Iran",
+      "resume": "The cryptocurrency plunged by 6.1% to $46,411",
+      "lien": "https://tass.com/economy/2244401",
+      "pubDate": "2027-01-02T12:03:15.000Z"
+    },
+    {
+      "id": "economie-a once in a lifetime chance can -3",
+      "topicKey": "economie",
+      "topicLabel": "Économie",
+      "source": "The Guardian Business",
+      "perspective": "UK / Monde",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "‘A once-in-a-lifetime chance’: can Britain’s flying taxi pioneer live up to the hype?",
+      "resume": "Vertical Aerospace is seeking a big investor to help it bring its electric aircraft into commercial service as competition intensifies Plane nerds love Cotswold airport. The bones of old passenger jets loom at the end of bucolic country…",
+      "lien": "https://www.theguardian.com/business/2027/jan/02/can-britain-flying-taxi-pioneer-live-up-to-hype",
+      "pubDate": "2027-01-02T12:00:48.000Z"
+    },
+    {
+      "id": "chine_asie-us pressure in south china sea w-1",
+      "topicKey": "chine_asie",
+      "topicLabel": "Chine & Asie",
+      "source": "SCMP China",
+      "perspective": "Chine / Hong Kong",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "US pressure in South China Sea will not ease despite Cuba strikes, leading scholar says",
+      "resume": "Beijing is likely to face continued US pressure in the South China Sea even in the wake of the American attack on Cuba, according to a prominent Chinese maritime scholar. Wu Shicun, chairman of the Huayang Centre for Maritime Cooperation…",
+      "lien": "https://www.scmp.com/news/china/diplomacy/article/3380119/us-pressure-south-china-sea-will-not-ease-despite-cuba-strikes-leading-scholar-says",
+      "pubDate": "2027-01-02T12:00:10.000Z"
+    },
+    {
+      "id": "culture-kohei kadowaki realisateur du fi-0",
+      "topicKey": "culture",
+      "topicLabel": "Culture",
+      "source": "Le Monde Culture",
+      "perspective": "France / UE",
+      "kind": "independent",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Kohei Kadowaki, réalisateur du film d’animation « Un monde entre nous » : « Je voulais que tout soit authentique »",
+      "resume": "Le jeune cinéaste japonais a puisé dans ses souvenirs et ses expériences d’enfance pour raconter, dans son premier long-métrage, la trajectoire d’amitié brisée de ses deux héros, Gyotaro et Tsubasa.",
+      "lien": "https://www.lemonde.fr/culture/article/2027/01/02/kohei-kadowaki-realisateur-du-film-d-animation-un-monde-entre-nous-je-voulais-que-tout-soit-authentique_6827476_3246.html",
+      "pubDate": "2027-01-02T12:00:09.000Z"
+    },
+    {
+      "id": "monde-national emergency alert interru-1",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "National emergency alert interrupts Al Jazeera broadcast in Qatar",
+      "resume": "A National emergency alert blared from phones inside the Al Jazeera newsroom in Doha.",
+      "lien": "https://www.aljazeera.com/video/newsfeed/2027/1/2/national-emergency-alert-interrupts-al-jazeera-broadcast-in-qatar?traffic_source=rss",
+      "pubDate": "2027-01-02T11:54:55.000Z"
+    },
+    {
+      "id": "declarations-israeli army announces large sca-2",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Israeli army announces large-scale strike on Iran’s nuclear facility in Natanz",
+      "resume": "According to the statement, Iran \"had been secretly conducting reconstruction efforts and working to reestablish the enrichment capabilities at the facility\"",
+      "lien": "https://tass.com/world/2244395",
+      "pubDate": "2027-01-02T11:53:44.000Z"
+    },
+    {
+      "id": "declarations-two cargo ships passed through h-3",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Two cargo ships passed through Hormuz after attack on Iran",
+      "resume": "The Islamic Revolutionary Guard Corps announced a ban on tankers berthing at oil terminals in the Persian Gulf and the Gulf of Oman starting on January 2",
+      "lien": "https://tass.com/world/2244393",
+      "pubDate": "2027-01-02T11:51:44.000Z"
+    },
+    {
+      "id": "monde-qu est ce que la m xe8 re de tou-2",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "France Info Monde",
+      "perspective": "France / UE",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Qu'est-ce que la \"m&#xE8;re de toutes les bombes\", utilis&#xE9;e par les Etats-Unis contre l'Iran&#xA0;?",
+      "resume": "La GBU-43, la plus puissante bombe non nucl&#xE9;aire de l'arsenal am&#xE9;ricain, cr&#xE9;e une explosion comparable &#xE0; 11&#xA0;tonnes de TNT pour d&#xE9;gager des zones en surface. Elle n'avait &#xE9;t&#xE9; utilis&#xE9;e qu'une…",
+      "lien": "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/qu-est-ce-que-la-mere-de-toutes-les-bombes-utilisee-par-les-etats-unis-contre-l-iran_8353433.html#xtor=RSS-3-%5Bmonde%5D",
+      "pubDate": "2027-01-02T11:48:37.000Z"
+    },
+    {
+      "id": "monde-des centaines de sites bombard x-3",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "France Info Monde",
+      "perspective": "France / UE",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Des \"centaines\" de sites bombard&#xE9;s, le guide supr&#xEA;me vis&#xE9;&#x2026; Ce que l'on sait des frappes massives lanc&#xE9;es par les Etats-Unis et Isra&#xEB;l contre l'Iran",
+      "resume": "Les bombardements ont fait des dizaines de morts et de bless&#xE9;s. Donald Trump accuse le r&#xE9;gime iranien d'avoir pr&#xE9;par&#xE9; \"une vaste campagne meurtri&#xE8;re de complots et d'assassinats\". T&#xE9;h&#xE9;ran a…",
+      "lien": "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/des-centaines-de-sites-bombardes-le-guide-supreme-vise-ce-que-l-on-sait-des-frappes-massives-lancees-par-les-etats-unis-et-israel-contre-l-iran_8353334.html#xtor=RSS-3-%5Bmonde%5D",
+      "pubDate": "2027-01-02T11:42:35.000Z"
+    },
+    {
+      "id": "declarations-operation against iran planned i-4",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Operation against Iran planned in phases with no time limits — Israeli army",
+      "resume": "The Israeli military is not setting any time limits for carrying out this plan, Israel Defense Forces Spokesman Effi Defrin told",
+      "lien": "https://tass.com/world/2244381",
+      "pubDate": "2027-01-02T11:40:20.000Z"
+    },
+    {
+      "id": "monde-iran s top security official vow-2",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Iran’s top security official vows retaliation",
+      "resume": "‘We will strike them so hard’, Iran’s top security official vows an unprecedented response to US-Israeli strikes.",
+      "lien": "https://www.aljazeera.com/video/newsfeed/2027/1/2/irans-top-security-official-vows-retaliation?traffic_source=rss",
+      "pubDate": "2027-01-02T11:38:43.000Z"
+    },
+    {
+      "id": "declarations-iran to expand retaliatory strik-5",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Iran to expand retaliatory strikes if attacks against country continue — Reuters",
+      "resume": "Tehran will expand the scope of its retaliatory strikes if attacks against it continue",
+      "lien": "https://tass.com/world/2244389",
+      "pubDate": "2027-01-02T11:38:39.000Z"
+    },
+    {
+      "id": "monde-etats unis la californie frappee-3",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "RFI",
+      "perspective": "Francophonie / Monde",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "États-Unis: la Californie frappée par une tempête et des inondations",
+      "resume": "La nouvelle année a débuté sous des pluies torrentielles en Californie. Une puissante tempête, accompagnée de tornades, a provoqué des inondations et des glissements de terrain, notamment dans le sud de cet État de la côte ouest…",
+      "lien": "https://www.rfi.fr/fr/am%C3%A9riques/20270102-%C3%A9tats-unis-la-californie-frapp%C3%A9e-par-une-temp%C3%AAte-et-des-inondations",
+      "pubDate": "2027-01-02T11:37:04.000Z"
+    },
+    {
+      "id": "monde-l iran d xe9 ment tout projet d -1",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "France Info Monde",
+      "perspective": "France / UE",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "L'Iran d&#xE9;ment tout projet d'assassinat et d'attaque sur le sol am&#xE9;ricain, comme l'affirme Donald Trump pour justifier les nouvelles frappes isra&#xE9;lo-am&#xE9;ricaines",
+      "resume": "Dans un communiqu&#xE9;, les Gardiens de la R&#xE9;volution ont qualifi&#xE9; samedi ces accusations de \"nouveaux mensonges\" des Etats-Unis.",
+      "lien": "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/accuse-par-donald-trump-de-projeter-des-assassinats-et-des-attaques-sur-le-sol-americain-avec-des-armes-chimiques-sur-le-sol-americain-l-iran-dement_8353454.html#xtor=RSS-3-%5Bmonde%5D",
+      "pubDate": "2027-01-02T11:33:09.000Z"
+    },
+    {
+      "id": "monde-au kenya neremy vend ses poulets-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Courrier Int.",
+      "perspective": "Presse internationale",
+      "kind": "independent",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Au Kenya, Neremy vend ses poulets sur WhatsApp",
+      "resume": "Neremy Mboya ne peut plus se passer de son smartphone. Comme elle, des milliers d’agriculteurs kényans se servent d’outils numériques pour vendre, apprendre et partager leurs pratiques. Une transformation radicale qui modifie aussi bien le…",
+      "lien": "https://www.courrierinternational.com/article/agriculture-au-kenya-neremy-vend-ses-poulets-sur-whatsapp_285176",
+      "pubDate": "2027-01-02T11:30:08.000Z"
+    },
+    {
+      "id": "monde-frappes en iran israel confirme -2",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "France 24",
+      "perspective": "France / Int.",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Frappes en Iran : Israël confirme avoir visé Mojtaba Khamenei",
+      "resume": "Israël a confirmé samedi avoir visé le guide suprême iranien Mojtaba Khamenei dans le cadre de l’offensive menée conjointement avec les États-Unis. Aucune information n’a pour l’heure été communiquée sur son état de santé. Déjà blessé lors…",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20270102-frappes-en-iran-isra%C3%ABl-confirme-avoir-vis%C3%A9-mojtaba-khamenei",
+      "pubDate": "2027-01-02T11:28:21.000Z"
+    },
+    {
+      "id": "monde-frappes sur l x2019 iran les xc9-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "France Info Monde",
+      "perspective": "France / UE",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Frappes sur l&#x2019;Iran : les &#xC9;tats-Unis utilisent la &#x201C;m&#xE8;re de toutes les bombes&#x201D;",
+      "resume": "Les &#xC9;tats-Unis affirment avoir utilis&#xE9; la bombe surnomm&#xE9;e &#x201C;la m&#xE8;re de toutes les bombes&#x201D; lors des nouvelles frappes isra&#xE9;lo-am&#xE9;ricaines contre l&#x2019;Iran, samedi 2 janvier. Cette arme…",
+      "lien": "https://www.franceinfo.fr/monde/iran/frappes-americaines-en-iran/frappes-sur-l-iran-les-etats-unis-utilisent-la-mere-de-toutes-les-bombes_8353484.html#xtor=RSS-3-%5Bmonde%5D",
+      "pubDate": "2027-01-02T11:27:48.000Z"
+    },
+    {
+      "id": "monde-world reacts to renewed us israe-3",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "World reacts to renewed US-Israeli attacks on Iran",
+      "resume": "Countries from around the world are calling for restraint as new US-Israeli attacks have triggered an Iranian response.",
+      "lien": "https://www.aljazeera.com/news/2027/1/2/world-reacts-to-renewed-us-israeli-attacks-on-iran?traffic_source=rss",
+      "pubDate": "2027-01-02T11:19:59.000Z"
+    },
+    {
+      "id": "monde-cuba iran le nouveau congres dem-1",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Courrier Int.",
@@ -72,20 +366,6 @@
       "resume": "La nouvelle majorité démocrate, élue en novembre, contrôlera la Chambre des représentants et le Sénat des États-Unis à compter du 3 janvier. Elle compte notamment sur l’arme de la résolution contraignante pour empêcher le président…",
       "lien": "https://www.courrierinternational.com/article/etats-unis-cuba-iran-le-nouveau-congres-democrate-peut-il-stopper-trump_299062_1",
       "pubDate": "2027-01-02T11:08:35.000Z"
-    },
-    {
-      "id": "monde-qu est ce que la m xe8 re de tou-0",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "France Info Monde",
-      "perspective": "France / UE",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Qu'est-ce que la \"m&#xE8;re de toutes les bombes\", utilis&#xE9;e par les Etats-Unis contre l'Iran&#xA0;?",
-      "resume": "La GBU-43, la plus puissante bombe non-nucl&#xE9;aire de l'arsenal am&#xE9;ricain, cr&#xE9;e une explosion comparable &#xE0; 11 tonnes de TNT pour d&#xE9;gager des zones en surface. Elle n'avait &#xE9;t&#xE9; utilis&#xE9;e qu'une fois, en…",
-      "lien": "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/qu-est-ce-que-la-mere-de-toutes-les-bombes-utilisee-par-les-etats-unis-contre-l-iran_8353433.html#xtor=RSS-3-%5Bmonde%5D",
-      "pubDate": "2027-01-02T11:08:08.000Z"
     },
     {
       "id": "economie-air xa0 france suspend ses vols -0",
@@ -102,7 +382,7 @@
       "pubDate": "2027-01-02T11:05:02.000Z"
     },
     {
-      "id": "monde-america s military supremacy is -0",
+      "id": "monde-america s military supremacy is -4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -116,7 +396,7 @@
       "pubDate": "2027-01-02T11:02:26.000Z"
     },
     {
-      "id": "monde-pourquoi avoir un plan b en amou-1",
+      "id": "monde-pourquoi avoir un plan b en amou-2",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Courrier Int.",
@@ -144,21 +424,7 @@
       "pubDate": "2027-01-02T11:00:46.000Z"
     },
     {
-      "id": "declarations-us leader israeli pm agree on op-2",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "US leader, Israeli PM agree on operation against Iran last week — news outlet",
-      "resume": "According to the news outlet, Trump was the \"driving force\" behind the decision to launch the operation",
-      "lien": "https://tass.com/world/2244361",
-      "pubDate": "2027-01-02T10:59:57.000Z"
-    },
-    {
-      "id": "monde-iran une guerre illegale dont to-2",
+      "id": "monde-iran une guerre illegale dont to-3",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Courrier Int.",
@@ -172,7 +438,7 @@
       "pubDate": "2027-01-02T10:57:26.000Z"
     },
     {
-      "id": "monde-frappes israelo americaines sur -0",
+      "id": "monde-frappes israelo americaines sur -3",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France 24",
@@ -186,21 +452,7 @@
       "pubDate": "2027-01-02T10:55:31.000Z"
     },
     {
-      "id": "monde-des centaines de sites bombard x-1",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "France Info Monde",
-      "perspective": "France / UE",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Des \"centaines\" de sites bombard&#xE9;s, le guide supr&#xEA;me vis&#xE9;&#x2026; Ce que l'on sait des frappes massives lanc&#xE9;es par les Etats-Unis et Isra&#xEB;l contre l'Iran",
-      "resume": "Les bombardements ont fait des dizaines de morts et de bless&#xE9;s. Donald Trump accuse le r&#xE9;gime iranien d'avoir pr&#xE9;par&#xE9; \"une vaste campagne meurtri&#xE8;re de complots et d'assassinats\". T&#xE9;h&#xE9;ran a…",
-      "lien": "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/des-centaines-de-sites-bombardes-le-guide-supreme-vise-ce-que-l-on-sait-des-frappes-massives-lancees-par-les-etats-unis-et-israel-contre-l-iran_8353334.html#xtor=RSS-3-%5Bmonde%5D",
-      "pubDate": "2027-01-02T10:51:01.000Z"
-    },
-    {
-      "id": "monde-frappes sur l iran teheran annon-1",
+      "id": "monde-frappes sur l iran teheran annon-4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France 24",
@@ -214,7 +466,7 @@
       "pubDate": "2027-01-02T10:50:55.000Z"
     },
     {
-      "id": "monde-riposte iranienne contre israel -2",
+      "id": "monde-riposte iranienne contre israel -5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France 24",
@@ -228,35 +480,7 @@
       "pubDate": "2027-01-02T10:48:02.000Z"
     },
     {
-      "id": "declarations-irgc called trump 039 s statemen-3",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "IRGC called Trump&#039;s statements about chemical weapons a lie",
-      "resume": "The US leader is trying in this way to avoid a \"wave of hatred and outrage\" from the American and global public, the IRGC stressed",
-      "lien": "https://tass.com/world/2244359",
-      "pubDate": "2027-01-02T10:46:43.000Z"
-    },
-    {
-      "id": "monde-nouvelle escalade au moyen orien-3",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "France 24",
-      "perspective": "France / Int.",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Nouvelle escalade au Moyen-Orient après les frappes israélo-américaines et la riposte iranienne",
-      "resume": "Les États-Unis et Israël ont lancé une nouvelle offensive contre l’Iran, visant notamment le sommet du régime iranien, tandis que Téhéran mène une riposte d’ampleur dans la région. Après la \"guerre des 40 jours\" de février 2026 et les…",
-      "lien": "https://www.france24.com/fr/vid%C3%A9o/20270102-nouvelle-escalade-au-moyen-orient-apr%C3%A8s-les-frappes-isra%C3%A9lo-am%C3%A9ricaines-et-la-riposte-iranienne",
-      "pubDate": "2027-01-02T10:45:42.000Z"
-    },
-    {
-      "id": "monde-vivre au canada c est profiter d-3",
+      "id": "monde-vivre au canada c est profiter d-4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Courrier Int.",
@@ -270,7 +494,7 @@
       "pubDate": "2027-01-02T10:45:06.000Z"
     },
     {
-      "id": "monde-new wave of us iran strikes disr-1",
+      "id": "monde-new wave of us iran strikes disr-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -282,34 +506,6 @@
       "resume": "Gulf and global airlines have delayed and cancelled flights to, from and within the region.",
       "lien": "https://www.aljazeera.com/news/2027/1/2/new-wave-of-us-iran-strikes-disrupts-air-travel-across-middle-east?traffic_source=rss",
       "pubDate": "2027-01-02T10:43:57.000Z"
-    },
-    {
-      "id": "monde-gbu 43 b qu est ce que la mere d-4",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "France 24",
-      "perspective": "France / Int.",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "GBU-43/B : qu'est-ce que la \"mère de toutes les bombes\" utilisée en Iran ?",
-      "resume": "Pesant près de dix tonnes et capable de provoquer des destructions majeures dans un rayon d'environ 150 mètres, la GBU-43/B est la plus grosse bombe non nucléaire de l'arsenal américain. Larguée samedi contre une île iranienne, développée…",
-      "lien": "https://www.france24.com/fr/moyen-orient/20270102-gbu-43-mere-toutes-bombes-utilisee-trump-frapper-iran",
-      "pubDate": "2027-01-02T10:42:04.000Z"
-    },
-    {
-      "id": "declarations-lebanon partly closes airspace r-5",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Lebanon partly closes airspace — regulator",
-      "resume": "A western air corridor via Cyprus remains open",
-      "lien": "https://tass.com/world/2244355",
-      "pubDate": "2027-01-02T10:41:08.000Z"
     },
     {
       "id": "culture-pomme datte pistache marron choc-0",
@@ -326,6 +522,20 @@
       "pubDate": "2027-01-02T10:40:09.000Z"
     },
     {
+      "id": "declarations-multimedia le president iranien -0",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "Google News · France/UE",
+      "perspective": "Déclarations FR/UE",
+      "kind": "aggregator",
+      "lang": "fr-FR",
+      "isDeclaration": true,
+      "titre": "(Multimédia) Le président iranien affirme que la riposte face aux \"agresseurs\" américano-israéliens sera \"écrasante\" - Xinhua - french",
+      "resume": "(Multimédia) Le président iranien affirme que la riposte face aux \"agresseurs\" américano-israéliens sera \"écrasante\" &nbsp;&nbsp; Xinhua - french",
+      "lien": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1jS1M0cUEwTHVleXJNcGdXVEJITUFNeU5PeU9uUGY0Y0JJOXhlMGs5YkxnYU9LSVdoaWU1Q2ZkUnpEMVZkSUVXRXNLY0ZSd2dhMEJDbjZ2aUZ1RGhwc2ZPX25sNjdkd0pNMkxZLWtBeTVnMEcxYTVxdWlRMA?oc=5",
+      "pubDate": "2027-01-02T10:31:00.000Z"
+    },
+    {
       "id": "tech-avec l ia c est la premiere fois-0",
       "topicKey": "tech",
       "topicLabel": "Tech & sciences",
@@ -340,21 +550,7 @@
       "pubDate": "2027-01-02T10:30:03.000Z"
     },
     {
-      "id": "monde-frappes en iran donald trump ess-2",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "RFI",
-      "perspective": "Francophonie / Monde",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Frappes en Iran: Donald Trump essaie «d'inverser un rapport de force défavorable aux États-Unis et à Israël»",
-      "resume": "La guerre est relancée au Moyen-Orient après les attaques israélo-américaines et la riposte de Téhéran dans la région, dans la nuit du vendredi 1er au samedi 2 janvier. Ce sont des frappes deux fois plus puissantes que celles d’il y a…",
-      "lien": "https://www.rfi.fr/fr/moyen-orient/20270102-frappes-en-iran-donald-trump-essaie-d-inverser-un-rapport-de-force-d%C3%A9favorable-aux-%C3%A9tats-unis-et-%C3%A0-isra%C3%ABl",
-      "pubDate": "2027-01-02T10:06:15.000Z"
-    },
-    {
-      "id": "chine_asie-eyeing china us turns to asian a-0",
+      "id": "chine_asie-eyeing china us turns to asian a-2",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP China",
@@ -366,34 +562,6 @@
       "resume": "The US is increasingly turning to Asia-Pacific allies and partners to plug gaps in its weapons and munitions production and build a regional industrial network that could help it better sustain military operations near China. While US…",
       "lien": "https://www.scmp.com/news/china/military/article/3380052/eyeing-china-us-turns-asian-allies-plug-weapons-production-gaps",
       "pubDate": "2027-01-02T10:05:05.000Z"
-    },
-    {
-      "id": "declarations-statement by president costa and-0",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "Google News · Dirigeants",
-      "perspective": "Interviews & propos",
-      "kind": "aggregator",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Statement by President Costa and President von der Leyen on the situation in the Middle East - Council, European Union",
-      "resume": "Statement by President Costa and President von der Leyen on the situation in the Middle East &nbsp;&nbsp; Council, European Union",
-      "lien": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPelF4VTNJeUczVDg0TG5ySGVIZFhsV0J5YV90d2tyVTM3UGNBZVl0QWtnX1dMbnhGN0tMWG40MG1vNDBHbENrTDBPTzZBdTc5ZjJ3VUtSYzZwQU14VW5fU2Y5bzdmVV96R1Nfc3dLUWVXclNMYXIyQVV4aDZYMTVCNExQNjNVTldqSHlfQ0J5Y2dITkllVkpzeGVzTU1NVnFPS2ZpbUlSMFRXb0pqWThTTXAzUXlFdktjd1haVTZhYlhka1c5SnAyYmMyUjBiWlA5MjRURi1kazZHY1F3MVZ4LXNRSS1hNko1c3YyTjgwWG5NQQ?oc=5",
-      "pubDate": "2027-01-02T10:02:33.000Z"
-    },
-    {
-      "id": "monde-le guide supr xea me iranien moj-4",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "France Info Monde",
-      "perspective": "France / UE",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Le guide supr&#xEA;me iranien, Mojtaba Khamenei, vis&#xE9; par les nouvelles frappes am&#xE9;ricaines et isra&#xE9;liennes, son sort demeure inconnu",
-      "resume": "Son p&#xE8;re, l'ancien guide Ali Khamenei, avait &#xE9;t&#xE9; tu&#xE9; dans les premi&#xE8;res heures de la guerre en Iran d&#xE9;clench&#xE9;e par les Etats-Unis et Isra&#xEB;l fin f&#xE9;vrier.",
-      "lien": "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/le-guide-supreme-iranien-mojtaba-khamenei-vise-par-les-frappes-americaines-et-israeliennes-son-sort-demeure-inconnu_8353343.html#xtor=RSS-3-%5Bmonde%5D",
-      "pubDate": "2027-01-02T10:01:26.000Z"
     },
     {
       "id": "economie-dukes of hazard aristocratic dri-1",
@@ -410,7 +578,7 @@
       "pubDate": "2027-01-02T10:00:46.000Z"
     },
     {
-      "id": "economie-pay as you go solar soars across-3",
+      "id": "economie-pay as you go solar soars across-4",
       "topicKey": "economie",
       "topicLabel": "Économie",
       "source": "The Guardian Business",
@@ -422,76 +590,6 @@
       "resume": "Rapid growth of affordable off-grid plans helps bring electricity to millions of homes and businesses in region In the north-west corner of Kenya, darkness falls in the early evening. For most of those living beyond the stretch of the…",
       "lien": "https://www.theguardian.com/environment/2027/jan/02/pay-as-you-go-solar-power-kenya-sub-saharan-africa-energy-access",
       "pubDate": "2027-01-02T10:00:46.000Z"
-    },
-    {
-      "id": "monde-as us israel resume strikes on i-2",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "As US, Israel resume strikes on Iran, what happens next?",
-      "resume": "Trump says attacks are &#039;not over by a long shot&#039;, while Tehran warns Washington, Israel to face unprecedented strikes.",
-      "lien": "https://www.aljazeera.com/features/2027/1/2/as-us-israel-resume-strikes-on-iran-what-happens-next?traffic_source=rss",
-      "pubDate": "2027-01-02T10:00:45.000Z"
-    },
-    {
-      "id": "monde-moscou et kiev s accusent de vio-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "France 24",
-      "perspective": "France / Int.",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Moscou et Kiev s’accusent de violations de la trêve du Nouvel An",
-      "resume": "La fragile trêve du Nouvel An a pris fin en Ukraine. Si les grandes villes ukrainiennes semblent avoir été épargnées par les attaques de grande ampleur, les zones proches du front, notamment Kharkiv, n’ont pas échappé aux violences. Au…",
-      "lien": "https://www.france24.com/fr/vid%C3%A9o/20270102-moscou-et-kiev-s-accusent-de-violations-de-la-tr%C3%AAve-du-nouvel-an",
-      "pubDate": "2027-01-02T09:59:12.000Z"
-    },
-    {
-      "id": "declarations-colombia s president says strike-2",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "Google News · Dirigeants",
-      "perspective": "Interviews & propos",
-      "kind": "aggregator",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Colombia’s president says strike on drug trafficking group kills 31 - Al Jazeera",
-      "resume": "Colombia’s president says strike on drug trafficking group kills 31 &nbsp;&nbsp; Al Jazeera",
-      "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTkQ4R0xHdTk3NWFBaU1KZ1JIUXJWVnRYM2VKM1lBTER4bWw1cFhEVmRhRFRTbjdhczZ4X192S3JRMWQwMm9RMTlpOUFVYXFkQV9ZajFpRlo4R0dSQ2lzczhyaFF1eDRNRTlBR0pkODNSRHA1OHg0Q1htaGNUUVNEb01tS2NGdF95X3AtMU43TmZ6bnBwSlk4UU1FR3I1RkZINGptWGl1R2ZWd9IBrwFBVV95cUxOdkxyZVNaYTktNlYzVDB0eUREWnRhQk9UUW96WUpSZHNmbGxxaFEwY1h5andDNlpxcDVFb0NMaDVIQ0t1bE5iMnUySUpuTTNaa1ppa1ZoVzctSlB4dXM5QUFCRUZmSjZJdGxxM2lCYkNTbjZYSUV3M3BFRnFMc0syWFlDY1VISDhSTUQyM0s3WHJLell6YjloVW5sUVF4eWZjTHFSbm5QN0twYVhub2Fr?oc=5",
-      "pubDate": "2027-01-02T09:56:04.000Z"
-    },
-    {
-      "id": "monde-colombia s president says strike-3",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Colombia’s president says strike on drug trafficking group kills 31",
-      "resume": "President Abelardo De la Espriella says a drug trafficking group in the northern La Guajira department was targeted.",
-      "lien": "https://www.aljazeera.com/news/2027/1/2/colombias-president-says-strike-on-drug-trafficking-group-kills-31?traffic_source=rss",
-      "pubDate": "2027-01-02T09:48:13.000Z"
-    },
-    {
-      "id": "monde-lebanon president warns country -4",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Lebanon president warns country cannot be drawn into new ‘confrontation’",
-      "resume": "President Joseph Aoun urges people &#039;not to embroil Lebanon&#039; into other peoples&#039; wars as US and Israel attack Iran again.",
-      "lien": "https://www.aljazeera.com/news/2027/1/2/lebanon-president-warns-country-cannot-be-drawn-into-new?traffic_source=rss",
-      "pubDate": "2027-01-02T09:43:48.000Z"
     },
     {
       "id": "economie-video catastrophe de li xe9 vin -1",
@@ -508,21 +606,21 @@
       "pubDate": "2027-01-02T09:38:37.000Z"
     },
     {
-      "id": "monde-brighton vs manchester united li-5",
+      "id": "monde-can dette senegalaise constituti-2",
       "topicKey": "monde",
       "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
+      "source": "RFI",
+      "perspective": "Francophonie / Monde",
       "kind": "public",
-      "lang": "en-US",
+      "lang": "fr-FR",
       "isDeclaration": false,
-      "titre": "Brighton vs Manchester United LIVE: Premier League",
-      "resume": "Follow updates with build-up and team news coverage from our live text commentary stream as Bruno Fernandes headlines.",
-      "lien": "https://www.aljazeera.com/sports/liveblog/2027/1/2/brighton-vs-manchester-united-live-premier-league?traffic_source=rss",
-      "pubDate": "2027-01-02T09:32:50.000Z"
+      "titre": "CAN, dette sénégalaise, Constitution en RDC: cinq grandes questions qui pourraient marquer l'année 2027 en Afrique",
+      "resume": "Coorganisation de la CAN 2027, élections au Soudan du Sud, situation au Sahara occidental, dette du Sénégal ou encore Constitution en RDC : RFI a interrogé plusieurs experts sur cinq dossiers brûlants qui pourraient rythmer l'année sur le…",
+      "lien": "https://www.rfi.fr/fr/afrique/20270102-can-dette-s%C3%A9n%C3%A9galaise-constitution-en-rdc-cinq-grandes-questions-qui-pourraient-marquer-l-ann%C3%A9e-2027-en-afrique",
+      "pubDate": "2027-01-02T09:30:23.000Z"
     },
     {
-      "id": "monde-trump dit vouloir la victoire en-4",
+      "id": "monde-trump dit vouloir la victoire en-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Courrier Int.",
@@ -536,7 +634,7 @@
       "pubDate": "2027-01-02T09:26:21.000Z"
     },
     {
-      "id": "monde-frappes en iran l essentiel pour-3",
+      "id": "monde-frappes en iran l essentiel pour-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France Info Monde",
@@ -548,20 +646,6 @@
       "resume": "Apr&#xE8;s de nouvelles frappes am&#xE9;ricaines et isra&#xE9;liennes contre l'Iran, le professeur Bertrand Badie analyse les motivations de Donald Trump, le r&#xF4;le d'Isra&#xEB;l dans l'op&#xE9;ration et la strat&#xE9;gie de riposte…",
       "lien": "https://www.franceinfo.fr/monde/iran/frappes-americaines-en-iran/frappes-en-iran-l-essentiel-pour-donald-trump-est-de-montrer-que-la-puissance-americaine-est-toujours-aussi-determinante-et-aussi-centrale-dans-le-monde-estime-bertrand-badie_8353340.html#xtor=RSS-3-%5Bmonde%5D",
       "pubDate": "2027-01-02T09:15:02.000Z"
-    },
-    {
-      "id": "monde-face a la multiplication des cyb-3",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "RFI",
-      "perspective": "Francophonie / Monde",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Face à la multiplication des cyberattaques, comment mieux se protéger?",
-      "resume": "La cybercriminalité fait chaque jour ou presque la une de l'actualité. Plus aucune entreprise ou service public ne semble pouvoir y échapper. Les hackers sont de plus en plus performants, bénéficiant aujourd'hui de la vitesse d'exécution…",
-      "lien": "https://www.rfi.fr/fr/monde/20270102-comment-faire-face-%C3%A0-la-g%C3%A9n%C3%A9ralisation-des-cyberattaques-%C3%A0-travers-le-monde",
-      "pubDate": "2027-01-02T09:06:58.000Z"
     },
     {
       "id": "economie-nationwide lobbies uk to let bui-0",
@@ -606,7 +690,7 @@
       "pubDate": "2027-01-02T08:57:15.000Z"
     },
     {
-      "id": "monde-guerre en ukraine fin de la frag-1",
+      "id": "monde-guerre en ukraine les frappes ru-1",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "RFI",
@@ -614,8 +698,8 @@
       "kind": "public",
       "lang": "fr-FR",
       "isDeclaration": false,
-      "titre": "Guerre en Ukraine: fin de la fragile trêve du Nouvel An",
-      "resume": "La trêve du Nouvel An entre Moscou et Kiev a pris fin vendredi soir, les deux camps s'accusant mutuellement de violations du cessez-le-feu le long de la ligne de front. Kiev fait état d'au moins 16 civils tués et de 44 blessés pendant…",
+      "titre": "Guerre en Ukraine: les frappes russes reprennent après la fragile trêve du Nouvel An",
+      "resume": "Quelques heures après la fin de la trêve du Nouvel An entre Moscou et Kiev, les frappes russes ont repris samedi 2 janvier, notamment sur la capitale ukrainienne et la ville de Soumy. Les deux camps s'accusent de multiples violations du…",
       "lien": "https://www.rfi.fr/fr/europe/20270102-en-ukraine-la-fragile-tr%C3%AAve-du-nouvel-an-a-pris-fin",
       "pubDate": "2027-01-02T08:39:49.000Z"
     },
@@ -690,7 +774,7 @@
       "pubDate": "2027-01-02T08:00:11.000Z"
     },
     {
-      "id": "chine_asie-china slams fresh strikes on ira-1",
+      "id": "chine_asie-china slams fresh strikes on ira-3",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP China",
@@ -704,18 +788,18 @@
       "pubDate": "2027-01-02T07:52:26.000Z"
     },
     {
-      "id": "monde-a bangkok un chasseur de serpent-5",
+      "id": "monde-lunettes connectees face aux der-4",
       "topicKey": "monde",
       "topicLabel": "Monde",
-      "source": "Courrier Int.",
-      "perspective": "Presse internationale",
-      "kind": "independent",
+      "source": "RFI",
+      "perspective": "Francophonie / Monde",
+      "kind": "public",
       "lang": "fr-FR",
       "isDeclaration": false,
-      "titre": "À Bangkok, un chasseur de serpents au grand cœur",
-      "resume": "Pinyo Pukpinyo est pompier dans la capitale thaïlandaise. Il est connu pour sa capacité à capturer les serpents. Mais pas question pour lui de les tuer : il les récupère et les nourrit avant de les conduire loin de la ville. “The New York…",
-      "lien": "https://www.courrierinternational.com/article/portrait-a-bangkok-un-chasseur-de-serpents-au-grand-c-ur_285950",
-      "pubDate": "2027-01-02T07:40:09.000Z"
+      "titre": "Lunettes connectées: face aux dérives, certains pays cherchent à freiner leur usage",
+      "resume": "Alors que les lunettes connectées se démocratisent de plus en plus à travers le monde, leur capacité de captation et d'enregistrement discret suscite des inquiétudes. Du Pays-Bas au Pakistan, ils sont nombreux à réfléchir à la mise en…",
+      "lien": "https://www.rfi.fr/fr/g%C3%A9n%C3%A9ral/20270102-lunettes-connect%C3%A9es-face-aux-d%C3%A9rives-certains-pays-cherchent-%C3%A0-freiner-leur-usage",
+      "pubDate": "2027-01-02T07:34:14.000Z"
     },
     {
       "id": "sante-des m xe9 dicaments moins bien r-1",
@@ -730,34 +814,6 @@
       "resume": "Depuis ce 1er janvier 2027, la prise en charge de plusieurs m&#xE9;dicaments est en baisse tout comme le remboursement de certains rendez-vous m&#xE9;dicaux.",
       "lien": "https://www.franceinfo.fr/replay-jt/franceinfo/21h-minuit/23-heures/des-medicaments-moins-bien-rembourses_8353310.html#xtor=RSS-3-%5Bsante%5D",
       "pubDate": "2027-01-02T07:16:00.000Z"
-    },
-    {
-      "id": "environnement-en direct tempete eric 13 depart-0",
-      "topicKey": "environnement",
-      "topicLabel": "Environnement",
-      "source": "Le Monde Planète",
-      "perspective": "France / UE",
-      "kind": "independent",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "EN DIRECT, tempête Eric : 13 départements restent en vigilance orange ; 350 000 foyers encore privés d’électricité",
-      "resume": "Cinq blessés, routes et courant coupés, trains annulés ou retardés… La France a commencé l’année 2027 chahutée par la tempête Eric.",
-      "lien": "https://www.lemonde.fr/planete/live/2027/01/02/en-direct-tempete-eric-vigilance-rouge-dans-les-landes-et-en-gironde-cinq-blesses-recenses-550-000-foyers-prives-d-electricite-en-france_6827295_3244.html",
-      "pubDate": "2027-01-02T07:12:02.000Z"
-    },
-    {
-      "id": "declarations-iran president says us israel wa-5",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "Google News · Dirigeants",
-      "perspective": "Interviews & propos",
-      "kind": "aggregator",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Iran president says US, Israel want to ‘subjugate’ country - The Times of Israel",
-      "resume": "Iran president says US, Israel want to ‘subjugate’ country &nbsp;&nbsp; The Times of Israel",
-      "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSUR3YmY2bUhrNjE5Q1hNZ0FSa0wxZVh2cWEwM0dwQk8yUjZGTmIxZkZSYUtSUkRlUFlDRVlQVXg2VzV5Sld5NDBmX1d4ZWtjVUE0azVzQWw5ZTNtWVMtak90LS1KYkMtZzNDM2hpZkYtOEFaUndoNEpBa3VJdEpfcS1qX2JlYVJOeW9TTVM0dVZIOEFaRTBkQ1pRUENMczVPcG40?oc=5",
-      "pubDate": "2027-01-02T07:11:39.000Z"
     },
     {
       "id": "economie-joseph stiglitz prix nobel d eco-1",
@@ -839,7 +895,7 @@
       "lang": "en-US",
       "isDeclaration": false,
       "titre": "Escalation ‘upended outlook’: oil surges, bitcoin tumbles after fresh US strikes on Iran",
-      "resume": "Global oil prices jumped and bitcoin tumbled after fresh US and Israeli strikes on Iran at the start of 2027, jolting energy and risk assets even as observers said the broader impact on China’s economy would likely remain limited. West…",
+      "resume": "Global oil prices jumped and bitcoin tumbled after fresh US and Israeli strikes on Iran at the start of 2027, jolting energy and risk assets even as observers said the broader impact on China’s economy would likely remain limited. While…",
       "lien": "https://www.scmp.com/economy/china-economy/article/3380113/escalation-upended-outlook-oil-surges-bitcoin-tumbles-after-fresh-us-strikes-iran",
       "pubDate": "2027-01-02T06:17:02.000Z"
     },
@@ -900,21 +956,7 @@
       "pubDate": "2027-01-02T05:49:51.000Z"
     },
     {
-      "id": "declarations-us strikes iran president donald-1",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "Google News · Dirigeants",
-      "perspective": "Interviews & propos",
-      "kind": "aggregator",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "US strikes Iran: President Donald Trump says United States, Israel have launched new joint strikes against Iran on New Year's Day - ABC7 New York",
-      "resume": "US strikes Iran: President Donald Trump says United States, Israel have launched new joint strikes against Iran on New Year's Day &nbsp;&nbsp; ABC7 New York",
-      "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPRUpKaFpDT1UwNzE5MF8yY25fak03NzZmSEFlWDkwSHhmTDlTZHhUWUdyRkpMUDNxRHNjWnpOUElJSXVCaENfYXB6VnpkNEFRY00yWmtJTzNnbDhxMHJxWFMtTE1sY1o0YXJaZ1FKVnhkRkRFeHdKaVZMZlF6YV9XSEVleFdELXp5ODZTVWRpaTZ2a3dlXzM3SE1VMWh1dnJPU3hFQnl2Z3JNb2xyckZZZF93SW42VnM1SkN5aVFERWxNZTk2NXfSAcsBQVVfeXFMT0VmcFF5azduT2FMWVZGZ25pWGo3Z3dWaDRBQ1VINjItaVF2WFRNdDhlcTNYZUE1dWtPaTVFUDY2LXEzbk04RnQtZ201RnBOWTNCWm0tclVvLURfMmUzdzlFSlhvelRfamFnUnlLem5PQU1EelNhWDAwUURIQS1SX09mbGgtNWZDRzh5dVBQQ2dSZEFZT3Bhdzd2M0VpMWpuTDJORFZJQ0xpSUlQZVdEZmxtLVQyZldXQXAxamMtNi16cmxDZVJnMzVYbTA?oc=5",
-      "pubDate": "2027-01-02T05:46:51.000Z"
-    },
-    {
-      "id": "chine_asie-what we know so far about us and-2",
+      "id": "chine_asie-what we know so far about us and-4",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP China",
@@ -928,7 +970,7 @@
       "pubDate": "2027-01-02T05:36:03.000Z"
     },
     {
-      "id": "culture-muriel robin je joue ma peau sur-0",
+      "id": "culture-muriel robin je joue ma peau sur-1",
       "topicKey": "culture",
       "topicLabel": "Culture",
       "source": "Le Monde Culture",
@@ -1026,7 +1068,7 @@
       "pubDate": "2027-01-02T05:00:28.000Z"
     },
     {
-      "id": "culture-des ruines de grozny aux bombes -1",
+      "id": "culture-des ruines de grozny aux bombes -2",
       "topicKey": "culture",
       "topicLabel": "Culture",
       "source": "Le Monde Culture",
@@ -1152,7 +1194,7 @@
       "pubDate": "2027-01-02T04:00:27.000Z"
     },
     {
-      "id": "chine_asie-china s teachers law overhaul vo-3",
+      "id": "chine_asie-china s teachers law overhaul vo-5",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP China",
@@ -1166,7 +1208,7 @@
       "pubDate": "2027-01-02T04:00:19.000Z"
     },
     {
-      "id": "culture-nos conseils de documentaires a -2",
+      "id": "culture-nos conseils de documentaires a -3",
       "topicKey": "culture",
       "topicLabel": "Culture",
       "source": "Le Monde Culture",
@@ -1208,20 +1250,6 @@
       "pubDate": "2027-01-02T03:28:53.000Z"
     },
     {
-      "id": "declarations-rep mfume s statement on donald -3",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "Google News · Dirigeants",
-      "perspective": "Interviews & propos",
-      "kind": "aggregator",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Rep. Mfume's Statement on Donald Trump's Additional Military Strikes on Iran - Representative Kweisi Mfume | (.gov)",
-      "resume": "Rep. Mfume's Statement on Donald Trump's Additional Military Strikes on Iran &nbsp;&nbsp; Representative Kweisi Mfume | (.gov)",
-      "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQdm9qN2dKTTFMVWp1UUFVS0Y3UFI4ZWhXZTN4UnN5TG1jeF9HX2hWbzJnaWtuTmVPZDRCa1pWU0FHdkhtNDZPTW0yZm9TQkl0RUpLNzFVazJuOF85VnY2TFNHVk0tbFc3bFNDZERRU3REX3pyOWtUcFlTV0FMM0c0bFNhOE9YeWtVTVVVZTV5eDVMb3FvSF9iQnBOeWN5bEQtQmpjSnNlTGlhOENJSVhLR2xfNnJOQ21PM0xNMw?oc=5",
-      "pubDate": "2027-01-02T02:53:11.000Z"
-    },
-    {
       "id": "monde-myanmar rings in new year with r-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
@@ -1248,20 +1276,6 @@
       "resume": "South Korea’s shipments continued to expand at a record level in December as global demand for AI-related semiconductors surged, more than a month after it became the fourth country to join the US$1 trillion export club, even as analysts…",
       "lien": "https://www.scmp.com/week-asia/economics/article/3380095/south-koreas-annual-exports-rise-fastest-53-years-ai-boom-amid-uneven-growth-fears",
       "pubDate": "2027-01-02T02:00:19.000Z"
-    },
-    {
-      "id": "chine_asie-beijing s south china sea outpos-4",
-      "topicKey": "chine_asie",
-      "topicLabel": "Chine & Asie",
-      "source": "SCMP China",
-      "perspective": "Chine / Hong Kong",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Beijing’s South China Sea outpost reports rising number of pupils in only school",
-      "resume": "A Chinese outpost in the disputed South China Sea has shown signs of a growing population, with the number of pupils in its only school rising as the local authorities highlight their efforts to improve the freshwater supply and 5G…",
-      "lien": "https://www.scmp.com/news/china/diplomacy/article/3380073/beijings-south-china-sea-outpost-reports-rising-number-pupils-only-school",
-      "pubDate": "2027-01-02T02:00:11.000Z"
     },
     {
       "id": "chine_asie-avalanches kill 72 in indian adm-3",
@@ -1334,7 +1348,7 @@
       "pubDate": "2027-01-01T23:20:58.000Z"
     },
     {
-      "id": "monde-direct frappes en iran israel co-0",
+      "id": "monde-direct iran des frappes de grand-0",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "RFI",
@@ -1342,7 +1356,7 @@
       "kind": "public",
       "lang": "fr-FR",
       "isDeclaration": false,
-      "titre": "DIRECT - Frappes en Iran: Israël confirme avoir visé le guide suprême Mojtaba Khamenei et cherche à savoir s'il est mort",
+      "titre": "DIRECT - Iran: des frappes «de grande ampleur» sur le site d'enrichissement d'uranium de Natanz, dit Israël",
       "resume": "Des explosions ont été entendues dans plusieurs villes iraniennes, dont Téhéran, Machhad ou Ispahan dans la nuit du vendredi 1er au samedi 2 janvier. Les États-Unis et Israël ont ensuite confirmé mener des frappes conjointes contre la…",
       "lien": "https://www.rfi.fr/fr/moyen-orient/20270101-en-direct-iran-des-explosions-entendues-dans-le-centre-de-t%C3%A9h%C3%A9ran-%C3%A0-machhad-et-%C3%A0-ispahan",
       "pubDate": "2027-01-01T23:01:42.000Z"
@@ -1376,7 +1390,7 @@
       "pubDate": "2027-01-01T22:20:53.000Z"
     },
     {
-      "id": "monde-est de la rdc la treve deja frag-4",
+      "id": "monde-est de la rdc la treve deja frag-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "RFI",
@@ -1388,20 +1402,6 @@
       "resume": "Dans l'est de la RDC, les rebelles du Front pour la refondation de la nation (FRN) ont dénoncé, vendredi 1er janvier, des attaques subies quelques heures seulement après l'entrée en vigueur de la « pause humanitaire » d'un mois…",
       "lien": "https://www.rfi.fr/fr/afrique/20270101-est-de-la-rdc-la-tr%C3%AAve-d%C3%A9j%C3%A0-fragilis%C3%A9e-le-frn-d%C3%A9noncent-des-attaques",
       "pubDate": "2027-01-01T22:19:14.000Z"
-    },
-    {
-      "id": "chine_asie-16 6 degrees celsius on antarcti-5",
-      "topicKey": "chine_asie",
-      "topicLabel": "Chine & Asie",
-      "source": "SCMP China",
-      "perspective": "Chine / Hong Kong",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "16.6 degrees Celsius on Antarctica: Ben Horton’s alarming return to the coldest continent",
-      "resume": "Climate scientist Benjamin Horton expected frostbite warnings when he stepped onto an Antarctic ice sheet, not temperatures of 16.6 degrees Celsius (61.89 Fahrenheit) that had him taking off his hat, gloves and jacket. In what is supposed…",
-      "lien": "https://www.scmp.com/news/china/science/article/3380038/166-degrees-celsius-antarctica-ben-hortons-alarming-return-coldest-continent",
-      "pubDate": "2027-01-01T22:00:18.000Z"
     },
     {
       "id": "tech-plaud says a hacker may have acc-0",
@@ -1446,7 +1446,7 @@
       "pubDate": "2027-01-01T21:35:00.000Z"
     },
     {
-      "id": "culture-louie perez cofondateur du group-3",
+      "id": "culture-louie perez cofondateur du group-4",
       "topicKey": "culture",
       "topicLabel": "Culture",
       "source": "Le Monde Culture",
@@ -1460,7 +1460,7 @@
       "pubDate": "2027-01-01T20:35:02.000Z"
     },
     {
-      "id": "culture-le realisateur romolo guerrieri -4",
+      "id": "culture-le realisateur romolo guerrieri -5",
       "topicKey": "culture",
       "topicLabel": "Culture",
       "source": "Le Monde Culture",
@@ -1514,20 +1514,6 @@
       "resume": "The death toll is expected to go up as rescue operations continue at the remote village in Indian-administered Kashmir.",
       "lien": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
       "pubDate": "2027-01-01T18:29:39.000Z"
-    },
-    {
-      "id": "monde-tempete eric en france la vigila-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "RFI",
-      "perspective": "Francophonie / Monde",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Tempête Éric en France: la vigilance rouge levée dans le Sud-Ouest, 13 départements en orange",
-      "resume": "La tempête Éric, qui balaie la France depuis vendredi 1er janvier, a fait cinq blessés, dont deux graves. Quelque 350 000 foyers étaient encore privés d'électricité samedi matin, contre 550 000 la veille au soir. La vigilance rouge…",
-      "lien": "https://www.rfi.fr/fr/france/20270101-routes-coup%C3%A9es-trains-annul%C3%A9s-pannes-de-courant-la-temp%C3%AAte-%C3%A9ric-perturbe-le-d%C3%A9but-d-ann%C3%A9e-en-france",
-      "pubDate": "2027-01-01T18:28:10.000Z"
     },
     {
       "id": "environnement-le cachemire indien sous le choc-3",
@@ -1614,20 +1600,6 @@
       "pubDate": "2027-01-01T17:01:02.000Z"
     },
     {
-      "id": "culture-un apero avec sabrina ouazani je-5",
-      "topicKey": "culture",
-      "topicLabel": "Culture",
-      "source": "Le Monde Culture",
-      "perspective": "France / UE",
-      "kind": "independent",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Un apéro avec Sabrina Ouazani : « Je me suis toujours battue pour sortir des cases »",
-      "resume": "Chaque semaine, « L’Epoque » paie son coup. L’actrice originaire de La Courneuve, en Seine-Saint-Denis, revient sur son riche parcours depuis le début de sa carrière, à 13 ans. La prochaine étape : une pièce, « Hier encore », au théâtre…",
-      "lien": "https://www.lemonde.fr/m-perso/article/2027/01/01/un-apero-avec-sabrina-ouazani-je-me-suis-toujours-battue-pour-sortir-des-cases_6827330_4497916.html",
-      "pubDate": "2027-01-01T17:00:06.000Z"
-    },
-    {
       "id": "tech-anthropic says it unintentionall-2",
       "topicKey": "tech",
       "topicLabel": "Tech & sciences",
@@ -1640,20 +1612,6 @@
       "resume": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that \"Sift doesn't need all this data, and…",
       "lien": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
       "pubDate": "2027-01-01T16:56:47.000Z"
-    },
-    {
-      "id": "economie-gwr train drivers offered 18 pay-4",
-      "topicKey": "economie",
-      "topicLabel": "Économie",
-      "source": "The Guardian Business",
-      "perspective": "UK / Monde",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "GWR train drivers offered 18% pay rise and end to Sunday premium",
-      "resume": "DfT says cost of agreement would be mitigated by service no longer having to pay more for Sunday working The government has proposed an 18% pay increase for Great Western Railway (GWR) train drivers as part of a “buyout” deal in return for…",
-      "lien": "https://www.theguardian.com/uk-news/2027/jan/01/aslef-members-vote-pay-rise-gwr-train-drivers-sunday-working",
-      "pubDate": "2027-01-01T16:46:48.000Z"
     },
     {
       "id": "tech-meet the nsa 039 s top secret hi-2",
@@ -1682,6 +1640,48 @@
       "resume": "Responding to an article on the use of AI to detect cardiovascular disease, Dr Michael Jackson applauds the technology but recommends a focus on disease prevention News that AI-driven analysis of CT scans in asymptomatic patients can…",
       "lien": "https://www.theguardian.com/science/2027/jan/01/ct-scans-on-asymptomatic-patients-are-not-the-best-use-of-resources",
       "pubDate": "2027-01-01T16:13:51.000Z"
+    },
+    {
+      "id": "economie-le march xe9 automobile fran xe7-5",
+      "topicKey": "economie",
+      "topicLabel": "Économie",
+      "source": "France Info Éco",
+      "perspective": "France / UE",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Le march&#xE9; automobile fran&#xE7;ais a rebondi en 2026, port&#xE9; par l'envol&#xE9;e des ventes de voitures &#xE9;lectrique",
+      "resume": "Les mod&#xE8;les &#xE9;lectriques ont repr&#xE9;sent&#xE9; 35% des ventes globales du march&#xE9; de l'automobile en France. Leur succ&#xE8;s est en partie d&#xFB; &#xE0; la flamb&#xE9;e des prix de l'essence suite &#xE0; la guerre au…",
+      "lien": "https://www.franceinfo.fr/economie/le-marche-automobile-francais-a-rebondi-en-2026-porte-par-l-envolee-des-ventes-de-voitures-electrique_8352542.html#xtor=RSS-3-%5Beconomie%5D",
+      "pubDate": "2027-01-01T16:11:15.000Z"
+    },
+    {
+      "id": "tech-nous appelons meta tiktok snapch-4",
+      "topicKey": "tech",
+      "topicLabel": "Tech & sciences",
+      "source": "Le Monde Pixels",
+      "perspective": "France / UE",
+      "kind": "independent",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "« Nous appelons Meta, TikTok, Snapchat, YouTube, X et les autres plateformes à appliquer pour les mineurs des protections “natives” »",
+      "resume": "Dans une tribune au « Monde », un collectif de parents dénonce l’engagement à géométrie variable des entreprises du numérique et les appelle à faire passer la sécurité des adolescents sur les réseaux sociaux avant leurs profits, sous le…",
+      "lien": "https://www.lemonde.fr/idees/article/2027/01/01/nous-appelons-meta-tiktok-snapchat-youtube-x-et-les-autres-plateformes-a-appliquer-pour-les-mineurs-des-protections-natives_6827322_3232.html",
+      "pubDate": "2027-01-01T16:00:08.000Z"
+    },
+    {
+      "id": "environnement-tempete eric les images de son p-4",
+      "topicKey": "environnement",
+      "topicLabel": "Environnement",
+      "source": "Le Monde Planète",
+      "perspective": "France / UE",
+      "kind": "independent",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "Tempête Eric : les images de son passage sur les côtes bretonnes",
+      "resume": "Dans la nuit du Nouvel An, la tempête Eric s’est abattue sur les côtes françaises. A la mi-journée, des rafales atteignant 140 km/h ont été relevées.",
+      "lien": "https://www.lemonde.fr/videos/video/2027/01/01/tempete-eric-les-images-de-son-passage-sur-les-cotes-bretonnes_6827318_1669088.html",
+      "pubDate": "2027-01-01T15:49:59.000Z"
     }
   ]
 }
