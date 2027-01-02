@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2027-01-02T00:42:05.870Z",
+  "generatedAt": "2027-01-02T01:50:15.551Z",
   "count": 120,
   "sourcesCount": 29,
   "items": [
     {
-      "id": "monde-en direct les etats unis et isra-1",
+      "id": "monde-assassinats de responsables et a-0",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France 24",
@@ -12,41 +12,195 @@
       "kind": "public",
       "lang": "fr-FR",
       "isDeclaration": false,
-      "titre": "🔴 En direct :les États-Unis et Israël frappent à nouveau l'Iran",
-      "resume": "Les États-Unis et Israël ont lancé tôt samedi une nouvelle série de bombardements contre l'Iran, où plusieurs détonations ont été entendues à Téhéran et dans plusieurs autres villes, selon des journalistes de l'AFP et les médias officiels.…",
+      "titre": "Assassinats de responsables et attaques chimiques : la justification des frappes en Iran par Trump",
+      "resume": "Pour justifier les frappes en Iran, \"Donald Trump ne parle plus seulement du nucléaire iranien\", relève Matthieu Mabin, correspondant pour France 24 à Washington, qui décrypte la communication de Donald Trump sur son réseau social. Il…",
+      "lien": "https://www.france24.com/fr/vid%C3%A9o/20270102-assassinats-de-responsables-et-attaques-chimiques-la-justification-des-frappes-en-iran-par-trump",
+      "pubDate": "2027-01-02T01:48:04.000Z"
+    },
+    {
+      "id": "chine_asie-avalanches kill 72 in indian adm-0",
+      "topicKey": "chine_asie",
+      "topicLabel": "Chine & Asie",
+      "source": "SCMP Asia",
+      "perspective": "Asie-Pacifique",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Avalanches kill 72 in Indian-administered Kashmir as troops battle storm",
+      "resume": "Indian police said on Friday that the death toll from avalanches that have buried Kashmiri mountain villages has risen to 72, with at least 10 people missing, as rescuers battle extreme weather to reach survivors. The Himalayan region has…",
+      "lien": "https://www.scmp.com/news/asia/south-asia/article/3380100/avalanches-kill-72-indian-administered-kashmir-troops-battle-storm",
+      "pubDate": "2027-01-02T01:41:38.000Z"
+    },
+    {
+      "id": "declarations-eisenkot says operation against -0",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Eisenkot says operation against Iran may require ‘prolonged efforts’",
+      "resume": "Israel is \"determined\" to continue it, the prime minister added",
+      "lien": "https://tass.com/world/2244209",
+      "pubDate": "2027-01-02T01:36:13.000Z"
+    },
+    {
+      "id": "declarations-eisenkot says goal of operation -1",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Eisenkot says goal of operation against Iran to undermine its nuclear, military potential",
+      "resume": "According to the Israeli prime minister, he has spoken several times with US President Donald Trump. The US has decided that the diplomatic path in relations with Iran has been \"completely exhausted\"",
+      "lien": "https://tass.com/world/2244203",
+      "pubDate": "2027-01-02T01:31:57.000Z"
+    },
+    {
+      "id": "monde-us media reports israel tried to-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "US Media reports Israel tried to assassinate Iran’s Supreme Leader",
+      "resume": "Fox News and Axios are reporting the latest attacks by Israel on Iran attempted to assassinate Iran’s Supreme Leader.",
+      "lien": "https://www.aljazeera.com/video/newsfeed/2027/1/2/us-media-reports-israel-tried-to-assassinate-irans-supreme-leader?traffic_source=rss",
+      "pubDate": "2027-01-02T01:30:16.000Z"
+    },
+    {
+      "id": "monde-why britain is in no position to-0",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "SCMP World",
+      "perspective": "Asie / International",
+      "kind": "independent",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Why Britain is in no position to lecture Hong Kong",
+      "resume": "Why does Britain still publish its six-monthly assessments of political developments in Hong Kong, and why do its anti-China politicians and pundits continue to champion disgraced newsman Jimmy Lai Chee-ying? The country that claimed to…",
+      "lien": "https://www.scmp.com/opinion/world-opinion/article/3379557/why-britain-no-position-lecture-hong-kong",
+      "pubDate": "2027-01-02T01:30:06.000Z"
+    },
+    {
+      "id": "monde-iran fires missiles at israel in-1",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Iran fires missiles at Israel in retaliation to US-Israeli strikes",
+      "resume": "Iran has fired missiles towards Israel as US-Israeli strikes resume on Iran.",
+      "lien": "https://www.aljazeera.com/video/newsfeed/2027/1/2/iran-fires-missiles-at-israel-in-retaliation-to-us-israeli-strikes?traffic_source=rss",
+      "pubDate": "2027-01-02T01:29:08.000Z"
+    },
+    {
+      "id": "declarations-four people die in attack on ira-2",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "Four people die in attack on Iraqi city — TV",
+      "resume": "As-Sumaria reported that the air strikes targeted three residential buildings, among others",
+      "lien": "https://tass.com/world/2244201",
+      "pubDate": "2027-01-02T01:26:15.000Z"
+    },
+    {
+      "id": "declarations-irgc says operation manifest vic-3",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "IRGC says operation Manifest Victory against US and Israel starts",
+      "resume": "The Iranian military has begun massive strikes with missiles and drones against US and Israeli targets",
+      "lien": "https://tass.com/world/2244199",
+      "pubDate": "2027-01-02T01:19:01.000Z"
+    },
+    {
+      "id": "declarations-us pummels nuclear facilities in-4",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "US pummels nuclear facilities in Iran — CNN",
+      "resume": "An official source told the TV channel that the targets include facilities allegedly linked to chemical weapons and facilities related to Iran’s missile and drone production programs",
+      "lien": "https://tass.com/world/2244197",
+      "pubDate": "2027-01-02T01:13:42.000Z"
+    },
+    {
+      "id": "monde-california hit by flash floods o-2",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "California hit by flash floods on New Year’s Day",
+      "resume": "A powerful winter storm is wreaking havoc across California, flooding streets in Los Angeles and triggering mudslides.",
+      "lien": "https://www.aljazeera.com/video/newsfeed/2027/1/2/california-hit-by-flash-floods-on-new-years-day?traffic_source=rss",
+      "pubDate": "2027-01-02T01:07:09.000Z"
+    },
+    {
+      "id": "monde-uganda s mount elgon families fi-3",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "Al Jazeera",
+      "perspective": "Moyen-Orient / Monde",
+      "kind": "public",
+      "lang": "en-US",
+      "isDeclaration": false,
+      "titre": "Uganda’s Mount Elgon families fight to keep their land",
+      "resume": "Residents facing eviction over landslide risks say government payouts are too little to start anew.",
+      "lien": "https://www.aljazeera.com/news/2027/1/2/ugandas-mount-elgon-families-fight-to-keep-their-land?traffic_source=rss",
+      "pubDate": "2027-01-02T00:55:24.000Z"
+    },
+    {
+      "id": "declarations-us lawmaker says prepares articl-5",
+      "topicKey": "declarations",
+      "topicLabel": "Déclarations",
+      "source": "TASS · Officiel",
+      "perspective": "Perspective Russie",
+      "kind": "state",
+      "lang": "en-US",
+      "isDeclaration": true,
+      "titre": "US lawmaker says prepares articles for Trump’s impeachment after strike on Iran",
+      "resume": "Ro Khanna is working with an elected member of the House of Representatives Angela Gonzalez-Torres, who will introduce articles of impeachment on January 3",
+      "lien": "https://tass.com/world/2244193",
+      "pubDate": "2027-01-02T00:46:15.000Z"
+    },
+    {
+      "id": "monde-en direct les etats unis et isra-2",
+      "topicKey": "monde",
+      "topicLabel": "Monde",
+      "source": "France 24",
+      "perspective": "France / Int.",
+      "kind": "public",
+      "lang": "fr-FR",
+      "isDeclaration": false,
+      "titre": "🔴 En direct : les États-Unis et Israël frappent à nouveau l'Iran, Téhéran réplique",
+      "resume": "Les États-Unis et Israël ont lancé tôt samedi une nouvelle série de bombardements contre l'Iran, le président américain Donald Trump qualifiant l'attaque de \"rarement vue dans l'ère militaire moderne\". L'Iran a juré de \"mettre à genoux\"…",
       "lien": "https://www.france24.com/fr/moyen-orient/20270102-%F0%9F%94%B4-en-direct-etats-unis-israel-frappent-nouveau-iran-donald-trump-eisenkot-hezbollah",
       "pubDate": "2027-01-02T00:30:07.000Z"
     },
     {
-      "id": "declarations-iran not to limit retaliatory st-0",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Iran not to limit retaliatory strikes against US and Israel — MP",
-      "resume": "Ebrahim Azizi stated that all material and intangible assets of the US and Israel are now targets",
-      "lien": "https://tass.com/world/2244187",
-      "pubDate": "2027-01-02T00:29:28.000Z"
-    },
-    {
-      "id": "declarations-israel and us launch joint opera-1",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Israel and US launch joint operation called True Alliance against Iran — IDF",
-      "resume": "According to the statement, the operation is led by IDF Chief of the General Staff Eyal Zamir",
-      "lien": "https://tass.com/world/2244185",
-      "pubDate": "2027-01-02T00:26:49.000Z"
-    },
-    {
-      "id": "monde-explosions reported in tel aviv -0",
+      "id": "monde-explosions reported in tel aviv -4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -60,63 +214,7 @@
       "pubDate": "2027-01-02T00:24:43.000Z"
     },
     {
-      "id": "declarations-congress to seek to end war with-2",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Congress to seek to end war with Iran — future speaker",
-      "resume": "Hakeem Jeffries pledged to \"deploy every tool available to stop this endless war\" early next week",
-      "lien": "https://tass.com/world/2244183",
-      "pubDate": "2027-01-02T00:16:39.000Z"
-    },
-    {
-      "id": "declarations-explosions heard in bandar abbas-3",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Explosions heard in Bandar Abbas and Shiraz in southern Iran — agency",
-      "resume": "No information was provided about the causes, possible damage, or casualties",
-      "lien": "https://tass.com/emergencies/2244181",
-      "pubDate": "2027-01-02T00:11:24.000Z"
-    },
-    {
-      "id": "declarations-air raid alert issued throughout-4",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Air raid alert issued throughout Israel, people advised to seek shelter",
-      "resume": "An emergency alert was sent to mobile phones",
-      "lien": "https://tass.com/emergencies/2244179",
-      "pubDate": "2027-01-02T00:06:12.000Z"
-    },
-    {
-      "id": "declarations-iran starts retaliatory strikes -5",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "TASS · Officiel",
-      "perspective": "Perspective Russie",
-      "kind": "state",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "Iran starts retaliatory strikes — TV",
-      "resume": "Information about the targets and results was not provided",
-      "lien": "https://tass.com/world/2244177",
-      "pubDate": "2027-01-02T00:03:09.000Z"
-    },
-    {
-      "id": "chine_asie-new year old problems debt laden-0",
+      "id": "chine_asie-new year old problems debt laden-1",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP Asia",
@@ -144,7 +242,7 @@
       "pubDate": "2027-01-02T00:00:15.000Z"
     },
     {
-      "id": "monde-iran war live us israel launch f-1",
+      "id": "monde-iran war live us israel launch a-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "Al Jazeera",
@@ -152,24 +250,10 @@
       "kind": "public",
       "lang": "en-US",
       "isDeclaration": false,
-      "titre": "Iran war live: US, Israel launch fresh air strikes as blasts rock Iran",
-      "resume": "The US and Israel launch fresh air strikes on Iran as explosions rock cities across the country, including Tehran.",
+      "titre": "Iran war live: US, Israel launch air strikes as blasts rock Iran",
+      "resume": "The US and Israel launch air strikes on Iran as explosions rock cities across the country, including Tehran.",
       "lien": "https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran?traffic_source=rss",
       "pubDate": "2027-01-02T00:00:00.000Z"
-    },
-    {
-      "id": "declarations-president trump says us israel h-4",
-      "topicKey": "declarations",
-      "topicLabel": "Déclarations",
-      "source": "Google News · Dirigeants",
-      "perspective": "Interviews & propos",
-      "kind": "aggregator",
-      "lang": "en-US",
-      "isDeclaration": true,
-      "titre": "President Trump says US, Israel have launched joint campaign against Iran - 6abc Philadelphia",
-      "resume": "President Trump says US, Israel have launched joint campaign against Iran &nbsp;&nbsp; 6abc Philadelphia",
-      "lien": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE01VkQ2N0NJd1B1U1lNczhmME1OR0t0Q0tOYkJIZldKQUdielRQNm1WeUE5T0p2d0RHZ0l1QTY5WWYwcEdDRHFBNDVFbTg?oc=5",
-      "pubDate": "2027-01-01T23:50:51.000Z"
     },
     {
       "id": "monde-burnham urged alternative to ira-5",
@@ -186,48 +270,6 @@
       "pubDate": "2027-01-01T23:42:46.000Z"
     },
     {
-      "id": "monde-trump says us and israel have re-2",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Trump says US and Israel have resumed strikes on Iran",
-      "resume": "US President Donald Trump says the US and Israel have resumed strikes on Iran.",
-      "lien": "https://www.aljazeera.com/video/newsfeed/2027/1/1/trump-says-us-and-israel-have-resumed-strikes-on-iran?traffic_source=rss",
-      "pubDate": "2027-01-01T23:42:40.000Z"
-    },
-    {
-      "id": "monde-missile alerts issued across ukr-3",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Missile alerts issued across Ukraine after New Year ceasefire ends",
-      "resume": "Both Russia and Ukraine have accused each other of thousands of violations of the US-brokered ceasefire.",
-      "lien": "https://www.aljazeera.com/news/2027/1/1/missile-alerts-issued-across-ukraine-after-new-year-ceasefire-ends?traffic_source=rss",
-      "pubDate": "2027-01-01T23:37:25.000Z"
-    },
-    {
-      "id": "monde-celebration and fear collide on -4",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Celebration and fear collide on Cuba’s revolutionary anniversary",
-      "resume": "Cubans mark the anniversary of the 1959 revolution amid economic hardship, US sanctions and fears of further attacks.",
-      "lien": "https://www.aljazeera.com/news/2027/1/1/celebration-and-fear-collide-on-cubas-revolutionary-anniversary?traffic_source=rss",
-      "pubDate": "2027-01-01T23:32:57.000Z"
-    },
-    {
       "id": "declarations-president trump says us israel h-0",
       "topicKey": "declarations",
       "topicLabel": "Déclarations",
@@ -242,7 +284,7 @@
       "pubDate": "2027-01-01T23:28:10.000Z"
     },
     {
-      "id": "monde-us and israel launch fresh strik-0",
+      "id": "monde-us and israel launch fresh strik-1",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "SCMP World",
@@ -254,20 +296,6 @@
       "resume": "The United States and Israel launched a new round of strikes on Iran on Friday, amid reports of explosions across the country, including in Tehran. Iran responded by firing retaliatory missiles towards Israel, setting off air alert sirens…",
       "lien": "https://www.scmp.com/news/us/diplomacy/article/3380099/explosions-reported-iran-including-tehran-tensions-us-spike",
       "pubDate": "2027-01-01T23:20:58.000Z"
-    },
-    {
-      "id": "monde-us and israel launch joint attac-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "Al Jazeera",
-      "perspective": "Moyen-Orient / Monde",
-      "kind": "public",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "US and Israel launch joint attack on Iran, Tehran retaliates with missiles",
-      "resume": "Trump says &#039;the long wait is over&#039; as explosions are heard in Iran, Jerusalem and Tel Aviv.",
-      "lien": "https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities?traffic_source=rss",
-      "pubDate": "2027-01-01T23:14:56.000Z"
     },
     {
       "id": "monde-venezuela un an apres la chute d-1",
@@ -354,7 +382,7 @@
       "pubDate": "2027-01-01T22:12:26.000Z"
     },
     {
-      "id": "monde-voyager en afrique en 2027 les d-2",
+      "id": "monde-voyager en afrique en 2027 les d-3",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France 24",
@@ -382,7 +410,7 @@
       "pubDate": "2027-01-01T22:00:18.000Z"
     },
     {
-      "id": "monde-rd congo treve d un mois dans l -3",
+      "id": "monde-rd congo treve d un mois dans l -4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France 24",
@@ -480,7 +508,7 @@
       "pubDate": "2027-01-01T20:35:02.000Z"
     },
     {
-      "id": "monde-au royaume uni une loi pionniere-4",
+      "id": "monde-au royaume uni une loi pionniere-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "France 24",
@@ -704,21 +732,7 @@
       "pubDate": "2027-01-01T17:59:13.000Z"
     },
     {
-      "id": "monde-senegal diomaye faye evoque le p-5",
-      "topicKey": "monde",
-      "topicLabel": "Monde",
-      "source": "France 24",
-      "perspective": "France / Int.",
-      "kind": "public",
-      "lang": "fr-FR",
-      "isDeclaration": false,
-      "titre": "Sénégal : Diomaye Faye évoque le prêt du FMI dans son message à la Nation",
-      "resume": "🇸🇳 Bassirou Diomaye Faye espère une année 2027 \"moins rude\" pour le Sénégal. Après une année de tensions autour de la dette, le président salue l’obtention d’un prêt du FMI. Selon lui, cet accord lève l’incertitude sur les finances du…",
-      "lien": "https://www.france24.com/fr/vid%C3%A9o/20270101-s%C3%A9n%C3%A9gal-diomaye-faye-%C3%A9voque-le-pr%C3%AAt-du-fmi-dans-son-message-%C3%A0-la-nation",
-      "pubDate": "2027-01-01T17:58:07.000Z"
-    },
-    {
-      "id": "monde-cuba and nicaragua depending on -1",
+      "id": "monde-cuba and nicaragua depending on -2",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "SCMP World",
@@ -1222,7 +1236,7 @@
       "pubDate": "2027-01-01T14:00:20.000Z"
     },
     {
-      "id": "monde-ice detainee speaks jacky liang -2",
+      "id": "monde-ice detainee speaks jacky liang -3",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "SCMP World",
@@ -1306,7 +1320,7 @@
       "pubDate": "2027-01-01T13:21:11.000Z"
     },
     {
-      "id": "monde-ukraine to get first swedish com-3",
+      "id": "monde-ukraine to get first swedish com-4",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "SCMP World",
@@ -1460,7 +1474,7 @@
       "pubDate": "2027-01-01T12:00:19.000Z"
     },
     {
-      "id": "monde-germany mulls ban after firework-4",
+      "id": "monde-germany mulls ban after firework-5",
       "topicKey": "monde",
       "topicLabel": "Monde",
       "source": "SCMP World",
@@ -1572,7 +1586,7 @@
       "pubDate": "2027-01-01T10:43:50.000Z"
     },
     {
-      "id": "chine_asie-from champagne to jail inside si-1",
+      "id": "chine_asie-from champagne to jail inside si-2",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP Asia",
@@ -1642,7 +1656,7 @@
       "pubDate": "2027-01-01T09:40:46.000Z"
     },
     {
-      "id": "chine_asie-how royal authority became centr-2",
+      "id": "chine_asie-how royal authority became centr-3",
       "topicKey": "chine_asie",
       "topicLabel": "Chine & Asie",
       "source": "SCMP Asia",
@@ -1668,20 +1682,6 @@
       "resume": "Le Défi de janvier et le Dry January sont une invitation à faire une pause dans sa consommation d’alcool. Et, pour un plus grand bénéfice encore, l’occasion de réduire le tabac, le mélange des deux produits démultipliant leur nocivité.",
       "lien": "https://www.lemonde.fr/sciences/article/2027/01/01/reduire-le-tabac-en-meme-temps-que-l-alcool-un-duo-gagnant_6827292_1650684.html",
       "pubDate": "2027-01-01T09:00:16.000Z"
-    },
-    {
-      "id": "economie-subsidiary of veterinary group u-5",
-      "topicKey": "economie",
-      "topicLabel": "Économie",
-      "source": "The Guardian Business",
-      "perspective": "UK / Monde",
-      "kind": "independent",
-      "lang": "en-US",
-      "isDeclaration": false,
-      "titre": "Subsidiary of veterinary group ‘unlawfully’ collected direct debits from pet owners, legal filings set out",
-      "resume": "Court disclosures made as part of long-running dispute between vet brand and payment processing startup it had acquired A subsidiary of the UK’s largest veterinary group, which is reportedly considering a multibillion-pound London stock…",
-      "lien": "https://www.theguardian.com/business/2027/jan/01/subsidiary-of-veterinary-group-unlawfully-collected-direct-debits-from-pet-owners-legal-filings-set-out",
-      "pubDate": "2027-01-01T09:00:15.000Z"
     }
   ]
 }
